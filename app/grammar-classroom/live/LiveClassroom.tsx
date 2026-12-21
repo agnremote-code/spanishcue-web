@@ -1,6 +1,6 @@
 'use client';
 import Link from 'next/link';
-import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties, type MouseEvent, type ReactNode } from 'react';
 import { SpanishCueBrand } from '../../SpanishCueBrand';
 import { LiveBlock } from './Blocks';
 import { LiveContext, UI_EN, type Mode } from './Rich';
@@ -8,9 +8,10 @@ import { blockId, LessonStoreProvider, progressOf, usePreference, useStore, useS
 import { StudentBar } from './StudentBar';
 import type { CoursePosition } from '../curriculum';
 import type { LiveLesson, VisualKey } from './types';
-import { FREE_WALL_CONSENT, FREE_WALL_PASS_LABEL, FREE_WALL_PLANS_LABEL, FREE_WALL_TEXT, type FreeWall } from './free-wall';
+import { FREE_WALL_ACCOUNT_LABEL, FREE_WALL_CONSENT, FREE_WALL_LOCKED_LABEL, FREE_WALL_PASS_LABEL, FREE_WALL_PLANS_LABEL, FREE_WALL_TEXT, type FreeWall } from './free-wall';
 import CheckoutButton from '../../acceso/CheckoutButton';
 import { trackMarketingEvent } from '../../marketing/analytics';
+import { CONTINUE_CLASS_KEY, OPEN_REGISTRATION_EVENT } from '../../marketing/free-lesson-gate.mjs';
 import PdfButton from './PdfButton';
 import './live.css';
 
@@ -24,18 +25,26 @@ const levelColors: Record<string, string> = { A0: '#2e9ed9', A1: '#30bda2', A2: 
 export type HomeworkFrame = { returnTo: string; alias?: string };
 
 export default function LiveClassroom({ lesson: served, scenes, course, homework, freeWall, pdf }: { lesson: LiveLesson; scenes?: Partial<Record<VisualKey, ReactNode>>; course?: CoursePosition; homework?: HomeworkFrame; freeWall?: FreeWall; pdf?: boolean }) {
-  // A free class arrives cut at 60 % (free-wall.ts); a PRO teacher gets the rest from the server.
-  const [full, setFull] = useState<LiveLesson | null>(null);
+  // A free class arrives cut at 60 % (free-wall.ts); anyone with an account, free or PRO, gets the rest
+  // from the server (owner, 2026-12-21). The request repeats when the account is created on this page.
+  // `at` is where the class was when the rest arrived: the whole class takes over at the same step, not back at the start.
+  const [full, setFull] = useState<{ lesson: LiveLesson; at: Position } | null>(null);
+  const position = useRef<Position>({ stage: 0, step: 0 });
+  const keepPosition = useCallback((next: Position) => { position.current = next; }, []);
   useEffect(() => {
     if (!freeWall) return;
     let live = true;
-    fetch(`/api/grammar/clase-completa?id=${freeWall.lessonId}`, { credentials: 'same-origin' })
-      .then(response => response.ok ? response.json() as Promise<LiveLesson> : null)
-      .then(body => { if (live && body && Array.isArray(body.stages) && body.id === freeWall.lessonId) setFull(body); })
-      .catch(() => undefined);
-    return () => { live = false; };
+    const load = () => {
+      fetch(`/api/grammar/clase-completa?id=${freeWall.lessonId}`, { credentials: 'same-origin' })
+        .then(response => response.ok ? response.json() as Promise<LiveLesson> : null)
+        .then(body => { if (live && body && Array.isArray(body.stages) && body.id === freeWall.lessonId) setFull({ lesson: body, at: position.current }); })
+        .catch(() => undefined);
+    };
+    load();
+    window.addEventListener('spanishcue:session-ready', load);
+    return () => { live = false; window.removeEventListener('spanishcue:session-ready', load); };
   }, [freeWall]);
-  const lesson = full ?? served;
+  const lesson = full?.lesson ?? served;
   const wall = full ? undefined : freeWall;
   // The mode and the chosen student are this browser's preferences, outside any student's saved class.
   const [preferred, setMode] = usePreference<Mode>('mode', 'teacher');
@@ -43,15 +52,16 @@ export default function LiveClassroom({ lesson: served, scenes, course, homework
   const [student, setStudent] = usePreference<string>(`student:${lesson.id}`, '');
   const studentId = mode === 'teacher' && student ? student : null;
   return <LessonStoreProvider lessonId={lesson.id} stageIds={lesson.stages.map(s => s.id)} studentId={studentId}>
-    <Classroom key={full ? 'full' : 'served'} lesson={lesson} scenes={scenes} course={course} mode={mode} setMode={setMode} studentId={studentId} setStudent={setStudent} homework={homework} wall={wall} pdf={pdf} />
+    <Classroom key={full ? 'full' : 'served'} lesson={lesson} scenes={scenes} course={course} mode={mode} setMode={setMode} studentId={studentId} setStudent={setStudent} homework={homework} wall={wall} pdf={pdf} startAt={full?.at} onMove={keepPosition} />
   </LessonStoreProvider>;
 }
 
-type ClassroomProps = { lesson: LiveLesson; scenes?: Partial<Record<VisualKey, ReactNode>>; course?: CoursePosition; mode: Mode; setMode: (mode: Mode) => void; studentId: string | null; setStudent: (id: string) => void; homework?: HomeworkFrame; wall?: FreeWall; pdf?: boolean };
+type ClassroomProps = { lesson: LiveLesson; scenes?: Partial<Record<VisualKey, ReactNode>>; course?: CoursePosition; mode: Mode; setMode: (mode: Mode) => void; studentId: string | null; setStudent: (id: string) => void; homework?: HomeworkFrame; wall?: FreeWall; pdf?: boolean; startAt?: Position; onMove?: (position: Position) => void };
 
-function Classroom({ lesson, scenes, course, mode, setMode, studentId, setStudent, homework, wall, pdf }: ClassroomProps) {
+function Classroom({ lesson, scenes, course, mode, setMode, studentId, setStudent, homework, wall, pdf, startAt, onMove }: ClassroomProps) {
   const store = useStore();
-  const [at, setAt] = useState<Position>({ stage: 0, step: 0 });
+  // The whole free class takes over from the cut one at the step the visitor was on (same stages, same order).
+  const [at, setAt] = useState<Position>(() => startAt && lesson.stages[startAt.stage]?.steps[startAt.step] ? startAt : { stage: 0, step: 0 });
   // At A0 the English help opens by default: the learner starts from zero.
   const [english, setEnglish] = useStored('english', lesson.level === 'A0');
   const [large, setLarge] = useStored('large', false);
@@ -65,10 +75,12 @@ function Classroom({ lesson, scenes, course, mode, setMode, studentId, setStuden
   const step = stage.steps[at.step];
 
   // A class always opens on «Entender», at the top: no remembered scroll, no URL fragments.
+  const continued = useRef(Boolean(startAt && (startAt.stage > 0 || startAt.step > 0)));
   useEffect(() => {
     if ('scrollRestoration' in window.history) window.history.scrollRestoration = 'manual';
     if (window.location.hash) window.history.replaceState(null, '', window.location.pathname + window.location.search);
-    window.scrollTo(0, 0);
+    // Except when the whole class has just replaced the cut one in the middle of it: the visitor stays put.
+    if (!continued.current) window.scrollTo(0, 0);
   }, []);
 
   const go = useCallback((stageIndex: number, stepIndex = 0) => {
@@ -78,8 +90,9 @@ function Classroom({ lesson, scenes, course, mode, setMode, studentId, setStuden
     setAt(p);
     setMenu(false);
     store.savePosition(p);
+    onMove?.(p);
     document.querySelectorAll<HTMLMediaElement>('[data-live-class] audio').forEach(media => media.pause());
-  }, [stages, store]);
+  }, [stages, store, onMove]);
 
   const forward = useCallback(() => {
     if (at.step < stage.steps.length - 1) go(at.stage, at.step + 1);
@@ -138,6 +151,25 @@ function Classroom({ lesson, scenes, course, mode, setMode, studentId, setStuden
   const en = (spanish?: string, tight = true) => { const line = english && spanish ? lesson.english?.[spanish] ?? UI_EN[spanish] : undefined; return line ? <small className={tight ? 'gl-en gl-en-tight' : 'gl-en'} lang="en">{line}</small> : null; };
   // Self-study offers to continue; a teacher's class opens for that student where they left off.
   const resume = mode === 'self' && store.resume && (store.resume.stage !== at.stage || store.resume.step !== at.step) ? store.resume : undefined;
+  // Back from creating the account in the registration gate (the page reloads once the server has the
+  // session): the class continues at the saved step, as the gate promises, and only that once.
+  useEffect(() => {
+    const target = store.resume;
+    if (!store.loaded || !target || !stages[target.stage]?.steps[target.step]) return;
+    try {
+      if (window.sessionStorage.getItem(CONTINUE_CLASS_KEY) !== String(lesson.id)) return;
+      window.sessionStorage.removeItem(CONTINUE_CLASS_KEY);
+    } catch { return; }
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- one jump, after the saved class has loaded
+    go(target.stage, target.step);
+  }, [store.loaded, store.resume, stages, lesson.id, go]);
+  // The wall's way on: the registration gate opens over the class when it is on the page (layout,
+  // signed-out visitors); otherwise the sign-up page, and back to this class.
+  const openAccount = useCallback((event: MouseEvent<HTMLAnchorElement>, placement: string) => {
+    event.preventDefault();
+    trackMarketingEvent('cta_click', { placement, cta_type: 'signup', destination: '/ingresar' });
+    if (window.dispatchEvent(new window.CustomEvent(OPEN_REGISTRATION_EVENT, { cancelable: true }))) window.location.assign(`/ingresar?modo=registro&returnTo=${encodeURIComponent(window.location.pathname)}`);
+  }, []);
   const [where, setWhere] = useState<string>();
   useEffect(() => {
     // eslint-disable-next-line react-hooks/set-state-in-effect
@@ -179,7 +211,7 @@ function Classroom({ lesson, scenes, course, mode, setMode, studentId, setStuden
         </li>)}</ol>}
       </li>;
     })}{wall?.lockedStages.map(s => <li key={s.id} className="gl-locked-stage" data-locked-stage={s.id}>
-        <button type="button" onClick={() => go(stages.length - 1, stages[stages.length - 1].steps.length - 1)}><i aria-hidden="true">🔒</i><span>{s.label}</span><small>PRO</small></button>
+        <button type="button" onClick={() => go(stages.length - 1, stages[stages.length - 1].steps.length - 1)}><i aria-hidden="true">🔒</i><span>{s.label}</span><small>{FREE_WALL_LOCKED_LABEL}</small></button>
       </li>)}</ol>
     <figure className="gl-side-mascot" aria-hidden="true"><img src="/autoestudio/mascot/writing.webp" alt="" width="600" height="1350" /></figure>
   </nav>;
@@ -247,9 +279,10 @@ function Classroom({ lesson, scenes, course, mode, setMode, studentId, setStuden
                 {st.blocks.map((block, bi) => <LiveBlock key={bi} block={block} where={{ id: blockId(s, i, bi), stage: si, step: i }} />)}
               </div>)}
             </section>)}
-            {wall && isLast && <aside className="gl-free-wall" role="region" aria-label="Clase completa en PRO" data-free-wall={lesson.id}>
+            {wall && isLast && <aside className="gl-free-wall" role="region" aria-label="El resto de la clase se abre gratis con tu cuenta" data-free-wall={lesson.id}>
               <p>{FREE_WALL_TEXT}</p>
               <div>
+                <a className="gl-primary" href="/ingresar?modo=registro" data-free-wall-account onClick={event => openAccount(event, 'free_class_wall')}>{FREE_WALL_ACCOUNT_LABEL}</a>
                 {/* Free class pages stay static (no request headers): after paying, /pro/claim binds the pass to the account. */}
                 <CheckoutButton signedIn={false} returnTo="/pase/gracias" only="daypass" inlineConsent placement="free_class_wall" label={FREE_WALL_PASS_LABEL} />
                 <Link className="gl-ghost" href="/pricing" onClick={() => trackMarketingEvent('cta_click', { placement: 'free_class_wall', cta_type: 'view', destination: '/pricing' })}>{FREE_WALL_PLANS_LABEL}</Link>
@@ -260,7 +293,7 @@ function Classroom({ lesson, scenes, course, mode, setMode, studentId, setStuden
 
           <footer className="gl-stage-foot">
             <button type="button" className="gl-ghost" data-prev disabled={isFirst} onClick={back} aria-label="Anterior">←<span className="gl-long"> Anterior</span></button>
-            {isLast && wall ? <Link className="gl-primary" href="/pase" data-free-wall-next onClick={() => trackMarketingEvent('cta_click', { placement: 'free_class_wall_next', cta_type: 'day_pass', destination: '/pase' })}>{FREE_WALL_PASS_LABEL}</Link> : isLast ? (homework ? <Link className="gl-primary" href={homework.returnTo} data-homework-return>Volver a Homework</Link> : course?.next ? <Link className="gl-primary" href={course.next.href} data-course-continue>Siguiente: {courseNumber(course.next.sequence)} →</Link> : <Link className="gl-primary" href="/">Volver a la biblioteca</Link>) : <button type="button" className="gl-primary" data-next onClick={forward}><span className="gl-long">{nextLabel}</span><span className="gl-short">Siguiente</span> →</button>}
+            {isLast && wall ? <a className="gl-primary" href="/ingresar?modo=registro" data-free-wall-next onClick={event => openAccount(event, 'free_class_wall_next')}>{FREE_WALL_ACCOUNT_LABEL} →</a> : isLast ? (homework ? <Link className="gl-primary" href={homework.returnTo} data-homework-return>Volver a Homework</Link> : course?.next ? <Link className="gl-primary" href={course.next.href} data-course-continue>Siguiente: {courseNumber(course.next.sequence)} →</Link> : <Link className="gl-primary" href="/">Volver a la biblioteca</Link>) : <button type="button" className="gl-primary" data-next onClick={forward}><span className="gl-long">{nextLabel}</span><span className="gl-short">Siguiente</span> →</button>}
           </footer>
         </main>
 

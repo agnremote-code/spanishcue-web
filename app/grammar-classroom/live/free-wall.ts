@@ -1,18 +1,23 @@
 import type { Block, LiveLesson } from './types';
 
 /**
- * The wall halfway through a FREE class (owner plan, 2026-12-01, phase 3): a free class opens up to
- * 60 % of its content, the theory and two exercises, and stops there. The cut happens on the server,
- * before the lesson reaches the browser: the rest of the class is not in the page. A PRO teacher
- * gets the whole class from /api/grammar/clase-completa, which checks access on the server.
+ * The wall halfway through a FREE class (owner plan, 2026-12-01, phase 3): without an account a free
+ * class opens up to 60 % of its content, the theory and two exercises, and stops there. The cut
+ * happens on the server, before the lesson reaches the browser: the rest of the class is not in the
+ * page. Since 2026-12-21 (owner: «enteras con cuenta gratis») anyone with an account, free or PRO,
+ * gets the whole class from /api/grammar/clase-completa, which checks the session on the server.
  */
 export const FREE_WALL_SHARE = 0.6;
 export const FREE_WALL_EXERCISES = 2;
 
-/** Literal owner copy. */
-export const FREE_WALL_TEXT = 'Has visto la teoría y la práctica inicial. El resto —ejercicios, audio, conversación y escritura— está en PRO.';
-/** 2026-12-11 (mission «primera venta», Venice↔ChatGPT debate): first person verb + price + «continue» on the wall itself. */
-export const FREE_WALL_PASS_LABEL = 'Continuar la clase · $1';
+/** The owner's wall sentence of 2026-12-01 with its ending of 2026-12-21: the rest is free with an account, no longer «está en PRO». */
+export const FREE_WALL_TEXT = 'Has visto la teoría y la práctica inicial. El resto —ejercicios, audio, conversación y escritura— se abre gratis con tu cuenta.';
+/** The way on: the free account, created without leaving the class (the registration gate opens over it). */
+export const FREE_WALL_ACCOUNT_LABEL = 'Crear cuenta gratis y seguir';
+/** The label on a stage the wall keeps closed, in the class menu. */
+export const FREE_WALL_LOCKED_LABEL = 'Con cuenta';
+/** The pass stays on the wall for whoever wants every class today; it no longer says «continuar la clase», which is free. */
+export const FREE_WALL_PASS_LABEL = 'Todas las clases 24 h · $1';
 /** The pass as a link to /pase, where the class is not the context (PDF button). */
 export const DAY_PASS_LINK_LABEL = 'Pase de un día · $1';
 export const FREE_WALL_PLANS_LABEL = 'Ver planes';

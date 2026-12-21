@@ -45,7 +45,8 @@ async function preparePersistence() {
   }
 }
 
-async function signOutAndClearSession() {
+/** Shared with the free-lesson registration gate (app/marketing/FreeLessonRegistrationGate.tsx). */
+export async function signOutAndClearSession() {
   await signOut(firebaseAuth).catch(() => undefined);
   await fetch("/api/auth/session", {
     method: "DELETE",
@@ -53,7 +54,8 @@ async function signOutAndClearSession() {
   }).catch(() => undefined);
 }
 
-async function sendVerificationAndSignOut(user: User, locale: Locale, intent: "initial" | "resend") {
+/** Sends the verification mail through the server, then leaves no unverified session behind. Shared with the registration gate. */
+export async function sendVerificationAndSignOut(user: User, locale: Locale, intent: "initial" | "resend") {
   try {
     const idToken = await user.getIdToken();
     const response = await fetch("/api/auth/verification-email", {
