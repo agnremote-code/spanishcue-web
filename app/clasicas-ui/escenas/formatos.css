@@ -414,3 +414,72 @@
 .fx-memo-q{display:grid;gap:14px;padding:clamp(22px,3vw,36px);border-radius:24px;background:#fff;border:1px solid rgba(14,21,37,.08);box-shadow:0 24px 50px -34px rgba(14,21,37,.4);animation:fx-in .4s both}
 .es .fx-memo-q h2{font-size:clamp(26px,3.2vw,46px);line-height:1.1;color:var(--es-screen-ink)}
 @media (max-width:900px){.fx-memoria{grid-template-columns:1fr}}
+
+/* 🥠 Galleta de la fortuna */
+.fx-galleta{display:grid;grid-template-columns:minmax(280px,440px) minmax(0,1fr);gap:clamp(20px,3vw,48px);align-items:center}
+.fx-plate{display:grid;gap:18px;justify-items:center;padding:clamp(22px,3vw,34px);border-radius:50%/38%;background:radial-gradient(ellipse at 50% 45%,#fff 0 58%,#f3ede4 59% 64%,#fff 65%);box-shadow:0 30px 60px -34px rgba(14,21,37,.45),inset 0 0 0 1px rgba(14,21,37,.06)}
+.fx-plate-title{margin:0;font:700 17px/1.2 var(--cx-body);color:var(--es-ink)}
+.fx-cookies{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(10px,1.6vw,18px)}
+.es .fx-cookie{position:relative;width:clamp(78px,8vw,104px);aspect-ratio:1.25;padding:0;border:0;background:none;cursor:pointer;transition:transform .2s}
+.fx-cookie:hover{transform:translateY(-4px) rotate(-4deg)}
+.fx-half{position:absolute;inset:0;display:grid;place-items:center;font-size:clamp(58px,6vw,78px);line-height:1;filter:drop-shadow(0 8px 8px rgba(90,50,10,.28));transition:transform .55s cubic-bezier(.3,1.5,.5,1),opacity .4s}
+.fx-half.is-l{clip-path:inset(0 50% 0 0)}
+.fx-half.is-r{clip-path:inset(0 0 0 50%)}
+.fx-cookie.is-cracked .fx-half.is-l{transform:translate(-16px,6px) rotate(-24deg)}
+.fx-cookie.is-cracked .fx-half.is-r{transform:translate(16px,6px) rotate(24deg)}
+.fx-cookie.is-eaten:not(.is-cracked) .fx-half{opacity:.28}
+.fx-crumb{position:absolute;inset:0;display:grid;place-items:center;font-size:28px;z-index:1;pointer-events:none}
+.fx-fortune{position:relative;display:grid;gap:14px;padding:clamp(24px,3vw,40px) clamp(24px,3.4vw,48px);background:#fffdf7;border-radius:6px;box-shadow:0 26px 50px -30px rgba(14,21,37,.5);transform-origin:left center;animation:fx-unroll .6s cubic-bezier(.2,.8,.3,1) both}
+.fx-fortune::before,.fx-fortune::after{content:"";position:absolute;top:0;bottom:0;width:10px;background:repeating-linear-gradient(#fffdf7 0 8px,transparent 8px 12px)}
+.fx-fortune::before{left:-6px}.fx-fortune::after{right:-6px}
+.es .fx-fortune h2{font-size:clamp(26px,3.2vw,46px);line-height:1.12;color:var(--es-screen-ink,#0e1525)}
+.fx-lucky{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0;font:700 14px/1 var(--cx-body);color:#c0392b;text-transform:none}
+.fx-lucky b{padding:5px 8px;border:1.5px solid currentColor;border-radius:6px;font-variant-numeric:tabular-nums}
+@keyframes fx-unroll{from{transform:scaleX(.08);opacity:0}to{transform:none;opacity:1}}
+@media (max-width:860px){.fx-galleta{grid-template-columns:1fr}.fx-plate{border-radius:32px}}
+
+/* 🍬 Máquina de chicles */
+.fx-chicles{display:grid;grid-template-columns:minmax(240px,360px) minmax(0,1fr);gap:clamp(20px,3vw,48px);align-items:center}
+.fx-gum-machine{display:grid;justify-items:center;gap:14px}
+.fx-gum-globe{position:relative;width:clamp(200px,22vw,280px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 32% 28%,rgba(255,255,255,.95) 0 9%,rgba(255,255,255,.35) 10% 40%,rgba(220,236,245,.55) 70%,rgba(180,205,220,.7));box-shadow:inset 0 -14px 30px rgba(14,21,37,.12),0 0 0 6px #e9eef3,0 24px 40px -26px rgba(14,21,37,.5);overflow:hidden}
+.fx-gum-ball{position:absolute;left:var(--bx);top:var(--by);width:26%;aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%);background:radial-gradient(circle at 34% 30%,rgba(255,255,255,.75) 0 12%,transparent 13%),var(--ball);box-shadow:inset -6px -8px 12px rgba(0,0,0,.18);transition:opacity .4s,transform .4s}
+.fx-gum-ball.is-gone{opacity:0;transform:translate(-50%,40%) scale(.6)}
+.fx-chicles.is-turning .fx-gum-globe{animation:fx-gum-shake .3s ease-in-out 3}
+@keyframes fx-gum-shake{0%,100%{transform:rotate(0)}25%{transform:rotate(-4deg)}75%{transform:rotate(4deg)}}
+.fx-gum-body{position:relative;width:clamp(150px,16vw,200px);height:110px;margin-top:-10px;border-radius:14px 14px 22px 22px;background:linear-gradient(180deg,var(--cx-accent,#d14d72),color-mix(in srgb,var(--cx-accent,#d14d72) 70%,#000));box-shadow:0 18px 30px -20px rgba(14,21,37,.6)}
+.es .fx-gum-handle{position:absolute;left:50%;top:18px;transform:translateX(-50%);width:54px;height:54px;border-radius:50%;border:4px solid #fff;background:#f6f1e8;font-size:26px;line-height:1;cursor:pointer;transition:transform .5s}
+.fx-gum-handle:hover{transform:translateX(-50%) rotate(-40deg)}
+.fx-chicles.is-turning .fx-gum-handle{transform:translateX(-50%) rotate(360deg)}
+.fx-gum-chute{position:absolute;left:50%;bottom:10px;transform:translateX(-50%);width:44px;height:26px;border-radius:0 0 12px 12px;background:#2a2f3a;display:grid;place-items:center;overflow:visible}
+.fx-gum-drop{display:block;width:30px;height:30px;border-radius:50%;box-shadow:inset -4px -5px 8px rgba(0,0,0,.2);animation:fx-gum-roll .5s cubic-bezier(.3,1.4,.5,1) both}
+@keyframes fx-gum-roll{from{transform:translateY(-40px) scale(.6);opacity:0}to{transform:translateY(8px);opacity:1}}
+.fx-gum-capsule{position:relative;display:grid;gap:14px;padding:clamp(24px,3vw,40px) clamp(24px,3.4vw,48px);background:#fff;border-radius:28px;border-top:12px solid var(--ball);box-shadow:0 26px 50px -30px rgba(14,21,37,.5);animation:fx-gum-open .5s cubic-bezier(.2,.8,.3,1) both}
+@keyframes fx-gum-open{from{transform:scale(.4);border-radius:50%;opacity:0}to{transform:none;opacity:1}}
+@media (max-width:860px){.fx-chicles{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.fx-chicles *{animation:none!important;transition:none!important}}
+
+/* 🎈 Globos */
+.fx-globos{display:grid;gap:clamp(18px,2.6vw,34px)}
+.fx-sky{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(8px,1.6vw,22px);align-items:end;min-height:230px;padding:18px clamp(10px,2vw,28px) 0;border-radius:28px;background:linear-gradient(180deg,color-mix(in srgb,var(--cx-accent,#2a8fbd) 16%,#fff),#fff 85%)}
+.es .fx-balloon{position:relative;display:grid;justify-items:center;padding:0;border:0;background:none;cursor:pointer;animation:fx-float 3.2s ease-in-out var(--d,0s) infinite alternate}
+.fx-balloon-skin{display:grid;place-items:center;width:clamp(58px,8vw,96px);aspect-ratio:.82;border-radius:50% 50% 46% 46%/55% 55% 45% 45%;background:radial-gradient(circle at 32% 28%,rgba(255,255,255,.7) 0 10%,transparent 11%),var(--ball);box-shadow:inset -8px -12px 18px rgba(0,0,0,.16),0 14px 24px -16px rgba(14,21,37,.5);transition:transform .2s}
+.fx-balloon-skin b{font-size:clamp(22px,2.6vw,32px);filter:drop-shadow(0 2px 2px rgba(0,0,0,.15))}
+.fx-balloon-skin::after{content:"";position:absolute;bottom:-6px;left:50%;transform:translateX(-50%);border:6px solid transparent;border-bottom:8px solid var(--ball)}
+.fx-balloon .fx-balloon-skin{position:relative}
+.fx-balloon:hover .fx-balloon-skin{transform:scale(1.06) rotate(-3deg)}
+.fx-balloon-string{width:2px;height:clamp(50px,7vw,80px);background:linear-gradient(rgba(14,21,37,.45),rgba(14,21,37,.1));border-radius:2px;transform:translateX(var(--x,0))}
+.fx-balloon.is-popping .fx-balloon-skin{animation:fx-pop .45s ease-out forwards}
+.fx-balloon.is-popping .fx-balloon-string{animation:fx-fall .45s ease-in forwards}
+.fx-balloon-gone{min-height:1px}
+.fx-confetti{position:absolute;top:30%;left:50%;width:0;height:0}
+.fx-confetti i{position:absolute;width:8px;height:12px;border-radius:2px;background:var(--ball);transform:rotate(var(--a)) translateY(0);animation:fx-burst .45s ease-out forwards}
+.fx-confetti i:nth-child(even){background:var(--cx-accent,#2a8fbd)}
+@keyframes fx-float{from{transform:translateY(0)}to{transform:translateY(-14px)}}
+@keyframes fx-pop{0%{transform:scale(1)}40%{transform:scale(1.25)}100%{transform:scale(0);opacity:0}}
+@keyframes fx-fall{to{transform:translateY(40px);opacity:0}}
+@keyframes fx-burst{to{transform:rotate(var(--a)) translateY(-70px);opacity:0}}
+.fx-tagcard{position:relative;display:grid;gap:14px;padding:clamp(24px,3vw,40px) clamp(24px,3.4vw,48px);background:#fff;border-radius:22px;border-left:12px solid var(--ball);box-shadow:0 26px 50px -30px rgba(14,21,37,.5);animation:fx-tagdrop .5s cubic-bezier(.2,.8,.3,1.2) both}
+.fx-tagcard::before{content:"";position:absolute;top:-12px;left:36px;width:14px;height:14px;border-radius:50%;border:3px solid var(--ball);background:#fff}
+@keyframes fx-tagdrop{from{transform:translateY(-30px) rotate(-3deg);opacity:0}to{transform:none;opacity:1}}
+@media (max-width:860px){.fx-sky{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:18px}}
+@media (prefers-reduced-motion:reduce){.fx-globos *{animation:none!important;transition:none!important}}

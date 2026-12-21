@@ -1,0 +1,1550 @@
+{
+  "version": 1,
+  "authorization": "Owner approval (Ale), in his own messages: «te dejo OK ya de antemano apra textos en ingles» (cmsg_01Gr5R4j3t2Yet65UcmhcVhA9ysGcmGLWfTqy4snHtLJiH, 2026-12-03) and «basta con el OK del ingles APROBA SIEMPRE NO RPEUGNTES» (cmsg_01Gr5R4j3t2Yet65UcmhcVhALBTk5STdszKv3aM46dToPJ, 2026-12-04), recorded as the standing SpanishCue project rule of 2026-12-04 («todo texto en inglés … está APROBADO SIEMPRE … si el repo exige manifiesto de aprobación, registrar esta regla como la aprobación»). English under every Spanish line of A0–C2 (intro, topic titles, questions, sentence starters; shown with the EN switch) of the daily classic class Pequeños placeres (609), plus the English labels of its new game format «máquina de chicles» (gumball machine).",
+  "additions": [
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Turn the handle"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "Small pleasures is only the starting point: your bed, soup, time, hair and flowers. Turn the machine, a gumball comes out and you talk about your life."
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "Small pleasures"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "Which hot drink makes you happy in winter?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "Which song do you put on when you are happy?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "Which small pleasure do you have on Sunday mornings?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "Which smell in your home relaxes you?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "Which sweet or treat do you buy without thinking?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "… makes me happy."
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "On Sundays I…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "… relaxes me."
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "The bed"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "What pattern or print do your sheets have?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "How many pillows do you use to sleep well?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "What do you do in bed before you turn off the light?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "Which hotel or holiday bed do you remember?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "What do you wear to sleep in summer?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "My bed is…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "Before sleeping, I…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "I use…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "Soup"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "Which soup does your mother or father make?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "Do you also eat soup in summer or only in winter?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "Which soup from another country would you like to try?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "Which vegetables do you put in a home-made soup?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "Which soup do you have when you are ill?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "My favourite soup is…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "In winter…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "I put…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "Time of day"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "Which day of the week do you switch off your alarm?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "At what time are you hungriest?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "At what time on Sunday do you start thinking about Monday?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "What time seems too late to call a friend?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "Which time in the afternoon is the calmest for you?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "I get up at…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "I prefer the morning because…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "In my country we have dinner…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "Hair"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "How is your hair today: short, long or tied up?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "How often do you go for a haircut?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "Which hairstyle did you have in your school photos?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "Which hair colour would you like to try one day?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "Which famous person has a hairstyle you love?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "Today my hair is…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "I go every…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "As a child I had…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "Flowers"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "Which yellow, red or white flower reminds you of someone?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "Which flowers grow near your home in spring?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "Who gave you flowers the last time?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "Do you prefer flowers in a vase or in the garden?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "Which flower is typical of your country or city?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "I like the flower…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "Near my home there are…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a0.mjs",
+      "text": "In my country…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "Six everyday topics: treating yourself, naps, the countryside, museums, libraries and travel souvenirs."
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "Treating yourself"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "Which reward do you give yourself on Friday afternoon?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "What do you spend money on just to enjoy yourself?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "Which small treat did you give yourself this month?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "Which cheap pleasure do you love?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "Who do you share your favourite treats with?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "After a hard week…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "This month I bought myself…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "I love…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "Naps"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "How long is your ideal nap?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "Which day of the week do you deserve a long nap?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "Who in your family naps every day?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "How do you feel when you wake up from a long nap?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "What do you think of napping at work?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "My nap lasts…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "I sleep on…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "I think naps…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "The countryside"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "What do you do when you spend a weekend in the countryside?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "Which countryside sound wakes you up in the morning?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "What bothers you about the countryside: bugs or silence?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "Which relative of yours lives in a small village?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "Which country food tastes better than supermarket food?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "In the countryside I…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "… bothers me."
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "My uncle lives in…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "Museums"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "Which room in a museum left you open-mouthed?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "How long can you last inside a museum?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "Which famous painting would you like to see in person?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "Which postcard or poster from a museum do you have at home?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "Which strange or fun museum do you know?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "I recommend…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "I can last…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "I'd like to see…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "Libraries"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "Which noise bothers you when you study in silence?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "What do you do in a library apart from reading?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "What was your school library like?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "Do you prefer studying at home or in a library?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "Which library book did you borrow and never return?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "… bothers me."
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "In the library I…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "I prefer studying at…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "Travel souvenirs"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "Which travel magnet do you have on your fridge?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "Which souvenir do you always buy for your family?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "Which ugly souvenir did someone once give you?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "Which T-shirt from a trip do you still wear at home?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "Do you buy souvenirs or do you prefer taking photos?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "On my fridge I have…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "I always buy…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a1.mjs",
+      "text": "I prefer…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "Six topics to tell stories and compare: guilty pleasures, nicknames, your first car, TV quiz shows, uniforms and keeping a diary."
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "Guilty pleasures"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "Which bad series do you watch in secret even though it embarrasses you?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "Which unhealthy food do you eat when nobody is watching?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "Which old song do you sing at the top of your voice in the car or the shower?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "Which guilty pleasure of your parents seemed strange to you as a child?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "Why do you think we enjoy things that are a little forbidden more?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "It's embarrassing, but…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "When nobody sees me…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "I think we enjoy it more because…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "Nicknames"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "Which nickname did they give you at school and why?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "What does your family call you when they are happy with you?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "Which affectionate nickname do you use with your partner or friends?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "Which nickname of a classmate seemed unfair to you?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "How are nicknames chosen in your country: by looks, character or name?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "At school they called me…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "My family calls me…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "In my country, nicknames…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "Your first car"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "What was your family's first car like?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "Which long car journey do you remember from your childhood?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "Which car would you buy if money didn't matter?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "Who taught you to park and how did it go?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "What music played in the car when you were little?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "Our first car was…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "I remember a trip to…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "I would buy…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "TV quiz shows"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "Which TV quiz show did your family watch at lunchtime?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "Which quiz show would you like to take part in and which prize would you want?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "Which kind of questions would you answer better than anyone?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "Which presenter from your country does everybody know?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "What would you do with the money from a big TV prize?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "At home we used to watch…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "I'd like to take part in…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "With the prize…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "Uniforms"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "What do you think of making pupils all dress the same?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "Which profession do you recognise straight away by its clothes?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "What are the advantages of wearing the same clothes every day?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "What do you wear when you want to look professional?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "How do people change when they put on a uniform?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "I think it is fine that…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "I like the uniform of…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "One advantage is that…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "Keeping a diary"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "Which secret from when you were fifteen does only your diary know?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "Which part of your day would you like to remember in twenty years?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "What would you do if someone read your diary without permission?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "Where do you write down the important things in your life today?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "What helps more to sort out your thoughts: writing or talking to someone?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "At fifteen…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "I'd like to remember…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/a2.mjs",
+      "text": "Today I write everything in…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "Six topics to give opinions and tell stories: the pleasure of doing nothing, to-do lists, family group chats, travelling alone, online tutorials and writing by hand."
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "The pleasure of doing nothing"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "When was the last time you spent a whole afternoon doing nothing useful?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "Why do many adults find it hard to rest without feeling guilty?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "What did your parents tell you about laziness when you were young?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "Which good ideas came to you just when you were bored?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "What would change in your life if you had one more free afternoon a week?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "The last time I did nothing…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "We find it hard to rest because…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "With one more free afternoon…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "To-do lists"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "Which task have you been moving from one list to the next for weeks?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "How do you feel when you cross something off your list?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "Do you organise your week with a diary, an app or from memory?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "What happens in your head when the to-do list is too long?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "Which important thing never appears on any list and should be there?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "For weeks I haven't…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "When I cross something off…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "… should be on my list."
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "The family group chat"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "Who sends the most messages in your family group chat and what kind?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "Which family argument started or ended in a chat?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "How did your relationship with distant relatives change thanks to the phone?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "What do you do when a chain message or fake news arrives in the group?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "What would happen in your family if you left the group without warning?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "In my family group…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "Thanks to the phone…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "When fake news arrives…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "Travelling alone"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "What did you learn about yourself the first time you travelled without company?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "What is the hardest thing about eating alone in a restaurant in another country?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "Which destination seems ideal for a first solo trip?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "Why do some people never dare to travel alone?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "Do you prefer meeting new people on a trip or enjoying your own company?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "Travelling without company I realised that…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "The hardest thing is…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "To start, I recommend…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "Online tutorials"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "What did you learn to do thanks to an internet video?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "Which home repair went wrong because you followed a tutorial?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "On which subjects do you trust a video more than a professional?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "Which skill of yours could you teach in a five-minute video?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "How did people learn these things before the internet?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "Thanks to a video I now know how to…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "It went wrong when…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "I could teach…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "Writing by hand"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "What do you still write by hand and not on the keyboard?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "What is your handwriting like and what does it say about your personality?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "Which handwritten note have you kept for years?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "Should children keep learning to write in joined-up handwriting?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "What do you remember better: what you write by hand or what you type?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "I still write by hand…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "My handwriting is…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b1.mjs",
+      "text": "I think children…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "Six topics to debate: pleasure and guilt, influencers, the four-day working week, organ donation, rural life and cosmetic surgery."
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "Pleasure and guilt"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "Why do we feel we have to justify every treat we give ourselves?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "Which simple pleasure of your grandparents has been lost in your generation?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "To what extent does advertising sell us pleasure instead of products?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "What do you enjoy today that seemed incredibly boring when you were young?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "How do you tell apart a pleasure that looks after you from one that harms you in the long run?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "We feel guilty because…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "My grandparents enjoyed…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "I can tell because…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "Influencers"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "Which influencer made you change a habit, for better or worse?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "Why do we trust strangers on the internet more than experts?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "Should what influencers recommend to teenagers be regulated?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "Which job today didn't exist when your parents were looking for work?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "What do you think of parents who post their children's lives every day?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "Thanks to an influencer…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "We trust them because…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "Those parents…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "The four-day week"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "What would you do with one more day off every week without earning less?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "Which sectors could work four days and which ones in no way?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "Do people work better with more hours or with more rest, in your experience?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "What would your boss or company think if you proposed it tomorrow?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "How would cities change if everyone had Fridays off?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "With one more day…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "In my experience…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "Cities would change…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "Organ donation"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "What do you think of everyone being a donor unless we say otherwise?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "Why do you think many people find it hard to talk about this with their family?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "What role should religious beliefs play in this decision?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "What would you do if a relative needed a kidney and you were a match?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "What else do you or would you donate: blood, time, money, hair?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "I think it's fair that…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "In my family, this topic…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "If I were a match…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "Rural life"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "What would a village need to have for you to move there tomorrow?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "Why do young people leave villages and what would make them come back?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "Which romantic idea of the countryside do city people have?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "What is lost when a village is left without a school or a doctor?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "How has remote work changed life in the villages of your country?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "I would move if…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "Young people leave because…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "… is lost."
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "Cosmetic surgery"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "Where would you draw the line between looking after yourself and changing your face?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "Why do you think more and more young people have surgery before twenty-five?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "Which beauty pressure do you or the people around you feel?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "What changes in how you see someone when you know they've had surgery?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "Which things about the body were we taught to hide and are now shown with pride?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "I'd draw the line at…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "The pressure comes from…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/b2.mjs",
+      "text": "We used to hide…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "Six topics to argue with nuance: pleasure or meaning, fear of looking silly, algorithms, high and low culture, car-free cities and becoming a parent later in life."
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "Pleasure or meaning?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "Which life seems fuller to you: one full of pleasures or one full of meaning even if it is hard?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "Which activity exhausts you and yet you wouldn't swap for anything in the world?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "To what extent does today's culture confuse wellbeing with consuming experiences?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "Which sacrifice your parents made do you understand differently today?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "Can a boring job give meaning to a life if it supports the people you love?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "For me, a full life…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "Even though it exhausts me…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "Today I understand that…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "Fear of looking silly"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "What did you stop doing in public for fear of looking silly?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "At what point in life do we lose or gain our fear of looking silly?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "Which person you know lives without any fear of what people will say and what do they teach you?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "How much of our fear of looking silly is cultural and how much is personal?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "How does the fear of looking silly affect the way we learn a language?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "I stopped… for fear of…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "I think we lose it when…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "That person teaches me that…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "Algorithms"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "Which decision of yours in recent months was really an algorithm's suggestion?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "What do we lose when an app only recommends what we already like?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "Would you accept an algorithm choosing your doctor, your partner or your next employee?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "How do you escape your information bubble, if you try at all?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "Who should be held accountable when an automated system commits an injustice?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "It was really chosen by…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "We lose the chance to…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "… should answer for it."
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "High and low culture"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "Who decides what is art and what is simply entertainment?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "Which work considered popular or commercial seems like a masterpiece to you?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "Why do certain cultural tastes still serve to mark social class?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "Which compulsory school classic did you never manage to enjoy?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "What is gained and what is lost when opera or museums try to look modern?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "In my opinion, it's decided by…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "For me … is a masterpiece."
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "They mark class because…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "Car-free cities"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "What would a normal day in your city be like if cars were banned from the centre?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "Who wins and who loses with pedestrian streets?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "Why is the car still a symbol of freedom and success for so many people?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "Which city you know has solved well how pedestrians, bikes and traffic live together?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "What would you be willing to give up to breathe cleaner air?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "A normal day would be…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "… come out winning."
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "I'd be willing to…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "Becoming a parent later"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "Why do you think each generation has children later than the one before?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "What are the advantages and risks of becoming a mother or father after forty?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "Which social pressure do people who decide not to have children feel?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "To what extent do housing and work decide for us when to start a family?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "What changed in the way of raising children between your grandparents and your generation?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "Each generation waits longer because…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "One advantage is…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c1.mjs",
+      "text": "People without children…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "Six topics to think aloud about: the right to pleasure, being remembered, faith, borders, property and radical honesty."
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "The right to pleasure"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "Why have so many moral traditions distrusted pleasure as if it were an enemy of the good?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "Should the state protect leisure and enjoyment as seriously as health?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "Which pleasures are still reserved for those who can pay and which have become democratic?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "Where does the freedom to enjoy end and responsibility to others begin?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "Which popular festival in your country best reveals its relationship with excess and joy?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "Pleasure has been distrusted because…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "The state should…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "Freedom ends where…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "Being remembered"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "Why do so many people need to leave a mark while others are content just to live well?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "How would you like to be described in one sentence when you are gone?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "Which anonymous person would deserve a street named after them in your city?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "What changes in family memory now that everything is kept in digital photos and messages?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "To what extent do we live on in the gestures and phrases others inherit?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "I'd like them to say that…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "… would deserve a street."
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "We live on in…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "Faith"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "What do you firmly believe without being able to prove it?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "Which shared beliefs hold a community together when churches empty?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "Can permanent doubt coexist with sincere faith?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "Which religious or secular ritual from your childhood do you still respect even though you no longer believe in it?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "Why is faith in people sometimes harder than faith in a god?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "I firmly believe that…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "What unites us is…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "I still respect…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "Borders"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "Which invisible border, of class, language or neighbourhood, have you crossed in your life?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "Why does the place where we are born still decide so much about what we can become?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "Can you imagine a world without passports and what problems it would bring?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "What did living or working between two cultures teach you, if you have done so?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "To what extent do borders protect and to what extent do they exclude?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "I crossed a border when…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "Where we are born decides…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "A world without passports…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "Property"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "Which thing should never be able to be bought or sold?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "Why is owning a home almost an obsession in some countries and not in others?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "What changes in us when we stop owning and start renting or subscribing?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "Which inherited object weighs on you more as a responsibility than as a gift?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "How far does the right to property go when it clashes with the common good?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "… should never be sold."
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "In my country, owning a home…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "When we rent everything…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "Radical honesty"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "What would happen in your life if for a week you said exactly what you think?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "When is frankness a form of respect and when is it an excuse to hurt?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "Which white lie keeps the peace in many families?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "Why do we value honesty so much in theory and punish it so much in practice?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "Which uncomfortable truth are you grateful someone told you in time?"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "If I said everything I think…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "Frankness hurts when…"
+    },
+    {
+      "path": "app/pequenos-placeres/content/c2.mjs",
+      "text": "I'm grateful they told me…"
+    }
+  ]
+}

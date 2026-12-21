@@ -16,7 +16,7 @@ test('owner values (2026-12-01, monthly 19,90 again since 2026-12-03, 3-month pl
   assert.equal(f.MONTHLY_CENTS, 1990);
   assert.equal(f.QUARTERLY_CENTS, 3990);
   assert.ok(f.QUARTERLY_CENTS < 3 * f.MONTHLY_CENTS && f.QUARTERLY_CENTS > f.ANNUAL_CENTS / 4, 'the 3-month plan sits between the month and the year');
-  assert.equal(f.PRICE_LABELS.es.perClass, 'US$0,26 por clase');
+  assert.equal(f.PRICE_LABELS.es.perClass, 'US$0,25 por clase');
   assert.equal(f.ANNUAL_CENTS, 9900);
   assert.equal(f.FOUNDER_ANNUAL_CENTS, 8900);
   assert.equal(f.annualCentsAt(), 9900);
