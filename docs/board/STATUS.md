@@ -1,6 +1,6 @@
 # Board STATUS: the single source of truth for the next run
 
-_Last updated: 2026-12-18 by the Friday 3D + assessment routine (scheduled cloud run; fresh subagents Martin and two as Alejandro). Previously: 2026-12-17 by the Thursday reliability routine (scheduled cloud run; fresh subagents Sofia and Alejandro). Previously: 2026-12-16 by the Wednesday 3D routine (scheduled cloud run; fresh subagents Sofia, Martin and one code reviewer). Previously: 2026-12-15 by the Tuesday SEO routine (scheduled cloud run; facilitator plus one fresh agent as Martin for review). Previously: 2026-12-14 by the Monday 3D routine (scheduled cloud run; fresh subagents Martin and one as Alejandro). Previously: 2026-12-11 by the Friday 3D + assessment routine (scheduled cloud run; fresh subagents Martin and two as Alejandro). Previously: 2026-12-10 by the Thursday reliability routine (scheduled cloud run; two fresh subagents, Sofia and Alejandro; see "Current work")._
+_Last updated: 2026-12-21 by the Monday 3D routine (scheduled cloud run; facilitator as implementer, fresh subagents Alejandro and Martin as reviewers). Previously: 2026-12-18 by the Friday 3D + assessment routine (scheduled cloud run; fresh subagents Martin and two as Alejandro). Previously: 2026-12-17 by the Thursday reliability routine (scheduled cloud run; fresh subagents Sofia and Alejandro). Previously: 2026-12-16 by the Wednesday 3D routine (scheduled cloud run; fresh subagents Sofia, Martin and one code reviewer). Previously: 2026-12-15 by the Tuesday SEO routine (scheduled cloud run; facilitator plus one fresh agent as Martin for review). Previously: 2026-12-14 by the Monday 3D routine (scheduled cloud run; fresh subagents Martin and one as Alejandro). Previously: 2026-12-11 by the Friday 3D + assessment routine (scheduled cloud run; fresh subagents Martin and two as Alejandro). Previously: 2026-12-10 by the Thursday reliability routine (scheduled cloud run; two fresh subagents, Sofia and Alejandro; see "Current work")._
 
 ## Owner decisions in force
 | Date | Decision |
@@ -92,6 +92,40 @@ All five run on `claude-opus-5-5`, follow [ROUTINES.md](ROUTINES.md), and each i
 - Session 0 (lesson test) took 55 messages, about 15 of them caused by crossed messages over circle 6. That led to the lock rule.
 
 ## Current work and next action
+- **2026-12-21 (Monday 3D routine): PR #848** (branch `claude/board-monday-a1-lint-20261221`, base main `c76f0f4d`). Run-start marker pushed at 02:07Z. Fri 12-18 records are on main (#842 `61601cd4`, #843 `daa6bec7`). No board PR was open and red. Subscription usage: **UNKNOWN**.
+  - **No 3D unit this run.** No 3D backlog item has its dependencies met: «El ascensor del cerro» (#282) is held on R4; «El taller de la greda» (#510) is held on R5 (Codex #209 still open, last updated 10-16). A new world cannot close §9.2 either (BOARD-DECISION-006 needs the STT workflow, blocked by R5). So the slot took **W52 plan item 1, A1 lint Phase 1**, which is tooling, not a unit. The weekly unit count is unchanged.
+  - **Board:** the facilitator did Sofia's implementer role (recorded per the W52 rule). Two fresh subagents reviewed: one as Alejandro (code), one as Martin (rubric). The executives did not message each other, so there is no transcript.
+  - **What landed in #848** (scope: [a1-lint-scope-20261216.md](../audits/a1-lint-scope-20261216.md) §3):
+    - `scripts/a1-past.mjs`: the A1 past-form regex, moved out of `scripts/check-boda.mjs`. «murió» is now per-file (La boda adds it back; its `pastAtA1` behaves as before, la-boda test 14/14).
+    - `scripts/a1-lint.mjs`: per-shape role maps (P production / R receptive) over 21 level files, 35 listening files and 3 HR task files at A1. **Errors:** P > 0 in a file not in the baseline; P above or below its baseline; R below its baseline; stale entries; an A1 HR rubric tag `pasado`/`condicional`/`subjuntivo` in `need`, `extra` or `must`. **Warnings:** R above its baseline, -aba candidates in P strings. `--update-baseline` only lowers. A key missing from a role map fails the test.
+    - `tests/fixtures/a1-lint-baseline.json`: 40 files (15 level, 23 listening, 2 HR), **P 126, R 540**. Report this total in the weekly assessment so the baseline does not become a rubber stamp.
+    - `tests/a1-lint.test.mjs` (11 tests), wired into `test:language`.
+    - Countries stay out, pending W52 item 6. **No content was edited.**
+  - **Deviations from the scope (both reviewers accepted them):**
+    - noche-abierta P also covers `ask`, `ask2`, `followUps`, `prompts`, `reply` and `hypothetical`.
+    - HR `doc.lines[].t`, `items` and `why` are R.
+    - R falling below the baseline is an error, not just a warning.
+    - Only an -aba warning is in place; no -ía/-é gap regexes and no forced-present check (scope §4).
+  - **Reviews:**
+    - **Alejandro (code): APPROVE**, no blockers. Notes 1–2 applied: a test that every unit yields strings, and known-key sets for noche and listening.
+    - **Martin (rubric): APPROVE WITH CHANGES**, 3 blockers, all applied in `536e1fe8`:
+      1. Check `extra` too, with an exact deny set. Three A1 HR tasks reward «pasado» as an extra today (m5-informe, m6-crisis, m6-mensaje); they are listed in `RUBRIC_EXTRA_KNOWN`, which may only shrink.
+      2. Allow the phrase «se me perdió», not the word. «Rubén lo perdió» (`objetos-perdidos/levels/a1.mjs:272`, a `say` line) now counts. Applying this also exposed a `\b`-next-to-«ó» bug in the facilitator's regex, which was fixed.
+      3. noche `reply` and `hypothetical` are P, and noche has a known-key set.
+    - **Follow-up:** both reviewers said RESOLVED / still APPROVE. Their shared note (HR `must` sits on the level object) was applied in `9d14c5a2`.
+  - **Logged, not fixed:**
+    - Content: the 3 HR A1 «pasado» extras; la-vendimia lists «corté»/«vendimió» as A1 vocabulary (`a1.mjs:256,279`).
+    - Content: about 95 student-voiced `'yo'` dialogue lines count as R; 2 of them hold past forms.
+    - Content: noche-abierta's museo unit teaches «era»/«fue» on purpose, a policy question for the board.
+    - Lint: A1 imperfects (-aba) only warn.
+    - Lint: a deleted HR task leaves its `RUBRIC_EXTRA_KNOWN` entry behind silently.
+    - Lint: noche `need` strings are skipped by the global SKIP list.
+  - **Checks (local, Linux):**
+    - Full `npm test` (full history, fresh `npm ci`, `SPANISHCUE_TEST_WORKER_TIMEOUT_MS=180000`) exited 0: **2,527 pass, 0 fail, 0 todo** across 50 runs. It started at `8cdb5e24`; the review commits changed only the lint files.
+    - At head `9d14c5a2`: `npm run test:language` exit 0 (a1-lint 11/11); la-boda 14/14; eslint clean on the changed files; `git diff --check` clean. `tsc` not run (`.mjs` and JSON only).
+    - **Local gotcha:** after a build, `test:language` fails locally, because the neutral-Spanish guard scans the gitignored `public/llms-full.txt` that the build generates (87 findings). CI runs `test:language` before the build, so this is local only. Moving the generated file aside makes it pass.
+  - **Overlap:** `package.json` is also edited by non-board #556 and #257, but only on `test:seo`; this PR edits only `test:language`. `scripts/check-boda.mjs` had no non-board change in the last 7 days.
+  - **Release:** see the next sub-entry (written after the merge).
 - **2026-12-18 (Friday 3D + W51 assessment routine): PR #842** (branch `claude/board-friday-2026-W51`, base main `f1ed8a86`). Run-start marker pushed at 02:09Z. Thu 12-17 records are on main (#841, `f1ed8a86`). No board PR was open and red. No `automation/merge-lock`. Subscription usage: **UNKNOWN**.
   - **Board:** convened as fresh subagents. Martin authored the strings (2 rounds). A separate fresh agent as Alejandro did the G4 review and its follow-up. A third fresh agent as Alejandro wrote the W51 assessment from the facilitator's facts sheet. Sofia was not convened (no build work). The facilitator relayed the G4 blocker to Martin; the executives did not message each other, so there is no transcript.
   - **Unit: gated repair, «La casa del reality» A1 listening, past-tense set** (W51 item 4). LQG file: [la-casa-repair-a1-listening-20261218.md](../audits/la-casa-repair-a1-listening-20261218.md); strings: [content/la-casa-a1-listening-repair-20261218.md](content/la-casa-a1-listening-repair-20261218.md).
