@@ -260,6 +260,7 @@ export const APPROVAL_MANIFESTS = [
   'docs/audits/formula60-paso5-english-additions-20261210.json',
   'docs/audits/clasicas-boton-en-english-additions-20261211.json',
   'docs/audits/clasicas-formatos-english-additions-20261215.json',
+  'docs/audits/legal-ofertas-vigentes-english-additions-20261221.json',
 ];
 export function loadApprovedAdditions(root) {
   return APPROVAL_MANIFESTS.flatMap(path => {
