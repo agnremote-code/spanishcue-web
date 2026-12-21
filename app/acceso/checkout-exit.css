@@ -15,3 +15,12 @@
 .checkout-exit-secondary{color:#2a7de1 !important;font-weight:700;font-size:14px}
 .checkout-exit-gift{margin-top:18px;padding-top:14px;border-top:1px solid #e3eaf4}
 .checkout-exit-gift>p{margin:0 0 8px;font-size:13.5px;color:#2b3a52}
+.checkout-exit-honeypot{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.checkout-exit-row{display:flex;gap:8px}
+.checkout-exit-row input{flex:1;min-width:0;padding:11px 12px;border:1px solid #cfdbeb;border-radius:10px;font:15px Inter,system-ui,sans-serif;color:#0d1b33;background:#fff}
+.checkout-exit-row button{padding:11px 14px;border:0;border-radius:10px;background:#2a7de1;color:#fff;font:800 14px Inter,system-ui,sans-serif;cursor:pointer;white-space:nowrap}
+.checkout-exit-consent{display:flex;gap:8px;align-items:flex-start;margin-top:8px;font-size:12px;line-height:1.4;color:#5b6b82}
+.checkout-exit-consent input{margin-top:2px}
+.checkout-exit-error{margin:8px 0 0;font-size:13px;color:#b3261e}
+.checkout-exit-done{margin:0;font-size:14px;color:#0d1b33}
+.checkout-exit-done a{color:#2a7de1;font-weight:700}

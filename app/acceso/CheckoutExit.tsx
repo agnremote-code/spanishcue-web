@@ -1,7 +1,8 @@
 "use client";
 
-import { useState } from "react";
-import { GiftSignupForm } from "../newsletter/GiftSignup";
+import { useState, type FormEvent } from "react";
+import { GIFT_LESSON_PATH, GIFT_LESSON_TITLE } from "../newsletter/gift";
+import { signupOrigin } from "../marketing/signup-origin-client";
 import { trackMarketingEvent } from "../marketing/analytics";
 import { DAY_PASS_CENTS, SITE_CLASS_COUNT, dollars } from "../site-facts";
 import "./checkout-exit.css";
@@ -72,9 +73,43 @@ export default function CheckoutExit({ onRetry, onClose, isDayPass }: { onRetry:
         {(reason === "confianza" || reason === "paypal") && <a className="checkout-exit-secondary" href={FREE_CLASS_PATH}>O prueba una clase gratis</a>}
       </div>
       <div className="checkout-exit-gift">
-        <p>¿Te mando además una clase PRO de regalo al mail? Es opcional.</p>
-        <GiftSignupForm source="checkout-exit" />
+        <p>¿Te mando además una clase PRO de regalo, «{GIFT_LESSON_TITLE}», al mail? Es opcional.</p>
+        <GiftForm />
       </div>
     </>}
   </div>;
+}
+
+/** The gift class by email (same /api/newsletter flow as the popup, with its consent box). Plain CSS: this
+ * file is part of the free client bundle, which cannot load CSS modules. */
+function GiftForm() {
+  const [state, setState] = useState<"idle" | "sending" | "done">("idle");
+  const [error, setError] = useState("");
+  async function submit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    const data = new FormData(event.currentTarget);
+    setState("sending"); setError("");
+    try {
+      const response = await fetch("/api/newsletter", {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({ email: data.get("email"), consent: data.get("consent") === "on", website: data.get("website"), source: "checkout-exit", origin: signupOrigin() }),
+      });
+      const body = await response.json().catch(() => ({})) as { message?: string };
+      if (!response.ok) { setError(body.message || "No pudimos guardar tu email. Inténtalo de nuevo."); setState("idle"); return; }
+      setState("done");
+    } catch {
+      setError("No hay conexión. Inténtalo de nuevo."); setState("idle");
+    }
+  }
+  if (state === "done") return <p className="checkout-exit-done" role="status">¡Listo! «{GIFT_LESSON_TITLE}» ya está abierta en este navegador y te la mandamos por mail. <a href={GIFT_LESSON_PATH}>Abrir la clase →</a></p>;
+  return <form className="checkout-exit-form" onSubmit={submit}>
+    <label className="checkout-exit-honeypot" aria-hidden="true">Sitio web<input name="website" tabIndex={-1} autoComplete="off" /></label>
+    <div className="checkout-exit-row">
+      <input type="email" name="email" required maxLength={254} autoComplete="email" placeholder="tu@email.com" aria-label="Tu email" />
+      <button type="submit" disabled={state === "sending"}>{state === "sending" ? "Enviando…" : "Mandármela"}</button>
+    </div>
+    <label className="checkout-exit-consent"><input type="checkbox" name="consent" required />Quiero recibir la newsletter de SpanishCue con ideas para mis clases de ELE. Puedo darme de baja cuando quiera.</label>
+    {error && <p className="checkout-exit-error" role="alert">{error}</p>}
+  </form>;
 }
