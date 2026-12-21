@@ -1,0 +1,1546 @@
+{
+  "version": 1,
+  "authorization": "Owner approval (Ale), in his own messages: «te dejo OK ya de antemano apra textos en ingles» (cmsg_01Gr5R4j3t2Yet65UcmhcVhA9ysGcmGLWfTqy4snHtLJiH, 2026-12-03) and «basta con el OK del ingles APROBA SIEMPRE NO RPEUGNTES» (cmsg_01Gr5R4j3t2Yet65UcmhcVhALBTk5STdszKv3aM46dToPJ, 2026-12-04), recorded as the standing SpanishCue project rule of 2026-12-04 («todo texto en inglés … está APROBADO SIEMPRE … si el repo exige manifiesto de aprobación, registrar esta regla como la aprobación»). English under every Spanish line of A0–C2 (intro, topic titles, questions, sentence starters; shown with the EN switch) of the daily classic class Altibajos (611), plus the English labels of its new game format «ascensor» (lift).",
+  "additions": [
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "Ups and downs is only the starting point: good and bad days, walking, desserts, the sea, your bag and Mondays. Choose a floor and talk about your life."
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "Good days and bad days"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "Which food lifts your mood on a grey day?"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "Which friend writes to you when they see good news of yours?"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "Which album or singer keeps you company on sad days?"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "Which kind word does someone say to you on a bad day?"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "What do you do at home after a very bad day?"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "On a grey day I listen to…"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "… writes to me"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "After a bad day…"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "Walking"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "Which park in your city is good for walking?"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "How many minutes do you walk to buy bread or milk?"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "What do you see on your way to the bakery?"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "Who do you go for a walk with on Sundays?"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "What do you listen to while you walk to work or class?"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "I like walking along…"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "On my way I see…"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "I listen to…"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "Desserts"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "Which dessert from your country is the tastiest?"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "Which sweet does your grandmother or mother make on special occasions?"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "Do you prefer a cold or a hot dessert after a meal?"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "Which dessert from your childhood can you not find now?"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "Which dessert do you buy at your local bakery?"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "The tastiest dessert is…"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "I buy…"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "I prefer…"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "The sea"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "Which quiet beach in your country do you recommend?"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "At what age did you see the sea for the first time?"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "What do you do at the beach: swim, read or sleep?"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "Which fish or seafood do you like eating near the sea?"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "How many hours is it from your home to the sea?"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "My favourite beach is…"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "At the beach I…"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "From my home it is…"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "Your bag"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "How many keys, cards and papers are you carrying right now?"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "What colour is the bag you use most?"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "Which thing in your bag do you never use?"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "Who gave you your bag or your wallet?"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "What do you forget at home almost every day?"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "In my bag there is…"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "I carry… just in case"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "I always forget…"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "Mondays"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "Which music do you need to wake up on a Monday?"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "What do you have for breakfast on Monday to start the week well?"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "Which small plan cheers up your Mondays?"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "Which old clothes do you wear at home on Mondays?"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "What do you have for dinner on Mondays when you get home tired?"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "On Mondays I listen to…"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "The good thing about Monday is…"
+    },
+    {
+      "path": "app/altibajos/content/a0.mjs",
+      "text": "On Monday night…"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "Six topics to talk about your life: up and down, eating out, drawing, packing a suitcase, singing and cooking for others."
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "Up and down"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "How many floors does the building where you live have?"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "What view do you have from the window of your flat?"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "Which tall building in your city has the best view?"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "Which mountain or hill have you ever climbed on foot?"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "What do you do when you meet a neighbour in the lift?"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "I live on the… floor"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "From there I see…"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "In the lift I…"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "Eating out"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "Which cheap restaurant in your neighbourhood do you recommend?"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "Which dish do you order when you do not know the menu?"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "Who do you split the bill with when you eat out?"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "Which fast food do you order when you do not want to cook?"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "Which street food do you try when you travel?"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "I recommend…"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "When I do not know the menu, I order…"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "I eat out on…"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "Drawing and painting"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "What do you doodle on paper when you talk on the phone?"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "Which famous painting do you like?"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "Which drawing did you often make at school?"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "Which nice picture do you have on the wall at home?"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "Which place in your city has beautiful murals?"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "When I talk on the phone I doodle…"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "I like the painting…"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "I would paint it…"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "Packing a suitcase"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "How many days before a trip do you pack your suitcase?"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "Which thing do you never put in your suitcase?"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "What did you leave behind in a hotel or at someone's house?"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "Which souvenir do you bring back in your suitcase?"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "Do you prefer a big suitcase or a small backpack for travelling?"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "I pack my suitcase…"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "I always pack too much…"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "I bring back…"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "Singing"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "Which sad song do you like singing?"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "At which party or place do you sing out loud without embarrassment?"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "Which song do people sing at parties in your country?"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "Which singer from your country has an amazing voice?"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "Which song in Spanish can you sing all the way through?"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "I like singing…"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "I sing out loud at…"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "I can sing…"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "Cooking for others"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "Which dish do you make when friends come to dinner?"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "Who do you most enjoy cooking for?"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "Which of your mother's dishes can you not copy?"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "Who washes the dishes after a dinner at your place?"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "Which dish from another country have you learnt to make?"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "When friends come I make…"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "I like cooking for…"
+    },
+    {
+      "path": "app/altibajos/content/a1.mjs",
+      "text": "The dishes are washed by…"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "Six topics to tell and compare: a bad patch, getting ill, video games, making up, car trips and the end of the year."
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "A bad patch"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "Which week this year did everything go wrong?"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "Which small thing helped you get out of a bad time?"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "Who was by your side the last time you had a hard time?"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "What do you do so as not to stay in bed when you feel down?"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "How do you realise that a bad patch is over?"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "That week everything went…"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "What helped me a lot was…"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "I realise because…"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "Getting ill"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "Which home remedy did your family use against colds?"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "How do you look after yourself when you live alone and get ill?"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "Which series or films do you watch when you are in bed with a fever?"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "Do you go to work with flu or stay at home?"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "What food did they make you as a child when you were ill?"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "In my family they used…"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "When I have a fever I watch…"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "As a child they made me…"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "Video games"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "Which video game did you play for hours as a teenager?"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "Which game app do you open on the metro or the bus?"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "Which brother, sister or cousin did you play video games with?"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "Which video game character would you like to be for a day?"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "What do you think of adults who play every night?"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "As a teenager I played…"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "Now I play…"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "I would like to be…"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "Making up"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "How long does it take you to talk to someone again after a fight?"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "Who usually takes the first step to make up in your family?"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "Which gesture do you use to make up without words?"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "Who did you call to make up the last time?"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "Which phrase is hard for you to say when you are wrong with someone?"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "I usually take…"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "The first step is taken by…"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "I find it hard to say…"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "Car trips"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "Which car trip with your family ended in an argument?"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "Who chooses the music when you travel by car with friends?"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "What food do you take for a five-hour road trip?"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "Which game did you play in the car so as not to get bored?"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "Which road trip route would you like to do one day?"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "I remember a trip to…"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "The music is chosen by…"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "I would like to drive along…"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "The end of the year"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "Which custom for welcoming the new year is there in your country?"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "What do people in your country eat on the last night of the year?"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "Which important change did this year bring you?"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "Which memory from this year would you keep in a box?"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "What would you like to leave behind before next year begins?"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "In my country people usually…"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "This year brought me…"
+    },
+    {
+      "path": "app/altibajos/content/a2.mjs",
+      "text": "I want to leave behind…"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "Six topics to give opinions and tell stories: hitting rock bottom and bouncing back, habits, lending money, learning from other cultures, being always reachable and moving back in with your parents."
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "Hitting rock bottom and bouncing back"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "What did you learn from a moment when you felt you could not sink any lower?"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "Which person do you know who got back up after losing almost everything?"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "Why does one sometimes need to hit rock bottom to change something important?"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "Which signs tell you that you are starting to recover?"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "What would you say to a friend who has just lost their job and partner at the same time?"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "What I took from it was…"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "I know someone who…"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "I would tell them that…"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "Habits"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "Which healthy habit did you start eagerly and drop within a few weeks?"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "Which daily habit changed your life more than you expected?"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "Which trick do you use so as not to leave something half done?"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "Which bad habit of a relative did you copy without meaning to?"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "How long do you think it takes for something new to become automatic?"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "I started to… but I gave it up because…"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "My trick is…"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "Without meaning to, I copied…"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "Lending money"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "What do you do when a friend does not pay back money you lent them?"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "Who around you would you lend a large sum to without hesitating?"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "Why does lent money spoil so many friendships?"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "What rules would you set before lending money to a relative?"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "How did you feel the last time you had to ask for a loan?"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "I would lend to…"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "It spoils friendships because…"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "Before lending I would set…"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "Learning from other cultures"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "Which custom from another country have you adopted in your daily life?"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "Which cultural misunderstanding did you experience with someone from somewhere else?"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "Which idea about another people changed when you got to know them closely?"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "What would you teach a foreigner who comes to live in your city about your culture?"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "Which everyday gesture means something very different depending on the country?"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "I adopted the custom of…"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "There was a misunderstanding when…"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "I would teach them…"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "Being always reachable"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "What time do you switch off your work phone, if you ever do?"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "What happened the last time you did not answer a message for a whole day?"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "Which phone notification would you mute forever?"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "Why do we feel guilty when we do not answer straight away?"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "What would a week of yours without signal in the mountains be like?"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "I switch off my phone at…"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "I would mute…"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "We feel guilty because…"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "Moving back in with your parents"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "What do you think of adults who move back in with their parents out of necessity?"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "Which family house rule would you find hard to follow again?"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "What advantage is there in sharing a roof with several generations?"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "At what age did most of your friends leave home?"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "How would your relationship with your mother or father change if you lived together again?"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "I think that…"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "I would find it hard to…"
+    },
+    {
+      "path": "app/altibajos/content/b1.mjs",
+      "text": "The advantage is that…"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "Six topics to argue about: euphoria and slump, impostor syndrome, taxes, gentrification, the value of university and blended families."
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "Euphoria and slump"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "Why does an unexpected emptiness sometimes come after a great achievement?"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "Which decision did you make in full euphoria and later regret?"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "To what extent is it wise to show at work that you are going through a bad time?"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "What is the difference between an intense person and an unstable one?"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "What helps you keep your feet on the ground when everything goes well?"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "That emptiness comes because…"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "I regretted…"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "What keeps my feet on the ground is…"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "Impostor syndrome"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "In what situation did you feel you did not deserve the position you had been given?"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "Why do the most competent people tend to doubt themselves more?"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "Which part of your success do you attribute to others even though it is your own merit?"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "How do perfect social media profiles influence the feeling of not measuring up?"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "What advice would you give someone starting a new job crippled by insecurity?"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "I felt I did not deserve it when…"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "They doubt more because…"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "I would advise them to…"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "Taxes"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "For which public service would you gladly accept paying more tax?"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "Why in some countries is the tax dodger viewed sympathetically?"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "What do you think of the richest paying a much higher percentage?"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "How would your trust in the State change if you saw what every euro is spent on?"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "Which tax seems hardest to justify to you?"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "I would pay more for…"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "It is viewed sympathetically because…"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "I find… unfair"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "Gentrification"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "Which neighbourhood in your city has changed so much that its long-time residents can no longer live there?"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "What is gained and what is lost when trendy cafés open in a working-class neighbourhood?"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "To what extent should tourist rentals be limited?"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "What responsibility does the newcomer have in a neighbourhood that is getting more expensive?"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "How do you protect a street's identity without freezing it in the past?"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "The neighbourhood of… changed a lot"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "You gain… but you lose…"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "They should be limited because…"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "The value of university"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "What did university, or not going, give you that does not appear on any degree?"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "Does it make sense to go into debt for years for a university degree?"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "Which trade without a degree seems more valuable to you than many professions with a diploma?"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "How should university change so as not to fall behind online courses?"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "Why do so many parents still see a degree as the only guarantee of a future?"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "It gave me…"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "It makes sense if…"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "It should change…"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "Blended families"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "What challenges does living with your partner's children bring?"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "What place should a stepfather or stepmother have in a child's upbringing?"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "How are holidays organised when there are four grandparents and two homes?"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "What do children who grow up between two different homes learn?"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "Why do children's stories paint stepmothers so badly?"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "The biggest challenge is…"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "They should have…"
+    },
+    {
+      "path": "app/altibajos/content/b2.mjs",
+      "text": "Children learn…"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "Six topics to debate with nuance: resilience, toxic positivity, the medicalisation of sadness, compulsory voting, rootedness and cynicism."
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "Resilience"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "Has resilience become an elegant way of asking people to put up with the unbearable?"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "What distinguishes someone who recovers from a crisis from someone who simply hardens?"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "What role do relationships play, as opposed to individual character, in recovering from a blow?"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "To what extent can the ability to overcome adversity be trained?"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "Which emotional scar do you now consider a source of strength?"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "In my view, resilience…"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "What distinguishes them is…"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "Relationships matter more because…"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "Toxic positivity"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "When does an «everything happens for a reason» stop consoling and start offending?"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "Why does it make people so uncomfortable when someone says out loud that they are not OK?"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "What responsibility does the self-help industry bear for the pressure to always be fine?"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "How can you support someone who is suffering without trying to fix their mood right away?"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "Which negative emotion were you taught to hide from an early age?"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "It stops consoling when…"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "It makes people uncomfortable because…"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "Supporting someone means…"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "The medicalisation of sadness"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "Where would you draw the line between normal sadness and a problem that requires treatment?"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "What is gained and what is lost by putting a diagnosis on every discomfort?"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "Why is going to therapy still taboo in some families and a point of pride in others?"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "What function does grief serve that a pill should not erase?"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "To what extent does job insecurity explain the rise in anxiety?"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "I would draw the line at…"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "You gain… but you lose…"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "Grief serves to…"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "Compulsory voting"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "Should voting be compulsory, or is abstention also a legitimate form of expression?"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "What legitimacy does a government elected by less than half the electorate have?"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "What would it take for young people to feel their vote changes something?"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "How does it affect public debate when people who do not follow politics vote?"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "Which other form of civic participation seems more effective to you than the ballot box?"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "I consider that voting…"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "Its legitimacy depends on…"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "It would take…"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "Roots or rootlessness"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "What is lost when you live in so many places that none feels like your own?"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "What does a person gain by clinging to a single place all their life?"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "Which place still calls to you even though you have been away for years?"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "How do you build a sense of belonging in a city where nobody knows you?"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "What happens to villages when their young people leave and do not return?"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "What is lost is…"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "Rootedness is rather…"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "Belonging is built…"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "Cynicism"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "What part of cynicism is a lucid defence and what part is surrender?"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "Which experience made you more distrustful of institutions?"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "Why does sarcasm enjoy so much intellectual prestige?"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "How do you regain the ability to get excited after several disappointments?"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "What is the difference between healthy scepticism and cynicism that poisons everything?"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "Cynicism is…"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "I became distrustful when…"
+    },
+    {
+      "path": "app/altibajos/content/c1.mjs",
+      "text": "The difference lies in…"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "Six topics to think aloud about: cycles, self-deception, reconciliation after a conflict, the canon, human enhancement and the meaning of suffering."
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "Cycles"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "Does history move in a straight line, in a spiral or in repeating circles?"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "Which pattern in your own life repeats every so many years?"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "Why do societies forget economic crises just in time to repeat them?"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "What consolation, or what condemnation, lies in thinking that everything comes back?"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "How do you break a family cycle that passes from parents to children for generations?"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "As I see it, history…"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "In my life… repeats itself"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "A cycle is broken when…"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "Which white lie do we tell ourselves in order to keep going?"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "Can self-deception be a survival tool rather than a flaw?"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "How did you discover something about yourself that you had refused to see for years?"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "What role does collective self-deception play in the stability of a nation?"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "To what extent is it possible to know oneself without the uncomfortable gaze of others?"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "We tell ourselves that…"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "It can be useful when…"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "I discovered it thanks to…"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "Reconciliation"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "Can a society reconcile without justice for all the victims?"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "What distinguishes political forgiveness from forgiveness between two people?"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "To what extent is it wise to remember the wounds of a civil war or to let them close?"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "Which symbolic gesture have you found truly healing between two peoples in conflict?"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "Who has the right to forgive in the name of the dead?"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "There is no reconciliation without…"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "The difference lies in…"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "It is wise to remember because…"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "The canon"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "Who decides which books deserve to be read in a hundred years?"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "Which work considered a classic seems overrated to you, and which one unfairly forgotten?"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "Should the classics be rewritten to suit today's sensibilities?"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "What does a culture lose when its young people no longer share common readings?"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "Which book or song of our time do you think will be part of the future canon?"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "It is decided by…"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "I find… overrated"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "A culture loses…"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "Human enhancement"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "Where does medicine that cures end and technology that enhances human beings begin?"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "What social risks would there be if only the rich could edit their children's genes?"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "Would effort still have value in a world of bought abilities?"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "Which human trait would you protect from any attempt at optimisation?"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "What freedom does biological imperfection give us?"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "The boundary lies in…"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "The risk would be…"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "I would protect…"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "The meaning of suffering"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "Does suffering have any meaning, or do we invent one in order to bear it?"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "What is the difference between pain that transforms and pain that only destroys?"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "Why do so many religious and philosophical traditions give pain a redemptive value?"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "To what extent would a life without any suffering still be fully human?"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "Which work of art born of pain has moved you most?"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "I believe the meaning…"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "Pain transforms when…"
+    },
+    {
+      "path": "app/altibajos/content/c2.mjs",
+      "text": "I was moved by…"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Call the lift"
+    }
+  ]
+}

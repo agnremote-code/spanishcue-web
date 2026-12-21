@@ -57,10 +57,12 @@ export function selectFreeProductSamples<T extends FreeSampleLesson>(lessons: re
 export type HomeFeaturedKey = "conversation" | "grammar" | "listening";
 export type HomeFeaturedArea = "centre" | "reception" | null;
 const HOME_FEATURED: { key: HomeFeaturedKey; id: number; demo?: string; area: HomeFeaturedArea }[] = [
-  { key: "conversation", id: 223, demo: "/demo/noche-abierta", area: "centre" },
-  { key: "conversation", id: 240, demo: "/demo/hospital-san-casi-vivo", area: "reception" },
+  // Ale 2026-12-21: SpanishCue must not read as «3D only»; grammar and
+  // listening (what teachers actually open) lead, the 3D demos come after.
   { key: "grammar", id: 239, area: null },
   { key: "listening", id: 28, area: null },
+  { key: "conversation", id: 223, demo: "/demo/noche-abierta", area: "centre" },
+  { key: "conversation", id: 240, demo: "/demo/hospital-san-casi-vivo", area: "reception" },
 ];
 export function selectHomeFeatured<T extends FreeSampleLesson>(lessons: readonly T[]) {
   return HOME_FEATURED.flatMap(({ key, id, demo, area }) => {

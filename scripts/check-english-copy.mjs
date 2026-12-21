@@ -104,6 +104,8 @@ export function filterReviewedChanges(findings, reviewed) {
  * exempt an edit or deletion of existing English copy.
  */
 export const APPROVAL_MANIFESTS = [
+  'docs/audits/clase-gratis-cuenta-english-additions-20261221.json',
+  'docs/audits/home-sin-3d-english-additions-20261221.json',
   'docs/audits/aceleracion-3d-english-additions-20261218.json',
   'docs/audits/balance-2026-english-additions-20261215.json',
   'docs/audits/seo-spanish-grammar-title-english-additions-20261214.json',
@@ -255,6 +257,7 @@ export const APPROVAL_MANIFESTS = [
   'docs/audits/cuestion-de-suerte-english-additions-20261217.json',
   'docs/audits/pequenos-placeres-english-additions-20261218.json',
   'docs/audits/con-el-tiempo-english-additions-20261219.json',
+  'docs/audits/altibajos-english-additions-20261221.json',
   'docs/audits/en-toggle-completo-english-additions-20261204.json',
   'docs/audits/seo-nonstop-english-additions-20261208.json',
   'docs/audits/preguntas-ganas-de-hablar-english-additions-20261204.json',
@@ -265,6 +268,7 @@ export const APPROVAL_MANIFESTS = [
   'docs/audits/clasicas-boton-en-english-additions-20261211.json',
   'docs/audits/clasicas-formatos-english-additions-20261215.json',
   'docs/audits/legal-ofertas-vigentes-english-additions-20261221.json',
+  'docs/audits/pase-consentimiento-english-additions-20261221.json',
 ];
 export function loadApprovedAdditions(root) {
   return APPROVAL_MANIFESTS.flatMap(path => {
@@ -336,6 +340,8 @@ export function checkEnglishCopy(root, base = BASE_SHA) {
   if(existsSync(chatgptWave2Path))reviewed.push(...JSON.parse(readFileSync(chatgptWave2Path,'utf8')).changes);
   const worthItPath=resolve(root,'docs/audits/vale-la-pena-english-20261221.json');
   if(existsSync(worthItPath))reviewed.push(...JSON.parse(readFileSync(worthItPath,'utf8')).changes);
+  const homeSin3dPath=resolve(root,'docs/audits/home-sin-3d-english-reviewed-20261221.json');
+  if(existsSync(homeSin3dPath))reviewed.push(...JSON.parse(readFileSync(homeSin3dPath,'utf8')).changes);
   const derived = checkDerivedCopies(after);
   const compared = compareEnglishCopy(relocateEnglishSources(before), mergeSplitSources(derived.remaining));
   return { findings: [...derived.findings, ...filterReviewedChanges(filterApprovedAdditions(compared, additions), reviewed)], files: before.size, strings: [...before].reduce((n, [path, source]) => n + extractCopy(source, path).filter(c => c.language === 'en').length, 0), base };

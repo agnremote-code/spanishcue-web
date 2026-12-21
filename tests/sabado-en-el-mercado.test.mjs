@@ -1,4 +1,4 @@
-// Sábado en el mercado (ID 611, /sabado-en-el-mercado): one Saturday morning in
+// Sábado en el mercado (ID 612, /sabado-en-el-mercado): one Saturday morning in
 // October in Almadena, an (invented) old city on the río Tormesa, in the
 // Mercado Central: an iron and glass hall of 1906 with sixty stalls that turns
 // one hundred and twenty this year. One market in 3D (the main entrance under
@@ -180,9 +180,9 @@ test('engine: choose, notebook line, undo, saved picks and the page read back at
 
 test('PRO by default: route, catalog, cover wiring, preview, shared engine, realistic look and no browser speech', () => {
   const catalog = readFileSync('app/lesson-catalog.ts', 'utf8');
-  assert.match(catalog, /\{id:611,[^\n]*levels:\["A0","A1","A2","B1","B2","C1","C2"\],displayLevel:"A0–C2"[^\n]*path:"\/sabado-en-el-mercado"/);
-  assert.doesNotMatch(readFileSync('app/access-policy.ts', 'utf8'), /\b611\b|sabado-en-el-mercado/);
-  assert.match(readFileSync('app/resource-seo.ts', 'utf8'), /\[611, "mercado"\]/);
+  assert.match(catalog, /\{id:612,[^\n]*levels:\["A0","A1","A2","B1","B2","C1","C2"\],displayLevel:"A0–C2"[^\n]*path:"\/sabado-en-el-mercado"/);
+  assert.doesNotMatch(readFileSync('app/access-policy.ts', 'utf8'), /\b612\b|sabado-en-el-mercado/);
+  assert.match(readFileSync('app/resource-seo.ts', 'utf8'), /\[612, "mercado"\]/);
   assert.match(readFileSync('app/sabado-en-el-mercado/layout.tsx', 'utf8'), /canonical:"https:\/\/spanishcue\.com\/sabado-en-el-mercado"/);
   assert.match(catalog, /image:"\/sabado-en-el-mercado\/portada\.webp"/);
   if (existsSync('public/sabado-en-el-mercado/portada.webp')) {
@@ -191,8 +191,8 @@ test('PRO by default: route, catalog, cover wiring, preview, shared engine, real
     assert.ok(cover.length < 120_000, 'cover under 120 KB');
   }
   if (existsSync('scripts/covers/art/sabado-en-el-mercado.webp')) assert.match(readFileSync('scripts/covers/render.mjs', 'utf8'), /\['sabado-en-el-mercado', 'public\/sabado-en-el-mercado\/portada\.webp'\]/);
-  assert.ok(existsSync('public/conversation-previews/611.mp4'));
-  assert.ok(readFileSync('public/conversation-previews/611.mp4').length < 400_000);
+  assert.ok(existsSync('public/conversation-previews/612.mp4'));
+  assert.ok(readFileSync('public/conversation-previews/612.mp4').length < 400_000);
   const game = readFileSync('app/sabado-en-el-mercado/MercadoGame.tsx', 'utf8');
   assert.match(game, /<ListeningCard game="mercado"/);
   assert.match(game, /MusicVolume/, 'the shared music volume slider');

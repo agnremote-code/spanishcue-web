@@ -269,7 +269,7 @@ export default function CuantoCuestaSpanishCuePage() {
               <h3>Gratis, para siempre</h3>
               <ul>
                 <li>{FREE_PLAN_CLASSES} clases completas y {FREE_PLAN_3D_WORLDS} mundo 3D de conversación, con tu cuenta y sin tarjeta.</li>
-                <li>La clase de <Link className={styles.textLink} href={FREE_CLASS_HREF}>indefinido e imperfecto (A2)</Link>, que se abre incluso sin cuenta.</li>
+                <li>La clase de <Link className={styles.textLink} href={FREE_CLASS_HREF}>indefinido e imperfecto (A2)</Link>, que se abre entera con la cuenta gratis.</li>
                 <li>El conjugador, las fichas gratis con soluciones y el material ELE abierto.</li>
               </ul>
               <h3 style={{ marginTop: 18 }}>Con PRO</h3>
@@ -347,7 +347,7 @@ export default function CuantoCuestaSpanishCuePage() {
           <section className={styles.section} aria-labelledby="cierre-title">
             <h2 id="cierre-title">Probalo antes de pagar un dólar</h2>
             <div className={styles.panel}>
-              <p>La forma más honesta de saber si vale lo que cuesta es usarlo una vez. La clase de indefinido e imperfecto se abre sin cuenta; la cuenta gratis suma {FREE_PLAN_CLASSES} clases y un mundo 3D. Si después de eso decidís pagar, tenés 30 días de garantía.</p>
+              <p>La forma más honesta de saber si vale lo que cuesta es usarlo una vez. La clase de indefinido e imperfecto se abre entera con la cuenta gratis, que no pide tarjeta y trae {FREE_PLAN_CLASSES} clases y un mundo 3D. Si después de eso decidís pagar, tenés 30 días de garantía.</p>
               <div className={styles.heroActions}>
                 <Link className={styles.primaryButton} href="/pricing#anual">Quiero el anual a {p.annual}</Link>
                 <Link className={styles.secondaryButton} href={FREE_CLASS_HREF}>Abrir la clase gratis</Link>

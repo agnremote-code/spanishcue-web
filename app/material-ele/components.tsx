@@ -26,7 +26,7 @@ export const PRICE_LABEL = `${usd(MONTHLY_CENTS, "es")} al mes`;
 /** Promo week (app/promo-config.ts): while it runs, every buy button of the SEO pages offers the US$0,99 first 10 days. */
 export const PROMO_LABEL = "Probar PRO · US$0,99 los primeros 10 días";
 export const PROMO_NOTE = `Luego ${PRICE_LABEL} · Cancelas cuando quieras`;
-/** The free grammar class the home page opens: no account, no card. */
+/** The free grammar class the home page opens: whole with a free account, no card. */
 export const FREE_CLASS_PATH = "/gramatica/indefinido-e-imperfecto";
 
 /** Page metadata; `image` is the page's own featured class picture (the cover of its first class), so every page shares a different picture and Google can show it next to the result. */

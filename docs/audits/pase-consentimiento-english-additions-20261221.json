@@ -1,0 +1,14 @@
+{
+ "version": 1,
+ "authorization": "Owner standing project rule of 2026-12-04 (project instructions: «todo texto en inglés (traducciones, botón EN, copy) está APROBADO SIEMPRE … si el repo exige manifiesto de aprobación, registrar esta regla como la aprobación») and Ale 2026-12-21 (thread «Traer clicks y compras desde Google y ChatGPT»). The consent line beside the US$1 day-pass button promised the 30-day guarantee, which /refunds and /pase say does not cover the pass; the English line now says the pass is a single payment that is not covered.",
+ "additions": [
+  {
+   "path": "app/acceso/CheckoutButton.tsx",
+   "text": "I want immediate access to SpanishCue PRO and I accept that, once it starts, I lose the 14-day right of withdrawal. The pass is a single payment: it does not renew and is not covered by the"
+  },
+  {
+   "path": "app/acceso/CheckoutButton.tsx",
+   "text": "for subscriptions."
+  }
+ ]
+}

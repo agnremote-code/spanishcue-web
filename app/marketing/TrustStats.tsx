@@ -20,7 +20,7 @@ const copy = {
     pitch: "Tu próxima clase ya está lista. Ábrela, compártela y enseña.",
     benefits: [
       "Gramática de A1 a C2 con teoría, práctica y conversación",
-      "Mundos 3D donde tu alumno habla para resolver la escena",
+      "Escuchas con voces de todo el mundo hispano y conversación para cada nivel",
       "Una pantalla para compartir en Zoom, Meet o Preply",
     ],
     actions: "Empezar con SpanishCue",
@@ -33,7 +33,7 @@ const copy = {
     pitch: "Your next lesson is already done. Open it, share it and teach.",
     benefits: [
       "Grammar from A1 to C2 with theory, practice and conversation",
-      "3D worlds where your student talks to solve the scene",
+      "Listening with voices from across the Spanish-speaking world and conversation for every level",
       "One screen to share on Zoom, Meet or Preply",
     ],
     actions: "Get started with SpanishCue",

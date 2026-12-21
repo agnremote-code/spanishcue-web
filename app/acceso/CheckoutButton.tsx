@@ -1,6 +1,8 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type ComponentProps } from "react";
+import { createPortal } from "react-dom";
+import CheckoutExit from "./CheckoutExit";
 import Link from "next/link";
 import { useI18n } from "../i18n/LocaleProvider";
 import PaymentBrands from "./PaymentBrands";
@@ -54,6 +56,7 @@ type PaddleApi = {
         theme?: "light" | "dark";
         variant?: "one-page" | "multi-page";
         locale?: string;
+        showAddDiscounts?: boolean;
       };
     }) => void;
   };
@@ -103,7 +106,33 @@ function loadPaddle() {
  * choices for acquisition landings: direct monthly subscription first,
  * PayPal second. Existing paid trials remain supported in the billing system.
  */
-export default function CheckoutButton({ signedIn, returnTo, variant = "default", plan = "monthly", paddleOnly = false, discount10 = false, only, label, inlineConsent = false, planExtras = true, placement = "paywall", onPaddleOverlayChange }: { signedIn: boolean; /** GA4 `placement` of the click (custom dimension since 2026-12-11). */ placement?: string; /** With `variant="plan"`: show the trust and after-payment lines under the button (off for a second button on the same card). */ planExtras?: boolean; /** The page shows the immediate-access consent sentence right under the button (like the /pricing plan cards), so no checkbox. */ inlineConsent?: boolean; returnTo: string; variant?: "default" | "landing" | "plan"; /** With `variant="plan"`: the one plan this card sells (the /pricing cards, Ale 2026-12-04). */ plan?: "monthly" | "annual"; onPaddleOverlayChange?: (open: boolean) => void; paddleOnly?: boolean; discount10?: boolean; /** One single offer button (the day pass, or the year after it). */ only?: "daypass" | "annual88"; label?: string }) {
+/** Shared «¿Qué te frenó?» sheet: one per button, opened when its Paddle checkout closes unpaid (2026-12-21). */
+type ExitControl = { open: (retry: () => void, isDayPass: boolean) => void };
+const EXIT_ANSWERED_KEY = "spanishcue.checkout-exit.shown";
+
+export default function CheckoutButton(props: ComponentProps<typeof CheckoutButtonInner>) {
+  const [exit, setExit] = useState<{ retry: () => void; isDayPass: boolean } | null>(null);
+  // setExit is stable, so the opener never needs to change after the first render.
+  const control = useRef<ExitControl>({
+    open: (retry, isDayPass) => {
+      // Once per browser session: a buyer who closes twice is not asked twice.
+      try {
+        if (window.sessionStorage.getItem(EXIT_ANSWERED_KEY)) return;
+        window.sessionStorage.setItem(EXIT_ANSWERED_KEY, "1");
+      } catch {}
+      setExit({ retry, isDayPass });
+    },
+  });
+  return <>
+    <CheckoutButtonInner {...props} exitControl={control} />
+    {exit && typeof document !== "undefined" && createPortal(
+      <CheckoutExit isDayPass={exit.isDayPass} onClose={() => setExit(null)} onRetry={() => { const retry = exit.retry; setExit(null); retry(); }} />,
+      document.body,
+    )}
+  </>;
+}
+
+function CheckoutButtonInner({ exitControl, signedIn, returnTo, variant = "default", plan = "monthly", paddleOnly = false, discount10 = false, only, label, inlineConsent = false, planExtras = true, placement = "paywall", onPaddleOverlayChange }: { exitControl?: { current: ExitControl }; signedIn: boolean; /** GA4 `placement` of the click (custom dimension since 2026-12-11). */ placement?: string; /** With `variant="plan"`: show the trust and after-payment lines under the button (off for a second button on the same card). */ planExtras?: boolean; /** The page shows the immediate-access consent sentence right under the button (like the /pricing plan cards), so no checkbox. */ inlineConsent?: boolean; returnTo: string; variant?: "default" | "landing" | "plan"; /** With `variant="plan"`: the one plan this card sells (the /pricing cards, Ale 2026-12-04). */ plan?: "monthly" | "annual"; onPaddleOverlayChange?: (open: boolean) => void; paddleOnly?: boolean; discount10?: boolean; /** One single offer button (the day pass, or the year after it). */ only?: "daypass" | "annual88"; label?: string }) {
   const { locale, t } = useI18n();
   const [status, setStatus] = useState<"idle" | "paypal" | "paddle" | "confirming" | "error">("idle");
   const [message, setMessage] = useState("");
@@ -129,9 +158,16 @@ export default function CheckoutButton({ signedIn, returnTo, variant = "default"
   function waiverBox() {
     if (variant === "plan" || inlineConsent) return null;
     const es = locale === "es";
+    // The day pass is a single payment outside the 30-day guarantee (/pase and /refunds say so): its consent line
+    // must not promise the guarantee, as the shared sentence did until 2026-12-21.
+    const pass = only === "daypass";
     return <label className={`checkout-waiver${waiverNudge && !waiver ? " checkout-waiver-nudge" : ""}`}>
       <input ref={waiverRef} type="checkbox" checked={waiver} onChange={(event) => { setWaiver(event.target.checked); if (event.target.checked) setWaiverNudge(false); }} />
-      <span>{es
+      <span>{pass
+        ? (es
+          ? <>Quiero acceso inmediato a SpanishCue PRO y acepto que, al empezar a usarlo, pierdo el derecho de desistimiento de 14 días. El pase es un pago único: no se renueva y no entra en la <Link href="/refunds">garantía de 30 días</Link> de las suscripciones.</>
+          : <>I want immediate access to SpanishCue PRO and I accept that, once it starts, I lose the 14-day right of withdrawal. The pass is a single payment: it does not renew and is not covered by the <Link href="/refunds">30-day guarantee</Link> for subscriptions.</>)
+        : es
         ? <>Quiero acceso inmediato a SpanishCue PRO y acepto que, al empezar a usarlo, pierdo el derecho de desistimiento de 14 días. La <Link href="/refunds">garantía de 30 días</Link> de mi primer pago sigue vigente.</>
         : <>I want immediate access to SpanishCue PRO and I accept that, once it starts, I lose the 14-day right of withdrawal. The <Link href="/refunds">30-day guarantee</Link> on my first payment still applies.</>}</span>
       {waiverNudge && !waiver && <small role="alert">{es ? "Marca la casilla para continuar con el pago." : "Tick the box to continue to payment."}</small>}
@@ -220,9 +256,12 @@ export default function CheckoutButton({ signedIn, returnTo, variant = "default"
         throw new Error(typeof body.error === "string" ? body.error : "No pudimos abrir el pago con tarjeta.");
       }
       const paddle = await loadPaddle();
+      let completed = false;
       const callback = (event: PaddleEvent) => {
         if (event.name === "checkout.closed" || event.name === "checkout.error") onPaddleOverlayChange?.(false);
+        if (event.name === "checkout.closed" && !completed && locale === "es") exitControl?.current.open(() => void checkoutPaddle(offer), offer === "daypass");
         if (event.name !== "checkout.completed") return;
+        completed = true;
         const transactionId = event.data?.transaction_id || body.transactionId as string;
         void confirmPaddle(transactionId);
       };
@@ -241,6 +280,8 @@ export default function CheckoutButton({ signedIn, returnTo, variant = "default"
           theme: "light",
           variant: "one-page",
           locale: locale === "es" ? "es" : "en",
+          // No coupon box: buyers leave to hunt for a code that does not exist (no public discounts).
+          showAddDiscounts: false,
         },
       });
       setStatus("idle");
@@ -327,6 +368,13 @@ export default function CheckoutButton({ signedIn, returnTo, variant = "default"
   // loads, so the purchase controls never push the rest of the page down.
   if (variant === "plan") return planCheckout(founder);
   if (variant === "landing" && founder === undefined) return landingCheckout(null);
+  // A single-offer button (day pass, annual after the pass) also renders its final layout, disabled, while the
+  // status loads. The server HTML then carries the real offer («Empezar mis 24 horas · $1») instead of
+  // «Comprobando disponibilidad…», which ChatGPT read on 2026-12-21 as «maybe the pass cannot be bought».
+  if (only && label && founder === undefined) return <div className="checkout-action checkout-only">
+    {waiverBox()}
+    <button className="checkout-promo-button" type="button" disabled>{label}</button>
+  </div>;
   if (founder === undefined) return <div className="checkout-action" aria-live="polite"><p>{locale === "es" ? "Comprobando disponibilidad…" : "Checking availability…"}</p></div>;
 
   if (!founder?.checkoutAvailable) return <div className="checkout-action">

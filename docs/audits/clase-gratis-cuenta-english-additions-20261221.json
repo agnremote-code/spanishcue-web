@@ -1,0 +1,62 @@
+{
+ "version": 1,
+ "authorization": "Owner standing project rule of 2026-12-04 (project instructions: «todo texto en inglés (traducciones, botón EN, copy) está APROBADO SIEMPRE … si el repo exige manifiesto de aprobación, registrar esta regla como la aprobación») and Ale 2026-12-21 (thread «Traer clicks y compras desde Google y ChatGPT», decision «Sí, enteras con cuenta gratis»). The registration gate of the free classes now sends the verification email for email-and-password accounts and waits for the visitor to confirm the address; these are the English strings of that new step, mirroring the Spanish ones in the same file. Same day, same rule: the English strings of the student landing (app/aprender-espanol) and of the paid landing FAQ that stop promising «no sign-up», because the 3D city demo and the free lessons ask for a free account after the 30-second sample.",
+ "additions": [
+  {
+   "path": "app/marketing/FreeLessonRegistrationGate.tsx",
+   "text": "Check your email."
+  },
+  {
+   "path": "app/marketing/FreeLessonRegistrationGate.tsx",
+   "text": "We sent a link to confirm your account to"
+  },
+  {
+   "path": "app/marketing/FreeLessonRegistrationGate.tsx",
+   "text": "Open it and come back to this tab: your lesson is still here."
+  },
+  {
+   "path": "app/marketing/FreeLessonRegistrationGate.tsx",
+   "text": "I HAVE CONFIRMED MY EMAIL"
+  },
+  {
+   "path": "app/marketing/FreeLessonRegistrationGate.tsx",
+   "text": "CHECKING…"
+  },
+  {
+   "path": "app/marketing/FreeLessonRegistrationGate.tsx",
+   "text": "Send the email again"
+  },
+  {
+   "path": "app/marketing/FreeLessonRegistrationGate.tsx",
+   "text": "We sent it again. Check your spam folder too."
+  },
+  {
+   "path": "app/marketing/FreeLessonRegistrationGate.tsx",
+   "text": "We cannot see the confirmation yet. Open the link in the email and try again."
+  },
+  {
+   "path": "app/marketing/FreeLessonRegistrationGate.tsx",
+   "text": "Use another email"
+  },
+  {
+   "path": "app/aprender-espanol/page.tsx",
+   "text": "Learn Spanish by exploring a 3D city, practising real situations, listening to Spanish in context and practising grammar. Start free, no card."
+  },
+  {
+   "path": "app/aprender-espanol/page.tsx",
+   "text": "Free · No card"
+  },
+  {
+   "path": "app/aprender-espanol/page.tsx",
+   "text": "The city and the free lessons ask for a free account to continue after a 30-second sample. We never ask for a card to try."
+  },
+  {
+   "path": "app/aprender-espanol/page.tsx",
+   "text": "free, no card"
+  },
+  {
+   "path": "app/marketing-landing/paid-copy.ts",
+   "text": "Yes. Explore free 3D city conversations with a free account, no card. PRO unlocks more stories and VIP districts."
+  }
+ ]
+}

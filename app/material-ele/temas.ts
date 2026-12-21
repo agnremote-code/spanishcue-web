@@ -256,7 +256,7 @@ function buildPage(source: Source): TemaPage | null {
     speaking: uniq(ordered.flatMap((lesson) => lesson.speaking).filter(Boolean)).slice(0, 8),
     faq: [
       { question: `¿Para qué nivel son las clases de ${inSentence}?`, answer: `En SpanishCue hay ${classes} sobre ${inSentence} entre ${span}. Cada clase indica su nivel según el MCER y el PCIC.` },
-      { question: `¿Hay alguna clase gratis sobre ${inSentence}?`, answer: freeCount > 0 ? `Sí: ${freeCount === 1 ? "una de estas clases es gratis y se abre" : `${freeCount} de estas clases son gratis y se abren`} sin registrarse. Las demás están incluidas en la suscripción PRO.` : `Las clases de este tema son PRO. Para ver cómo funciona una clase completa antes de suscribirte, abre una clase gratis de tu nivel en Material ELE por nivel.` },
+      { question: `¿Hay alguna clase gratis sobre ${inSentence}?`, answer: freeCount > 0 ? `Sí: ${freeCount === 1 ? "una de estas clases es gratis y se abre" : `${freeCount} de estas clases son gratis y se abren`} con una cuenta gratuita, sin tarjeta. Las demás están incluidas en la suscripción PRO.` : `Las clases de este tema son PRO. Para ver cómo funciona una clase completa antes de suscribirte, abre una clase gratis de tu nivel en Material ELE por nivel.` },
       { question: "¿Qué incluye cada clase?", answer: group.method.join(" ") },
       ...(guideLabel ? [{ question: `¿Dónde hay actividades y ejercicios sobre ${inSentence}?`, answer: `En la guía «${guideLabel}»: actividades comunicativas con pasos y frases modelo, un ejercicio con soluciones y una ficha para descargar en PDF.` }] : []),
     ],
@@ -367,7 +367,7 @@ function buildLevelPage(tema: TemaPage, level: string): TemaLevelPage | null {
     speaking: uniq(singleLevel.flatMap((lesson) => lesson.speaking).filter(Boolean)).slice(0, 8),
     faq: [
       { question: `¿Qué parte de ${lower} corresponde a ${level}?`, answer: `La que enseñan estas ${ids.length} clases, alineadas con el MCER y el PCIC para ${level}: ${items.map((lesson) => lesson.title.replace(/: .*$/, "")).join("; ")}.` },
-      { question: `¿Con cuál empiezo?`, answer: `${copy.faqLead}: ${copy.faqStart}. ${freeCount ? `${freeCount === 1 ? "Una es gratis y se abre" : `${freeCount} son gratis y se abren`} sin registro.` : "Para ver cómo funciona una clase, abre gratis la Clase inicial o la de indefinido e imperfecto."}` },
+      { question: `¿Con cuál empiezo?`, answer: `${copy.faqLead}: ${copy.faqStart}. ${freeCount ? `${freeCount === 1 ? "Una es gratis y se abre" : `${freeCount} son gratis y se abren`} con una cuenta gratuita.` : "Para ver cómo funciona una clase, abre gratis la Clase inicial o la de indefinido e imperfecto."}` },
       { question: `¿Hay ${lower} en otros niveles?`, answer: `Sí: la página de ${lower} reúne todas las clases del tema, de ${tema.levels[0]} a ${tema.levels[tema.levels.length - 1]}, y enlaza cada nivel.` },
     ],
   };

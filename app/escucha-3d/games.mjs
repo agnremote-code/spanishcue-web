@@ -345,7 +345,7 @@ export const GAMES = {
   // Sábado en el mercado: every circle of the Saturday morning in the
   // Mercado Central de Almadena, from the shutters at half past six to closing
   // at two, has its own listening at each level, voiced by the same people
-  // who speak there. PRO lesson (ID 611).
+  // who speak there. PRO lesson (ID 612).
   mercado: {
     title: 'Sábado en el mercado',
     levels: ['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'],
