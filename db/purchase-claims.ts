@@ -190,3 +190,15 @@ export async function cancelUnclaimedPurchase(db: D1Database, claimId: string, p
     WHERE claim_id = ? AND provider_payment_id = ? AND status IN ('checkout', 'paid')`)
     .bind(now(), claimId, providerPaymentId).run();
 }
+
+/** Reasons a buyer picks after closing an unpaid Paddle checkout (2026-12-21, «¿Qué te frenó?»). */
+export const CHECKOUT_EXIT_REASONS = ["precio_solo_mirar", "confianza", "paypal", "caro", "probar_antes"] as const;
+export type CheckoutExitReason = typeof CHECKOUT_EXIT_REASONS[number];
+
+/** Stores the exit reason on the buyer's own still-unpaid claim, so prod D1 says why checkouts are abandoned.
+ * Only a `checkout` claim with no provider status (or an earlier exit reason) is touched; a payment overwrites it. */
+export async function recordCheckoutExitReason(db: D1Database, claimId: string, reason: CheckoutExitReason) {
+  await db.prepare(`UPDATE billing_purchase_claims SET provider_status = ?, updated_at = ?
+    WHERE claim_id = ? AND status = 'checkout' AND (provider_status IS NULL OR provider_status LIKE 'exit_%')`)
+    .bind(`exit_${reason}`, now(), claimId).run();
+}
