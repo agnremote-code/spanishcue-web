@@ -1,0 +1,1989 @@
+{
+  "game": "mercado",
+  "level": "B1",
+  "items": [
+    {
+      "id": "apertura",
+      "title": "Ciento veinte años de prisa",
+      "place": "La entrada principal, bajo el reloj",
+      "context": "Antes de que entre el público, la administradora habla con el carnicero, que ha llegado el primero.",
+      "speakers": [
+        {
+          "name": "Rosario",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        },
+        {
+          "name": "Matías",
+          "country": "España",
+          "voice": "es-ES-AlvaroNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 1,
+          "text": "Rosario, cincuenta años llegando a las seis y veinticinco, y hoy el reloj me dice que he llegado justo. ¿Qué broma es esta?"
+        },
+        {
+          "s": 0,
+          "text": "Ninguna broma, Matías. Anoche vino un técnico del ayuntamiento a revisar la instalación eléctrica y, de paso, puso el reloj en hora. Dice que era una vergüenza que el reloj del mercado más antiguo de la ciudad fuera mal."
+        },
+        {
+          "s": 1,
+          "text": "Pero no iba mal. Iba siete minutos adelantado a propósito. Lo decidió el primer administrador en 1906, para que los vendedores tuvieran siempre unos minutos de margen."
+        },
+        {
+          "s": 0,
+          "text": "Eso le he dicho yo. Pero ya está hecho, y ahora medio mercado cree que llega tarde. Benito casi se resbala con el hielo."
+        },
+        {
+          "s": 1,
+          "text": "Pues el último día de mi vida aquí no quiero llegar tarde. Luego hablamos de ese reloj."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué había venido a hacer el técnico?",
+          "options": [
+            "Revisar la instalación eléctrica",
+            "Arreglar el reloj, que estaba parado",
+            "Cerrar el mercado"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Por qué estaba adelantado el reloj?",
+          "options": [
+            "Por un error de 1906",
+            "Para dar margen a los vendedores",
+            "Por el cambio de hora"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué le pasó casi a Benito?",
+          "options": [
+            "Se resbala con el hielo",
+            "Se queda dormido",
+            "Se corta con el cuchillo"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué día es hoy para Matías?",
+          "options": [
+            "Su cumpleaños número setenta",
+            "Su primer día",
+            "Su último día"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Cómo organizas tu tiempo para no ir con prisa?",
+          "model": "Preparo todo la noche anterior y salgo diez minutos antes."
+        },
+        {
+          "q": "¿Qué costumbre antigua de tu trabajo o tu ciudad tiene sentido aunque parezca rara?",
+          "model": "En mi oficina todos comemos a la misma hora; parece raro, pero así hablamos."
+        },
+        {
+          "q": "¿Qué opinas de cambiar algo que funciona solo porque no es «correcto»?",
+          "model": "Me parece un error si nadie pregunta primero a la gente."
+        }
+      ],
+      "gaps": "Lo decidió el primer administrador en 1906, para que los [vendedores] tuvieran siempre unos [minutos] de [margen]. Eso le he dicho [yo].",
+      "glossary": [
+        {
+          "word": "a propósito",
+          "meaning": "queriendo, no por error"
+        },
+        {
+          "word": "margen",
+          "meaning": "tiempo o espacio extra"
+        },
+        {
+          "word": "se resbala",
+          "meaning": "pierde el equilibrio en el suelo mojado"
+        }
+      ]
+    },
+    {
+      "id": "pescado",
+      "title": "Un pescadero de pollo",
+      "place": "La pescadería, junto al hielo",
+      "context": "Mientras coloca el hielo, el pescadero le cuenta un secreto a la mujer del bar.",
+      "speakers": [
+        {
+          "name": "Benito",
+          "country": "Cuba",
+          "voice": "es-CU-ManuelNeural"
+        },
+        {
+          "name": "Chelo",
+          "country": "Costa Rica",
+          "voice": "es-CR-MariaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 1,
+          "text": "Benito, tú que sabes tanto, ¿qué me recomiendas para la tapa de hoy? ¿Sepia o calamares?"
+        },
+        {
+          "s": 0,
+          "text": "Chelo, te voy a confesar algo que solo sabe mi mujer: yo no he probado el pescado en mi vida. Ni en Cuba, de pequeño, ni aquí. No soporto el sabor."
+        },
+        {
+          "s": 1,
+          "text": "¿Cómo? Pero si cada semana me das una receta distinta, y siempre salen buenísimas."
+        },
+        {
+          "s": 0,
+          "text": "Son de Marta. Ella cocina, prueba, y me lo cuenta por la noche. Yo lo repito en el puesto como si fuera mío. Treinta y un años así."
+        },
+        {
+          "s": 1,
+          "text": "¿Y nunca te han pillado?"
+        },
+        {
+          "s": 0,
+          "text": "Una vez una clienta me preguntó a qué sabía el rape. Le dije: «A mar tranquilo». Se lo creyó y volvió encantada."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Quién sabe el secreto, además de Chelo?",
+          "options": [
+            "Rosario, la administradora",
+            "Marta, su esposa",
+            "Ningún cliente"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cuándo le cuenta Marta las recetas?",
+          "options": [
+            "Por teléfono, a mediodía",
+            "Por la noche",
+            "Los domingos en el mercado"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué dijo Benito sobre el sabor del rape?",
+          "options": [
+            "«A pollo»",
+            "«A limón fresco y sal»",
+            "«A mar tranquilo»"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cómo reaccionó aquella clienta?",
+          "options": [
+            "Se enfadó y se fue",
+            "Volvió encantada",
+            "Pidió hablar con Marta en persona"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué consejo das sin tener experiencia propia?",
+          "model": "Doy consejos de viajes a sitios que solo he visto en fotos."
+        },
+        {
+          "q": "¿Qué comida rechazas aunque todos la recomiendan?",
+          "model": "El pescado crudo; lo he probado y no puedo."
+        },
+        {
+          "q": "¿En qué tarea dependes de otra persona en casa?",
+          "model": "Mi pareja se ocupa de las cuentas y yo de la cocina."
+        }
+      ],
+      "gaps": "Ella cocina, [prueba], y me lo cuenta por la [noche]. Yo lo [repito] en el puesto como si fuera [mío].",
+      "glossary": [
+        {
+          "word": "sepia",
+          "meaning": "animal del mar parecido al calamar"
+        },
+        {
+          "word": "pillado",
+          "meaning": "descubierto haciendo algo"
+        },
+        {
+          "word": "rape",
+          "meaning": "pescado blanco de mar"
+        }
+      ]
+    },
+    {
+      "id": "muelle",
+      "title": "Un horario para Lucero",
+      "place": "El muelle de carga",
+      "context": "En una reunión improvisada junto a los camiones, el mozo propone una solución a la administradora.",
+      "speakers": [
+        {
+          "name": "Wilson",
+          "country": "Ecuador",
+          "voice": "es-EC-LuisNeural"
+        },
+        {
+          "name": "Rosario",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Rosario, he hecho una lista. Catorce puestos dan de comer a Lucero cada mañana: cabezas de pescado, recortes de jamón, cruasanes, queso… Cada uno cree que es el único."
+        },
+        {
+          "s": 1,
+          "text": "Pobre animal. Por eso camina como un barril."
+        },
+        {
+          "s": 0,
+          "text": "Mi hermana, que es veterinaria, lo pesó ayer: diecinueve kilos. Debería pesar catorce. Y lo mejor es que su dueña ya lo sabe. Le ha colgado una nota del collar que dice: «Ya he desayunado. No me crean»."
+        },
+        {
+          "s": 1,
+          "text": "¿Y qué propones?"
+        },
+        {
+          "s": 0,
+          "text": "Un horario. Un solo puesto le da de comer cada día, por turnos, y yo lo apunto en la pizarra del muelle. Los demás, solo caricias."
+        },
+        {
+          "s": 1,
+          "text": "Me parece bien, pero vas a tener que convencer a Chelo. Ella le da tortilla desde hace tres años."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué tipo de comida le dan al perro?",
+          "options": [
+            "Pienso de la veterinaria",
+            "Restos de cada puesto",
+            "Solo pan duro"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué dice Rosario sobre cómo camina?",
+          "options": [
+            "Como un barril",
+            "Como un rey",
+            "Como un pato cansado"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Dónde va a apuntar Wilson los turnos?",
+          "options": [
+            "En el cuaderno del mostrador",
+            "En la pizarra del muelle",
+            "En el collar"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿A quién habrá que convencer?",
+          "options": [
+            "A la dueña del perro",
+            "A la veterinaria",
+            "A Chelo"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué hábito compartido se descontrola cuando nadie se pone de acuerdo?",
+          "model": "En mi oficina todos compran galletas y al final sobran muchísimas."
+        },
+        {
+          "q": "¿Cómo organizas los turnos en tu casa o en tu trabajo?",
+          "model": "Tenemos una lista en la nevera para fregar los platos."
+        },
+        {
+          "q": "¿Qué haces cuando ves que el cariño hace daño?",
+          "model": "Hablo con la persona, aunque sea incómodo."
+        }
+      ],
+      "gaps": "Un solo puesto le da de comer cada [día], por [turnos], y yo lo [apunto] en la [pizarra] del muelle.",
+      "glossary": [
+        {
+          "word": "recortes",
+          "meaning": "trozos pequeños que sobran"
+        },
+        {
+          "word": "barril",
+          "meaning": "recipiente redondo y grande de madera"
+        },
+        {
+          "word": "por turnos",
+          "meaning": "uno después de otro"
+        }
+      ]
+    },
+    {
+      "id": "pan",
+      "title": "Once tarros en el mostrador",
+      "place": "La panadería",
+      "context": "A media mañana empiezan a llegar vecinos a la panadería con algo en las manos.",
+      "speakers": [
+        {
+          "name": "Ezequiel",
+          "country": "Argentina",
+          "voice": "es-AR-TomasNeural"
+        },
+        {
+          "name": "Azucena",
+          "country": "República Dominicana",
+          "voice": "es-DO-RamonaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 1,
+          "text": "Ezequiel, me he enterado por Chelo. Aquí tienes: es tu masa madre. Me la regalaste en 2003, cuando empecé con el puesto de flores, y la he alimentado cada semana."
+        },
+        {
+          "s": 0,
+          "text": "Azucena… eres la quinta persona que viene esta mañana. Mira el mostrador: tengo cinco tarros. La señora del tercero, el cartero, un profesor jubilado…"
+        },
+        {
+          "s": 1,
+          "text": "¿Y es la misma masa? ¿La de tu abuelo?"
+        },
+        {
+          "s": 0,
+          "text": "La misma. Mi abuelo la empezó en 1946. Yo llevo cuarenta años dándole trocitos a quien me lo pedía. Nunca pensé que algún día la necesitaría de vuelta."
+        },
+        {
+          "s": 1,
+          "text": "¿Y Nacho, el chico que la tiró?"
+        },
+        {
+          "s": 0,
+          "text": "Está más blanco que la harina. Le he dicho que no se preocupe, que hoy ha aprendido algo que yo tardé años en entender: lo que regalas no se pierde."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuándo le regaló Ezequiel la masa a Azucena?",
+          "options": [
+            "En 1946",
+            "Hace un mes",
+            "En 2003"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cuántos tarros hay en el mostrador ahora?",
+          "options": [
+            "Once tarros grandes",
+            "Cuarenta",
+            "Cinco"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cómo está Nacho?",
+          "options": [
+            "Enfadado con Ezequiel",
+            "Contento y tranquilo",
+            "Muy blanco, sin color"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué ha aprendido Nacho, según Ezequiel?",
+          "options": [
+            "A hacer pan de molde",
+            "Que lo que regalas no se pierde",
+            "Que no hay que tirar nada"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué regalo pequeño que hiciste volvió a ti de alguna manera?",
+          "model": "Le presté libros a una amiga y años después me regaló su biblioteca."
+        },
+        {
+          "q": "¿Qué tradición de tu familia pasa de mano en mano?",
+          "model": "Una receta de galletas que hacemos en invierno."
+        },
+        {
+          "q": "¿Cómo reaccionas cuando alguien joven se equivoca gravemente contigo?",
+          "model": "Intento recordar mis errores a su edad."
+        }
+      ],
+      "gaps": "Yo llevo cuarenta años dándole [trocitos] a quien me lo pedía. Nunca pensé que algún [día] la [necesitaría] de [vuelta].",
+      "glossary": [
+        {
+          "word": "tarros",
+          "meaning": "recipientes de cristal con tapa"
+        },
+        {
+          "word": "alimentado",
+          "meaning": "dado de comer"
+        },
+        {
+          "word": "jubilado",
+          "meaning": "que ya no trabaja por su edad"
+        }
+      ]
+    },
+    {
+      "id": "rivales",
+      "title": "Un puesto con dos nombres",
+      "place": "El pasillo de la fruta",
+      "context": "El frutero del puesto veintitrés habla con la administradora mientras coloca naranjas.",
+      "speakers": [
+        {
+          "name": "Teodoro",
+          "country": "Chile",
+          "voice": "es-CL-LorenzoNeural"
+        },
+        {
+          "name": "Rosario",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 1,
+          "text": "Teodoro, he leído tu carta. Pides que la esquina de Matías sea para Consuelo."
+        },
+        {
+          "s": 0,
+          "text": "Así es. Ella lleva treinta años en el sitio más oscuro del pasillo, y le encanta la luz. En la esquina entra el sol por la puerta grande."
+        },
+        {
+          "s": 1,
+          "text": "El problema es que Consuelo ha escrito una carta casi igual. Pide la esquina para ti, porque dices que te duele la espalda de agacharte."
+        },
+        {
+          "s": 0,
+          "text": "¿Eso ha escrito? Esa mujer… Cuando éramos pareja hacíamos lo mismo con el postre: ninguno se comía el último trozo, y al final se lo comía el camarero."
+        },
+        {
+          "s": 1,
+          "text": "¿Y si la comparten? Un puesto con dos nombres."
+        },
+        {
+          "s": 0,
+          "text": "Treinta años de rivales y ahora socios… La gente va a pensar que nos hemos vuelto locos."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Por qué Teodoro quiere la esquina para Consuelo?",
+          "options": [
+            "Porque le encanta la luz",
+            "Porque vende más",
+            "Porque es más grande"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué problema de salud tiene Teodoro, según Consuelo?",
+          "options": [
+            "Problemas de vista",
+            "Alergia a la fruta",
+            "Dolor de espalda"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué pasaba con el último trozo de postre?",
+          "options": [
+            "Se lo comía el camarero",
+            "Lo compartían siempre",
+            "Se lo comía Teodoro"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué propone Rosario?",
+          "options": [
+            "Compartir la esquina",
+            "Sortear la esquina con una moneda",
+            "Dársela a otro vendedor"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué haces cuando dos personas que quieres no se ponen de acuerdo?",
+          "model": "Escucho a las dos y no tomo partido."
+        },
+        {
+          "q": "¿Qué relación del pasado se ha convertido en amistad?",
+          "model": "Mi primera pareja es hoy una buena amiga."
+        },
+        {
+          "q": "¿Qué cedes siempre a los demás, aunque lo quieras?",
+          "model": "El asiento de la ventana en el tren."
+        }
+      ],
+      "gaps": "Ella lleva treinta años en el sitio más [oscuro] del pasillo, y le encanta la [luz]. En la [esquina] entra el [sol] por la puerta grande.",
+      "glossary": [
+        {
+          "word": "agacharte",
+          "meaning": "bajar el cuerpo doblando las piernas"
+        },
+        {
+          "word": "rivales",
+          "meaning": "personas que compiten"
+        },
+        {
+          "word": "socios",
+          "meaning": "personas que tienen un negocio juntas"
+        }
+      ]
+    },
+    {
+      "id": "tomates",
+      "title": "Las verduras de Dolores",
+      "place": "El pasillo de las verduras",
+      "context": "El nieto de una clienta habla con la administradora sobre una norma nueva del puesto de verduras.",
+      "speakers": [
+        {
+          "name": "Iker",
+          "country": "Perú",
+          "voice": "es-PE-AlexNeural"
+        },
+        {
+          "name": "Dolores",
+          "country": "Colombia",
+          "voice": "es-CO-SalomeNeural"
+        },
+        {
+          "name": "Rosario",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Rosario, ¿puede quitar ese cartel? Dice «Se ruega no tocar el género», y mi abuela no ve casi nada. Si no toca y no huele, no puede comprar."
+        },
+        {
+          "s": 1,
+          "text": "Lo entiendo, Iker. El vendedor lo puso porque algunos clientes aprietan los melocotones y después nadie los quiere."
+        },
+        {
+          "s": 2,
+          "text": "Yo no aprieto nada, señora. Yo huelo el tallo y peso en la mano. Llevo setenta años eligiendo así. Con el glaucoma, la nariz es mis ojos."
+        },
+        {
+          "s": 0,
+          "text": "Y yo le digo los precios en voz alta. Hoy he aprendido que los del tallo verde huelen mejor."
+        },
+        {
+          "s": 1,
+          "text": "Vamos a hacer una cosa: hablo con el vendedor y añadimos una línea al cartel. Para quien no ve, se puede tocar con cuidado."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Por qué puso el cartel el vendedor?",
+          "options": [
+            "Porque Dolores se lo pidió",
+            "Por una ley nueva",
+            "Porque algunos aprietan la fruta"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cuántos años lleva Dolores eligiendo así?",
+          "options": [
+            "Setenta",
+            "Diez años",
+            "Desde que tiene glaucoma"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué ha aprendido hoy Iker?",
+          "options": [
+            "A leer los precios de cada caja de fruta",
+            "Que el tallo verde huele mejor",
+            "Que los tomates son caros"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué solución propone Rosario?",
+          "options": [
+            "Quitar todos los avisos",
+            "Añadir una línea al aviso",
+            "Cambiar de puesto"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué norma de una tienda te parece injusta para algunas personas?",
+          "model": "Que solo se pueda pagar con el móvil; mi abuela no sabe."
+        },
+        {
+          "q": "¿Qué te ha enseñado una persona mayor sin darse cuenta?",
+          "model": "Mi abuelo me enseñó a escuchar sin interrumpir."
+        },
+        {
+          "q": "¿Cómo ayudas a alguien que no ve o no oye bien?",
+          "model": "Hablo despacio y describo lo que hay."
+        }
+      ],
+      "gaps": "Yo huelo el [tallo] y peso en la [mano]. Llevo setenta años [eligiendo] así. Con el glaucoma, la [nariz] es mis ojos.",
+      "glossary": [
+        {
+          "word": "se ruega",
+          "meaning": "se pide con educación"
+        },
+        {
+          "word": "aprietan",
+          "meaning": "hacen fuerza con la mano"
+        },
+        {
+          "word": "género",
+          "meaning": "lo que vende una tienda"
+        }
+      ]
+    },
+    {
+      "id": "turista",
+      "title": "El hijo que fotografía mercados",
+      "place": "La calle de los puestos, fuera",
+      "context": "En la calle, algunos vendedores se quejan de un turista; la administradora habla con él.",
+      "speakers": [
+        {
+          "name": "Rosario",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        },
+        {
+          "name": "Gilberto",
+          "country": "Panamá",
+          "voice": "es-PA-RobertoNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Perdone que lo moleste. Algunos vendedores dicen que lleva una hora haciendo fotos y no ha comprado nada. Y que tapa el paso."
+        },
+        {
+          "s": 1,
+          "text": "Tienen razón, y les pido disculpas. Me llamo Gilberto, soy de Panamá. Bajé de un crucero esta mañana y el barco sale a las seis. No nos dejan subir comida fresca a bordo."
+        },
+        {
+          "s": 0,
+          "text": "¿Y todas esas fotos?"
+        },
+        {
+          "s": 1,
+          "text": "Son para mi madre, Nidia. Tiene ochenta y dos años y vendió fruta durante cuarenta en un mercado de la Ciudad de Panamá. Ya no puede viajar. Cada vez que llego a un puerto, busco el mercado y se lo enseño. A las nueve y media la llamo por videollamada."
+        },
+        {
+          "s": 0,
+          "text": "Entonces no se quede en la calle. Venga dentro: le presento a dos fruteros que le van a encantar a su madre."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿De qué se quejan los vendedores?",
+          "options": [
+            "De que tapa el paso",
+            "De que roba fruta",
+            "De que habla muy alto"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿A qué hora sale el barco?",
+          "options": [
+            "A las nueve y media",
+            "Mañana por la mañana",
+            "A las seis"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué hace Gilberto en cada puerto?",
+          "options": [
+            "Compra un recuerdo",
+            "Busca el mercado",
+            "Visita el museo de la ciudad"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué le ofrece Rosario?",
+          "options": [
+            "Presentarle a dos fruteros",
+            "Un descuento en fruta",
+            "Una visita a su oficina"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué lugar buscas siempre cuando llegas a una ciudad nueva?",
+          "model": "Busco una librería o un mercado."
+        },
+        {
+          "q": "¿Cómo compartes tus viajes con alguien que no puede ir?",
+          "model": "Le mando audios contándole todo."
+        },
+        {
+          "q": "¿Qué crees que pierde un mercado cuando se llena de turistas?",
+          "model": "Pierde a los vecinos que compran cada día."
+        }
+      ],
+      "gaps": "Cada vez que llego a un [puerto], busco el [mercado] y se lo [enseño]. A las nueve y media la llamo por [videollamada].",
+      "glossary": [
+        {
+          "word": "tapa el paso",
+          "meaning": "no deja pasar"
+        },
+        {
+          "word": "a bordo",
+          "meaning": "dentro del barco"
+        },
+        {
+          "word": "puerto",
+          "meaning": "lugar donde llegan los barcos"
+        }
+      ]
+    },
+    {
+      "id": "vegana",
+      "title": "La foto del bigote",
+      "place": "La charcutería, el pasillo de los jamones",
+      "context": "En la charcutería, una mujer joven habla con su padre por el móvil sin moverse del sitio.",
+      "speakers": [
+        {
+          "name": "Itziar",
+          "country": "España",
+          "voice": "es-ES-XimenaNeural"
+        },
+        {
+          "name": "Matías",
+          "country": "España",
+          "voice": "es-ES-AlvaroNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Papá, no puedo. Llevo cinco minutos parada entre los jamones y me mareo. Doscientos jamones mirándome."
+        },
+        {
+          "s": 1,
+          "text": "Hija, los jamones no miran. ¿Por qué no has venido por el pasillo de la fruta?"
+        },
+        {
+          "s": 0,
+          "text": "Porque lo están pintando. Y tú sabes que llevo doce años sin comer carne. Aquí todo huele a lo que yo no como."
+        },
+        {
+          "s": 1,
+          "text": "Entonces quédate ahí. Voy yo. Hoy es mi último día; puedo dejar el puesto cinco minutos."
+        },
+        {
+          "s": 0,
+          "text": "Espera, papá. Una cosa antes: te traigo un regalo. Es una foto tuya del primer día, en 1976. Tenías veintidós años, un bigote enorme y el delantal limpio."
+        },
+        {
+          "s": 1,
+          "text": "¿De dónde la has sacado?"
+        },
+        {
+          "s": 0,
+          "text": "De la caja de la abuela. Y la he enmarcado con madera de un mueble viejo de mi restaurante."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuánto tiempo lleva parada Itziar?",
+          "options": [
+            "Media hora",
+            "Cinco minutos",
+            "Doce minutos exactos, ni uno más"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Por qué no fue por el pasillo de la fruta?",
+          "options": [
+            "Lo están pintando",
+            "Estaba lleno de gente",
+            "No lo conoce"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cómo estaba el delantal en la foto?",
+          "options": [
+            "Lleno de sangre",
+            "Roto",
+            "Limpio"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿De dónde sacó la foto?",
+          "options": [
+            "De la caja de la abuela",
+            "Del archivo del mercado",
+            "De un periódico de 1976"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué lugar evitas por un olor o un ruido?",
+          "model": "Evito las pescaderías, no aguanto el olor."
+        },
+        {
+          "q": "¿Qué regalo hecho a mano te ha emocionado?",
+          "model": "Un álbum que hizo mi hermano con nuestras fotos."
+        },
+        {
+          "q": "¿Cómo convives con alguien que come muy distinto a ti?",
+          "model": "Cocinamos dos platos y compartimos el postre."
+        }
+      ],
+      "gaps": "Tenías veintidós años, un [bigote] enorme y el [delantal] limpio. ¿De dónde la has [sacado]? De la [caja] de la abuela.",
+      "glossary": [
+        {
+          "word": "me mareo",
+          "meaning": "siento que todo da vueltas"
+        },
+        {
+          "word": "delantal",
+          "meaning": "ropa que se pone delante para no mancharse"
+        },
+        {
+          "word": "enmarcado",
+          "meaning": "puesto en un marco"
+        }
+      ]
+    },
+    {
+      "id": "queso",
+      "title": "Un jurado sin olfato",
+      "place": "Los quesos",
+      "context": "Una florista se acerca al puesto de quesos y descubre algo inesperado.",
+      "speakers": [
+        {
+          "name": "Azucena",
+          "country": "República Dominicana",
+          "voice": "es-DO-RamonaNeural"
+        },
+        {
+          "name": "Fausto",
+          "country": "Uruguay",
+          "voice": "es-UY-MateoNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Fausto, ¿todo bien? Llevas diez minutos oliendo el mismo queso azul con cara de examen."
+        },
+        {
+          "s": 1,
+          "text": "Azucena, te lo digo a ti porque eres florista y entiendes de narices. Hace dos años pasé una enfermedad y desde entonces no huelo. Nada. Ni este queso, que según los clientes huele a calcetín de futbolista."
+        },
+        {
+          "s": 0,
+          "text": "¿Y a las doce eres jurado del concurso del queso con más carácter?"
+        },
+        {
+          "s": 1,
+          "text": "Exacto. Me eligieron porque llevo treinta años en esto. Y no me atrevo a decir que no."
+        },
+        {
+          "s": 0,
+          "text": "Pues no lo hagas solo. Que la gente vote con la nariz, y tú decides por el sabor y la textura, que eso sí lo tienes."
+        },
+        {
+          "s": 1,
+          "text": "Es una buena idea. Pero entonces tendría que contar mi secreto delante de todo el mercado."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué está haciendo Fausto?",
+          "options": [
+            "Oler el mismo queso",
+            "Cortar queso para el concurso",
+            "Atender a un cliente"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿A qué huele el queso azul, según los clientes?",
+          "options": [
+            "A flores del campo",
+            "A calcetín de futbolista",
+            "A leche agria"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Por qué lo eligieron jurado?",
+          "options": [
+            "Por sus treinta años de experiencia",
+            "Porque nadie más quiso",
+            "Por un sorteo entre vecinos"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué le preocupa del plan de Azucena?",
+          "options": [
+            "Perder el concurso",
+            "Contar su secreto en público",
+            "Que la gente no venga a ver el concurso"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué limitación escondes porque te da vergüenza?",
+          "model": "No sé nadar y nunca lo digo en la playa."
+        },
+        {
+          "q": "¿Cómo decides cuando te falta información?",
+          "model": "Pregunto a alguien de confianza y luego decido."
+        },
+        {
+          "q": "¿Qué responsabilidad aceptaste aunque no te sentías capaz?",
+          "model": "Presentar un proyecto delante de todo el equipo."
+        }
+      ],
+      "gaps": "Que la gente [vote] con la [nariz], y tú decides por el [sabor] y la [textura], que eso sí lo tienes.",
+      "glossary": [
+        {
+          "word": "narices",
+          "meaning": "plural de nariz"
+        },
+        {
+          "word": "calcetín",
+          "meaning": "prenda que se pone en el pie"
+        },
+        {
+          "word": "textura",
+          "meaning": "cómo es algo al tocarlo o al comerlo"
+        }
+      ]
+    },
+    {
+      "id": "chef",
+      "title": "Gafas de sol en octubre",
+      "place": "El puesto de especias y frutos secos",
+      "context": "Una joven vendedora reconoce a un cliente famoso en el puesto de especias.",
+      "speakers": [
+        {
+          "name": "Lidia",
+          "country": "Argentina",
+          "voice": "es-AR-ElenaNeural"
+        },
+        {
+          "name": "Leandro",
+          "country": "Venezuela",
+          "voice": "es-VE-SebastianNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Disculpe… usted es Leandro Mijares, ¿verdad? El del programa de cocina. Mi abuela no se pierde ni uno."
+        },
+        {
+          "s": 1,
+          "text": "Baja la voz, por favor. Sí, soy yo. ¿Me pones cien gramos de comino, un poco de pimentón y medio kilo de nueces?"
+        },
+        {
+          "s": 0,
+          "text": "Claro. Pero en la tele dice que todo lo saca de su huerto. Yo pensaba que las nueces también."
+        },
+        {
+          "s": 1,
+          "text": "Te voy a contar la verdad, porque hoy necesito ayuda. Mi huerto es un balcón de dos metros con una albahaca seca. Todo lo compro aquí, cada sábado, con estas gafas. Y a las once llega un equipo de la tele para grabar mi huerto."
+        },
+        {
+          "s": 0,
+          "text": "¿Y qué va a enseñar? ¿La albahaca?"
+        },
+        {
+          "s": 1,
+          "text": "Ese es el problema. No sé si mentir otra vez o contarlo todo."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Quién ve siempre su programa?",
+          "options": [
+            "La abuela de Lidia",
+            "Toda la familia de Lidia",
+            "Rosario, cada sábado"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cuánto pide de nueces?",
+          "options": [
+            "Cien gramos",
+            "Un kilo entero",
+            "Medio kilo"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué tiene Leandro en su balcón?",
+          "options": [
+            "Una albahaca seca",
+            "Un huerto pequeño",
+            "Tomates y pimientos"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué duda tiene Leandro?",
+          "options": [
+            "Si comprar más especias",
+            "Si cancelar la grabación",
+            "Si mentir o contar la verdad"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué imagen tuya en redes sociales no es del todo real?",
+          "model": "En mis fotos siempre parece que tengo la casa ordenada."
+        },
+        {
+          "q": "¿Qué opinas de los famosos que exageran su vida?",
+          "model": "Me parece normal, pero me gusta cuando reconocen la verdad."
+        },
+        {
+          "q": "¿Qué producto compras siempre en el mismo sitio?",
+          "model": "El café, siempre en la misma tienda pequeña."
+        }
+      ],
+      "gaps": "Mi huerto es un [balcón] de dos metros con una [albahaca] seca. Todo lo [compro] aquí, cada [sábado], con estas gafas.",
+      "glossary": [
+        {
+          "word": "comino",
+          "meaning": "especia de olor fuerte"
+        },
+        {
+          "word": "pimentón",
+          "meaning": "especia roja en polvo"
+        },
+        {
+          "word": "nueces",
+          "meaning": "fruto seco con cáscara dura"
+        }
+      ]
+    },
+    {
+      "id": "loteria",
+      "title": "Ocho sueños en un décimo",
+      "place": "El puesto de los melones",
+      "context": "Un vendedor de melones explica a la administradora por qué está tan preocupado.",
+      "speakers": [
+        {
+          "name": "Remigio",
+          "country": "Guatemala",
+          "voice": "es-GT-AndresNeural"
+        },
+        {
+          "name": "Rosario",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Rosario, tengo que contarle algo y me da mucha vergüenza. Desde 1981 ocho vendedores jugamos el mismo décimo cada semana, el 19060. Y siempre lo guardo yo."
+        },
+        {
+          "s": 1,
+          "text": "¿Y lo ha perdido?"
+        },
+        {
+          "s": 0,
+          "text": "Peor. Esta mañana llovía y lo metí en una caja de melones, entre el papel, para que no se mojara. A las nueve y media un señor compró la caja entera. Pagó en efectivo y se fue."
+        },
+        {
+          "s": 1,
+          "text": "¿Se acuerda de cómo era?"
+        },
+        {
+          "s": 0,
+          "text": "Gorra, gafas de sol y prisa. Dijo que los melones eran para su huerto, cosa rara, porque los melones salen del huerto, no entran."
+        },
+        {
+          "s": 1,
+          "text": "Gorra y gafas de sol en octubre… Creo que sé quién es. Y todavía está en el mercado, en el puesto de especias."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuánto tiempo hace que juegan el mismo número?",
+          "options": [
+            "Desde 1981",
+            "Desde la semana pasada",
+            "Desde que abrió el mercado"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Dónde puso el décimo?",
+          "options": [
+            "En el bolsillo del delantal",
+            "Con la fruta, entre papel",
+            "Debajo del mostrador"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué le parece raro a Remigio?",
+          "options": [
+            "El destino que dijo el comprador",
+            "Que pagara en efectivo",
+            "Que comprara tantos"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Dónde está ahora el comprador?",
+          "options": [
+            "En su casa, durmiendo",
+            "En el bar del mercado",
+            "En el puesto de especias"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué juego compartes con amigos o compañeros?",
+          "model": "Jugamos la lotería de Navidad en el trabajo."
+        },
+        {
+          "q": "¿Qué responsabilidad de grupo te pesa más?",
+          "model": "Guardar el dinero de los regalos comunes."
+        },
+        {
+          "q": "¿Qué harías si perdieras algo de otras personas?",
+          "model": "Lo diría enseguida y buscaría una solución."
+        }
+      ],
+      "gaps": "Esta mañana [llovía] y lo metí en una [caja] de melones, entre el [papel], para que no se [mojara].",
+      "glossary": [
+        {
+          "word": "metí",
+          "meaning": "puse dentro"
+        },
+        {
+          "word": "décimo",
+          "meaning": "papel de lotería"
+        },
+        {
+          "word": "efectivo",
+          "meaning": "billetes y monedas"
+        }
+      ]
+    },
+    {
+      "id": "bascula",
+      "title": "Novecientos ochenta",
+      "place": "La báscula pública, junto a la entrada",
+      "context": "Junto a la báscula pública, un inspector jubilado le explica algo a la administradora.",
+      "speakers": [
+        {
+          "name": "Prudencio",
+          "country": "El Salvador",
+          "voice": "es-SV-RodrigoNeural"
+        },
+        {
+          "name": "Rosario",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Señora administradora, he hecho una prueba. He pesado un paquete de sal de un kilo, cerrado, de fábrica. La báscula pública marca novecientos ochenta gramos."
+        },
+        {
+          "s": 1,
+          "text": "Don Prudencio, ¿entonces la merluza de Benito no estaba mal?"
+        },
+        {
+          "s": 0,
+          "text": "La merluza estaba perfecta. La que está mal es esta máquina. Le faltan veinte gramos a todo lo que pesa. Fui inspector de pesas y medidas cuarenta años, señora. Esto lo he visto mil veces: alguien la ha calibrado sin las pesas de control."
+        },
+        {
+          "s": 1,
+          "text": "Anoche vino el técnico que puso el reloj en hora. Me dijo que también había revisado la báscula."
+        },
+        {
+          "s": 0,
+          "text": "Pues revisó de más. Si quiere, la calibro yo. Tengo mis pesas en casa, a dos calles. Y le debo una disculpa a Benito."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué pesó Prudencio para comprobar la báscula?",
+          "options": [
+            "Su merluza otra vez",
+            "Un kilo de fruta",
+            "Un paquete de sal cerrado"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cuánto le falta a todo lo que pesa la báscula?",
+          "options": [
+            "Ochenta gramos",
+            "Veinte gramos",
+            "Medio kilo"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué hizo mal el técnico, según Prudencio?",
+          "options": [
+            "Romper la pantalla",
+            "Cambiarle las pilas",
+            "Calibrarla sin pesas de control"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué ofrece Prudencio?",
+          "options": [
+            "Calibrarla él mismo",
+            "Comprar una báscula nueva",
+            "Llamar al ayuntamiento"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué costumbre de tu antiguo trabajo no has perdido?",
+          "model": "Sigo revisando dos veces cada correo antes de enviarlo."
+        },
+        {
+          "q": "¿Cómo pides perdón cuando acusaste a alguien sin razón?",
+          "model": "Le hablo en persona y le explico qué pasó."
+        },
+        {
+          "q": "¿Qué aparato de tu casa no funciona bien desde que lo arreglaron?",
+          "model": "La lavadora hace más ruido desde que vino el técnico."
+        }
+      ],
+      "gaps": "Le faltan [veinte] gramos a todo lo que [pesa]. Fui [inspector] de pesas y medidas cuarenta [años], señora.",
+      "glossary": [
+        {
+          "word": "báscula",
+          "meaning": "máquina grande para pesar"
+        },
+        {
+          "word": "calibrado",
+          "meaning": "ajustado para que mida bien"
+        },
+        {
+          "word": "disculpa",
+          "meaning": "palabras para pedir perdón"
+        }
+      ]
+    },
+    {
+      "id": "flores",
+      "title": "Sesenta y ocho sábados al año",
+      "place": "El puesto de flores",
+      "context": "La florista habla con la administradora sobre un cliente de toda la vida.",
+      "speakers": [
+        {
+          "name": "Azucena",
+          "country": "República Dominicana",
+          "voice": "es-DO-RamonaNeural"
+        },
+        {
+          "name": "Rosario",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Rosario, tengo un problema y no es de dinero. El camión de las rosas blancas se ha averiado y hoy no llegan."
+        },
+        {
+          "s": 1,
+          "text": "¿Y es tan grave?"
+        },
+        {
+          "s": 0,
+          "text": "Para Don Saturnino, sí. Viene cada sábado a las once y media y se lleva rosas blancas para la foto de su mujer, Amelia. Murió en 2019. Se casaron un sábado de 1958, a esa misma hora."
+        },
+        {
+          "s": 1,
+          "text": "Qué historia. ¿Y no le puedes ofrecer otras flores?"
+        },
+        {
+          "s": 0,
+          "text": "Eso pensaba. Pero acaba de llamar para avisar de que viene, y me ha dicho algo que no esperaba: que hoy cumple noventa años y que, por primera vez en su vida, quiere un ramo para él. Nunca nadie le ha regalado flores."
+        },
+        {
+          "s": 1,
+          "text": "Entonces el problema ya no son las rosas, ¿verdad?"
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Por qué no llegan las rosas?",
+          "options": [
+            "No hay rosas en octubre",
+            "Se averió el camión",
+            "Se olvidó de pedirlas"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Para qué compra Saturnino las rosas cada sábado?",
+          "options": [
+            "Para su hija",
+            "Para la iglesia",
+            "Para la foto de su mujer"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿En qué año murió Amelia?",
+          "options": [
+            "En 1958",
+            "Hace noventa años",
+            "En 2019"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué quiere hoy Saturnino por primera vez?",
+          "options": [
+            "Un ramo para él",
+            "Rosas rojas para Azucena",
+            "Una tarta"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué costumbre mantienes para recordar a alguien?",
+          "model": "Cada aniversario cocino el plato favorito de mi abuela."
+        },
+        {
+          "q": "¿Qué te gustaría que alguien te regalara por fin?",
+          "model": "Me gustaría que alguien me escribiera una carta a mano."
+        },
+        {
+          "q": "¿Qué cambia en una persona a los noventa años?",
+          "model": "Creo que deja de importarle lo que piensan los demás."
+        }
+      ],
+      "gaps": "Viene cada sábado a las once y media y se lleva [rosas] blancas para la [foto] de su [mujer], [Amelia].",
+      "glossary": [
+        {
+          "word": "averiado",
+          "meaning": "roto, que no funciona"
+        },
+        {
+          "word": "ramo",
+          "meaning": "grupo de flores"
+        },
+        {
+          "word": "avisar",
+          "meaning": "decir algo antes"
+        }
+      ]
+    },
+    {
+      "id": "carnicero",
+      "title": "Lo que guarda el carnicero",
+      "place": "La carnicería",
+      "context": "La hija del carnicero intenta sacar a su padre de un lugar muy frío.",
+      "speakers": [
+        {
+          "name": "Itziar",
+          "country": "España",
+          "voice": "es-ES-XimenaNeural"
+        },
+        {
+          "name": "Matías",
+          "country": "España",
+          "voice": "es-ES-AlvaroNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Papá, llevas un cuarto de hora en la cámara frigorífica. Afuera están todos: Rosario, Chelo, Benito, hasta Don Prudencio. Hay una tarta con un cuchillo de chocolate."
+        },
+        {
+          "s": 1,
+          "text": "Ya lo sé, hija. Por eso estoy aquí. Cincuenta años sin faltar un sábado, y no sé despedirme."
+        },
+        {
+          "s": 0,
+          "text": "¿Y qué tienes en las manos?"
+        },
+        {
+          "s": 1,
+          "text": "Una caja de zapatos. Dentro hay más de tres mil listas de la compra. Los clientes me las dejaban en el mostrador y yo nunca las tiraba. Mira esta, de 1976: «Carne picada, poca grasa, para un niño que no come». Ese niño hoy es médico, y todavía viene."
+        },
+        {
+          "s": 0,
+          "text": "Papá, eso es lo que tienes que decir ahí fuera. No un discurso. Lee las listas."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuánto tiempo lleva Matías en la cámara?",
+          "options": [
+            "Un cuarto de hora",
+            "Toda la mañana",
+            "Cinco minutos"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cómo es el cuchillo de la tarta?",
+          "options": [
+            "De plata vieja, regalo de su padre",
+            "De chocolate",
+            "De plástico"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué es hoy el niño de la lista de 1976?",
+          "options": [
+            "Carnicero",
+            "Médico",
+            "Profesor de música"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué le pide Itziar que haga?",
+          "options": [
+            "Que lea los papeles de los clientes",
+            "Que dé un discurso largo",
+            "Que se vaya a casa"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Cómo te despides cuando dejas un trabajo o una casa?",
+          "model": "Escribo una nota a cada persona."
+        },
+        {
+          "q": "¿Qué objeto cotidiano guarda la historia de tu familia?",
+          "model": "Las recetas escritas por mi madre en un cuaderno."
+        },
+        {
+          "q": "¿Qué dirías en tu último día después de muchos años en un lugar?",
+          "model": "Diría gracias y contaría una anécdota divertida."
+        }
+      ],
+      "gaps": "Los clientes me las dejaban en el [mostrador] y yo nunca las [tiraba]. Mira esta, de 1976: «Carne [picada], poca [grasa]",
+      "glossary": [
+        {
+          "word": "cámara frigorífica",
+          "meaning": "habitación muy fría para guardar carne"
+        },
+        {
+          "word": "despedirme",
+          "meaning": "decir adiós"
+        },
+        {
+          "word": "discurso",
+          "meaning": "texto que se dice en público"
+        }
+      ]
+    },
+    {
+      "id": "aceitunas",
+      "title": "El secreto de la abuela Pura",
+      "place": "El puesto de encurtidos y aceitunas",
+      "context": "Una joven vendedora habla con su abuela por el altavoz del móvil.",
+      "speakers": [
+        {
+          "name": "Lidia",
+          "country": "Argentina",
+          "voice": "es-AR-ElenaNeural"
+        },
+        {
+          "name": "Rosario",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 1,
+          "text": "Lidia, tu abuela me ha pedido que te diga una cosa antes de firmar. ¿Tienes un minuto?"
+        },
+        {
+          "s": 0,
+          "text": "Claro, Rosario. Aunque ya sé lo que me va a decir: que Encurtidos Zabala existe desde 1906, que soy la cuarta generación y que el puesto uno no se cierra."
+        },
+        {
+          "s": 1,
+          "text": "No. Me ha dicho que en 1962, cuando su madre le dio el puesto, ella no lo quería. Quería ser locutora de radio. Practicaba cantando los precios de las aceitunas."
+        },
+        {
+          "s": 0,
+          "text": "¿La abuela Pura? ¿Locutora?"
+        },
+        {
+          "s": 1,
+          "text": "Y me ha dicho otra cosa: que si tú quieres ser técnica de sonido, que lo seas, y que el puesto puede esperar o cerrarse. Que ella no quiere que repitas su historia."
+        },
+        {
+          "s": 0,
+          "text": "Llevo seis años grabando el mercado. Tengo una grabación suya cantando precios. Pensaba que era una broma."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué esperaba oír Lidia?",
+          "options": [
+            "Que la abuela está enferma",
+            "Que el puesto no se cierra",
+            "Que debe estudiar"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué quería ser la abuela en 1962?",
+          "options": [
+            "Técnica de sonido",
+            "Locutora de radio",
+            "Profesora de canto"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cómo practicaba la abuela?",
+          "options": [
+            "Leyendo el periódico en voz alta",
+            "Con una radio vieja",
+            "Cantando los precios"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué pensaba Lidia de su grabación?",
+          "options": [
+            "Que era de otra persona",
+            "Que estaba mal hecha",
+            "Que era una broma"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué sueño de tus padres o abuelos no se cumplió?",
+          "model": "Mi padre quería ser futbolista."
+        },
+        {
+          "q": "¿Qué presión sientes por la historia de tu familia?",
+          "model": "Todos son médicos y esperan que yo también."
+        },
+        {
+          "q": "¿Qué te diría tu yo de dentro de treinta años sobre tus decisiones de hoy?",
+          "model": "Que me arriesgue más y tenga menos miedo."
+        }
+      ],
+      "gaps": "Quería ser [locutora] de radio. Practicaba [cantando] los [precios] de las [aceitunas].",
+      "glossary": [
+        {
+          "word": "encurtidos",
+          "meaning": "verduras conservadas en vinagre"
+        },
+        {
+          "word": "locutora",
+          "meaning": "persona que habla en la radio"
+        },
+        {
+          "word": "generación",
+          "meaning": "personas de la misma edad en una familia"
+        }
+      ]
+    },
+    {
+      "id": "bar",
+      "title": "La tapa de los sesenta puestos",
+      "place": "El bar del centro del mercado",
+      "context": "A la hora del vermú, la dueña del bar habla con la administradora detrás de la barra.",
+      "speakers": [
+        {
+          "name": "Chelo",
+          "country": "Costa Rica",
+          "voice": "es-CR-MariaNeural"
+        },
+        {
+          "name": "Rosario",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Rosario, no doy abasto. Paco tiene gripe, estoy sola y hay ochenta personas pidiendo vermú. Solo tengo aceitunas y patatas fritas de bolsa."
+        },
+        {
+          "s": 1,
+          "text": "Mira hacia el pasillo, Chelo."
+        },
+        {
+          "s": 0,
+          "text": "¿Qué es eso? ¿Benito con una bandeja de boquerones? ¿Fausto con quesos? ¿Ezequiel con una cesta de pan?"
+        },
+        {
+          "s": 1,
+          "text": "Cada puesto te manda una tapa con su producto. Lo ha organizado Consuelo por el grupo de mensajes del mercado. Dice que hoy el mercado cumple ciento veinte años y que el bar es su corazón."
+        },
+        {
+          "s": 0,
+          "text": "Me voy a poner a llorar encima de los vasos. ¿Y cómo lo llamo en la pizarra?"
+        },
+        {
+          "s": 1,
+          "text": "Como quieras. Pero no le pongas precio: hoy es un regalo."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué tiene Chelo para servir?",
+          "options": [
+            "Aceitunas y patatas de bolsa",
+            "Tortilla y croquetas",
+            "Nada, el bar está vacío"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué trae Ezequiel?",
+          "options": [
+            "Una tabla de quesos",
+            "Una cesta de pan",
+            "Boquerones"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Quién lo ha organizado?",
+          "options": [
+            "Rosario",
+            "Benito, el pescadero",
+            "Consuelo"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué dice Rosario sobre el precio?",
+          "options": [
+            "Que lo cobre caro, como en un restaurante",
+            "Que no le ponga precio",
+            "Que lo decida Paco"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué haces cuando estás desbordado de trabajo?",
+          "model": "Hago una lista y pido ayuda pronto."
+        },
+        {
+          "q": "¿Qué lugar es el corazón de tu barrio?",
+          "model": "La plaza con la fuente, donde todos se encuentran."
+        },
+        {
+          "q": "¿Cómo responde tu comunidad cuando alguien tiene un problema?",
+          "model": "Mis vecinos organizan turnos para ayudar."
+        }
+      ],
+      "gaps": "Cada puesto te manda una [tapa] con su [producto]. Lo ha [organizado] Consuelo por el [grupo] de mensajes del mercado.",
+      "glossary": [
+        {
+          "word": "no doy abasto",
+          "meaning": "no puedo hacer todo el trabajo"
+        },
+        {
+          "word": "bandeja",
+          "meaning": "plato grande para llevar cosas"
+        },
+        {
+          "word": "cesta",
+          "meaning": "recipiente de mimbre con asa"
+        }
+      ]
+    },
+    {
+      "id": "oficina",
+      "title": "Veinte barras y ningún puesto",
+      "place": "La oficina de la administradora, arriba",
+      "context": "Un arquitecto municipal y la administradora hablan con la puerta de la oficina cerrada.",
+      "speakers": [
+        {
+          "name": "Óscar",
+          "country": "Puerto Rico",
+          "voice": "es-PR-VictorNeural"
+        },
+        {
+          "name": "Rosario",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Rosario, se lo digo sin rodeos: el ayuntamiento quiere convertir el mercado en una zona de comida para turistas. Veinte barras de tapas en lugar de sesenta puestos. Mi jefe dice que «la gente ya no compra en mercados»."
+        },
+        {
+          "s": 1,
+          "text": "¿Y las ocho mil personas que entran cada sábado? ¿Son fantasmas?"
+        },
+        {
+          "s": 0,
+          "text": "Eso le pregunté yo. No le gustó. Mire, yo no soy neutral: mi abuelo tuvo el puesto treinta y siete, de aves. Yo hacía los deberes debajo de su mostrador, entre cajas de huevos."
+        },
+        {
+          "s": 1,
+          "text": "Yo los hacía debajo del puesto doce. Mi madre vendía huevos."
+        },
+        {
+          "s": 0,
+          "text": "Entonces seguramente nos tiramos huevos alguna vez. Por eso estoy aquí: quiero presentar otro plan el lunes. Un mercado que se modernice sin dejar de ser un mercado. Pero necesito datos, historias y firmas."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué dice el jefe de Óscar?",
+          "options": [
+            "Que el mercado es muy pequeño",
+            "Que faltan turistas",
+            "Que la gente ya no compra en mercados"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué responde Rosario con ironía?",
+          "options": [
+            "Que está de acuerdo",
+            "Que se jubila",
+            "Que si son fantasmas"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Dónde hacía Óscar los deberes?",
+          "options": [
+            "En la oficina de Rosario",
+            "Entre cajas de huevos",
+            "En el bar del mercado"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué necesita Óscar para su plan?",
+          "options": [
+            "Más dinero del banco",
+            "Datos, historias y firmas",
+            "Otro jefe en el ayuntamiento"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué cambio en tu ciudad te parece modernizar y qué te parece destruir?",
+          "model": "Poner carriles bici es modernizar; quitar el mercado sería destruir."
+        },
+        {
+          "q": "¿Cuándo has defendido algo contra la opinión de tu jefe?",
+          "model": "Una vez defendí a un compañero y salió bien."
+        },
+        {
+          "q": "¿Qué lugar de tu infancia te gustaría proteger?",
+          "model": "El parque donde jugaba, que quieren convertir en aparcamiento."
+        }
+      ],
+      "gaps": "Un mercado que se [modernice] sin dejar de ser un mercado. Pero necesito [datos], [historias] y [firmas].",
+      "glossary": [
+        {
+          "word": "sin rodeos",
+          "meaning": "directamente"
+        },
+        {
+          "word": "neutral",
+          "meaning": "que no está a favor de nadie"
+        },
+        {
+          "word": "modernice",
+          "meaning": "se haga más actual"
+        }
+      ]
+    },
+    {
+      "id": "cierre",
+      "title": "Bajar la persiana a dos manos",
+      "place": "La entrada principal, la persiana de hierro",
+      "context": "Al final de la mañana, la administradora y el carnicero se quedan solos en la entrada.",
+      "speakers": [
+        {
+          "name": "Matías",
+          "country": "España",
+          "voice": "es-ES-AlvaroNeural"
+        },
+        {
+          "name": "Rosario",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 1,
+          "text": "Matías, ya no queda nadie dentro. ¿Lista la última persiana de tu vida?"
+        },
+        {
+          "s": 0,
+          "text": "Lista. Cincuenta años y no me he acostumbrado al ruido. Parece que el mercado bosteza."
+        },
+        {
+          "s": 1,
+          "text": "Una pregunta antes de bajarla. El reloj vuelve a ir siete minutos adelantado. A las seis y media estaba en hora. ¿Sabes algo?"
+        },
+        {
+          "s": 0,
+          "text": "Algo sé. A las doce y media, mientras todos se comían la tarta, usé la escalera de Wilson y lo dejé como estaba en 1906. Siete minutos en el futuro. Es mi regalo de despedida: que nadie llegue tarde a este mercado."
+        },
+        {
+          "s": 1,
+          "text": "El técnico se va a enfadar."
+        },
+        {
+          "s": 0,
+          "text": "Que venga. Le invito a un vermú y le explico la historia."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿A qué se parece el ruido de la persiana, según Matías?",
+          "options": [
+            "A un tren de mercancías",
+            "A una tormenta",
+            "A un bostezo del mercado"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cuándo cambió Matías el reloj?",
+          "options": [
+            "Mientras todos comían tarta",
+            "Esta mañana temprano",
+            "Anoche, al cerrar"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cómo dejó el reloj?",
+          "options": [
+            "Siete minutos adelantado",
+            "En hora, como el técnico",
+            "Parado a las dos"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué hará Matías si viene el técnico?",
+          "options": [
+            "Esconderse otra vez en la cámara fría",
+            "Pedir perdón",
+            "Invitarle a un vermú"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué regalo dejarías a un lugar donde has pasado muchos años?",
+          "model": "Dejaría una placa con los nombres de mis compañeros."
+        },
+        {
+          "q": "¿Qué ruido de tu rutina te parece casi humano?",
+          "model": "La cafetera por la mañana, parece que suspira."
+        },
+        {
+          "q": "¿Qué pequeña rebeldía te parece justa?",
+          "model": "Cambiar una norma absurda sin pedir permiso."
+        }
+      ],
+      "gaps": "Siete [minutos] en el [futuro]. Es mi [regalo] de [despedida]: que nadie llegue tarde a este mercado.",
+      "glossary": [
+        {
+          "word": "bosteza",
+          "meaning": "abre la boca por sueño"
+        },
+        {
+          "word": "acostumbrado",
+          "meaning": "que algo ya es normal para ti"
+        },
+        {
+          "word": "persiana",
+          "meaning": "puerta de metal que baja"
+        }
+      ]
+    }
+  ]
+}
