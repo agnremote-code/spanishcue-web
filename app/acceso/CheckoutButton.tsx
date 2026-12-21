@@ -112,15 +112,17 @@ const EXIT_ANSWERED_KEY = "spanishcue.checkout-exit.shown";
 
 export default function CheckoutButton(props: ComponentProps<typeof CheckoutButtonInner>) {
   const [exit, setExit] = useState<{ retry: () => void; isDayPass: boolean } | null>(null);
-  const control = useRef<ExitControl>({ open: () => {} });
-  control.current.open = (retry, isDayPass) => {
-    // Once per browser session: a buyer who closes twice is not asked twice.
-    try {
-      if (window.sessionStorage.getItem(EXIT_ANSWERED_KEY)) return;
-      window.sessionStorage.setItem(EXIT_ANSWERED_KEY, "1");
-    } catch {}
-    setExit({ retry, isDayPass });
-  };
+  // setExit is stable, so the opener never needs to change after the first render.
+  const control = useRef<ExitControl>({
+    open: (retry, isDayPass) => {
+      // Once per browser session: a buyer who closes twice is not asked twice.
+      try {
+        if (window.sessionStorage.getItem(EXIT_ANSWERED_KEY)) return;
+        window.sessionStorage.setItem(EXIT_ANSWERED_KEY, "1");
+      } catch {}
+      setExit({ retry, isDayPass });
+    },
+  });
   return <>
     <CheckoutButtonInner {...props} exitControl={control} />
     {exit && typeof document !== "undefined" && createPortal(
