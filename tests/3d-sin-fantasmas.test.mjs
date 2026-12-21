@@ -36,6 +36,7 @@ const nochevieja = await import('../app/nochevieja-cuenta-atras-2027/layout.mjs'
 const gimnasio = await import('../app/gimnasio-la-estacion/layout.mjs');
 const refugio = await import('../app/refugio-de-montana/layout.mjs');
 const museos = await import('../app/noche-de-los-museos/layout.mjs');
+const mercado = await import('../app/sabado-en-el-mercado/layout.mjs');
 const bosque = await import('../app/bosque-de-los-hongos-gigantes/engine.mjs');
 const { pushOut } = await import('../app/escucha-3d/bump.mjs');
 
@@ -453,7 +454,22 @@ function museosWorld() {
   };
 }
 
-const WORLDS = [museosWorld(), refugioWorld(), ...gimnasioFloors(), ...nocheviejaFloors(), papelWorld(), cruceroWorld(), perdidosWorld(), estrellasWorld(), tatuajesWorld(), vendimiaWorld(), navidadWorld(), nocheStreet(), ...nocheRooms(), ...hospitalFloors(), ...vueloFloors(), ...consorcioFloors(), ...trenFloors(), bodaWorld(), realityWorld(), hrWorld(), ...casinoFloors(), feriaWorld(), ...madridZones(), madridCityWorld(), ...masAllaPlaces()];
+// Sábado en el mercado: the cast of every circle, the seventeen guests, the
+// stallholders and customers and the three who walk. Stalls, bars, barrels,
+// the cold room, the scale, crates, pallets, the van and the lorry are solid.
+function mercadoWorld() {
+  const seated = (p, pose) => Boolean(p.seat || p.lying || /sit|lie|sleep/.test(pose ?? ''));
+  const scenePeople = mercado.SCENES.flatMap(s => [s.npc, ...(s.extras ?? [])].map((p, i) => ({ id: `${s.id}-${i}`, x: p.x, z: p.z, y: p.y ?? 0, seated: seated(p, i === 0 ? s.pose : p.pose), lying: Boolean(p.lying) })));
+  const party = (list, tag) => list.map((c, i) => ({ id: `${tag}-${i}`, x: c.x, z: c.z, y: c.y ?? 0, seated: seated(c, c.pose), lying: /lie|fallen/.test(c.pose) }));
+  return {
+    id: 'mercado', solids: mercado.solidsFor().filter(b => !b.person), bounds: mercado.BOUNDS, staticWalkers: true,
+    people: [...scenePeople, ...party(mercado.CROWD, 'invitado'), ...party(mercado.FILLERS, 'cliente')],
+    walkers: mercado.WALKERS.map((w, i) => { const pts = []; for (let t = 0; t < 900; t += 0.05) pts.push(mercado.walkerAt(w, t)); return { id: `walker-${i}`, r: w.carry ? 0.4 : BODY, points: pts }; }),
+    spots: [{ id: 'spawn', ...mercado.SPAWN }, ...mercado.SCENES.map(s => ({ id: s.id, ...s.spot })), ...mercado.LANDMARKS.map(l => ({ id: `charla-${l.id}`, x: l.x, z: l.z }))],
+  };
+}
+
+const WORLDS = [museosWorld(), mercadoWorld(), refugioWorld(), ...gimnasioFloors(), ...nocheviejaFloors(), papelWorld(), cruceroWorld(), perdidosWorld(), estrellasWorld(), tatuajesWorld(), vendimiaWorld(), navidadWorld(), nocheStreet(), ...nocheRooms(), ...hospitalFloors(), ...vueloFloors(), ...consorcioFloors(), ...trenFloors(), bodaWorld(), realityWorld(), hrWorld(), ...casinoFloors(), feriaWorld(), ...madridZones(), madridCityWorld(), ...masAllaPlaces()];
 
 // ------------------------------------------------------------------ checks
 test('every world in the list has solids, people or walkers to check', () => {

@@ -268,6 +268,25 @@ export const CASTS = {
     r('Una niña que dibuja un esqueleto', 'Dibuja un tiranosaurio con los dientes muy grandes.', ['infancia', 'arte']),
     r('Un músico callejero en la plaza', 'Toca un violín junto a la fuente para la gente de la cola.', ['arte', 'noche']),
   ],
+  // Sábado en el mercado: the stallholders and customers of the Mercado Central de Almadena without a scene of their own.
+  mercado: [
+    r('Una frutera que coloca naranjas en pirámide', 'Pone la última naranja arriba: «Si se cae una, empiezo otra vez».', ['mercado', 'trabajo']),
+    r('Un tomatero que canta los precios', 'Anuncia sus tomates como si fueran un concierto: «¡Los de verdad, los de antes!».', ['mercado', 'comida']),
+    r('Una verdulera con un lápiz detrás de la oreja', 'Suma la cuenta de memoria antes que la calculadora.', ['mercado', 'dinero']),
+    r('Un florista que riega sus macetas', 'Moja las hojas con cuidado: «A estas les gusta la mañana».', ['naturaleza', 'trabajo']),
+    r('Un cortador de jamón', 'Corta lonchas tan finas que se ve la luz a través.', ['comida', 'trabajo']),
+    r('Una quesera con un cuchillo de dos mangos', 'Ofrece un trocito para probar a todo el que pasa.', ['comida', 'mercado']),
+    r('Un pescadero que pone hielo nuevo', 'Echa una pala de hielo y los peces brillan otra vez.', ['mar', 'trabajo']),
+    r('Una clienta con una lista muy larga', 'Tacha cosas de su lista con un bolígrafo rojo.', ['mercado', 'familia']),
+    r('Un señor que compara precios', 'Pasa tres veces por los mismos puestos antes de decidir.', ['dinero', 'persona']),
+    r('Una pareja joven que compra para una fiesta', 'Discute en voz baja si hacen falta dos kilos o tres.', ['fiesta', 'amor']),
+    r('Un camarero del bar con una bandeja', 'Lleva tres cafés y un plato de churros entre la gente.', ['comida', 'trabajo']),
+    r('Un abuelo que trae a su nieta', 'Le enseña a elegir un melón dándole golpecitos.', ['familia', 'infancia']),
+    r('Una cocinera de restaurante con un carro', 'Carga cajas de verdura para el menú del día.', ['comida', 'trabajo']),
+    r('Un niño con una bolsa de pan', 'Se come la punta de la barra antes de llegar a casa.', ['infancia', 'comida']),
+    r('Una vecina que saluda a todo el mundo', 'Tarda una hora en cruzar el pasillo: conoce a cada vendedor.', ['calle', 'persona']),
+    r('Un repartidor con una carretilla', 'Pide paso con una sonrisa: «¡Cuidado, que voy cargado!».', ['transporte', 'trabajo']),
+  ],
   // La casa del reality: the housemates and crew without a scene of their own.
   reality: [
     r('Una concursante que habla con la cámara', 'Le cuenta sus planes a la cámara siete como si fuera su diario.', ['tecnologia', 'soledad']),
