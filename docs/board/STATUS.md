@@ -125,7 +125,19 @@ All five run on `claude-opus-5-5`, follow [ROUTINES.md](ROUTINES.md), and each i
     - At head `9d14c5a2`: `npm run test:language` exit 0 (a1-lint 11/11); la-boda 14/14; eslint clean on the changed files; `git diff --check` clean. `tsc` not run (`.mjs` and JSON only).
     - **Local gotcha:** after a build, `test:language` fails locally, because the neutral-Spanish guard scans the gitignored `public/llms-full.txt` that the build generates (87 findings). CI runs `test:language` before the build, so this is local only. Moving the generated file aside makes it pass.
   - **Overlap:** `package.json` is also edited by non-board #556 and #257, but only on `test:seo`; this PR edits only `test:language`. `scripts/check-boda.mjs` had no non-board change in the last 7 days.
-  - **Release:** see the next sub-entry (written after the merge).
+  - **Release (VERIFIED, pulls and runs API):**
+    - Pipeline check at 02:27:06Z: no `automation/merge-lock`, no workflow run in progress or queued, main unchanged at `c76f0f4d`; the 7 other non-draft PRs (#209, #257, #275, #283, #324, #556, #756) are non-board and idle. Marked ready at 02:27:17Z, after the full suite and both reviews were resolved.
+    - Merged at 02:55:09Z as **`2111aa2b`**; its tree is identical to PR head `c8544667`. CI + Auto Merge run 50714381260.
+    - Staging [50717566037](https://github.com/agnremote-code/spanishcue-web/actions/runs/50717566037) succeeded.
+    - Production [50718124784](https://github.com/agnremote-code/spanishcue-web/actions/runs/50718124784) succeeded (job 156503882457): Worker deploy 03:03:50–03:05:06Z, "Production smoke" passed 03:05:26–03:05:38Z, rollback skipped. **main = production = `2111aa2b`.**
+    - There is no changed URL to smoke: the change is test tooling only, with nothing in the request path. Nothing goes in PUBLISHED.md, because no lesson was published.
+    - Records: this follow-up docs PR from `claude/board-monday-records-20261221`.
+  - **Next action:**
+    1. If this records PR is still a draft at the next run, run the pipeline check and mark it ready (docs only).
+    2. Tue 12-22: W52 items 5 and 6 (SEO measurement; the country-A1 decision, which decides whether the lint later covers the 46 country files).
+    3. Wed 12-23: W52 item 2 (NB5 batch).
+    4. A later gated HR repair: remove the 3 A1 «pasado» extras, then shrink `RUBRIC_EXTRA_KNOWN`.
+    5. Owner list items 1–7, R5 first.
 - **2026-12-18 (Friday 3D + W51 assessment routine): PR #842** (branch `claude/board-friday-2026-W51`, base main `f1ed8a86`). Run-start marker pushed at 02:09Z. Thu 12-17 records are on main (#841, `f1ed8a86`). No board PR was open and red. No `automation/merge-lock`. Subscription usage: **UNKNOWN**.
   - **Board:** convened as fresh subagents. Martin authored the strings (2 rounds). A separate fresh agent as Alejandro did the G4 review and its follow-up. A third fresh agent as Alejandro wrote the W51 assessment from the facilitator's facts sheet. Sofia was not convened (no build work). The facilitator relayed the G4 blocker to Martin; the executives did not message each other, so there is no transcript.
   - **Unit: gated repair, «La casa del reality» A1 listening, past-tense set** (W51 item 4). LQG file: [la-casa-repair-a1-listening-20261218.md](../audits/la-casa-repair-a1-listening-20261218.md); strings: [content/la-casa-a1-listening-repair-20261218.md](content/la-casa-a1-listening-repair-20261218.md).
