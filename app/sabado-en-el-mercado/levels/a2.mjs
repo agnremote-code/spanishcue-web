@@ -126,7 +126,7 @@ export default {
       { say: "Usted sabe algo que nadie sabe aquí. ¿Por qué no lo enseña?", reply: "¿Yo, de profesora? A mi edad… Bueno, que se acerquen.", end: "Doña Dolores ha dado una clase de tomates a cinco clientes en medio del pasillo.", mood: "smile" },
     ],
     talk: [
-      "¿Qué norma de tu casa cambiaste cuando cumpliste más años?",
+      "¿Qué norma de tu casa cambió cuando creciste?",
       "¿Qué truco de cocina te enseñó una persona mayor?",
       "¿Cómo ayudas a una persona que no ve bien?",
       "¿Qué sentido usas más cuando eliges comida?",

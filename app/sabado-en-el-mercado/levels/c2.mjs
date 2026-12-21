@@ -80,7 +80,7 @@ export default {
       { say: "Una etiqueta de producto: «Pan del vecindario. Elaborado hoy con lo que el barrio guardaba de nosotros».", reply: "Lo que el barrio guardaba de nosotros… Así se llamará para siempre.", end: "Las hogazas con nombre nuevo se agotaron antes de que mis relojes marcaran las diez.", mood: "smile" },
     ],
     talk: [
-      "¿Está condenado a desaparecer un legado custodiado en un único lugar?",
+      "¿Qué riesgos corre un legado custodiado en un único lugar?",
       "¿Qué rezaría la cartela de un objeto de tu casa expuesto como pieza de museo?",
       "Si tu peor error profesional se hubiera convertido en tu oficio, ¿a qué te dedicarías?",
       "¿Quién te confió algo valioso justo después de un tropiezo tuyo, y por qué crees que lo hizo?",
@@ -125,10 +125,10 @@ export default {
       { say: "Una convocatoria pública: «Hoy, en este pasillo, lección magistral de olfato hortícola a cargo de Doña Dolores».", reply: "¿Lección magistral? Ni que fuera catedrática… Que se acerquen.", end: "Cinco curiosos rodearon a la anciana y aprendieron a juzgar tomates con los ojos cerrados.", mood: "smile" },
     ],
     talk: [
-      "¿Necesita toda norma justa un mecanismo de excepciones para seguir siéndolo?",
+      "¿Qué excepciones necesita una norma justa para seguir siéndolo?",
       "¿Cómo describiría un manual científico algún método casero heredado de tus mayores?",
       "Si perdieras mañana la vista, ¿qué saber sensorial te gustaría haber cultivado?",
-      "¿Recuerdas alguna regla que te humilló sin que nadie lo pretendiera?",
+      "¿Qué regla te humilló alguna vez sin que nadie lo pretendiera?",
       "¿Qué conocimiento doméstico desaparecerá con la generación de tus abuelos?",
     ],
     words: ["bermellones", "despachurrados", "el pedúnculo", "el alguacil", "husmea", "exentas"],
@@ -169,7 +169,7 @@ export default {
       { say: "Un depósito con instrucciones: «Se custodiará el retrato en información hasta su entrega pública durante el homenaje».", reply: "Que se le escape la lagrimita delante de todo el barrio. Se lo ha ganado.", end: "El retrato aguardó en mi mostrador de información, boca abajo, su momento de gloria.", mood: "smile" },
     ],
     talk: [
-      "¿Admite la coherencia ética treguas por amor sin dejar de ser coherencia?",
+      "¿Qué treguas por amor admite la coherencia ética sin dejar de serlo?",
       "¿Cómo presentaría un guía de museo el espacio que más incomodidad física te provoca?",
       "Si tus convicciones hubieran nacido en otra familia, ¿cuáles crees que serían?",
       "¿Qué decisión tomada por la cabeza acabó vetando tu cuerpo?",
@@ -191,7 +191,7 @@ export default {
       { say: "Unas bases alternativas: «El jurado valorará exclusivamente paladar, textura y persistencia en boca».", reply: "Persistencia en boca… Ahí sigo invicto. Que tiemblen los manchegos.", end: "El quesero falló guiándose solo por la lengua y los dedos, y su veredicto resultó certero.", mood: "smile" },
     ],
     talk: [
-      "¿Reside la autoridad de un experto más en su criterio que en sus sentidos?",
+      "¿En qué reside la autoridad de un experto que ya no puede fiarse de sus sentidos?",
       "¿Cómo empezaría la carta de dimisión más elegante para un cargo que nunca ocupaste?",
       "Si perdieras el sentido del que más depende tu trabajo, ¿cómo te reinventarías?",
       "¿Qué secreto has sostenido más por inercia que por necesidad?",
@@ -213,7 +213,7 @@ export default {
       { say: "Una nota de producción: «Adquirir de inmediato un ejemplar vivo de albahaca para el decorado del balcón».", reply: "Una planta auténtica en un decorado falso. Es un comienzo.", end: "El cocinero salió hacia su casa con una mata de albahaca lozana bajo el brazo.", mood: "smile" },
     ],
     talk: [
-      "¿Es toda celebridad, en el fondo, una ficción consentida por su público?",
+      "¿Hasta qué punto es toda celebridad una ficción consentida por su público?",
       "¿Qué diría la voz en off de un documental sobre tu manera de preparar el desayuno?",
       "Si el secreto mejor guardado de tu vida saliera hoy en televisión, ¿cómo lo narrarías tú?",
       "¿Cuándo comprobaste que tu supuesto secreto era de dominio público?",
@@ -235,7 +235,7 @@ export default {
       { say: "Un acta de reforma: «Se prohíbe en adelante custodiar efectos de valor entre producto perecedero».", reply: "Aprobada por unanimidad. Desde hoy, la cartera, junto a mis nietos.", end: "Desde aquel día, Don Remigio lleva la participación en la billetera y la fruta donde le corresponde.", mood: "smile" },
     ],
     talk: [
-      "¿Valen los rituales compartidos más por la espera que por el premio?",
+      "¿Qué da valor a un ritual compartido cuando el premio nunca llega?",
       "¿Qué constaría en el acta de una reunión familiar que terminó en caos?",
       "Si mañana te tocara un pellizco compartido, ¿qué conflicto prevés y cómo lo evitarías?",
       "¿Cuándo te jugó una mala pasada tu fama de persona cuidadosa?",
@@ -257,7 +257,7 @@ export default {
       { say: "Un párrafo didáctico: «Se aprovecha la ocasión para instruir a los menores presentes en el uso de la balanza de platillos».", reply: "¡Mi balanza de cobre está en el maletero! Que nadie se mueva.", end: "Tres chiquillos aprendieron a equilibrar platillos de cobre bajo la tutela del antiguo inspector.", mood: "love" },
     ],
     talk: [
-      "¿Puede la exactitud sin compasión convertirse en una forma de injusticia?",
+      "¿Cuándo se convierte la exactitud sin compasión en una forma de injusticia?",
       "¿Cómo relataría un notario, con toda su jerga, una pequeña trampa de tu infancia?",
       "Si tu oficio desapareciera, ¿qué hábito profesional seguiría delatándote?",
       "¿Qué acusación lanzaste alguna vez y tuviste que retirar después?",
@@ -302,7 +302,7 @@ export default {
       { say: "Un epitafio de oficio: «Su último corte fue para quien le dirigió diecisiete años». Y que corte el filete para Rosario.", reply: "Un chuletón para la jefa. Es lo único que sé decir sin palabras.", end: "El carnicero afiló por última vez el cuchillo y despachó un filete para la administradora.", mood: "sad" },
     ],
     talk: [
-      "¿Merece una jubilación los rituales de un pequeño duelo?",
+      "¿Qué rituales de duelo merece una jubilación?",
       "¿Qué epitafio profesional te gustaría merecer?",
       "Si pudieras conservar un único objeto de tu vida laboral, ¿cuál rescatarías?",
       "¿En qué despedida deseaste esconderte con más fuerza?",
@@ -346,7 +346,7 @@ export default {
       { say: "«Hoy, autoservicio de confianza. Sírvanse ustedes, que conocen esta barra mejor que nadie».", reply: "Mi padre resucitaría para escandalizarse. Adelante.", end: "Los parroquianos se sirvieron por su cuenta y dejaron la barra más reluciente de lo que estaba.", mood: "surprised" },
     ],
     talk: [
-      "¿Se mide una comunidad por lo que improvisa en una emergencia?",
+      "¿Hasta qué punto se mide una comunidad por lo que improvisa en una emergencia?",
       "¿Qué tres platos compondrían el menú de una crisis personal que superaste?",
       "Si tu lugar de reunión habitual cerrara mañana, ¿qué se dispersaría con él?",
       "¿Cuándo confiar en desconocidos salió mejor de lo previsto?",
@@ -391,7 +391,7 @@ export default {
       { say: "Un colofón con cita: «Sábado próximo, siete en punto, en el lado del comprador».", reply: "Como parroquiano puntilloso. Benito, ve afilando la paciencia.", end: "El carnicero juró regresar siete días después, esta vez para guardar turno.", mood: "laugh" },
     ],
     talk: [
-      "¿Envejecen los lugares al compás de las personas que los habitan?",
+      "¿De qué manera envejecen los lugares al compás de las personas que los habitan?",
       "¿Qué colofón pondrías a una etapa de tu vida que ya se ha cerrado?",
       "Si este mercado pudiera hablarte a ti, ¿qué reproche crees que te haría?",
       "¿Qué cierre presenciaste desde fuera y aún te conmueve?",

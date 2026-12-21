@@ -3473,6 +3473,34 @@
     {
       "path": "app/sabado-en-el-mercado/story.mjs",
       "text": "The vendors signed a letter: eight thousand people on Saturdays are not tourists."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "I am Ezequiel. My sourdough was eighty years old. It was my grandfather's."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Right? It is always seven minutes fast."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "How many minutes fast is the clock, always?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Look at the clock. Again it is seven minutes fast. Why is that?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "I cannot. I am living on a cruise ship this week. I cannot take fresh food onto the ship."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "How old was the sourdough?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Which fish does Benito talk about?"
     }
   ]
 }

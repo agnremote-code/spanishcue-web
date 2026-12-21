@@ -71,13 +71,13 @@ export default {
     title: t("El pan sin su masa", "The bread without its dough"),
     line: t("Son las ocho menos cuarto. Estás en la panadería La Espiga. Huele a pan, pero el panadero llora.", "It is a quarter to eight. You are at La Espiga bakery. It smells of bread, but the baker is crying."),
     dialogue: [
-      ["ezequiel", t("Soy Ezequiel. Mi masa madre tiene ochenta años. Era de mi abuelo.", "I am Ezequiel. My sourdough is eighty years old. It was my grandfather's.")],
+      ["ezequiel", t("Soy Ezequiel. Mi masa madre tenía ochenta años. Era de mi abuelo.", "I am Ezequiel. My sourdough was eighty years old. It was my grandfather's.")],
       ["ezequiel", t("Anoche mi aprendiz, Nacho, la tiró a la basura. ¡No hay masa madre!", "Last night my apprentice, Nacho, threw it in the bin. There is no sourdough!")],
     ],
     ask: t("Ezequiel está muy triste. ¿Qué dices?", "Ezequiel is very sad. What do you say?"),
     options: [
       { say: t("Usted da masa a los vecinos. Los vecinos la tienen.", "You give dough to the neighbours. The neighbours have it."), reply: t("¡Es verdad! Muchos vecinos tienen un poco.", "That's true! Many neighbours have a little."), end: t("Once vecinos traen un poco de masa madre. Ezequiel sonríe.", "Eleven neighbours bring a little sourdough. Ezequiel smiles."), mood: "surprised" },
-      { say: t("Nacho tiene diecinueve años. Usted le enseña.", "Nacho is nineteen. You teach him."), reply: t("Sí… Yo también tengo errores.", "Yes… I also make mistakes."), end: t("Ezequiel abraza a Nacho. Hacen una masa madre nueva.", "Ezequiel hugs Nacho. They make a new sourdough."), mood: "love" },
+      { say: t("Nacho tiene diecinueve años. Usted le enseña.", "Nacho is nineteen. You teach him."), reply: t("Sí… Yo también me equivoco.", "Yes… I also make mistakes."), end: t("Ezequiel abraza a Nacho. Hacen una masa madre nueva.", "Ezequiel hugs Nacho. They make a new sourdough."), mood: "love" },
       { say: t("Hoy hay un pan nuevo, con un nombre nuevo.", "Today there is a new bread, with a new name."), reply: t("«El pan de los vecinos». Me gusta.", "«The neighbours' bread». I like it."), end: t("La Espiga vende «el pan de los vecinos». Hay cola.", "La Espiga sells «the neighbours' bread». There is a queue."), mood: "smile" },
     ],
     talk: [

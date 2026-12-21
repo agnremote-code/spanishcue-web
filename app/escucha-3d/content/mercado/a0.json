@@ -28,13 +28,13 @@
         },
         {
           "s": 0,
-          "text": "No, Benito. Llegas bien. El reloj está bien ahora.",
+          "text": "No, Benito. Llegas a tiempo. El reloj está bien ahora.",
           "en": "No, Benito. You are on time. The clock is right now."
         },
         {
           "s": 1,
-          "text": "¿Bien? Siempre va siete minutos antes.",
-          "en": "Right? It is always seven minutes ahead."
+          "text": "¿Bien? Siempre va siete minutos adelantado.",
+          "en": "Right? It is always seven minutes fast."
         },
         {
           "s": 0,
@@ -54,8 +54,8 @@
           "answer": 1
         },
         {
-          "q": "¿Cuántos minutos va antes el reloj, siempre?",
-          "qEn": "How many minutes ahead is the clock, always?",
+          "q": "¿Cuántos minutos va adelantado el reloj, siempre?",
+          "qEn": "How many minutes fast is the clock, always?",
           "options": [
             "Diez minutos",
             "Dos minutos",
@@ -101,7 +101,7 @@
           "model": "Salgo a las diez."
         }
       ],
-      "gaps": "¡Buenos días, Rosario! Llego [tarde]. ¡Perdón! No, Benito. Llegas [bien]. El [reloj] está bien [ahora].",
+      "gaps": "¡Buenos días, Rosario! Llego [tarde]. ¡Perdón! No, Benito. Llegas a [tiempo]. El [reloj] está bien [ahora].",
       "glossary": [
         {
           "word": "reloj",
@@ -167,8 +167,8 @@
           "answer": 1
         },
         {
-          "q": "¿Qué pescado dice Benito?",
-          "qEn": "Which fish does Benito say?",
+          "q": "¿De qué pescado habla Benito?",
+          "qEn": "Which fish does Benito talk about?",
           "options": [
             "Merluza",
             "Sardinas",
@@ -408,8 +408,8 @@
           "answer": 2
         },
         {
-          "q": "¿Cuántos años tiene la masa madre?",
-          "qEn": "How old is the sourdough?",
+          "q": "¿Cuántos años tenía la masa madre?",
+          "qEn": "How old was the sourdough?",
           "options": [
             "Ochenta años",
             "Diez años",
@@ -736,8 +736,8 @@
         },
         {
           "s": 0,
-          "text": "No puedo. Vivo en un crucero esta semana. No hay comida fresca en el barco.",
-          "en": "I cannot. I am living on a cruise ship this week. No fresh food on the ship."
+          "text": "No puedo. Vivo en un crucero esta semana. No puedo subir comida fresca al barco.",
+          "en": "I cannot. I am living on a cruise ship this week. I cannot take fresh food onto the ship."
         },
         {
           "s": 1,
@@ -809,7 +809,7 @@
           "model": "Compro postales."
         }
       ],
-      "gaps": "No puedo. Vivo en un [crucero] esta semana. No hay [comida fresca] en el [barco]. ¿Y las [fotos]?",
+      "gaps": "No puedo. Vivo en un [crucero] esta semana. No puedo subir [comida fresca] al [barco]. ¿Y las [fotos]?",
       "glossary": [
         {
           "word": "crucero",
@@ -1357,7 +1357,7 @@
           "answer": 1
         },
         {
-          "q": "¿Qué trabajo era de Prudencio?",
+          "q": "¿Qué trabajo tenía Prudencio?",
           "qEn": "What was Prudencio’s job?",
           "options": [
             "Pescador de río",
@@ -2044,8 +2044,8 @@
         },
         {
           "s": 0,
-          "text": "Mira el reloj. Otra vez va siete minutos antes. ¿Y eso?",
-          "en": "Look at the clock. Again it is seven minutes ahead."
+          "text": "Mira el reloj. Otra vez va siete minutos adelantado. ¿Y eso?",
+          "en": "Look at the clock. Again it is seven minutes fast. Why is that?"
         },
         {
           "s": 1,
@@ -2079,7 +2079,7 @@
           "qEn": "How is the clock now?",
           "options": [
             "Bien, en hora",
-            "Siete minutos antes",
+            "Siete minutos adelantado",
             "Parado a las dos"
           ],
           "answer": 1
@@ -2112,7 +2112,7 @@
           "model": "Las cinco y diez."
         }
       ],
-      "gaps": "Matías, tu última [persiana]. ¿Bajamos? Sí. [Cincuenta] años, Rosario. Mira el [reloj]. Otra vez va [siete minutos] antes.",
+      "gaps": "Matías, tu última [persiana]. ¿Bajamos? Sí. [Cincuenta] años, Rosario. Mira el [reloj]. Otra vez va [siete minutos] adelantado.",
       "glossary": [
         {
           "word": "persiana",

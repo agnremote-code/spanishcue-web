@@ -77,7 +77,7 @@ export default {
     ask: "Ezequiel no puede hablar más. ¿Qué le dices?",
     options: [
       { say: "Usted regala masa a los vecinos desde hace años. ¿Y si los vecinos le devuelven un poco?", reply: "¡Es verdad! Muchos vecinos tienen un trozo de mi masa en su cocina.", end: "Once vecinos traen un poco de masa madre. Ezequiel tiene su masa otra vez.", mood: "surprised" },
-      { say: "Nacho tiene diecinueve años. Puede aprender a cuidar una masa nueva.", reply: "Sí… Todos tenemos errores. Voy a hablar con él.", end: "Ezequiel perdona a Nacho y le enseña a cuidar la masa nueva.", mood: "love" },
+      { say: "Nacho tiene diecinueve años. Puede aprender a cuidar una masa nueva.", reply: "Sí… Todos nos equivocamos. Voy a hablar con él.", end: "Ezequiel perdona a Nacho y le enseña a cuidar la masa nueva.", mood: "love" },
       { say: "Hoy puede vender un pan diferente, con un nombre especial.", reply: "«El pan de los vecinos». Un pan nuevo para un día raro.", end: "La Espiga vende un pan nuevo. La cola llega hasta la fruta.", mood: "smile" },
     ],
     talk: [
@@ -249,7 +249,7 @@ export default {
     line: "Son las once y cinco. Junto a la entrada está la báscula pública, una máquina grande y antigua. Un señor muy mayor, con sombrero, pesa una merluza envuelta en papel.",
     dialogue: [
       ["prudencio", "Soy Prudencio Lemus. Era inspector de pesas y medidas del ayuntamiento, de 1965 a 2005. Todos los sábados peso mi compra aquí."],
-      ["prudencio", "Benito me vende un kilo de merluza. La báscula dice novecientos ochenta gramos. ¡Faltan veinte gramos! Voy a poner una queja."],
+      ["prudencio", "Benito me vendió un kilo de merluza. La báscula dice novecientos ochenta gramos. ¡Faltan veinte gramos! Voy a poner una queja."],
     ],
     ask: "Benito viene con el delantal mojado. ¿Qué propones?",
     options: [
