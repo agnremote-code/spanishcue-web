@@ -414,8 +414,8 @@
           "model": "Tengo una mermelada muy vieja."
         },
         {
-          "q": "¿Qué regalas a tus vecinos?",
-          "model": "Les regalo fruta de mi pueblo."
+          "q": "¿Qué compartes con tus vecinos en Navidad?",
+          "model": "Les llevo turrón de mi pueblo."
         },
         {
           "q": "¿Qué haces cuando alguien rompe algo tuyo?",
@@ -844,8 +844,8 @@
       ],
       "open": [
         {
-          "q": "¿Qué olor no soportas?",
-          "model": "El olor del tabaco."
+          "q": "¿Qué olor del mercado te molesta más?",
+          "model": "El olor del pescado por la tarde."
         },
         {
           "q": "¿Qué haces cuando un camino está cerrado?",
@@ -951,8 +951,8 @@
       ],
       "open": [
         {
-          "q": "¿Qué queso te gusta?",
-          "model": "Me gusta el queso de cabra."
+          "q": "¿Con qué acompañas el queso en una cena?",
+          "model": "Con membrillo y pan tostado."
         },
         {
           "q": "¿Qué sentido usas más?",
@@ -1062,8 +1062,8 @@
           "model": "Digo que hago deporte."
         },
         {
-          "q": "¿Qué plantas tienes en casa?",
-          "model": "Tengo dos cactus."
+          "q": "¿Qué plantas cuidas en tu balcón?",
+          "model": "Cuido dos geranios y un poco de albahaca."
         }
       ],
       "gaps": "Shh, por favor. Sí, soy Leandro. Quiero [canela], [comino] y [doscientos gramos] de [almendras].",
@@ -1486,8 +1486,8 @@
           "model": "En el móvil."
         },
         {
-          "q": "¿Qué papeles viejos guardas?",
-          "model": "Guardo cartas de amigos."
+          "q": "¿Qué tickets o recibos antiguos no tiras?",
+          "model": "Guardo la entrada de mi primer concierto."
         },
         {
           "q": "¿Qué haces en tu último día en un lugar?",

@@ -79,7 +79,7 @@ export const INVITADOS = {
     name: 'Gaspar',
     who: { es: 'Cortador de jamón, con su cuchillo largo', en: 'Ham carver, with his long knife' },
     basic: { es: 'Corto jamón desde hace veinte años. Las lonchas tienen que ser muy finas. Mira: casi transparentes.', en: 'I have been carving ham for twenty years. The slices have to be very thin. Look: almost transparent.' },
-    basicAsk: { es: '¿Qué sabes hacer muy bien con las manos?', en: 'What can you do very well with your hands?' },
+    basicAsk: { es: '¿Qué arreglas en casa sin llamar a nadie?', en: 'What do you fix at home without calling anyone?' },
     mid: 'Hoy el pasillo central está cerrado por pintura y todo el mundo pasa por aquí, entre doscientos jamones. A unos les encanta y a otros les da un poco de pena. Yo respeto a todos: corto el jamón con cuidado porque detrás hay un animal y muchos meses de trabajo. Eso se nota en cada loncha.',
     midAsk: '¿En qué oficio se nota más el respeto por el material?',
     high: 'Cortar jamón es un oficio de silencio. Necesitas paciencia, pulso y un cierto pudor: el buen cortador no presume, deja que hable la loncha. He tenido aprendices brillantes que lo dejaron porque esperaban aplausos. Este trabajo no da aplausos, da clientes que vuelven. Creo que muchos oficios se están perdiendo no porque sean difíciles, sino porque su recompensa es demasiado discreta para nuestra época.',
@@ -142,7 +142,7 @@ export const INVITADOS = {
     basicAsk: { es: '¿Qué plato de tu familia lleva tu nombre?', en: 'Which family dish has your name on it?' },
     mid: 'Llevo treinta años escribiendo recetas para un hombre que no come pescado. Él las aprende de memoria y se las recomienda a las clientas con una seguridad increíble. Algunas vuelven a darle las gracias, y él me las da a mí por la noche. Es nuestra forma rara de trabajar juntos.',
     midAsk: '¿Cómo repartes el trabajo con alguien que piensa muy distinto?',
-    high: 'Benito es el mejor vendedor de pescado de Almadena y el peor comensal del mundo. Al principio me ofendía que no probara mis platos; luego entendí que él confía en mí más que en su propio paladar. Hay parejas que se completan con gustos comunes y otras, como la nuestra, con carencias que encajan. Si un día prueba la merluza, no sé si me alegraré o me sentiré un poco despedida.',
+    high: 'Benito es el mejor vendedor de pescado de Almadena y el peor comensal del mundo. Al principio me ofendía que no probara mis platos; con los años he comprendido que él confía en mí más que en su propio paladar. Hay parejas que se completan con gustos comunes y otras, como la nuestra, con carencias que encajan. Si un día prueba la merluza, no sé si me alegraré o me sentiré un poco despedida.',
     highAsk: '¿Qué carencia de una persona querida te ha hecho más necesaria en su vida?',
   },
   '14': {
@@ -172,7 +172,7 @@ export const INVITADOS = {
     basicAsk: { es: '¿Qué fotografías con tu móvil?', en: 'What do you photograph with your phone?' },
     mid: 'Vengo cada sábado a fotografiar la misma esquina del mercado, siempre desde el mismo sitio. Tengo más de trescientas fotos iguales y todas son distintas: cambia la luz, cambia la gente, cambian las frutas de temporada. Quiero hacer una exposición el año que viene, cuando tenga quinientas.',
     midAsk: '¿Qué cosa que ves cada día cambia más de lo que parece?',
-    high: 'Repetir la misma foto durante años es un ejercicio de humildad. El primer sábado creí que ya lo había visto todo; el décimo descubrí la sombra de las vigas sobre las naranjas; el centésimo, que un frutero coloca las manzanas de otra manera cuando está triste. Mirar mucho tiempo lo mismo te obliga a dejar de buscar la novedad y empezar a ver los matices, que son la novedad de verdad.',
+    high: 'Repetir la misma foto durante años es un ejercicio de humildad. El primer sábado creí que ya lo había visto todo; el décimo apareció ante mí la sombra de las vigas sobre las naranjas; el centésimo, que un frutero coloca las manzanas de otra manera cuando está triste. Mirar mucho tiempo lo mismo te obliga a dejar de buscar la novedad y empezar a ver los matices, que son la novedad de verdad.',
     highAsk: '¿Qué has descubierto mirando muchas veces algo que creías conocer?',
   },
 };

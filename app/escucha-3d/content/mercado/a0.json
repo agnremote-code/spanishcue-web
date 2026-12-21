@@ -96,9 +96,9 @@
           "model": "Miro el reloj del teléfono."
         },
         {
-          "q": "¿A qué hora empiezas a trabajar?",
-          "qEn": "What time do you start work?",
-          "model": "Empiezo a las nueve."
+          "q": "¿A qué hora sales de casa el sábado?",
+          "qEn": "What time do you leave home on Saturday?",
+          "model": "Salgo a las diez."
         }
       ],
       "gaps": "¡Buenos días, Rosario! Llego [tarde]. ¡Perdón! No, Benito. Llegas [bien]. El [reloj] está bien [ahora].",
@@ -199,14 +199,14 @@
       ],
       "open": [
         {
-          "q": "¿Qué comida no comes nunca?",
-          "qEn": "What food do you never eat?",
-          "model": "No como pescado."
+          "q": "¿Qué pescado no compras nunca?",
+          "qEn": "What fish do you never buy?",
+          "model": "No compro sardinas."
         },
         {
-          "q": "¿Quién cocina en tu casa?",
-          "qEn": "Who cooks at your home?",
-          "model": "Cocina mi pareja."
+          "q": "¿Quién compra el pescado en tu casa?",
+          "qEn": "Who buys the fish at your home?",
+          "model": "Lo compra mi hermana."
         },
         {
           "q": "¿Qué receta sabes hacer?",
@@ -322,9 +322,9 @@
       ],
       "open": [
         {
-          "q": "¿Qué desayunas?",
-          "qEn": "What do you have for breakfast?",
-          "model": "Desayuno pan y café."
+          "q": "¿Qué desayunas el sábado por la mañana?",
+          "qEn": "What do you have for breakfast on Saturday morning?",
+          "model": "Desayuno churros y café."
         },
         {
           "q": "¿Quién te da comida a veces?",
@@ -332,9 +332,9 @@
           "model": "Mi madre me da comida."
         },
         {
-          "q": "¿Qué haces a las siete de la mañana?",
-          "qEn": "What do you do at seven in the morning?",
-          "model": "Me levanto y me ducho."
+          "q": "¿Qué ves por la ventana a las siete de la mañana?",
+          "qEn": "What do you see from your window at seven in the morning?",
+          "model": "Veo la calle y un camión."
         }
       ],
       "gaps": "Sí. Catorce [puestos] le dan [comida]. Y tiene una [nota] en el [collar].",
@@ -440,14 +440,14 @@
       ],
       "open": [
         {
-          "q": "¿Qué pan comes?",
-          "qEn": "What bread do you eat?",
-          "model": "Como pan blanco."
+          "q": "¿Qué pan compras para el domingo?",
+          "qEn": "What bread do you buy for Sunday?",
+          "model": "Compro una barra grande."
         },
         {
-          "q": "¿Qué tienes de tus abuelos?",
-          "qEn": "What do you have from your grandparents?",
-          "model": "Tengo un reloj de mi abuelo."
+          "q": "¿Qué receta tienes de tus abuelos?",
+          "qEn": "What recipe do you have from your grandparents?",
+          "model": "Tengo la receta de un bizcocho."
         },
         {
           "q": "¿Qué hay en tu nevera hoy?",
@@ -912,14 +912,14 @@
       ],
       "open": [
         {
-          "q": "¿Qué comida no te gusta?",
-          "qEn": "What food do you not like?",
-          "model": "No me gusta el queso azul."
+          "q": "¿Qué comida del mercado no te gusta?",
+          "qEn": "What market food do you not like?",
+          "model": "No me gustan las aceitunas negras."
         },
         {
-          "q": "¿Qué foto tienes en tu habitación?",
-          "qEn": "What photo do you have in your room?",
-          "model": "Tengo una foto de mi familia."
+          "q": "¿Qué foto tienes en la nevera?",
+          "qEn": "What photo do you have on your fridge?",
+          "model": "Una foto de mis sobrinos."
         },
         {
           "q": "¿Qué regalo te gusta dar?",
@@ -1030,9 +1030,9 @@
       ],
       "open": [
         {
-          "q": "¿Qué queso comes?",
-          "qEn": "What cheese do you eat?",
-          "model": "Como queso fresco."
+          "q": "¿Qué queso pones en un bocadillo?",
+          "qEn": "What cheese do you put in a sandwich?",
+          "model": "Pongo queso fresco."
         },
         {
           "q": "¿Qué olor recuerdas de tu casa?",
@@ -1148,9 +1148,9 @@
       ],
       "open": [
         {
-          "q": "¿Qué planta tienes en casa?",
-          "qEn": "What plant do you have at home?",
-          "model": "Tengo una planta de menta."
+          "q": "¿Qué hierba usas en la cocina?",
+          "qEn": "What herb do you use in the kitchen?",
+          "model": "Uso perejil."
         },
         {
           "q": "¿Qué programa de tele ves?",
@@ -1271,9 +1271,9 @@
       ],
       "open": [
         {
-          "q": "¿Qué número te gusta?",
-          "qEn": "What number do you like?",
-          "model": "Me gusta el siete."
+          "q": "¿Qué número compras para la lotería de Navidad?",
+          "qEn": "What number do you buy for the Christmas lottery?",
+          "model": "Compro el número trece."
         },
         {
           "q": "¿Dónde guardas tus papeles?",
@@ -1507,14 +1507,14 @@
       ],
       "open": [
         {
-          "q": "¿Qué flores te gustan?",
-          "qEn": "What flowers do you like?",
-          "model": "Me gustan los girasoles."
+          "q": "¿Qué flores hay en tu calle?",
+          "qEn": "What flowers are there on your street?",
+          "model": "Hay geranios rojos."
         },
         {
-          "q": "¿Cómo celebras tu cumpleaños?",
-          "qEn": "How do you celebrate your birthday?",
-          "model": "Ceno con mi familia."
+          "q": "¿Qué tarta pides para tu cumpleaños?",
+          "qEn": "What cake do you ask for on your birthday?",
+          "model": "Pido tarta de chocolate."
         },
         {
           "q": "¿Qué regalo es para ti?",
@@ -1635,9 +1635,9 @@
           "model": "Doy un abrazo."
         },
         {
-          "q": "¿Qué guardas en una caja?",
-          "qEn": "What do you keep in a box?",
-          "model": "Guardo cartas."
+          "q": "¿Qué guardas en una caja de zapatos?",
+          "qEn": "What do you keep in a shoebox?",
+          "model": "Guardo fotos viejas."
         }
       ],
       "gaps": "Una [caja]. Hay [tres mil] listas de la [compra]. Cincuenta años de [clientes].",
@@ -1753,9 +1753,9 @@
           "model": "Quiero ser profesora."
         },
         {
-          "q": "¿Qué música escuchas?",
-          "qEn": "What music do you listen to?",
-          "model": "Escucho música latina."
+          "q": "¿Qué música escuchas cuando haces la compra?",
+          "qEn": "What music do you listen to when you go shopping?",
+          "model": "Escucho salsa."
         }
       ],
       "gaps": "Rosario, no [sé]. Quiero ser [técnica] de [sonido]. ¿Y las [aceitunas]?",
@@ -1866,9 +1866,9 @@
           "model": "Pido patatas bravas."
         },
         {
-          "q": "¿Qué haces cuando estás enfermo?",
-          "qEn": "What do you do when you are ill?",
-          "model": "Bebo té y descanso."
+          "q": "¿Qué comes cuando te duele la cabeza?",
+          "qEn": "What do you eat when you have a headache?",
+          "model": "Como sopa y bebo agua."
         },
         {
           "q": "¿A qué bar vas?",
@@ -1984,9 +1984,9 @@
           "model": "Me gusta la frutería."
         },
         {
-          "q": "¿Qué cambias en tu ciudad?",
-          "qEn": "What would you change in your city?",
-          "model": "Más parques."
+          "q": "¿Qué falta en el mercado de tu ciudad?",
+          "qEn": "What is missing in your city's market?",
+          "model": "Faltan bancos para sentarse."
         },
         {
           "q": "¿Dónde hacías los deberes en tu infancia?",

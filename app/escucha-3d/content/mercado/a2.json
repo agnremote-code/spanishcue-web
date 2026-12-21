@@ -85,8 +85,8 @@
       ],
       "open": [
         {
-          "q": "¿Qué haces para no llegar tarde?",
-          "model": "Pongo el despertador diez minutos antes."
+          "q": "¿Qué truco usas cuando un reloj de casa va adelantado?",
+          "model": "Lo dejo así y me engaño un poco a mí."
         },
         {
           "q": "¿Qué costumbre rara tiene tu familia con la hora?",
@@ -764,8 +764,8 @@
       ],
       "open": [
         {
-          "q": "¿A quién llamas por videollamada?",
-          "model": "Llamo a mis padres los domingos."
+          "q": "¿A quién enseñas un mercado por videollamada cuando viajas?",
+          "model": "A mi abuela, que le encantan los puestos de fruta."
         },
         {
           "q": "¿Qué lugar le enseñas a alguien desde lejos?",
@@ -879,8 +879,8 @@
           "model": "Me molesta el olor de la gasolina."
         },
         {
-          "q": "¿Qué foto antigua de tu familia te hace reír?",
-          "model": "Una foto de mi padre con el pelo largo."
+          "q": "¿Qué foto de un viaje familiar te da vergüenza enseñar?",
+          "model": "Una en la que llevo un sombrero enorme."
         },
         {
           "q": "¿Qué comida no comes por tus ideas?",
@@ -1858,8 +1858,8 @@
           "model": "En un mercado pequeño."
         },
         {
-          "q": "¿Qué lugar de tu infancia cambió mucho?",
-          "model": "Mi escuela es ahora un hotel."
+          "q": "¿Qué comercio de tu barrio de infancia cambió de dueño o de uso?",
+          "model": "La librería de la esquina, que ahora es un banco."
         },
         {
           "q": "¿Qué tienda de tu barrio te parece necesaria?",
