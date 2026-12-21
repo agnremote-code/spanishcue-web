@@ -1859,7 +1859,7 @@
         },
         {
           "s": 1,
-          "text": "Yo, esta mañana, con una escalera. Así nadie llega tarde. Es mi regalo de despedida."
+          "text": "Yo, esta mañana, con una escalera. Así ningún cliente se queda sin comprar. Es mi regalo de despedida."
         },
         {
           "s": 0,
@@ -1918,7 +1918,7 @@
           "model": "Con una cena tranquila."
         }
       ],
-      "gaps": "Yo, esta mañana, con una [escalera]. Así nadie llega [tarde]. Es mi [regalo] de [despedida].",
+      "gaps": "Yo, esta mañana, con una [escalera]. Así ningún [cliente] se queda sin comprar. Es mi [regalo] de [despedida].",
       "glossary": [
         {
           "word": "cierre",

@@ -83,7 +83,7 @@ export const DAY = {
   facts: {
     mercado: 'el Mercado Central de Almadena se inauguró en 1906; este año cumple ciento veinte años; tiene techo de hierro y cristal y sesenta puestos; los sábados pasan unas ocho mil personas',
     horario: 'un sábado de octubre; las persianas suben a las seis y media para los vendedores; el público entra desde las siete; el mercado cierra a las dos de la tarde',
-    reloj: 'el gran reloj de la entrada siempre fue siete minutos adelantado, desde 1906, para que nadie llegara tarde; anoche un técnico del ayuntamiento lo puso en hora y esta mañana todos creen que llegan tarde',
+    reloj: 'el gran reloj de la entrada siempre fue siete minutos atrasado, desde 1906, para que ningún cliente rezagado se quedara sin comprar; anoche un técnico del ayuntamiento lo puso en hora y esta mañana todos creen que llegan tarde',
     rosario: '58 años; administradora del mercado desde 2009; su madre vendía huevos en el puesto doce y ella hacía los deberes debajo del mostrador',
     benito: '61 años; pescadero desde 1995, treinta y un años; nunca ha probado el pescado porque no le gusta el sabor; todas las recetas que recomienda son de su mujer, Marta',
     wilson: '35 años; de Quito; mozo del muelle de carga desde 2019; el perro Lucero (marrón, con una oreja blanca) llega cada mañana a las siete; catorce puestos le dan de comer; pesa diecinueve kilos y debería pesar catorce; en el collar lleva una nota: «Me llamo Lucero. Ya he desayunado. No me crean»; vive con Doña Petra, en la calle del Pozo',
@@ -149,7 +149,7 @@ export function crowdLevel(done) {
 const n = (es, en) => ({ es, en });
 export const CUADERNO = {
   apertura: [
-    n('El reloj volvió a sus siete minutos de adelanto, como en 1906.', 'The clock went back to being seven minutes fast, as in 1906.'),
+    n('El reloj volvió a sus siete minutos de retraso, como en 1906.', 'The clock went back to being seven minutes slow, as in 1906.'),
     n('Un cartel bajo el reloj explicó a todos que hoy el reloj dice la verdad.', 'A sign under the clock told everyone that today the clock tells the truth.'),
     n('Nadie llegó tarde: Rosario dio siete minutos de regalo a todos los puestos.', 'Nobody was late: Rosario gave every stall seven minutes as a present.'),
   ],

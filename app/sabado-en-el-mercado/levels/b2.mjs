@@ -4,12 +4,12 @@ export default {
     title: "La puntualidad prestada",
     line: "Son las seis y media y Almadena aún está a oscuras. Al subir, las persianas del Mercado Central dejan escapar el olor a lejía y a naranja de cada madrugada. Pero hoy el ritual se ha torcido: los vendedores irrumpen a la carrera, maldiciendo, convencidos de que se les han pegado las sábanas. Rosario te espera junto al mostrador de información con la mirada clavada en el reloj de hierro de la entrada.",
     dialogue: [
-      ["rosario", "Ese reloj lleva siete minutos adelantado desde 1906. Lo decidieron los fundadores para que ningún vendedor llegara tarde a montar su puesto, y nadie lo había tocado jamás."],
+      ["rosario", "Ese reloj lleva siete minutos atrasado desde 1906. Lo decidieron los fundadores para regalar siete minutos a los clientes rezagados, y nadie lo había tocado jamás."],
       ["rosario", "Anoche vino un técnico del ayuntamiento con una orden de mantenimiento y, con la mejor intención, lo puso en hora. Resultado: sesenta puestos convencidos de que van tarde y un humor de mil demonios en pleno aniversario. Me gustaría que me dijeras qué harías tú, porque yo no lo tengo claro."],
     ],
     ask: "Fausto pasa jadeando y casi tira una rueda de queso. ¿Qué le sugieres a Rosario?",
     options: [
-      { say: "Yo le devolvería sus siete minutos. Que un reloj mienta a propósito durante ciento veinte años ya no es un error: es patrimonio.", reply: "Patrimonio. Esa palabra se la pienso decir al técnico.", end: "El reloj volvió a sus siete minutos de adelanto, como en 1906, y el mercado recuperó la calma.", mood: "laugh" },
+      { say: "Yo le devolvería sus siete minutos. Que un reloj mienta a propósito durante ciento veinte años ya no es un error: es patrimonio.", reply: "Patrimonio. Esa palabra se la pienso decir al técnico.", end: "El reloj volvió a sus siete minutos de retraso, como en 1906, y el mercado recuperó la calma.", mood: "laugh" },
       { say: "Lo que irrita no es la hora, sino no saber qué ha pasado. Con un cartel claro, la gente se reiría.", reply: "Tienes razón: la gente aguanta casi todo si se lo explican.", end: "Un cartel bajo el reloj explicó a todos que hoy, por primera vez, el reloj decía la verdad.", mood: "smile" },
       { say: "Ya que todos creen que van tarde, regáleles esos siete minutos. Sería un detalle de aniversario.", reply: "Siete minutos de regalo para cada puesto… Lo anuncio antes de que alguien se desmaye.", end: "Nadie llegó tarde: Rosario regaló siete minutos a cada puesto, y muchos los gastaron en un café.", mood: "surprised" },
     ],

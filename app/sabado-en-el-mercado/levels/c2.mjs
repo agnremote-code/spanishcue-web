@@ -2,14 +2,14 @@
 export default {
   apertura: {
     title: "Primer bando: los siete minutos",
-    line: "Son las seis y media. Habla el mercado. Me inauguraron en 1906 con banda de música y un alcalde de bigote engominado, y desde entonces mi corazón late siete minutos por delante del resto de Almadena: así lo quisieron mis fundadores, para que ningún tendero se presentara a deshora. Anoche, mientras dormían mis vigas, un funcionario armado con destornillador me sincronizó con el mundo. Hoy amanezco puntual, y mis inquilinos irrumpen despavoridos, convencidos de haberse quedado traspuestos.",
+    line: "Son las seis y media. Habla el mercado. Me inauguraron en 1906 con banda de música y un alcalde de bigote engominado, y desde entonces mi corazón late siete minutos por detrás del resto de Almadena: así lo quisieron mis fundadores, para que ningún cliente rezagado encontrara mis persianas bajadas. Anoche, mientras dormían mis vigas, un funcionario armado con destornillador me sincronizó con el mundo. Hoy amanezco puntual, y mis inquilinos irrumpen despavoridos, convencidos de haberse quedado traspuestos.",
     dialogue: [
       ["*El mercado", "Ciento veinte años de piadosa estafa horaria, deshechos por un hombre con mono azul. Confieso que me siento desnudo."],
       ["rosario", "Necesito un bando para colgar bajo la esfera antes de que alguien me lance un melón. Dicta tú. Tono solemne, pero que se entienda."],
     ],
     ask: "El mercado te presta su megafonía para proclamar el bando. ¿Qué redactas?",
     options: [
-      { say: "«Se restituye, con efecto inmediato, el adelanto fundacional de siete minutos, por ser costumbre de esta casa desde 1906».", reply: "Fundacional. Suena a decreto antiguo. Que lo sellen.", end: "Mis agujas recuperaron su adelanto centenario, y las prisas se disolvieron como azúcar en café.", mood: "laugh" },
+      { say: "«Se restituye, con efecto inmediato, el retraso fundacional de siete minutos, por ser costumbre de esta casa desde 1906».", reply: "Fundacional. Suena a decreto antiguo. Que lo sellen.", end: "Mis agujas recuperaron su retraso centenario, y las prisas se disolvieron como azúcar en café.", mood: "laugh" },
       { say: "«Advertimos al respetable que hoy, por vez primera desde 1906, nuestra esfera no miente. Rogamos paciencia ante la novedad».", reply: "Con «el respetable» ya me has ganado. A imprenta.", end: "El aviso pendió bajo mi esfera y arrancó carcajadas a quien lo leía.", mood: "smile" },
       { say: "«Por motivo del aniversario, la administración obsequia a cada puesto con siete minutos de cortesía, canjeables por un cortado».", reply: "Obsequio canjeable. Esto lo cuelgo yo misma.", end: "La administradora repartió minutos como quien reparte caramelos, y la impuntualidad quedó amnistiada.", mood: "surprised" },
     ],
@@ -20,7 +20,7 @@ export default {
       "¿En qué ocasión la exactitud estropeó algo que funcionaba sin ella?",
       "¿Qué institución te gustaría que conservara para siempre una imperfección deliberada?",
     ],
-    words: ["engominado", "a deshora", "sincronizó", "despavoridos", "traspuestos", "el respetable"],
+    words: ["engominado", "rezagado", "sincronizó", "despavoridos", "traspuestos", "el respetable"],
   },
   pescado: {
     title: "Segundo dictamen: el oráculo abstemio",

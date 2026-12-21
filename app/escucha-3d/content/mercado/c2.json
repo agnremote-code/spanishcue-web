@@ -17,11 +17,11 @@
       "lines": [
         {
           "s": 0,
-          "text": "Sábado, seis y media de la mañana, entrada principal del Mercado Central. Grabo esto porque hoy ha ocurrido algo que, en ciento veinte años, no había ocurrido nunca: el reloj de la fachada marca la hora exacta. Lo digo así, y parece una buena noticia. No lo es. Desde 1906 ese reloj ha ido siete minutos por delante, por decisión del primer administrador, un hombre que, según cuentan, prefería ver a sus vendedores llegar sobrados que con la lengua fuera. Anoche, un técnico municipal que venía a revisar la instalación eléctrica decidió, motu proprio, corregir lo que él consideraba una anomalía."
+          "text": "Sábado, seis y media de la mañana, entrada principal del Mercado Central. Grabo esto porque hoy ha ocurrido algo que, en ciento veinte años, no había ocurrido nunca: el reloj de la fachada marca la hora exacta. Lo digo así, y parece una buena noticia. No lo es. Desde 1906 ese reloj ha ido siete minutos por detrás, por decisión del primer administrador, un hombre que, según cuentan, prefería que ningún cliente encontrara la persiana bajada. Anoche, un técnico municipal que venía a revisar la instalación eléctrica decidió, motu proprio, corregir lo que él consideraba una anomalía."
         },
         {
           "s": 0,
-          "text": "Escuchen el efecto. Ese golpe metálico es Benito, que ha descargado el hielo a toda prisa creyendo que llegaba tarde. Esa voz que protesta es la de Matías, que lleva cincuenta años llegando a las seis y veinticinco y hoy, en su último día, se siente impuntual por primera vez. Y ese silencio, el que viene ahora, es el de Rosario, la administradora, mirando el reloj con los brazos cruzados. Mi abuela dice que los lugares también tienen manías, y que quitárselas es como quitarle a alguien el acento. No sé si tiene razón. Lo que sé es que hoy el mercado suena distinto: suena a prisa, y este mercado nunca ha tenido prisa. Tenía siete minutos de ventaja sobre el resto de la ciudad."
+          "text": "Escuchen el efecto. Ese golpe metálico es Benito, que ha descargado el hielo a toda prisa creyendo que llegaba tarde. Esa voz que protesta es la de Matías, que lleva cincuenta años llegando a las seis y veinticinco y hoy, en su último día, se siente impuntual por primera vez. Y ese silencio, el que viene ahora, es el de Rosario, la administradora, mirando el reloj con los brazos cruzados. Mi abuela dice que los lugares también tienen manías, y que quitárselas es como quitarle a alguien el acento. No sé si tiene razón. Lo que sé es que hoy el mercado suena distinto: suena a prisa, y este mercado nunca ha tenido prisa. Tenía siete minutos de calma sobre el resto de la ciudad."
         }
       ],
       "choice": [
@@ -78,15 +78,11 @@
           "model": "Me parece una forma de arrogancia: presupone que lo distinto es siempre un error."
         }
       ],
-      "gaps": "un hombre que, según cuentan, prefería ver a sus [vendedores] llegar [sobrados] que con la [lengua] fuera. Anoche, un [técnico] municipal",
+      "gaps": "un hombre que, según cuentan, prefería que ningún [cliente] encontrara la [persiana] [bajada]. Anoche, un [técnico] municipal",
       "glossary": [
         {
-          "word": "sobrados",
-          "meaning": "con tiempo de sobra"
-        },
-        {
-          "word": "con la lengua fuera",
-          "meaning": "muy cansado, con prisa"
+          "word": "la persiana",
+          "meaning": "cierre metálico de una tienda o un puesto"
         },
         {
           "word": "motu proprio",
@@ -1881,7 +1877,7 @@
         },
         {
           "s": 0,
-          "text": "«A las doce y media, mientras todos comían tarta, alguien subió por la escalera de Wilson y devolvió al reloj sus siete minutos. No sé quién fue. Bueno, sí lo sé, pero esto es un cuaderno, no un juzgado. Bajamos la persiana a las dos en punto, los dos juntos. Él me dijo que sonaba a bostezo. Tenía razón. Esta noche el mercado duerme con siete minutos de ventaja. Que no los pierda nunca.»"
+          "text": "«A las doce y media, mientras todos comían tarta, alguien subió por la escalera de Wilson y devolvió al reloj sus siete minutos. No sé quién fue. Bueno, sí lo sé, pero esto es un cuaderno, no un juzgado. Bajamos la persiana a las dos en punto, los dos juntos. Él me dijo que sonaba a bostezo. Tenía razón. Esta noche el mercado duerme con sus siete minutos de retraso. Que no los pierda nunca.»"
         }
       ],
       "choice": [
@@ -1953,8 +1949,8 @@
           "meaning": "abrir la boca por sueño"
         },
         {
-          "word": "ventaja",
-          "meaning": "algo a favor"
+          "word": "retraso",
+          "meaning": "tiempo que algo va por detrás de la hora real"
         }
       ]
     }

@@ -6,11 +6,11 @@ export default {
     line: "Son las seis y media de un sábado de octubre. Las persianas del Mercado Central de Almadena suben con mucho ruido. Hoy trabajas en el mostrador de información, al lado de la puerta.",
     dialogue: [
       ["rosario", "Buenos días. Soy Rosario Benítez, la administradora. Hoy me ayudas tú. Pero primero, mira el reloj de la entrada."],
-      ["rosario", "Desde 1906 va siete minutos adelantado: así nadie llega tarde. Anoche un técnico del ayuntamiento lo puso en hora. Y ahora todos los vendedores corren como locos."],
+      ["rosario", "Desde 1906 va siete minutos atrasado: así ningún cliente se queda sin comprar. Anoche un técnico del ayuntamiento lo puso en hora. Y ahora todos los vendedores corren como locos."],
     ],
     ask: "Benito y Consuelo pasan corriendo. ¿Qué propones?",
     options: [
-      { say: "Vamos a poner el reloj como antes. Es una tradición del mercado.", reply: "Tienes razón. Ciento veinte años de tradición no se cambian en una noche.", end: "El reloj vuelve a sus siete minutos de adelanto. Los vendedores dejan de correr.", mood: "laugh" },
+      { say: "Vamos a poner el reloj como antes. Es una tradición del mercado.", reply: "Tienes razón. Ciento veinte años de tradición no se cambian en una noche.", end: "El reloj vuelve a sus siete minutos de retraso. Los vendedores dejan de correr.", mood: "laugh" },
       { say: "Hay que explicarlo. Puedo escribir un cartel grande debajo del reloj.", reply: "Buena idea. Escribe: «Hoy el reloj dice la verdad».", end: "Un cartel explica el cambio. La gente lo lee y se ríe.", mood: "smile" },
       { say: "¿Y si hoy todos tienen siete minutos de regalo para un café?", reply: "¡Siete minutos de regalo! Me gusta. Voy a decirlo por los altavoces.", end: "Rosario regala siete minutos a cada puesto. Nadie llega tarde.", mood: "surprised" },
     ],
@@ -21,7 +21,7 @@ export default {
       "¿Qué tradición pequeña tiene tu familia?",
       "¿Qué cosa te estresa por la mañana?",
     ],
-    words: [w("la persiana", "the shutter"), w("adelantado", "fast (clock)"), w("poner en hora", "to set the right time"), w("el técnico", "the technician")],
+    words: [w("la persiana", "the shutter"), w("atrasado", "slow (clock)"), w("poner en hora", "to set the right time"), w("el técnico", "the technician")],
   },
   pescado: {
     title: "Treinta y un años sin probarlo",

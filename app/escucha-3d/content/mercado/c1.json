@@ -30,11 +30,11 @@
         },
         {
           "s": 0,
-          "text": "¿Por libre? Ese reloj lleva siete minutos por delante desde que se inauguró el mercado. Es como el acento de uno: no se corrige, se respeta."
+          "text": "¿Por libre? Ese reloj lleva siete minutos por detrás desde que se inauguró el mercado. Es como el acento de uno: no se corrige, se respeta."
         },
         {
           "s": 1,
-          "text": "Te diré algo que no he contado a nadie. Cuando mi madre tenía el puesto de los huevos, me enseñó a leer la hora en ese reloj. Durante años creí que todos los relojes del mundo iban siete minutos adelantados y que el de la cocina estaba estropeado."
+          "text": "Te diré algo que no he contado a nadie. Cuando mi madre tenía el puesto de los huevos, me enseñó a leer la hora en ese reloj. Durante años creí que todos los relojes del mundo iban siete minutos atrasados y que el de la cocina estaba estropeado."
         },
         {
           "s": 0,
@@ -76,7 +76,7 @@
           "infer": true
         },
         {
-          "q": "¿Con qué compara Benito el adelanto del reloj?",
+          "q": "¿Con qué compara Benito el retraso del reloj?",
           "options": [
             "Con una costumbre religiosa muy antigua",
             "Con la forma de hablar de alguien",
@@ -88,7 +88,7 @@
       "open": [
         {
           "q": "¿Qué crees que ocurrirá con el reloj antes de que termine el día? Justifica tu respuesta.",
-          "model": "Alguien lo volverá a adelantar, porque Rosario ha dejado la puerta abierta a una «solución elegante»."
+          "model": "Alguien lo volverá a atrasar, porque Rosario ha dejado la puerta abierta a una «solución elegante»."
         },
         {
           "q": "¿Hasta qué punto deben respetarse las rarezas de un lugar histórico frente a las normas técnicas?",
@@ -99,7 +99,7 @@
           "model": "Pensaba que en todas las casas se cenaba a las once, como en la mía."
         }
       ],
-      "gaps": "Ese reloj lleva siete minutos por [delante] desde que se [inauguró] el mercado. Es como el [acento] de uno: no se corrige, se [respeta].",
+      "gaps": "Ese reloj lleva siete minutos por [detrás] desde que se [inauguró] el mercado. Es como el [acento] de uno: no se corrige, se [respeta].",
       "glossary": [
         {
           "word": "chapuza",
@@ -2036,7 +2036,7 @@
       "lines": [
         {
           "s": 1,
-          "text": "Wilson, ¿has visto el reloj? Esta mañana lo pusieron en hora y ahora vuelve a ir siete minutos adelantado."
+          "text": "Wilson, ¿has visto el reloj? Esta mañana lo pusieron en hora y ahora vuelve a ir siete minutos atrasado."
         },
         {
           "s": 0,
@@ -2078,7 +2078,7 @@
           "answer": 0
         },
         {
-          "q": "¿Quién adelantó el reloj, según se deduce?",
+          "q": "¿Quién atrasó el reloj, según se deduce?",
           "options": [
             "El técnico del ayuntamiento, otra vez",
             "El carnicero que se jubilaba",

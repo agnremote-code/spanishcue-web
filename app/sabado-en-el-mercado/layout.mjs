@@ -369,7 +369,7 @@ export function walkerAt(walker, t) {
 
 // Landmarks with a conversation circle of their own (charlas-3d).
 export const LANDMARKS = [
-  { id: 'reloj', x: -5.0, z: 17.4, r: 1.2, title: 'El reloj de la entrada', intro: 'Un reloj de hierro de 1906 sobre la puerta. Siempre fue siete minutos adelantado; hoy, por primera vez, da la hora exacta.', themes: ['tiempo', 'historia'] },
+  { id: 'reloj', x: -5.0, z: 17.4, r: 1.2, title: 'El reloj de la entrada', intro: 'Un reloj de hierro de 1906 sobre la puerta. Siempre fue siete minutos atrasado; hoy, por primera vez, da la hora exacta.', themes: ['tiempo', 'historia'] },
   { id: 'techo', x: -8.0, z: -13.2, r: 1.2, title: 'El techo de hierro y cristal', intro: 'Ciento veinte años de vigas verdes y cristales. Por la mañana la luz cae sobre la fruta como en un invernadero.', themes: ['historia', 'mercado'] },
   { id: 'huevos', x: 26.4, z: 8.2, r: 1.1, title: 'El puesto doce', intro: 'Aquí vendía huevos la madre de Rosario. Debajo de este mostrador, una niña hacía los deberes.', themes: ['familia', 'infancia'] },
   { id: 'barriles', x: 8.6, z: -5.6, r: 1.1, title: 'Los barriles de aceitunas', intro: 'Aceitunas de doce clases, pepinillos y guindillas en vinagre. Se prueban con un palillo, y nadie prueba solo una.', themes: ['comida', 'mercado'] },

@@ -34,7 +34,7 @@
         },
         {
           "s": 0,
-          "text": "Anoche un técnico del ayuntamiento lo puso en hora. El reloj iba siete minutos adelantado desde 1906. El primer administrador lo dejó así para que los vendedores no llegaran nunca tarde."
+          "text": "Anoche un técnico del ayuntamiento lo puso en hora. El reloj iba siete minutos atrasado desde 1906. El primer administrador lo dejó así para que los clientes rezagados pudieran comprar."
         },
         {
           "s": 1,
@@ -65,7 +65,7 @@
           "answer": 1
         },
         {
-          "q": "¿Quién dejó el reloj adelantado?",
+          "q": "¿Quién dejó el reloj atrasado?",
           "options": [
             "El primer administrador",
             "Un técnico de ahora",
@@ -97,10 +97,10 @@
           "model": "Me pongo de los nervios y corro."
         }
       ],
-      "gaps": "El reloj iba siete minutos [adelantado] desde 1906. El primer [administrador] lo dejó así para que los [vendedores] no llegaran nunca [tarde].",
+      "gaps": "El reloj iba siete minutos [atrasado] desde 1906. El primer [administrador] lo dejó así para que los [clientes] rezagados pudieran [comprar].",
       "glossary": [
         {
-          "word": "adelantado",
+          "word": "atrasado",
           "meaning": "que marca una hora que todavía no es"
         },
         {
@@ -1910,7 +1910,7 @@
         },
         {
           "s": 0,
-          "text": "Oye, ¿has visto el reloj? Otra vez va siete minutos adelantado. Esta mañana estaba en hora."
+          "text": "Oye, ¿has visto el reloj? Otra vez va siete minutos atrasado. Esta mañana estaba en hora."
         },
         {
           "s": 1,
@@ -1980,7 +1980,7 @@
           "meaning": "puerta de metal que baja"
         },
         {
-          "word": "adelantado",
+          "word": "atrasado",
           "meaning": "que marca una hora que todavía no es"
         },
         {

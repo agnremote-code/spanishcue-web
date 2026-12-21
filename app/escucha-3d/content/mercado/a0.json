@@ -33,8 +33,8 @@
         },
         {
           "s": 1,
-          "text": "¿Bien? Siempre va siete minutos adelantado.",
-          "en": "Right? It is always seven minutes fast."
+          "text": "¿Bien? Siempre va siete minutos atrasado.",
+          "en": "Right? It is always seven minutes slow."
         },
         {
           "s": 0,
@@ -54,8 +54,8 @@
           "answer": 1
         },
         {
-          "q": "¿Cuántos minutos va adelantado el reloj, siempre?",
-          "qEn": "How many minutes fast is the clock, always?",
+          "q": "¿Cuántos minutos va atrasado el reloj, siempre?",
+          "qEn": "How many minutes slow is the clock, always?",
           "options": [
             "Diez minutos",
             "Dos minutos",
@@ -2044,8 +2044,8 @@
         },
         {
           "s": 0,
-          "text": "Mira el reloj. Otra vez va siete minutos adelantado. ¿Y eso?",
-          "en": "Look at the clock. Again it is seven minutes fast. Why is that?"
+          "text": "Mira el reloj. Otra vez va siete minutos atrasado. ¿Y eso?",
+          "en": "Look at the clock. Again it is seven minutes slow. Why is that?"
         },
         {
           "s": 1,
@@ -2079,7 +2079,7 @@
           "qEn": "How is the clock now?",
           "options": [
             "Bien, en hora",
-            "Siete minutos adelantado",
+            "Siete minutos atrasado",
             "Parado a las dos"
           ],
           "answer": 1
@@ -2112,7 +2112,7 @@
           "model": "Las cinco y diez."
         }
       ],
-      "gaps": "Matías, tu última [persiana]. ¿Bajamos? Sí. [Cincuenta] años, Rosario. Mira el [reloj]. Otra vez va [siete minutos] adelantado.",
+      "gaps": "Matías, tu última [persiana]. ¿Bajamos? Sí. [Cincuenta] años, Rosario. Mira el [reloj]. Otra vez va [siete minutos] atrasado.",
       "glossary": [
         {
           "word": "persiana",

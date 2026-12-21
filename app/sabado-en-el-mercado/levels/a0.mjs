@@ -6,11 +6,11 @@ export default {
     line: t("Son las seis y media. Es sábado. Las persianas del mercado suben. Tú trabajas hoy en el mostrador de información.", "It is half past six. It is Saturday. The market shutters go up. Today you work at the information desk."),
     dialogue: [
       ["rosario", t("Hola, buenos días. Soy Rosario, la administradora. Mira el reloj de la entrada.", "Hello, good morning. I am Rosario, the manager. Look at the clock at the entrance.")],
-      ["rosario", t("Siempre va siete minutos adelantado. Hoy no: un técnico lo arregló anoche. Todos creen que llegan tarde.", "It is always seven minutes fast. Not today: a technician fixed it last night. Everyone thinks they are late.")],
+      ["rosario", t("Siempre va siete minutos atrasado. Hoy no: un técnico lo arregló anoche. Todos creen que llegan tarde.", "It is always seven minutes slow. Not today: a technician fixed it last night. Everyone thinks they are late.")],
     ],
     ask: t("Los vendedores corren. ¿Qué dices?", "The vendors are running. What do you say?"),
     options: [
-      { say: t("Ponemos el reloj como antes, siete minutos adelantado.", "We set the clock like before, seven minutes fast."), reply: t("¡Sí! Es la tradición del mercado.", "Yes! It is the market's tradition."), end: t("El reloj va otra vez siete minutos adelantado. Todos están tranquilos.", "The clock is seven minutes fast again. Everyone is calm."), mood: "laugh" },
+      { say: t("Ponemos el reloj como antes, siete minutos atrasado.", "We set the clock like before, seven minutes slow."), reply: t("¡Sí! Es la tradición del mercado.", "Yes! It is the market's tradition."), end: t("El reloj va otra vez siete minutos atrasado. Todos están tranquilos.", "The clock is seven minutes slow again. Everyone is calm."), mood: "laugh" },
       { say: t("Escribo un cartel: «Hoy el reloj dice la verdad».", "I write a sign: «Today the clock tells the truth»."), reply: t("Muy bien. Yo tengo papel y cinta.", "Very good. I have paper and tape."), end: t("La gente lee el cartel y se ríe bajo el reloj.", "People read the sign and laugh under the clock."), mood: "smile" },
       { say: t("Hoy todos tienen siete minutos de regalo.", "Today everyone has seven minutes as a present."), reply: t("¡Qué bonito! Siete minutos para un café.", "How nice! Seven minutes for a coffee."), end: t("Los vendedores toman un café. Nadie llega tarde.", "The vendors have a coffee. Nobody is late."), mood: "surprised" },
     ],
@@ -21,7 +21,7 @@ export default {
       t("¿Qué bebes a primera hora?", "What do you drink first thing in the morning?"),
       t("¿Cuántos minutos esperas a una persona?", "How many minutes do you wait for a person?"),
     ],
-    words: [t("el reloj", "the clock"), t("adelantado", "fast (clock)"), t("la persiana", "the shutter"), t("tarde", "late")],
+    words: [t("el reloj", "the clock"), t("atrasado", "slow (clock)"), t("la persiana", "the shutter"), t("tarde", "late")],
   },
   pescado: {
     title: t("El pescadero y la merluza", "The fishmonger and the hake"),

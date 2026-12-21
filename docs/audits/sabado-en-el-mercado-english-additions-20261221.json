@@ -20,7 +20,7 @@
     },
     {
       "path": "app/escucha-3d/content/mercado/a0.json",
-      "text": "Right? It is always seven minutes ahead."
+      "text": "Right? It is always seven minutes behind."
     },
     {
       "path": "app/escucha-3d/content/mercado/a0.json",
@@ -32,7 +32,7 @@
     },
     {
       "path": "app/escucha-3d/content/mercado/a0.json",
-      "text": "How many minutes ahead is the clock, always?"
+      "text": "How many minutes behind is the clock, always?"
     },
     {
       "path": "app/escucha-3d/content/mercado/a0.json",
@@ -1040,7 +1040,7 @@
     },
     {
       "path": "app/escucha-3d/content/mercado/a0.json",
-      "text": "Look at the clock. Again it is seven minutes ahead."
+      "text": "Look at the clock. Again it is seven minutes behind."
     },
     {
       "path": "app/escucha-3d/content/mercado/a0.json",
@@ -1296,7 +1296,7 @@
     },
     {
       "path": "app/sabado-en-el-mercado/levels/a0.mjs",
-      "text": "It is always seven minutes fast. Not today: a technician fixed it last night. Everyone thinks they are late."
+      "text": "It is always seven minutes slow. Not today: a technician fixed it last night. Everyone thinks they are late."
     },
     {
       "path": "app/sabado-en-el-mercado/levels/a0.mjs",
@@ -1304,7 +1304,7 @@
     },
     {
       "path": "app/sabado-en-el-mercado/levels/a0.mjs",
-      "text": "We set the clock like before, seven minutes fast."
+      "text": "We set the clock like before, seven minutes slow."
     },
     {
       "path": "app/sabado-en-el-mercado/levels/a0.mjs",
@@ -1312,7 +1312,7 @@
     },
     {
       "path": "app/sabado-en-el-mercado/levels/a0.mjs",
-      "text": "The clock is seven minutes fast again. Everyone is calm."
+      "text": "The clock is seven minutes slow again. Everyone is calm."
     },
     {
       "path": "app/sabado-en-el-mercado/levels/a0.mjs",
@@ -1364,7 +1364,7 @@
     },
     {
       "path": "app/sabado-en-el-mercado/levels/a0.mjs",
-      "text": "fast (clock)"
+      "text": "slow (clock)"
     },
     {
       "path": "app/sabado-en-el-mercado/levels/a0.mjs",
@@ -2964,7 +2964,7 @@
     },
     {
       "path": "app/sabado-en-el-mercado/levels/a1.mjs",
-      "text": "fast (clock)"
+      "text": "slow (clock)"
     },
     {
       "path": "app/sabado-en-el-mercado/levels/a1.mjs",
@@ -3272,7 +3272,7 @@
     },
     {
       "path": "app/sabado-en-el-mercado/story.mjs",
-      "text": "The clock went back to being seven minutes fast, as in 1906."
+      "text": "The clock went back to being seven minutes slow, as in 1906."
     },
     {
       "path": "app/sabado-en-el-mercado/story.mjs",
@@ -3480,15 +3480,15 @@
     },
     {
       "path": "app/escucha-3d/content/mercado/a0.json",
-      "text": "Right? It is always seven minutes fast."
+      "text": "Right? It is always seven minutes slow."
     },
     {
       "path": "app/escucha-3d/content/mercado/a0.json",
-      "text": "How many minutes fast is the clock, always?"
+      "text": "How many minutes slow is the clock, always?"
     },
     {
       "path": "app/escucha-3d/content/mercado/a0.json",
-      "text": "Look at the clock. Again it is seven minutes fast. Why is that?"
+      "text": "Look at the clock. Again it is seven minutes slow. Why is that?"
     },
     {
       "path": "app/escucha-3d/content/mercado/a0.json",

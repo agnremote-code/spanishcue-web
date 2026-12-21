@@ -4,12 +4,12 @@ export default {
     title: "La mentira piadosa del reloj",
     line: "Son las seis y media y sobre Almadena todavía pesa una oscuridad azulada. Cuando las persianas del Mercado Central trepan con su estrépito de siempre, algo desentona: los vendedores entran atropelladamente, sin el saludo ni la broma de rigor, lanzando miradas acusadoras al reloj de hierro que corona la entrada. Rosario Benítez, administradora desde 2009 y criada entre los cartones del puesto de huevos de su madre, te recibe en el mostrador de información con un termo y cara de pocos amigos.",
     dialogue: [
-      ["rosario", "Ese reloj ha ido siete minutos adelantado desde la inauguración, en 1906. Fue una decisión deliberada de los fundadores: una pequeña mentira para que nadie llegara tarde a montar su puesto. Ciento veinte años funcionando a la perfección."],
+      ["rosario", "Ese reloj ha ido siete minutos atrasado desde la inauguración, en 1906. Fue una decisión deliberada de los fundadores: una pequeña mentira para que ningún cliente rezagado encontrara la persiana bajada. Ciento veinte años funcionando a la perfección."],
       ["rosario", "Anoche un técnico del ayuntamiento, armado con una orden de mantenimiento y un celo admirable, lo puso en hora. Y ahora tengo sesenta puestos convencidos de que se han dormido, en pleno aniversario. Lo irónico es que el reloj por fin dice la verdad y nadie se la cree."],
     ],
     ask: "Benito irrumpe resoplando, con una caja de hielo a cuestas. Rosario espera tu criterio. ¿Qué le planteas?",
     options: [
-      { say: "Yo restituiría el desfase. Un error sostenido durante ciento veinte años ha dejado de ser un error para convertirse en seña de identidad.", reply: "Seña de identidad… Pienso citarte textualmente cuando el ayuntamiento proteste.", end: "El reloj recuperó sus siete minutos de adelanto, como en 1906, y el mercado su compás.", mood: "laugh" },
+      { say: "Yo restituiría el desfase. Un error sostenido durante ciento veinte años ha dejado de ser un error para convertirse en seña de identidad.", reply: "Seña de identidad… Pienso citarte textualmente cuando el ayuntamiento proteste.", end: "El reloj recuperó sus siete minutos de retraso, como en 1906, y el mercado su compás.", mood: "laugh" },
       { say: "Lo que crispa no es la hora, sino la incertidumbre. Bastaría un cartel que lo explicara con algo de guasa.", reply: "Cierto: la gente lo tolera casi todo menos que la tomen por tonta.", end: "Un cartel bajo el reloj explicó que hoy, por primera vez, decía la verdad.", mood: "smile" },
       { say: "¿Y si aprovecha el desconcierto para hacer un gesto de aniversario? Siete minutos de regalo para cada puesto.", reply: "Convertir el agravio en obsequio. Eso tiene más de diplomacia que de relojería.", end: "Nadie llegó tarde: Rosario regaló siete minutos a todos los puestos.", mood: "surprised" },
     ],

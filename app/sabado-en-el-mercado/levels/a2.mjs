@@ -5,11 +5,11 @@ export default {
     line: "Son las seis y media. Todavía es de noche y las persianas del mercado suben una a una con un ruido de hierro. Entras por la puerta principal, bajo el gran reloj. Hoy vas a trabajar en el mostrador de información.",
     dialogue: [
       ["rosario", "Buenos días. Soy Rosario, la administradora. Llevo aquí desde 2009, pero me crié en este mercado: mi madre vendía huevos en el puesto doce."],
-      ["rosario", "Tenemos un problema raro. Este reloj siempre ha ido siete minutos adelantado, desde 1906, para que nadie llegara tarde. Anoche vino un técnico del ayuntamiento y lo puso en hora. Esta mañana todos los vendedores han llegado corriendo, convencidos de que llegaban tarde."],
+      ["rosario", "Tenemos un problema raro. Este reloj siempre ha ido siete minutos atrasado, desde 1906, para que ningún cliente rezagado se quedara sin comprar. Anoche vino un técnico del ayuntamiento y lo puso en hora. Esta mañana todos los vendedores han llegado corriendo, convencidos de que llegaban tarde."],
     ],
     ask: "Fausto entra sin aliento y con un queso bajo el brazo. ¿Qué le propones a Rosario?",
     options: [
-      { say: "Yo volvería a adelantarlo siete minutos. Es una costumbre de ciento veinte años.", reply: "Estoy de acuerdo. Hay errores que ya son parte de la familia.", end: "El reloj ha vuelto a sus siete minutos de adelanto y todo el mundo respira tranquilo.", mood: "laugh" },
+      { say: "Yo volvería a atrasarlo siete minutos. Es una costumbre de ciento veinte años.", reply: "Estoy de acuerdo. Hay errores que ya son parte de la familia.", end: "El reloj ha vuelto a sus siete minutos de retraso y todo el mundo respira tranquilo.", mood: "laugh" },
       { say: "Me gustaría escribir un cartel para explicar el cambio a vendedores y clientes.", reply: "Perfecto. Pon algo con humor, que hoy hace falta.", end: "Un cartel bajo el reloj dice: «Hoy, por primera vez, el reloj dice la verdad».", mood: "smile" },
       { say: "¿Por qué no regala siete minutos a cada puesto? Hoy nadie llega tarde.", reply: "Siete minutos de regalo… Lo anuncio ahora mismo por megafonía.", end: "Rosario ha regalado siete minutos a todos los puestos, y muchos los han usado para tomar un café.", mood: "surprised" },
     ],
@@ -20,7 +20,7 @@ export default {
       "¿Qué hacías los sábados por la mañana en tu infancia?",
       "¿Qué cosa arreglada por otra persona funcionaba mejor antes?",
     ],
-    words: ["las persianas", "el ruido de hierro", "adelantado", "me crié", "sin aliento"],
+    words: ["las persianas", "el ruido de hierro", "atrasado", "me crié", "sin aliento"],
   },
   pescado: {
     title: "Las recetas de Marta",

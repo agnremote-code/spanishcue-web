@@ -3,7 +3,7 @@
 // (B1–B2) and high (C1–C2). Keys are the index in CROWD (layout.mjs). Every
 // fact agrees with DAY in story.mjs: the market of 1906 turns one hundred and
 // twenty, sixty stalls, eight thousand people on a Saturday, open from seven
-// to two, the clock that was always seven minutes fast, Matías's last day.
+// to two, the clock that was always seven minutes slow, Matías's last day.
 export const INVITADOS = {
   '0': {
     name: 'Paquita',

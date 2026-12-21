@@ -1,15 +1,15 @@
 // Sábado en el mercado · B1 · narrating what happened (indefinido / imperfecto / pluscuamperfecto), giving opinions and advice (creo que, me parece que, deberías, si yo fuera tú), convincing, simple conditionals; work routines, neighbourhood life, family trades, food and taste
 export default {
   apertura: {
-    title: "Ciento veinte años de adelanto",
+    title: "Ciento veinte años de retraso",
     line: "Son las seis y media y todavía no ha amanecido sobre Almadena. Las persianas del Mercado Central suben con su ruido de siempre, pero hoy algo no encaja: los vendedores entran corriendo, sin saludarse, mirando el reloj de hierro que preside la entrada desde 1906. Rosario, la administradora, te espera junto al mostrador de información con dos cafés.",
     dialogue: [
-      ["rosario", "Toma, lo vas a necesitar. Mira qué caos. Ese reloj siempre ha ido siete minutos adelantado: lo pusieron así los fundadores para que nadie llegara tarde a abrir su puesto."],
+      ["rosario", "Toma, lo vas a necesitar. Mira qué caos. Ese reloj siempre ha ido siete minutos atrasado: lo pusieron así los fundadores para que ningún cliente rezagado se quedara sin comprar."],
       ["rosario", "Anoche un técnico del ayuntamiento lo revisó y, muy orgulloso, lo dejó en hora. Ciento veinte años de costumbre borrados en cinco minutos. Ahora todos creen que llegan tarde y están de un humor de perros. ¿Tú qué harías?"],
     ],
     ask: "Benito pasa a toda prisa con una caja de hielo y casi se cae. ¿Qué le recomiendas a Rosario?",
     options: [
-      { say: "Si yo fuera usted, volvería a adelantarlo. Hay errores que ya forman parte de la identidad de un lugar.", reply: "Me has convencido. Que se queje el ayuntamiento si quiere.", end: "El reloj volvió a sus siete minutos de adelanto y el mercado recuperó su ritmo.", mood: "laugh" },
+      { say: "Si yo fuera usted, volvería a atrasarlo. Hay errores que ya forman parte de la identidad de un lugar.", reply: "Me has convencido. Que se queje el ayuntamiento si quiere.", end: "El reloj volvió a sus siete minutos de retraso y el mercado recuperó su ritmo.", mood: "laugh" },
       { say: "Creo que la gente se calmaría si alguien le explicara lo que ha pasado. Yo escribiría un cartel.", reply: "Buena idea. Que sea corto y con un poco de humor.", end: "Un cartel bajo el reloj explicó que hoy, por primera vez, decía la verdad.", mood: "smile" },
       { say: "¿Y si convierte el problema en un regalo? Siete minutos extra para cada puesto, solo por hoy.", reply: "¡Siete minutos de regalo por el aniversario! Eso suena a fiesta, no a error.", end: "Nadie llegó tarde: Rosario regaló siete minutos a todos los puestos.", mood: "surprised" },
     ],

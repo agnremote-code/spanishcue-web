@@ -30,7 +30,7 @@
         },
         {
           "s": 1,
-          "text": "Pero no iba mal. Iba siete minutos adelantado a propósito. Lo decidió el primer administrador en 1906, para que los vendedores tuvieran siempre unos minutos de margen."
+          "text": "Pero no iba mal. Iba siete minutos atrasado a propósito. Lo decidió el primer administrador en 1906, para que los clientes rezagados tuvieran siempre unos minutos de margen."
         },
         {
           "s": 0,
@@ -52,7 +52,7 @@
           "answer": 0
         },
         {
-          "q": "¿Por qué estaba adelantado el reloj?",
+          "q": "¿Por qué estaba atrasado el reloj?",
           "options": [
             "Por un error de 1906",
             "Para dar margen a los vendedores",
@@ -93,7 +93,7 @@
           "model": "Me parece un error si nadie pregunta primero a la gente."
         }
       ],
-      "gaps": "Lo decidió el primer administrador en 1906, para que los [vendedores] tuvieran siempre unos [minutos] de [margen]. Eso le he dicho [yo].",
+      "gaps": "Lo decidió el primer administrador en 1906, para que los [clientes] rezagados tuvieran siempre unos [minutos] de [margen]. Eso le he dicho [yo].",
       "glossary": [
         {
           "word": "a propósito",
@@ -1902,7 +1902,7 @@
         },
         {
           "s": 1,
-          "text": "Una pregunta antes de bajarla. El reloj vuelve a ir siete minutos adelantado. A las seis y media estaba en hora. ¿Qué sabes tú de esto?"
+          "text": "Una pregunta antes de bajarla. El reloj vuelve a ir siete minutos atrasado. A las seis y media estaba en hora. ¿Qué sabes tú de esto?"
         },
         {
           "s": 0,
@@ -1939,7 +1939,7 @@
         {
           "q": "¿Cómo dejó el reloj?",
           "options": [
-            "Siete minutos adelantado",
+            "Siete minutos atrasado",
             "En hora, como el técnico",
             "Parado a las dos"
           ],

@@ -17,7 +17,7 @@
       "lines": [
         {
           "s": 0,
-          "text": "Buenos días a todos los puestos. Les habla Rosario, desde la entrada. Antes de abrir, tres avisos. El primero: anoche un técnico del ayuntamiento revisó la luz y, sin preguntar a nadie, puso el reloj de la entrada en la hora oficial. Durante ciento veinte años ese reloj ha ido siete minutos por delante, y muchos de ustedes organizan la mañana mirándolo. Hoy no se fíen de él: miren el móvil."
+          "text": "Buenos días a todos los puestos. Les habla Rosario, desde la entrada. Antes de abrir, tres avisos. El primero: anoche un técnico del ayuntamiento revisó la luz y, sin preguntar a nadie, puso el reloj de la entrada en la hora oficial. Durante ciento veinte años ese reloj ha ido siete minutos por detrás, y muchos de ustedes organizan la mañana mirándolo. Hoy no se fíen de él: miren el móvil."
         },
         {
           "s": 0,
@@ -1700,7 +1700,7 @@
         },
         {
           "s": 0,
-          "text": "Matías, ¿te has fijado en el reloj? Esta mañana el técnico lo puso en hora, y ahora vuelve a ir siete minutos adelantado."
+          "text": "Matías, ¿te has fijado en el reloj? Esta mañana el técnico lo puso en hora, y ahora vuelve a ir siete minutos atrasado."
         },
         {
           "s": 1,
