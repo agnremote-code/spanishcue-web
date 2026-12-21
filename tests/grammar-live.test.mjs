@@ -282,16 +282,61 @@ test('the A0 first class: bilingual by default, the grandparents story, the real
   const v=await mount(dom,239);try{
     assert.equal(v.$('[data-tool="english"]').getAttribute('aria-pressed'),'true','English help opens by default at A0');
     assert.ok(v.$('.gl-en'),'English lines are visible');
-    // Free class: theory and two exercises on the page, the rest locked behind the wall (owner plan 2026-12-01).
+    // Free class without an account: theory and two exercises on the page, the rest behind the wall (owner plan 2026-12-01).
     assert.equal(v.$$('[data-stage]').length,3);assert.ok(v.$('[data-locked-stage="cerrar"]'));
+    assert.equal(v.$('[data-locked-stage="cerrar"] small').textContent,'Con cuenta','the closed stages open with an account, they are not PRO (owner 2026-12-21)');
     await v.click('[data-stage="practicar"]');await v.click('[data-step="1"]');
     const wall=v.$('[data-free-wall]');assert.ok(wall,'the wall closes the free part');
-    assert.ok(wall.textContent.includes('Has visto la teoría y la práctica inicial. El resto —ejercicios, audio, conversación y escritura— está en PRO.'));
-    // One-click pass checkout right on the wall (mission «primera venta», 2026-12-11): no hop to /pase.
+    assert.ok(wall.textContent.includes('Has visto la teoría y la práctica inicial. El resto —ejercicios, audio, conversación y escritura— se abre gratis con tu cuenta.'));
+    assert.ok(!wall.textContent.includes('está en PRO'));
+    // The way on is the free account (owner 2026-12-21): the registration gate opens over the class when it takes the event.
+    const account=wall.querySelector('a[data-free-wall-account]');assert.equal(account.textContent,'Crear cuenta gratis y seguir');assert.equal(account.getAttribute('href'),'/ingresar?modo=registro');
+    assert.equal(v.$('[data-free-wall-next]').textContent,'Crear cuenta gratis y seguir →');
+    let asked=0;const gate=event=>{asked++;event.preventDefault();};window.addEventListener('spanishcue:open-registration',gate);
+    await v.click(account);await v.click('[data-free-wall-next]');window.removeEventListener('spanishcue:open-registration',gate);
+    assert.equal(asked,2,'both buttons ask the registration gate to open');assert.equal(window.location.pathname,'/gramatica/clase-inicial','and stay in the class when it does');
+    // One-click pass checkout stays on the wall (mission «primera venta», 2026-12-11) for whoever wants every class today.
     assert.ok(wall.querySelector('.checkout-action'),'the wall sells the pass in one click (the button shows once the checkout status loads)');assert.ok(wall.textContent.includes('Pago único, sin suscripción'));
     assert.equal(wall.querySelector('a[href="/pricing"]').textContent,'Ver planes');
-    assert.ok(!document.body.innerHTML.includes('/noche-abierta?level=A0'),'the closing link stays in the PRO part');
+    assert.ok(!document.body.innerHTML.includes('/noche-abierta?level=A0'),'the closing link stays in the part an account opens');
   }finally{await v.close();}
+});
+
+test('a free class opens whole with an account (owner 2026-12-21): the rest arrives from the server and the class stays on its step',async()=>{
+  const whole=getLiveLesson(239);const requests=[];let account=false;const before=globalThis.fetch;
+  globalThis.fetch=async url=>{const path=String(url);if(!path.startsWith('/api/grammar/clase-completa'))return new Response('{}',{status:404});requests.push(path);return account?new Response(JSON.stringify(whole),{status:200,headers:{'content-type':'application/json'}}):new Response('{"error":"account_required"}',{status:401});};
+  const dom=new JSDOM('<div id="root"></div>',{url:'https://spanishcue.test/gramatica/clase-inicial'});
+  const v=await mount(dom,239);try{
+    await wait(20);
+    assert.deepEqual(requests,['/api/grammar/clase-completa?id=239'],'the class asks the server for the rest once');
+    assert.equal(v.$$('[data-stage]').length,3,'no account: the cut class');
+    await v.click('[data-stage="practicar"]');await v.click('[data-step="1"]');assert.ok(v.$('[data-free-wall]'));
+    // The account is created on this page (the registration gate): the class asks again and takes the whole lesson.
+    account=true;await act(async()=>{window.dispatchEvent(new window.CustomEvent('spanishcue:session-ready'));});await wait(20);
+    assert.equal(requests.length,2);
+    assert.equal(v.$$('[data-stage]').length,whole.stages.length,'every stage is open');assert.ok(!v.$('[data-locked-stage]'));assert.ok(!v.$('[data-free-wall]'),'no wall');
+    assert.equal(v.current(),'practicar');assert.equal(v.step(),'1','the class stays on the step where the wall was');
+    assert.ok(v.$('[data-next]'),'and goes on from there');
+    assert.ok(document.body.innerHTML.includes('/noche-abierta?level=A0'),'the closing part is in the class now');
+  }finally{globalThis.fetch=before;await v.close();}
+});
+
+test('after the registration gate reloads the page, the class continues where the visitor was, once',async()=>{
+  const dom=new JSDOM('<div id="root"></div>',{url:'https://spanishcue.test/gramatica/clase-inicial'});
+  const saved=JSON.stringify({values:{},results:{},pos:{stage:getLiveLesson(239).stages.findIndex(s=>s.id==='practicar'),step:1}});
+  dom.window.localStorage.setItem('spanishcue:gramatica:239:v1',saved);
+  dom.window.sessionStorage.setItem('spanishcue:continue-class','239');
+  const v=await mount(dom,239);try{
+    await wait(20);
+    assert.equal(v.current(),'practicar');assert.equal(v.step(),'1');
+    assert.equal(dom.window.sessionStorage.getItem('spanishcue:continue-class'),null,'the mark is used once');
+  }finally{await v.close();}
+  const other=new JSDOM('<div id="root"></div>',{url:'https://spanishcue.test/gramatica/clase-inicial'});
+  other.window.localStorage.setItem('spanishcue:gramatica:239:v1',saved);
+  const w=await mount(other,239);try{
+    await wait(20);
+    assert.equal(w.current(),'entender','without the mark a class opens on its first step, as always');
+  }finally{await w.close();}
 });
 
 test('the first class builds sentences piece by piece: person + verb + something else, one mission at a time',async()=>{
