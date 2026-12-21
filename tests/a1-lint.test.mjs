@@ -5,7 +5,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { BASELINE_PATH, compare, countUnit, formatBaseline, lowered, readBaseline, scan, units } from '../scripts/a1-lint.mjs';
+import { BASELINE_PATH, RUBRIC_EXTRA_KNOWN, compare, countUnit, formatBaseline, lowered, readBaseline, scan, units } from '../scripts/a1-lint.mjs';
 import { pastForms } from '../scripts/a1-past.mjs';
 import { pastAtA1 } from '../scripts/check-boda.mjs';
 
@@ -72,10 +72,10 @@ test('role maps: open listening questions and models, talk, option lines and HR 
   assert.deepEqual(listening.counts, { P: 2, R: 6 });
   const level = countUnit({ file: 'x.mjs', shape: 'level', known: null, data: { escena: { title: 'Una noche', line: 'Llegó tarde.', dialogue: [['lucio', 'Me dijo la verdad.']], ask: '¿Qué dices?', options: [{ say: 'Ya comiste.', reply: 'Sí.', end: 'Salió.', mood: 'calm' }], talk: [{ es: '¿Viajaste solo?', en: 'Did you travel alone?' }] } } });
   assert.deepEqual(level.counts, { P: 2, R: 3 });
-  const hr = countUnit({ file: 'x.mjs', shape: 'hr', data: [{ t1: { line: 'Bruno se fue.', hints: ['¿Qué estudiaste?'], prompt: 'Escribe qué pasó.', write: { need: ['saludo'], model: 'Hola, ayer trabajé.' }, doc: { title: 'Nota', lines: [{ t: 'Álvaro llamó.' }] } } }], rubric: [{ id: 't1', need: ['saludo', 'pasado'] }] });
+  const hr = countUnit({ file: 'x.mjs', shape: 'hr', data: [{ t1: { line: 'Bruno se fue.', hints: ['¿Qué estudiaste?'], prompt: 'Escribe qué pasó.', write: { need: ['saludo'], model: 'Hola, ayer trabajé.' }, doc: { title: 'Nota', lines: [{ t: 'Álvaro llamó.' }] } } }], rubric: [{ id: 't1', write: { need: ['saludo', 'pasado'] } }] });
   assert.deepEqual(hr.counts, { P: 2, R: 2 }, 'hints and prompt are P; line and doc.lines[].t are R');
   assert.equal(hr.errors.length, 1);
-  assert.match(hr.errors[0], /rubric needs «pasado»/);
+  assert.match(hr.errors[0], /rubric need has «pasado»/);
   assert.equal(level.hits.length, 2);
 });
 
@@ -85,4 +85,30 @@ test('the shared detector: La boda keeps «murió» as its fixed chunk; elsewher
   assert.deepEqual(pastForms('Mi papá murió en junio.', ['murió']), []);
   assert.deepEqual(pastForms('Cuéntame un chiste. Hoy es un día especial. Un café, por favor.'), []);
   assert.deepEqual(pastForms('¿Qué hiciste? Fue genial. Facundo ha llegado.'), ['hiciste', 'Fue', 'ha llegado']);
+});
+
+test('no unit is silently empty: every Phase 1 file yields A1 strings, and no role map meets an unknown key', async () => {
+  for (const unit of await units()) {
+    const one = countUnit(unit);
+    assert.ok(one.strings > 0, `${unit.file}: no A1 strings found (missing default export, items or levels.A1?)`);
+    assert.deepEqual(one.warnings.filter((w) => /role map/.test(w)), [], `${unit.file}: add the new key to its role map`);
+  }
+});
+
+test('the HR rubric: past, conditional or subjunctive in need, extra or must fails, except the three known extras, which may only be removed', () => {
+  const hr = (write, id = 't1') => countUnit({ file: 'x.mjs', shape: 'hr', data: [], rubric: [{ id, write }] }).errors;
+  assert.equal(hr({ need: ['saludo', 'pasado'] }).length, 1);
+  assert.equal(hr({ need: ['saludo'], extra: ['condicional'] }).length, 1);
+  assert.equal(hr({ must: ['subjuntivo'] }).length, 1);
+  assert.deepEqual(hr({ need: ['fecha'], extra: ['pasado'] }, 'm5-informe'), []);
+  assert.match(hr({ need: ['fecha'], extra: ['negacion'] }, 'm5-informe')[0], /no longer in the A1 extra rubric/);
+  assert.equal(RUBRIC_EXTRA_KNOWN.size, 3, 'the list only shrinks');
+});
+
+test('«se me perdió» is objetos-perdidos\' fixed formula; a bare «perdió» still counts', () => {
+  const file = 'app/objetos-perdidos/levels/a1.mjs';
+  const one = countUnit({ file, shape: 'level', data: { escena: { talk: ['Se me perdió el gato.', 'Rubén lo perdió.'] } } });
+  assert.deepEqual(one.counts, { P: 1, R: 0 });
+  const noche = countUnit({ file: 'n.mjs', shape: 'noche', data: { a: { reply: 'Escríbele: el mensaje llegó.', prompt: 'Llegó la cuenta.' } } });
+  assert.deepEqual(noche.counts, { P: 1, R: 1 }, 'noche reply is a writing task (P); prompt is the situation (R)');
 });

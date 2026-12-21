@@ -15,8 +15,9 @@
 // and answers are skipped.
 //
 // Tiers:
-// - error: an A1 rubric `need` names a past, conditional or subjunctive
-//   target; a file not in the baseline has P > 0 (every new A1 file starts
+// - error: an A1 HR rubric tag (`need`, `extra` or `must`) is «pasado»,
+//   «condicional» or «subjuntivo» (three existing `extra` tags are listed in
+//   RUBRIC_EXTRA_KNOWN and may only be removed); a file not in the baseline has P > 0 (every new A1 file starts
 //   clean); a baselined file's P is above or below its baseline (below means
 //   "lower the baseline", so the ratchet cannot drift back up silently); a
 //   baselined R below its baseline (same reason); a baseline entry whose file
@@ -45,13 +46,25 @@ export const BASELINE_PATH = 'tests/fixtures/a1-lint-baseline.json';
 // Per-file fixed formulas the level header permits. Each entry cites the line
 // that allows it.
 export const FIXED = {
-  // app/objetos-perdidos/levels/a1.mjs:1-3: «the past only in fixed formulas
-  // («se me perdió», «anoche»)».
-  'app/objetos-perdidos/levels/a1.mjs': ['perdió'],
   // scripts/check-boda.mjs (pastAtA1): «murió» is the one fixed chunk the scene
   // needs (Facundo's father), app/la-boda/levels/a1.mjs:377.
   'app/la-boda/levels/a1.mjs': ['murió'],
 };
+// Fixed phrases, removed from the text before matching, so the bare word still
+// counts elsewhere (Martin, G4 12-21: «Rubén lo perdió» is not the formula).
+export const FIXED_PHRASES = {
+  // app/objetos-perdidos/levels/a1.mjs:1-3: «the past only in fixed formulas
+  // («se me perdió», «anoche»)».
+  'app/objetos-perdidos/levels/a1.mjs': [/(?<![\p{L}])se me perdió(?![\p{L}])/giu],
+};
+
+// HR rubric tags that are past, conditional or subjunctive targets
+// (app/hr-crisis/evaluar.mjs tag names). A1 may not require or reward them.
+const RUBRIC_DENY = new Set(['pasado', 'condicional', 'subjuntivo']);
+// A1 tasks that reward «pasado» as an `extra` today (found by Martin, 12-21).
+// Known content debt for a gated HR repair: this list may only shrink; a new
+// entry fails, and an entry whose task no longer has it fails too.
+export const RUBRIC_EXTRA_KNOWN = new Set(['m5-informe:pasado', 'm6-crisis:pasado', 'm6-mensaje:pasado']);
 
 const SKIP = new Set(['en', 'mood', 'id', 'voice', 'country', 'name', 'answer', 'game', 'level', 'speakers', 'need', 'extra', 'min', 'kind', 'candidate', 's']);
 
@@ -65,12 +78,17 @@ const ROLES = {
   // noche-abierta has its own shape: warm-up and discussion questions, the
   // student's help (starters, chunks), tasks and closings are production;
   // situations, roles, NPC lines, plaques and teacher notes are receptive.
-  noche: ({ key }) => (['warmup', 'starters', 'chunks', 'task', 'task2', 'close', 'ask', 'ask2', 'followUps', 'prompts'].includes(key) ? 'P' : 'R'),
+  // `reply` is a writing task there and `hypothetical` a question the
+  // student answers. Singular `prompt` stays R: it is the situation line
+  // («Llegó la cuenta»), followed by its own questions in `prompts`.
+  noche: ({ key }) => (['warmup', 'starters', 'chunks', 'task', 'task2', 'close', 'ask', 'ask2', 'followUps', 'prompts', 'reply', 'hypothetical'].includes(key) ? 'P' : 'R'),
   listening: ({ key, parent }) => (parent === 'open' && (key === 'q' || key === 'model') ? 'P' : 'R'),
   // HR: hints, the task prompt and the model answer are production; the
   // NPC's line, reactions and the documents the student reads are receptive.
   hr: ({ key, parent }) => (key === 'hints' || key === 'prompt' || (key === 'model' && parent === 'write') ? 'P' : 'R'),
 };
+const NOCHE_KNOWN = new Set(['premise', 'warmup', 'teacher', 'focus', 'starters', 'chunks', 'vocab', 'situation', 'text', 'ask', 'ask2', 'reply', 'role', 'label', 'detail', 'reveal', 'prompt', 'result', 'close', 'hubPrompt', 'says', 'followUps', 'task', 'pushback', 'task2', 'title', 'form', 'example', 'plaque', 'banned', 'wrong', 'wants', 'reason', 'change', 'prompts', 'hypothetical']);
+const LISTENING_KNOWN = new Set(['title', 'place', 'context', 'lines', 'text', 'choice', 'q', 'options', 'open', 'model', 'glossary', 'word', 'meaning', 'gaps']);
 const HR_KNOWN = new Set(['line', 'prompt', 'hints', 'write', 'model', 'good', 'part', 'options', 'react', 'say', 'doc', 'title', 'lines', 't', 'items', 'why']);
 
 function levelFiles() {
@@ -107,13 +125,13 @@ export async function units() {
   const out = [];
   for (const file of levelFiles()) {
     const data = (await import(pathToFileURL(join(ROOT, file)))).default;
-    out.push({ file, shape: file.startsWith('app/noche-abierta/') ? 'noche' : 'level', data, known: file.startsWith('app/noche-abierta/') ? null : LEVEL_KNOWN });
+    out.push({ file, shape: file.startsWith('app/noche-abierta/') ? 'noche' : 'level', data, known: file.startsWith('app/noche-abierta/') ? NOCHE_KNOWN : LEVEL_KNOWN });
   }
-  for (const file of listeningFiles()) out.push({ file, shape: 'listening', data: JSON.parse(readFileSync(join(ROOT, file), 'utf8')).items });
+  for (const file of listeningFiles()) out.push({ file, shape: 'listening', data: JSON.parse(readFileSync(join(ROOT, file), 'utf8')).items, known: LISTENING_KNOWN });
   for (const file of HR_FILES) {
     const mod = await import(pathToFileURL(join(ROOT, file)));
     const tasks = Object.values(mod).find(Array.isArray) ?? [];
-    out.push({ file, shape: 'hr', data: tasks.map((task) => ({ [task.id]: task.levels?.A1 })), known: HR_KNOWN, rubric: tasks.map((task) => ({ id: task.id, need: task.levels?.A1?.write?.need ?? [] })) });
+    out.push({ file, shape: 'hr', data: tasks.map((task) => ({ [task.id]: task.levels?.A1 })), known: HR_KNOWN, rubric: tasks.map((task) => ({ id: task.id, write: task.levels?.A1?.write ?? {} })) });
   }
   return out;
 }
@@ -123,6 +141,8 @@ export async function units() {
 export function countUnit(unit) {
   const role = ROLES[unit.shape];
   const fixed = FIXED[unit.file] ?? [];
+  const phrases = FIXED_PHRASES[unit.file] ?? [];
+  let strings = 0;
   const counts = { P: 0, R: 0 };
   const hits = [];
   const errors = [];
@@ -134,7 +154,9 @@ export function countUnit(unit) {
     // map from casino amounts to lines.
     if (unit.known && key && parent !== 'money' && path.includes('.') && !unit.known.has(key)) unknown.add(key);
     const r = role({ key, parent });
-    for (const token of pastForms(text, fixed)) {
+    strings += 1;
+    const scanned = phrases.reduce((t, re) => t.replace(re, ' '), text);
+    for (const token of pastForms(scanned, fixed)) {
       counts[r] += 1;
       if (r === 'P') hits.push({ file: unit.file, path, token, text });
     }
@@ -143,8 +165,17 @@ export function countUnit(unit) {
     }
   });
   for (const key of unknown) warnings.push(`${unit.file}: key «${key}» is not in the ${unit.shape} role map (tagged R); add it to scripts/a1-lint.mjs`);
-  for (const { id, need } of unit.rubric ?? []) for (const n of need) if (/pasad|condicional|subjunt/i.test(n)) errors.push(`${unit.file} ${id}: the A1 rubric needs «${n}»; A1 is present tense`);
-  return { counts, errors, warnings, hits };
+  const seenExtra = new Set();
+  for (const { id, write } of unit.rubric ?? []) for (const field of ['need', 'extra', 'must']) for (const tag of write[field] ?? []) {
+    if (!RUBRIC_DENY.has(tag)) continue;
+    if (field === 'extra' && RUBRIC_EXTRA_KNOWN.has(`${id}:${tag}`)) { seenExtra.add(`${id}:${tag}`); continue; }
+    errors.push(`${unit.file} ${id}: the A1 rubric ${field} has «${tag}»; A1 is present tense`);
+  }
+  if (unit.rubric) for (const entry of RUBRIC_EXTRA_KNOWN) {
+    const [id] = entry.split(':');
+    if (unit.rubric.some((t) => t.id === id) && !seenExtra.has(entry)) errors.push(`${unit.file} ${id}: «${entry}» is no longer in the A1 extra rubric; remove it from RUBRIC_EXTRA_KNOWN in scripts/a1-lint.mjs`);
+  }
+  return { counts, errors, warnings, hits, strings };
 }
 
 // Count every Phase 1 file. Returns { counts: { file: { P, R } }, errors, warnings, hits }.

@@ -33,10 +33,10 @@
   "app/lluvia-de-estrellas/levels/a1.mjs": { "P": 14, "R": 8 },
   "app/madrid-infectada/levels/a1.mjs": { "P": 3, "R": 32 },
   "app/navidad-calle-de-la-estrella/levels/a1.mjs": { "P": 1, "R": 12 },
-  "app/noche-abierta/levels/a1.mjs": { "P": 5, "R": 18 },
+  "app/noche-abierta/levels/a1.mjs": { "P": 6, "R": 17 },
   "app/noche-de-los-museos/levels/a1.mjs": { "P": 0, "R": 8 },
   "app/nochevieja-cuenta-atras-2027/levels/a1.mjs": { "P": 0, "R": 4 },
-  "app/objetos-perdidos/levels/a1.mjs": { "P": 6, "R": 19 },
+  "app/objetos-perdidos/levels/a1.mjs": { "P": 7, "R": 19 },
   "app/refugio-de-montana/levels/a1.mjs": { "P": 4, "R": 9 },
   "app/ultimo-crucero/levels/a1.mjs": { "P": 1, "R": 5 }
 }
