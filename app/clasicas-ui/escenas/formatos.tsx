@@ -15,7 +15,7 @@ import './formatos.css';
 
 export type FormatoNuevo =
   | 'metro' | 'polaroid' | 'puertas' | 'tragamonedas' | 'chat' | 'jenga' | 'linterna' | 'playlist' | 'bingo'
-  | 'stories' | 'rasca' | 'buzon' | 'noticias' | 'estrellas' | 'swipe' | 'pinata' | 'memoria' | 'galleta' | 'chicles' | 'globos';
+  | 'stories' | 'rasca' | 'buzon' | 'noticias' | 'estrellas' | 'swipe' | 'pinata' | 'memoria' | 'galleta' | 'chicles' | 'globos' | 'ascensor';
 
 export const FORMATOS_NUEVOS: Record<FormatoNuevo, { label: string; cta: string; ctaEn: string }> = {
   metro: { label: '🚇 Línea de metro', cta: 'Subir al metro', ctaEn: 'Get on the metro' },
@@ -38,6 +38,7 @@ export const FORMATOS_NUEVOS: Record<FormatoNuevo, { label: string; cta: string;
   galleta: { label: '🥠 Galleta de la fortuna', cta: 'Partir una galleta', ctaEn: 'Crack a cookie' },
   chicles: { label: '🍬 Máquina de chicles', cta: 'Girar la manija', ctaEn: 'Turn the handle' },
   globos: { label: '🎈 Globos', cta: 'Reventar un globo', ctaEn: 'Pop a balloon' },
+  ascensor: { label: '🛗 Ascensor', cta: 'Llamar al ascensor', ctaEn: 'Call the lift' },
 };
 
 type P = { cats: Categoria[]; deck: Deck; level: LevelId };
@@ -871,10 +872,61 @@ function Globos({ cats, deck }: P) {
   </div>;
 }
 
+/* 🛗 Ascensor: a brushed-steel lift panel, one lit button per topic (the floor directory of a building). Press a floor:
+   the doors close, the amber display counts the floors up or down, a soft chime and the doors slide open onto a warm
+   cabin where the question waits. Same floor again → another question on that floor. */
+function Ascensor({ cats, deck }: P) {
+  const [floor, setFloor] = useState(0);
+  const [dir, setDir] = useState<1 | -1 | 0>(0);
+  const [called, setCalled] = useState<number | null>(null);
+  const [open, setOpen] = useState<number | null>(null);
+  const timers = useRef<ReturnType<typeof setTimeout>[]>([]);
+  useEffect(() => () => timers.current.forEach(clearTimeout), []);
+  const moving = called !== null && open === null;
+  const go = (c: number) => {
+    if (moving) return;
+    if (open === c) { deck.next(c); return; }
+    if (open !== null) deck.next(open);
+    const to = c + 1, steps = Math.abs(to - floor), d = to > floor ? 1 : -1;
+    setCalled(c); setOpen(null); setDir(d);
+    for (let k = 1; k <= steps; k++) timers.current.push(setTimeout(() => setFloor((f) => f + d), wait(420 + k * 300)));
+    timers.current.push(setTimeout(() => { setDir(0); setOpen(c); }, wait(420 + steps * 300 + 260)));
+  };
+  return <div className="es-game fx-ascensor">
+    <div className="fx-lift-panel">
+      <div className="fx-lift-display" aria-live="polite">
+        <span className={`fx-lift-arrow${dir === 1 ? ' is-up' : dir === -1 ? ' is-down' : ''}`} aria-hidden="true">{dir === -1 ? '▼' : '▲'}</span>
+        <b>{floor === 0 ? 'PB' : floor}</b>
+      </div>
+      <ol className="fx-lift-buttons">
+        {[...cats.keys()].reverse().map((i) => <li key={i}>
+          <button type="button" className={`fx-lift-btn${called === i ? ' is-lit' : ''}`} onClick={() => go(i)} disabled={moving} style={{ '--ball': colour(i) } as CSSProperties} aria-label={`Piso ${i + 1}`}>
+            <span className="fx-lift-num" aria-hidden="true">{i + 1}</span>
+            <span className="fx-lift-label"><span aria-hidden="true">{cats[i].icon}</span> <Text value={cats[i].title} /></span>
+          </button>
+        </li>)}
+      </ol>
+    </div>
+    <div className={`fx-lift-shaft${open !== null ? ' is-open' : ''}`}>
+      <div className="fx-lift-cabin" aria-live="polite">
+        {open === null
+          ? <Hint icon="🛗" />
+          : <div className="fx-lift-card" key={es(deck.question(open))} style={{ '--ball': colour(open) } as CSSProperties}>
+            <p className="fx-tag">{open + 1} · {cats[open].icon} <Text value={cats[open].title} /></p>
+            <Text value={deck.question(open)} as="h2" />
+            <Starters items={cats[open].starters} />
+            <div className="fx-actions"><button type="button" className="es-btn" onClick={() => deck.next(open)}><L es="Otra pregunta en este piso" en="Another question on this floor" /></button></div>
+          </div>}
+      </div>
+      <span className="fx-lift-door is-left" aria-hidden="true" /><span className="fx-lift-door is-right" aria-hidden="true" />
+    </div>
+  </div>;
+}
+
 const GAMES: Record<FormatoNuevo, (p: P) => React.ReactNode> = {
   metro: Metro, polaroid: Polaroid, puertas: Puertas, tragamonedas: Tragamonedas, chat: Chat, jenga: Jenga, linterna: Linterna,
   playlist: Playlist, bingo: Bingo, stories: Stories, rasca: Rasca, buzon: Buzon, noticias: Noticias, estrellas: Estrellas,
-  swipe: Swipe, pinata: Pinata, memoria: Memoria, galleta: Galleta, chicles: Chicles, globos: Globos,
+  swipe: Swipe, pinata: Pinata, memoria: Memoria, galleta: Galleta, chicles: Chicles, globos: Globos, ascensor: Ascensor,
 };
 
 export function NuevoFormato({ formato, ...p }: P & { formato: FormatoNuevo }) {

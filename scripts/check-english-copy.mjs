@@ -256,6 +256,7 @@ export const APPROVAL_MANIFESTS = [
   'docs/audits/cuestion-de-suerte-english-additions-20261217.json',
   'docs/audits/pequenos-placeres-english-additions-20261218.json',
   'docs/audits/con-el-tiempo-english-additions-20261219.json',
+  'docs/audits/altibajos-english-additions-20261221.json',
   'docs/audits/en-toggle-completo-english-additions-20261204.json',
   'docs/audits/seo-nonstop-english-additions-20261208.json',
   'docs/audits/preguntas-ganas-de-hablar-english-additions-20261204.json',
