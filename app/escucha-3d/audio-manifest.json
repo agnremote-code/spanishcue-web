@@ -5631,6 +5631,636 @@
    "seconds": 97.11,
    "src": "/audio/escucha-3d/masalla-c2-portal.mp3"
   },
+  "mercado/a0-aceitunas": {
+   "hash": "7ff70c4ef55b9d2f6594",
+   "seconds": 23.85,
+   "src": "/audio/escucha-3d/mercado-a0-aceitunas.mp3"
+  },
+  "mercado/a0-apertura": {
+   "hash": "0a25cd7b4679705a0322",
+   "seconds": 28.94,
+   "src": "/audio/escucha-3d/mercado-a0-apertura.mp3"
+  },
+  "mercado/a0-bar": {
+   "hash": "883528efff636f977a55",
+   "seconds": 24.26,
+   "src": "/audio/escucha-3d/mercado-a0-bar.mp3"
+  },
+  "mercado/a0-bascula": {
+   "hash": "d60f6ee0fe09e8b86651",
+   "seconds": 23.87,
+   "src": "/audio/escucha-3d/mercado-a0-bascula.mp3"
+  },
+  "mercado/a0-carnicero": {
+   "hash": "39f3d3eb367c65f1e105",
+   "seconds": 30.33,
+   "src": "/audio/escucha-3d/mercado-a0-carnicero.mp3"
+  },
+  "mercado/a0-chef": {
+   "hash": "cf1b0a49bcd639824cf3",
+   "seconds": 27.69,
+   "src": "/audio/escucha-3d/mercado-a0-chef.mp3"
+  },
+  "mercado/a0-cierre": {
+   "hash": "6a408747d0f8d674d3f4",
+   "seconds": 27.57,
+   "src": "/audio/escucha-3d/mercado-a0-cierre.mp3"
+  },
+  "mercado/a0-flores": {
+   "hash": "270323303ded57ae5762",
+   "seconds": 24.66,
+   "src": "/audio/escucha-3d/mercado-a0-flores.mp3"
+  },
+  "mercado/a0-loteria": {
+   "hash": "0372e49093f72b7a864f",
+   "seconds": 28.94,
+   "src": "/audio/escucha-3d/mercado-a0-loteria.mp3"
+  },
+  "mercado/a0-muelle": {
+   "hash": "2070087d855d224bfe04",
+   "seconds": 30.64,
+   "src": "/audio/escucha-3d/mercado-a0-muelle.mp3"
+  },
+  "mercado/a0-oficina": {
+   "hash": "1133813c61a522c070a7",
+   "seconds": 22.65,
+   "src": "/audio/escucha-3d/mercado-a0-oficina.mp3"
+  },
+  "mercado/a0-pan": {
+   "hash": "7db4f8d5230477810311",
+   "seconds": 24.66,
+   "src": "/audio/escucha-3d/mercado-a0-pan.mp3"
+  },
+  "mercado/a0-pescado": {
+   "hash": "6f81371b550afa7d93e9",
+   "seconds": 23.24,
+   "src": "/audio/escucha-3d/mercado-a0-pescado.mp3"
+  },
+  "mercado/a0-queso": {
+   "hash": "88e6d1f0df01a870408a",
+   "seconds": 24.33,
+   "src": "/audio/escucha-3d/mercado-a0-queso.mp3"
+  },
+  "mercado/a0-rivales": {
+   "hash": "3171bdde169ff4676f1c",
+   "seconds": 25.17,
+   "src": "/audio/escucha-3d/mercado-a0-rivales.mp3"
+  },
+  "mercado/a0-tomates": {
+   "hash": "689e8d17bb0f5ce31a4a",
+   "seconds": 26.18,
+   "src": "/audio/escucha-3d/mercado-a0-tomates.mp3"
+  },
+  "mercado/a0-turista": {
+   "hash": "2a676e17bb6ea91c7543",
+   "seconds": 27.83,
+   "src": "/audio/escucha-3d/mercado-a0-turista.mp3"
+  },
+  "mercado/a0-vegana": {
+   "hash": "73a9749582de0fdc1a33",
+   "seconds": 31.6,
+   "src": "/audio/escucha-3d/mercado-a0-vegana.mp3"
+  },
+  "mercado/a1-aceitunas": {
+   "hash": "4a413003d2afd0c78ad8",
+   "seconds": 36.33,
+   "src": "/audio/escucha-3d/mercado-a1-aceitunas.mp3"
+  },
+  "mercado/a1-apertura": {
+   "hash": "4302628df6bdcc498128",
+   "seconds": 41.11,
+   "src": "/audio/escucha-3d/mercado-a1-apertura.mp3"
+  },
+  "mercado/a1-bar": {
+   "hash": "ab213db643661beeb959",
+   "seconds": 38.56,
+   "src": "/audio/escucha-3d/mercado-a1-bar.mp3"
+  },
+  "mercado/a1-bascula": {
+   "hash": "d60144c6c7faf482485d",
+   "seconds": 40.96,
+   "src": "/audio/escucha-3d/mercado-a1-bascula.mp3"
+  },
+  "mercado/a1-carnicero": {
+   "hash": "dc5d3d6e57c7463deac4",
+   "seconds": 38.44,
+   "src": "/audio/escucha-3d/mercado-a1-carnicero.mp3"
+  },
+  "mercado/a1-chef": {
+   "hash": "38a2e1a1d4aab4ae39b8",
+   "seconds": 33.93,
+   "src": "/audio/escucha-3d/mercado-a1-chef.mp3"
+  },
+  "mercado/a1-cierre": {
+   "hash": "4e3d91d467c0cbd0c12d",
+   "seconds": 41.88,
+   "src": "/audio/escucha-3d/mercado-a1-cierre.mp3"
+  },
+  "mercado/a1-flores": {
+   "hash": "3bf38e6985ffcee7edba",
+   "seconds": 39.74,
+   "src": "/audio/escucha-3d/mercado-a1-flores.mp3"
+  },
+  "mercado/a1-loteria": {
+   "hash": "42d9a1d7a58ccba27b50",
+   "seconds": 36.14,
+   "src": "/audio/escucha-3d/mercado-a1-loteria.mp3"
+  },
+  "mercado/a1-muelle": {
+   "hash": "0ad6a227ad6197af8284",
+   "seconds": 48.1,
+   "src": "/audio/escucha-3d/mercado-a1-muelle.mp3"
+  },
+  "mercado/a1-oficina": {
+   "hash": "2151be7f206a2ce150b9",
+   "seconds": 38.08,
+   "src": "/audio/escucha-3d/mercado-a1-oficina.mp3"
+  },
+  "mercado/a1-pan": {
+   "hash": "146fa6ec3d04043fe84e",
+   "seconds": 42.48,
+   "src": "/audio/escucha-3d/mercado-a1-pan.mp3"
+  },
+  "mercado/a1-pescado": {
+   "hash": "780d64fbbdf483feb1c2",
+   "seconds": 43.49,
+   "src": "/audio/escucha-3d/mercado-a1-pescado.mp3"
+  },
+  "mercado/a1-queso": {
+   "hash": "7e5e39320ddb97a84553",
+   "seconds": 40.51,
+   "src": "/audio/escucha-3d/mercado-a1-queso.mp3"
+  },
+  "mercado/a1-rivales": {
+   "hash": "b00287f9c2e9c01638d5",
+   "seconds": 33.09,
+   "src": "/audio/escucha-3d/mercado-a1-rivales.mp3"
+  },
+  "mercado/a1-tomates": {
+   "hash": "75bbe78dd0ceb47c7b67",
+   "seconds": 40.65,
+   "src": "/audio/escucha-3d/mercado-a1-tomates.mp3"
+  },
+  "mercado/a1-turista": {
+   "hash": "7aea23621c6f669b0a92",
+   "seconds": 41.59,
+   "src": "/audio/escucha-3d/mercado-a1-turista.mp3"
+  },
+  "mercado/a1-vegana": {
+   "hash": "e1e56c495b78486ecadb",
+   "seconds": 38.42,
+   "src": "/audio/escucha-3d/mercado-a1-vegana.mp3"
+  },
+  "mercado/a2-aceitunas": {
+   "hash": "2855c8470660c2b2f32a",
+   "seconds": 55.44,
+   "src": "/audio/escucha-3d/mercado-a2-aceitunas.mp3"
+  },
+  "mercado/a2-apertura": {
+   "hash": "8d80bc317c4ffcb4df85",
+   "seconds": 48.31,
+   "src": "/audio/escucha-3d/mercado-a2-apertura.mp3"
+  },
+  "mercado/a2-bar": {
+   "hash": "1f21baf4f52bd82d22bb",
+   "seconds": 47.4,
+   "src": "/audio/escucha-3d/mercado-a2-bar.mp3"
+  },
+  "mercado/a2-bascula": {
+   "hash": "f9b2163f4294b12841b9",
+   "seconds": 51.69,
+   "src": "/audio/escucha-3d/mercado-a2-bascula.mp3"
+  },
+  "mercado/a2-carnicero": {
+   "hash": "a632e01b400c1f760aef",
+   "seconds": 47.81,
+   "src": "/audio/escucha-3d/mercado-a2-carnicero.mp3"
+  },
+  "mercado/a2-chef": {
+   "hash": "9bc02687251572c5ac04",
+   "seconds": 42.68,
+   "src": "/audio/escucha-3d/mercado-a2-chef.mp3"
+  },
+  "mercado/a2-cierre": {
+   "hash": "f2436bb5b37b3bcd0206",
+   "seconds": 48.68,
+   "src": "/audio/escucha-3d/mercado-a2-cierre.mp3"
+  },
+  "mercado/a2-flores": {
+   "hash": "3e1cfaf476b62f98008d",
+   "seconds": 51.8,
+   "src": "/audio/escucha-3d/mercado-a2-flores.mp3"
+  },
+  "mercado/a2-loteria": {
+   "hash": "da2de2010a48fecf26d8",
+   "seconds": 50.85,
+   "src": "/audio/escucha-3d/mercado-a2-loteria.mp3"
+  },
+  "mercado/a2-muelle": {
+   "hash": "8c19df5ecd43eca371ce",
+   "seconds": 49.15,
+   "src": "/audio/escucha-3d/mercado-a2-muelle.mp3"
+  },
+  "mercado/a2-oficina": {
+   "hash": "48252d0cc3a7e9f9c7b3",
+   "seconds": 46.64,
+   "src": "/audio/escucha-3d/mercado-a2-oficina.mp3"
+  },
+  "mercado/a2-pan": {
+   "hash": "e2f3577514ecca66efb8",
+   "seconds": 54.86,
+   "src": "/audio/escucha-3d/mercado-a2-pan.mp3"
+  },
+  "mercado/a2-pescado": {
+   "hash": "f7b87f2ff58fb5df9069",
+   "seconds": 44.88,
+   "src": "/audio/escucha-3d/mercado-a2-pescado.mp3"
+  },
+  "mercado/a2-queso": {
+   "hash": "16fcf8a6d46fc18745ba",
+   "seconds": 46.05,
+   "src": "/audio/escucha-3d/mercado-a2-queso.mp3"
+  },
+  "mercado/a2-rivales": {
+   "hash": "976d8ee962ec74522ed8",
+   "seconds": 51.16,
+   "src": "/audio/escucha-3d/mercado-a2-rivales.mp3"
+  },
+  "mercado/a2-tomates": {
+   "hash": "ae0670f91561d1dcee0b",
+   "seconds": 54.62,
+   "src": "/audio/escucha-3d/mercado-a2-tomates.mp3"
+  },
+  "mercado/a2-turista": {
+   "hash": "2677c751a8bd20cb56c1",
+   "seconds": 52.27,
+   "src": "/audio/escucha-3d/mercado-a2-turista.mp3"
+  },
+  "mercado/a2-vegana": {
+   "hash": "23ef620f3af1ac7b2795",
+   "seconds": 49.03,
+   "src": "/audio/escucha-3d/mercado-a2-vegana.mp3"
+  },
+  "mercado/b1-aceitunas": {
+   "hash": "77466a426f856c2fe31f",
+   "seconds": 60.38,
+   "src": "/audio/escucha-3d/mercado-b1-aceitunas.mp3"
+  },
+  "mercado/b1-apertura": {
+   "hash": "57a934d79306b8b6340d",
+   "seconds": 57.12,
+   "src": "/audio/escucha-3d/mercado-b1-apertura.mp3"
+  },
+  "mercado/b1-bar": {
+   "hash": "85d0e0e000615875c302",
+   "seconds": 51.69,
+   "src": "/audio/escucha-3d/mercado-b1-bar.mp3"
+  },
+  "mercado/b1-bascula": {
+   "hash": "7eb9489b18dbf5e666dd",
+   "seconds": 56.64,
+   "src": "/audio/escucha-3d/mercado-b1-bascula.mp3"
+  },
+  "mercado/b1-carnicero": {
+   "hash": "6a2442be3a61c1cfbe6d",
+   "seconds": 56.36,
+   "src": "/audio/escucha-3d/mercado-b1-carnicero.mp3"
+  },
+  "mercado/b1-chef": {
+   "hash": "9871bce7613ab7e232ca",
+   "seconds": 56.54,
+   "src": "/audio/escucha-3d/mercado-b1-chef.mp3"
+  },
+  "mercado/b1-cierre": {
+   "hash": "949ae69edeb0a4daa473",
+   "seconds": 54.24,
+   "src": "/audio/escucha-3d/mercado-b1-cierre.mp3"
+  },
+  "mercado/b1-flores": {
+   "hash": "9650471465241ea83deb",
+   "seconds": 54.86,
+   "src": "/audio/escucha-3d/mercado-b1-flores.mp3"
+  },
+  "mercado/b1-loteria": {
+   "hash": "ed045f9a5153a82de485",
+   "seconds": 55.39,
+   "src": "/audio/escucha-3d/mercado-b1-loteria.mp3"
+  },
+  "mercado/b1-muelle": {
+   "hash": "0f3976aa47a5aa062d1b",
+   "seconds": 59.11,
+   "src": "/audio/escucha-3d/mercado-b1-muelle.mp3"
+  },
+  "mercado/b1-oficina": {
+   "hash": "4b65f8a869b4ee15b5a9",
+   "seconds": 60.08,
+   "src": "/audio/escucha-3d/mercado-b1-oficina.mp3"
+  },
+  "mercado/b1-pan": {
+   "hash": "2454775e3e67f7a29bbb",
+   "seconds": 60.5,
+   "src": "/audio/escucha-3d/mercado-b1-pan.mp3"
+  },
+  "mercado/b1-pescado": {
+   "hash": "44f4064a322b5b13dd7a",
+   "seconds": 52.41,
+   "src": "/audio/escucha-3d/mercado-b1-pescado.mp3"
+  },
+  "mercado/b1-queso": {
+   "hash": "83c7b70ae0604c483d4b",
+   "seconds": 54.31,
+   "src": "/audio/escucha-3d/mercado-b1-queso.mp3"
+  },
+  "mercado/b1-rivales": {
+   "hash": "d54c5c785c39ca99815c",
+   "seconds": 53.11,
+   "src": "/audio/escucha-3d/mercado-b1-rivales.mp3"
+  },
+  "mercado/b1-tomates": {
+   "hash": "8c12c239f99c1f1cec16",
+   "seconds": 51.32,
+   "src": "/audio/escucha-3d/mercado-b1-tomates.mp3"
+  },
+  "mercado/b1-turista": {
+   "hash": "7f4abc0ca0d18bb25773",
+   "seconds": 55.23,
+   "src": "/audio/escucha-3d/mercado-b1-turista.mp3"
+  },
+  "mercado/b1-vegana": {
+   "hash": "2fc506180d0df1a9dd93",
+   "seconds": 60.86,
+   "src": "/audio/escucha-3d/mercado-b1-vegana.mp3"
+  },
+  "mercado/b2-aceitunas": {
+   "hash": "e53412ee64c0eab06c71",
+   "seconds": 65.0,
+   "src": "/audio/escucha-3d/mercado-b2-aceitunas.mp3"
+  },
+  "mercado/b2-apertura": {
+   "hash": "76d444ba7ba8f302f0e8",
+   "seconds": 59.77,
+   "src": "/audio/escucha-3d/mercado-b2-apertura.mp3"
+  },
+  "mercado/b2-bar": {
+   "hash": "042e4a7ae2fc5aa39149",
+   "seconds": 69.81,
+   "src": "/audio/escucha-3d/mercado-b2-bar.mp3"
+  },
+  "mercado/b2-bascula": {
+   "hash": "15d7d3e517c89de0bc51",
+   "seconds": 70.88,
+   "src": "/audio/escucha-3d/mercado-b2-bascula.mp3"
+  },
+  "mercado/b2-carnicero": {
+   "hash": "804d1fa585aca7919230",
+   "seconds": 67.42,
+   "src": "/audio/escucha-3d/mercado-b2-carnicero.mp3"
+  },
+  "mercado/b2-chef": {
+   "hash": "64239b6ebbdba6dccc93",
+   "seconds": 65.19,
+   "src": "/audio/escucha-3d/mercado-b2-chef.mp3"
+  },
+  "mercado/b2-cierre": {
+   "hash": "a8c4877b0ee7a162a1da",
+   "seconds": 69.15,
+   "src": "/audio/escucha-3d/mercado-b2-cierre.mp3"
+  },
+  "mercado/b2-flores": {
+   "hash": "269c1a5a592e61b6ef5a",
+   "seconds": 61.71,
+   "src": "/audio/escucha-3d/mercado-b2-flores.mp3"
+  },
+  "mercado/b2-loteria": {
+   "hash": "1511857cfd3cd1923c81",
+   "seconds": 65.38,
+   "src": "/audio/escucha-3d/mercado-b2-loteria.mp3"
+  },
+  "mercado/b2-muelle": {
+   "hash": "b4973e261ba196565397",
+   "seconds": 65.55,
+   "src": "/audio/escucha-3d/mercado-b2-muelle.mp3"
+  },
+  "mercado/b2-oficina": {
+   "hash": "7564989ef39710ee16c2",
+   "seconds": 67.39,
+   "src": "/audio/escucha-3d/mercado-b2-oficina.mp3"
+  },
+  "mercado/b2-pan": {
+   "hash": "b8a04ceb0a06127237cf",
+   "seconds": 66.06,
+   "src": "/audio/escucha-3d/mercado-b2-pan.mp3"
+  },
+  "mercado/b2-pescado": {
+   "hash": "922fdb54a2859c7418d0",
+   "seconds": 66.15,
+   "src": "/audio/escucha-3d/mercado-b2-pescado.mp3"
+  },
+  "mercado/b2-queso": {
+   "hash": "470258cdd93e030d05d2",
+   "seconds": 64.71,
+   "src": "/audio/escucha-3d/mercado-b2-queso.mp3"
+  },
+  "mercado/b2-rivales": {
+   "hash": "890ed8454eb20a8a2cfb",
+   "seconds": 67.6,
+   "src": "/audio/escucha-3d/mercado-b2-rivales.mp3"
+  },
+  "mercado/b2-tomates": {
+   "hash": "9bd9432e555be5111e2d",
+   "seconds": 61.25,
+   "src": "/audio/escucha-3d/mercado-b2-tomates.mp3"
+  },
+  "mercado/b2-turista": {
+   "hash": "75d574cf97691c4e03c1",
+   "seconds": 61.5,
+   "src": "/audio/escucha-3d/mercado-b2-turista.mp3"
+  },
+  "mercado/b2-vegana": {
+   "hash": "0b452c85104323971c40",
+   "seconds": 68.68,
+   "src": "/audio/escucha-3d/mercado-b2-vegana.mp3"
+  },
+  "mercado/c1-aceitunas": {
+   "hash": "7445ca946f6d8105ba4b",
+   "seconds": 77.15,
+   "src": "/audio/escucha-3d/mercado-c1-aceitunas.mp3"
+  },
+  "mercado/c1-apertura": {
+   "hash": "6d0589113c1a636b2acb",
+   "seconds": 80.71,
+   "src": "/audio/escucha-3d/mercado-c1-apertura.mp3"
+  },
+  "mercado/c1-bar": {
+   "hash": "e8edf7ae3f8f1684f09b",
+   "seconds": 83.99,
+   "src": "/audio/escucha-3d/mercado-c1-bar.mp3"
+  },
+  "mercado/c1-bascula": {
+   "hash": "2356d6ccc99f7175fc34",
+   "seconds": 79.74,
+   "src": "/audio/escucha-3d/mercado-c1-bascula.mp3"
+  },
+  "mercado/c1-carnicero": {
+   "hash": "4f7236f7b13effcdd093",
+   "seconds": 83.2,
+   "src": "/audio/escucha-3d/mercado-c1-carnicero.mp3"
+  },
+  "mercado/c1-chef": {
+   "hash": "e7debb2517000df1a925",
+   "seconds": 78.02,
+   "src": "/audio/escucha-3d/mercado-c1-chef.mp3"
+  },
+  "mercado/c1-cierre": {
+   "hash": "6ca58ab9d0e21115e3c3",
+   "seconds": 74.05,
+   "src": "/audio/escucha-3d/mercado-c1-cierre.mp3"
+  },
+  "mercado/c1-flores": {
+   "hash": "8c8931b429f983df7ab1",
+   "seconds": 84.29,
+   "src": "/audio/escucha-3d/mercado-c1-flores.mp3"
+  },
+  "mercado/c1-loteria": {
+   "hash": "11f5c312f007f5014fbb",
+   "seconds": 77.39,
+   "src": "/audio/escucha-3d/mercado-c1-loteria.mp3"
+  },
+  "mercado/c1-muelle": {
+   "hash": "5306c6a1e75f4368ff25",
+   "seconds": 89.06,
+   "src": "/audio/escucha-3d/mercado-c1-muelle.mp3"
+  },
+  "mercado/c1-oficina": {
+   "hash": "a0e7845aed21fc10654d",
+   "seconds": 83.39,
+   "src": "/audio/escucha-3d/mercado-c1-oficina.mp3"
+  },
+  "mercado/c1-pan": {
+   "hash": "823aef6301caae0eb849",
+   "seconds": 76.74,
+   "src": "/audio/escucha-3d/mercado-c1-pan.mp3"
+  },
+  "mercado/c1-pescado": {
+   "hash": "e950afb329a68e03fa02",
+   "seconds": 84.74,
+   "src": "/audio/escucha-3d/mercado-c1-pescado.mp3"
+  },
+  "mercado/c1-queso": {
+   "hash": "ec98d45dd5b8aa17b4f0",
+   "seconds": 75.71,
+   "src": "/audio/escucha-3d/mercado-c1-queso.mp3"
+  },
+  "mercado/c1-rivales": {
+   "hash": "4c5241d3ba6b0d6f7de5",
+   "seconds": 89.56,
+   "src": "/audio/escucha-3d/mercado-c1-rivales.mp3"
+  },
+  "mercado/c1-tomates": {
+   "hash": "0251e676f7575187d80d",
+   "seconds": 76.7,
+   "src": "/audio/escucha-3d/mercado-c1-tomates.mp3"
+  },
+  "mercado/c1-turista": {
+   "hash": "8d4ec6e2dd05ab1d3f2c",
+   "seconds": 80.55,
+   "src": "/audio/escucha-3d/mercado-c1-turista.mp3"
+  },
+  "mercado/c1-vegana": {
+   "hash": "949dbc28abfb9362b5a1",
+   "seconds": 75.38,
+   "src": "/audio/escucha-3d/mercado-c1-vegana.mp3"
+  },
+  "mercado/c2-aceitunas": {
+   "hash": "1b8e6370efc8ce182863",
+   "seconds": 78.8,
+   "src": "/audio/escucha-3d/mercado-c2-aceitunas.mp3"
+  },
+  "mercado/c2-apertura": {
+   "hash": "55550a5a7ec1894716c8",
+   "seconds": 84.03,
+   "src": "/audio/escucha-3d/mercado-c2-apertura.mp3"
+  },
+  "mercado/c2-bar": {
+   "hash": "f2cd7a44186b1bc68444",
+   "seconds": 79.08,
+   "src": "/audio/escucha-3d/mercado-c2-bar.mp3"
+  },
+  "mercado/c2-bascula": {
+   "hash": "6a3e18c11ccd09f313bc",
+   "seconds": 95.88,
+   "src": "/audio/escucha-3d/mercado-c2-bascula.mp3"
+  },
+  "mercado/c2-carnicero": {
+   "hash": "7f5759c8b54db7e165df",
+   "seconds": 83.63,
+   "src": "/audio/escucha-3d/mercado-c2-carnicero.mp3"
+  },
+  "mercado/c2-chef": {
+   "hash": "547a5af5eda6d6771127",
+   "seconds": 88.25,
+   "src": "/audio/escucha-3d/mercado-c2-chef.mp3"
+  },
+  "mercado/c2-cierre": {
+   "hash": "bb502c2919c8790fe7f5",
+   "seconds": 89.58,
+   "src": "/audio/escucha-3d/mercado-c2-cierre.mp3"
+  },
+  "mercado/c2-flores": {
+   "hash": "d705d8a0095bc29ee37e",
+   "seconds": 86.07,
+   "src": "/audio/escucha-3d/mercado-c2-flores.mp3"
+  },
+  "mercado/c2-loteria": {
+   "hash": "d456856b3adbab253761",
+   "seconds": 85.92,
+   "src": "/audio/escucha-3d/mercado-c2-loteria.mp3"
+  },
+  "mercado/c2-muelle": {
+   "hash": "0a2ffb6db21f36ceef01",
+   "seconds": 86.58,
+   "src": "/audio/escucha-3d/mercado-c2-muelle.mp3"
+  },
+  "mercado/c2-oficina": {
+   "hash": "6c1b5fc6f22abb1cdcf8",
+   "seconds": 93.02,
+   "src": "/audio/escucha-3d/mercado-c2-oficina.mp3"
+  },
+  "mercado/c2-pan": {
+   "hash": "e13524cbaab1a5bb53f4",
+   "seconds": 79.5,
+   "src": "/audio/escucha-3d/mercado-c2-pan.mp3"
+  },
+  "mercado/c2-pescado": {
+   "hash": "bb17d9226ab8951c680d",
+   "seconds": 76.71,
+   "src": "/audio/escucha-3d/mercado-c2-pescado.mp3"
+  },
+  "mercado/c2-queso": {
+   "hash": "d046aaba65e17f3da4e6",
+   "seconds": 80.14,
+   "src": "/audio/escucha-3d/mercado-c2-queso.mp3"
+  },
+  "mercado/c2-rivales": {
+   "hash": "d0535afdc195336bdb89",
+   "seconds": 97.28,
+   "src": "/audio/escucha-3d/mercado-c2-rivales.mp3"
+  },
+  "mercado/c2-tomates": {
+   "hash": "b9972469def5fd754092",
+   "seconds": 76.65,
+   "src": "/audio/escucha-3d/mercado-c2-tomates.mp3"
+  },
+  "mercado/c2-turista": {
+   "hash": "e777053ba134fe966318",
+   "seconds": 83.78,
+   "src": "/audio/escucha-3d/mercado-c2-turista.mp3"
+  },
+  "mercado/c2-vegana": {
+   "hash": "7f5c0449cef467e3a72f",
+   "seconds": 77.55,
+   "src": "/audio/escucha-3d/mercado-c2-vegana.mp3"
+  },
   "mexico/a0-cdmx": {
    "hash": "6e0e64b492f440c8ff15",
    "seconds": 15.52,

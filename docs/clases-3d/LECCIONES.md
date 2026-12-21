@@ -4,6 +4,14 @@ Newest first. Each week: what the critic caught, what to do from the start
 next time, and ideas left for later. Keep it short; promote stable lessons
 into PLAYBOOK.md.
 
+## Semana 8 · 2026-12-21 · Sábado en el mercado (612)
+
+- **Lógica de las premisas**: un reloj adelantado que se pone en hora hace que la gente se sienta temprano, no tarde. El crítico lo cazó; se dio vuelta a «siete minutos atrasado». Revisar causa y efecto de la premisa antes de escribir los siete niveles.
+- **C1 no es B2 reescrito**: 21 preguntas casi copiadas entre niveles; escribir C1 desde cero.
+- **Sí/no desde B1**: los C2 «tesis» salían como «¿Merece…?», «¿Está condenado…?»; abrirlas con qué/cómo/hasta qué punto.
+- **ID**: la clásica diaria tomó el 611 el mismo día; mirar el catálogo de main justo antes del PR.
+- **Límite de uso**: dos creadores se cortaron; commitear y pushear cada nivel apenas está.
+
 ## Semana 7 · 2026-12-14 · La Noche de los Museos (606)
 
 - **Infancia sin género**: «de niño», «de pequeña» en preguntas al alumno le dan género; usar «en tu infancia». Ahora lo frena el guard del check de la clase (`CHILD_YOU`).

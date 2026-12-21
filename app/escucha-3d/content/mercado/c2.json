@@ -1,0 +1,1958 @@
+{
+  "game": "mercado",
+  "level": "C2",
+  "items": [
+    {
+      "id": "apertura",
+      "title": "Crónica de un minuto perdido",
+      "place": "La entrada principal, bajo el reloj",
+      "context": "Una joven que colecciona sonidos graba una crónica para su archivo antes de que se abran las puertas.",
+      "speakers": [
+        {
+          "name": "Lidia",
+          "country": "Argentina",
+          "voice": "es-AR-ElenaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Sábado, seis y media de la mañana, entrada principal del Mercado Central. Grabo esto porque hoy ha ocurrido algo que, en ciento veinte años, no había ocurrido nunca: el reloj de la fachada marca la hora exacta. Lo digo así, y parece una buena noticia. No lo es. Desde 1906 ese reloj ha ido siete minutos por detrás, por decisión del primer administrador, un hombre que, según cuentan, prefería que ningún cliente encontrara la persiana bajada. Anoche, un técnico municipal que venía a revisar la instalación eléctrica decidió, motu proprio, corregir lo que él consideraba una anomalía."
+        },
+        {
+          "s": 0,
+          "text": "Escuchen el efecto. Ese golpe metálico es Benito, que ha descargado el hielo a toda prisa creyendo que llegaba tarde. Esa voz que protesta es la de Matías, que lleva cincuenta años llegando a las seis y veinticinco y hoy, en su último día, se siente impuntual por primera vez. Y ese silencio, el que viene ahora, es el de Rosario, la administradora, mirando el reloj con los brazos cruzados. Mi abuela dice que los lugares también tienen manías, y que quitárselas es como quitarle a alguien el acento. No sé si tiene razón. Lo que sé es que hoy el mercado suena distinto: suena a prisa, y este mercado nunca ha tenido prisa. Tenía siete minutos de calma sobre el resto de la ciudad."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué motivo se atribuye al primer administrador?",
+          "options": [
+            "Ahorrar electricidad en las horas de más consumo del día",
+            "Seguir la hora de Madrid, que entonces era distinta",
+            "Evitar que los vendedores llegaran agobiados"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué tono tiene la expresión «motu proprio» aplicada al técnico?",
+          "options": [
+            "Elogioso: actuó con iniciativa",
+            "Crítico: actuó sin que nadie se lo pidiera",
+            "Neutro, puramente técnico"
+          ],
+          "answer": 1,
+          "infer": true
+        },
+        {
+          "q": "¿Qué comunica el silencio de Rosario, según la narradora?",
+          "options": [
+            "Una aprobación tranquila",
+            "Un desacuerdo contenido",
+            "Que no ha visto el reloj"
+          ],
+          "answer": 1,
+          "infer": true
+        },
+        {
+          "q": "¿Cómo describe la cronista el sonido del mercado hoy?",
+          "options": [
+            "Más alegre que de costumbre",
+            "Exactamente igual que siempre",
+            "Precipitado, algo ajeno a su carácter"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué «manías» de un lugar que conoces defenderías frente a quien pretenda normalizarlas?",
+          "model": "La campana del colegio de mi barrio suena dos minutos tarde desde siempre, y ya nadie la oiría bien si fuera puntual."
+        },
+        {
+          "q": "¿En qué medida el sonido de un espacio forma parte de su identidad?",
+          "model": "Muchísimo: reconozco mi calle con los ojos cerrados por el eco de las persianas y el autobús."
+        },
+        {
+          "q": "¿Qué opinas de quien corrige una irregularidad sin preguntar por qué existe?",
+          "model": "Me parece una forma de arrogancia: presupone que lo distinto es siempre un error."
+        }
+      ],
+      "gaps": "un hombre que, según cuentan, prefería que ningún [cliente] encontrara la [persiana] [bajada]. Anoche, un [técnico] municipal",
+      "glossary": [
+        {
+          "word": "la persiana",
+          "meaning": "cierre metálico de una tienda o un puesto"
+        },
+        {
+          "word": "motu proprio",
+          "meaning": "por iniciativa propia"
+        },
+        {
+          "word": "manías",
+          "meaning": "costumbres raras"
+        }
+      ]
+    },
+    {
+      "id": "pescado",
+      "title": "Elogio del intermediario",
+      "place": "La pescadería, junto al hielo",
+      "context": "Un pescadero graba un audio para su mujer mientras pica hielo antes de abrir.",
+      "speakers": [
+        {
+          "name": "Benito",
+          "country": "Cuba",
+          "voice": "es-CU-ManuelNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Marta, te grabo esto porque si te lo digo en persona me lo vas a discutir. Hoy Chelo me ha preguntado qué hacer con la sepia y he estado a punto de soltarle la verdad, que en treinta y un años no he probado ni una espina, que el paladar de esta pescadería eres tú y que yo soy, como mucho, el altavoz. Y me he quedado pensando. Toda la vida he creído que eso era un engaño. Hoy, con la despedida de Matías, que va a leer listas de la compra en vez de un discurso, empiezo a pensar que no."
+        },
+        {
+          "s": 0,
+          "text": "Mira: yo sé distinguir un besugo de ayer de uno de anteayer con solo mirarle el ojo. Sé quién viene a por merluza para un enfermo y quién la quiere para presumir delante de la suegra. Eso no lo sabes tú. Tú sabes qué hacer con ella cuando llega a casa. Entre los dos hacemos una cosa completa, como esos matrimonios de antes que firmaban con un solo apellido. Lo que te quiero proponer es que dejemos de esconderlo. Que el cartel diga «Pescados Benito y Marta». Que cuando una clienta me pregunte a qué sabe el rape, yo le diga: «Eso, señora, se lo cuenta mi mujer, que es la que sabe». Me da vértigo, no te creas. Pero más vértigo me da seguir treinta años más haciendo de actor."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Por qué graba Benito un audio en vez de hablar con Marta?",
+          "options": [
+            "Porque ella está de viaje",
+            "Para evitar que lo interrumpa",
+            "Porque no tiene tiempo esta noche"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué cambia en la opinión de Benito a partir de la despedida de Matías?",
+          "options": [
+            "Decide dejar la pescadería",
+            "Se convence de que debe aprender a cocinar pescado cuanto antes",
+            "Ve su papel como complementario, no como fraude"
+          ],
+          "answer": 2,
+          "infer": true
+        },
+        {
+          "q": "¿Qué implica la comparación con los matrimonios «de antes»?",
+          "options": [
+            "Que su matrimonio es antiguo",
+            "Que el mérito de ella quedó oculto",
+            "Que quiere casarse otra vez"
+          ],
+          "answer": 1,
+          "infer": true
+        },
+        {
+          "q": "¿Qué propone Benito concretamente?",
+          "options": [
+            "Cambiar el nombre del puesto",
+            "Contratar a Marta como dependienta los sábados",
+            "Cerrar los sábados para pasar más tiempo en casa"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Cuándo deja de ser un engaño atribuirse públicamente un saber compartido?",
+          "model": "Cuando se reconoce abiertamente la parte del otro y nadie actúa como si fuera un genio solitario."
+        },
+        {
+          "q": "¿Qué trabajos invisibles sostienen la reputación de otras personas en tu entorno?",
+          "model": "Las secretarias de los médicos de mi pueblo: ellas conocen a cada paciente mejor que el propio médico."
+        },
+        {
+          "q": "¿Qué riesgos tiene hacer pública una colaboración que siempre se ocultó?",
+          "model": "Que la gente sienta que la han engañado, aunque el resultado haya sido siempre bueno."
+        }
+      ],
+      "gaps": "yo sé distinguir un [besugo] de ayer de uno de [anteayer] con solo mirarle el [ojo]. Sé quién viene a por [merluza] para un enfermo",
+      "glossary": [
+        {
+          "word": "paladar",
+          "meaning": "capacidad de apreciar sabores"
+        },
+        {
+          "word": "besugo",
+          "meaning": "pescado de mar"
+        },
+        {
+          "word": "presumir",
+          "meaning": "mostrar algo para que otros lo admiren"
+        },
+        {
+          "word": "vértigo",
+          "meaning": "miedo, sensación de caer"
+        }
+      ]
+    },
+    {
+      "id": "muelle",
+      "title": "Reglamento para un perro",
+      "place": "El muelle de carga",
+      "context": "En una reunión improvisada en la rampa, un quesero lee la nota de la veterinaria y el mozo del muelle añade algo.",
+      "speakers": [
+        {
+          "name": "Fausto",
+          "country": "Uruguay",
+          "voice": "es-UY-MateoNeural"
+        },
+        {
+          "name": "Wilson",
+          "country": "Ecuador",
+          "voice": "es-EC-LuisNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Antes de que hable la doctora, quiero leer lo que ha escrito, porque se fue corriendo a otra urgencia. Dice así: «Lucero presenta un sobrepeso del treinta por ciento. No es culpa de nadie en particular y es culpa de todos en general. Catorce personas le dan de comer porque cada una cree ser la única. Les pido que entiendan que, para un perro, el cariño no se mide en cortezas de queso». Eso va por mí, supongo."
+        },
+        {
+          "s": 1,
+          "text": "Y por mí, que le daba el pico del jamón. Pero hay algo más que no está en la nota. Esta mañana he ido a la dirección del collar. Vive allí una señora de ochenta y tantos años, doña Petra. Lleva tres semanas sin dormir bien, buscándolo por todo el barrio. Cuando le he dicho dónde estaba, se ha quedado callada mucho rato y luego me ha preguntado si aquí lo trataban bien."
+        },
+        {
+          "s": 0,
+          "text": "¿Y qué le has contestado?"
+        },
+        {
+          "s": 1,
+          "text": "La verdad: que demasiado bien. Entonces ha hecho algo que no esperaba. Me ha dicho que no se lo lleva. Que en su piso de cuarenta metros el perro estaba triste y que aquí lo había visto, desde lejos, mover la cola como cuando era cachorro. Solo ha puesto dos condiciones: venir a sentarse con él los sábados, y que alguien con autoridad le imponga una dieta. Así que propongo que la autoridad sea un calendario, colgado en la nevera común, firmado por los catorce."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Quién lee el diagnóstico de la veterinaria?",
+          "options": [
+            "La propia veterinaria, antes de irse",
+            "La administradora, desde la oficina",
+            "Un vendedor de quesos"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué matiz introduce la nota con «no es culpa de nadie en particular»?",
+          "options": [
+            "Reparte la responsabilidad sin señalar culpables",
+            "Exculpa por completo a los vendedores",
+            "Acusa directamente a Wilson y al resto de los vendedores del muelle"
+          ],
+          "answer": 0,
+          "infer": true
+        },
+        {
+          "q": "¿Qué revela el largo silencio de doña Petra?",
+          "options": [
+            "Un enfado repentino con Wilson por haberse llevado al perro",
+            "Que no lo había entendido",
+            "Una decisión difícil que estaba tomando"
+          ],
+          "answer": 2,
+          "infer": true
+        },
+        {
+          "q": "¿Qué papel tendrá el calendario?",
+          "options": [
+            "Anotar las visitas de doña Petra",
+            "Hacer de autoridad compartida",
+            "Controlar los horarios del muelle"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Cómo se reparte la responsabilidad cuando un daño es la suma de muchos gestos bienintencionados?",
+          "model": "A partes iguales, y la solución también debe ser común; buscar un culpable solo divide."
+        },
+        {
+          "q": "¿Qué grado de renuncia implica el amor verdadero hacia quien depende de ti?",
+          "model": "El de aceptar que su bienestar a veces está lejos de ti, por mucho que duela."
+        },
+        {
+          "q": "¿Qué normas comunitarias funcionan mejor cuando no dependen de una sola persona?",
+          "model": "Los turnos de limpieza o de cuidado, cuando están visibles y firmados por todos."
+        }
+      ],
+      "gaps": "Catorce personas le dan de [comer] porque cada una cree ser la [única]. Les pido que entiendan que, para un perro, el [cariño] no se mide en [cortezas]",
+      "glossary": [
+        {
+          "word": "sobrepeso",
+          "meaning": "peso mayor del adecuado"
+        },
+        {
+          "word": "cortezas",
+          "meaning": "parte dura exterior del queso"
+        },
+        {
+          "word": "cachorro",
+          "meaning": "perro muy joven"
+        },
+        {
+          "word": "imponga",
+          "meaning": "obligue a cumplir"
+        }
+      ]
+    },
+    {
+      "id": "pan",
+      "title": "Lo que se reparte",
+      "place": "La panadería",
+      "context": "Un panadero argentino se dirige a los vecinos que han llenado su mostrador de tarros.",
+      "speakers": [
+        {
+          "name": "Ezequiel",
+          "country": "Argentina",
+          "voice": "es-AR-TomasNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Vecinos, déjenme hablar un minuto, que si no lo digo ahora no lo digo nunca. Esta mañana, a las seis menos cuarto, mi aprendiz confundió el frasco de la masa madre con uno de agua sucia y lo tiró por el fregadero. Esa masa la trajo mi abuelo de Rosario, Argentina, en 1946, envuelta en un pañuelo dentro de la maleta. Durante setenta y ocho años la hemos alimentado como a un miembro más de la familia. Cuando la vi irse por el desagüe, me pareció que se me iba también el abuelo."
+        },
+        {
+          "s": 0,
+          "text": "Pero hay algo que yo había olvidado y que ustedes no. A lo largo de los años, muchos de ustedes me pidieron un poquito para hacer pan en casa, y yo se lo daba sin darle importancia, como quien regala un esqueje. Hoy han vuelto once tarros. Once versiones de la misma masa: la de Inés, que la alimenta con harina de centeno; la de Azucena, que ha sobrevivido a dos mudanzas; la del chico del taller, que le pone música. Ninguna es idéntica a la original, y sin embargo todas lo son. Lo que quiero decir es que lo que uno reparte no se pierde, se transforma. Nacho, no te escondas: vas a mezclar las once y vas a empezar una masa nueva. Y la vas a regalar cada vez que alguien te la pida. Esa es tu penitencia y tu herencia."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cómo llegó la masa original a la ciudad?",
+          "options": [
+            "En un barco de mercancías desde Buenos Aires",
+            "Por correo certificado desde Argentina",
+            "En el equipaje de un abuelo"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué sugiere la expresión «como quien regala un esqueje»?",
+          "options": [
+            "Que cobraba por ella",
+            "Que solo la daba a amigos",
+            "Que lo hacía sin pensar en su valor"
+          ],
+          "answer": 2,
+          "infer": true
+        },
+        {
+          "q": "¿Qué paradoja plantea Ezequiel sobre las once versiones?",
+          "options": [
+            "Son mejores que la original",
+            "Son distintas y a la vez la misma masa",
+            "Ninguna sirve para hacer pan"
+          ],
+          "answer": 1,
+          "infer": true
+        },
+        {
+          "q": "¿Qué tarea impone a Nacho?",
+          "options": [
+            "Pagar con su sueldo todo el daño que ha causado",
+            "Crear una masa nueva y compartirla",
+            "Trabajar gratis en la panadería durante un mes"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Por qué la transmisión de un legado puede depender más de la generosidad que de la custodia?",
+          "model": "Porque lo que se guarda en un solo lugar puede perderse en un accidente; lo repartido sobrevive."
+        },
+        {
+          "q": "¿Cómo convertirías un error grave de un aprendiz en una responsabilidad formativa?",
+          "model": "Le daría una tarea que repare el daño y que le obligue a entender lo que se ha perdido."
+        },
+        {
+          "q": "¿Qué objeto de tu familia lleva consigo una historia migratoria?",
+          "model": "Una cuchara de madera que mi bisabuela trajo de Galicia cuando emigró a Buenos Aires."
+        }
+      ],
+      "gaps": "la de Inés, que la alimenta con harina de [centeno]; la de Azucena, que ha [sobrevivido] a dos [mudanzas]; la del chico del [taller], que le pone música",
+      "glossary": [
+        {
+          "word": "desagüe",
+          "meaning": "tubo por donde se va el agua"
+        },
+        {
+          "word": "esqueje",
+          "meaning": "trozo de planta para plantar otra"
+        },
+        {
+          "word": "centeno",
+          "meaning": "cereal de harina oscura"
+        },
+        {
+          "word": "penitencia",
+          "meaning": "castigo para reparar una falta"
+        }
+      ]
+    },
+    {
+      "id": "rivales",
+      "title": "Alegato por la columna",
+      "place": "Los puestos veintidós y veintitrés",
+      "context": "Una vendedora mexicana defiende su solicitud ante la administradora, con un vendedor chileno escuchando al lado.",
+      "speakers": [
+        {
+          "name": "Consuelo",
+          "country": "México",
+          "voice": "es-MX-DaliaNeural"
+        },
+        {
+          "name": "Rosario",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        },
+        {
+          "name": "Teodoro",
+          "country": "Chile",
+          "voice": "es-CL-LorenzoNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Rosario, voy a ser breve, aunque usted sabe que no lo soy nunca. He solicitado el puesto cuarenta y uno para el señor de al lado, cuyo nombre no pronunciaré por higiene emocional. Lleva veinte años vendiendo pegado a una columna que le roba la luz y la mitad de los clientes. Sus lechugas parecen tristes. No lo están: es la sombra. Y no hay derecho a que un producto bueno parezca malo por culpa de la arquitectura."
+        },
+        {
+          "s": 1,
+          "text": "Consuelo, el señor de al lado ha solicitado el mismo puesto para usted. Alega que sus chiles necesitan sol."
+        },
+        {
+          "s": 0,
+          "text": "¿Eso ha alegado? Qué atrevimiento. Mis chiles están perfectamente."
+        },
+        {
+          "s": 2,
+          "text": "Necesitan sol. Y ella también. Lo puse en la carta y lo mantengo."
+        },
+        {
+          "s": 0,
+          "text": "Ya salió. Treinta años callado y ahora se pone poético por escrito."
+        },
+        {
+          "s": 1,
+          "text": "Les recuerdo que el reglamento adjudica el puesto a la solicitud más antigua. La del señor de al lado llegó primero, de modo que, técnicamente, el puesto es de usted, Consuelo, porque él lo pidió para usted antes de que usted lo pidiera para él. También les recuerdo que el reglamento permite la titularidad compartida. No exige que los titulares se hablen. Solo que firmen."
+        },
+        {
+          "s": 2,
+          "text": "Firmar juntos. Ya lo hicimos una vez. Acabó en un juzgado."
+        },
+        {
+          "s": 0,
+          "text": "Acabó en un juzgado porque firmamos sin leer. Esta vez, Rosario, léanos usted la letra pequeña. En voz alta. Y despacio."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Por qué, según Consuelo, las lechugas parecen tristes?",
+          "options": [
+            "Porque son de mala calidad",
+            "Porque Teodoro no las cuida",
+            "Por falta de luz"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué revela la expresión «por higiene emocional»?",
+          "options": [
+            "Que evita, con ironía, nombrar a su ex",
+            "Que tiene una enfermedad",
+            "Que no recuerda su nombre"
+          ],
+          "answer": 0,
+          "infer": true
+        },
+        {
+          "q": "¿Qué indica la última intervención de Consuelo?",
+          "options": [
+            "Que rechaza el acuerdo",
+            "Que está dispuesta a intentarlo con cautela",
+            "Que quiere un abogado"
+          ],
+          "answer": 1,
+          "infer": true
+        },
+        {
+          "q": "¿Qué dice el reglamento sobre compartir el puesto?",
+          "options": [
+            "Lo prohíbe expresamente en uno de sus artículos",
+            "Exige que los titulares convivan y se hablen",
+            "Solo exige que ambos firmen"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué papel cumple la ironía en la comunicación entre dos personas con un pasado doloroso?",
+          "model": "Sirve de escudo: permite decir lo que importa sin quedar del todo expuesto."
+        },
+        {
+          "q": "¿Qué dice de una relación que dos personas se protejan sin admitirlo?",
+          "model": "Que el afecto ha sobrevivido al conflicto, aunque el orgullo no le deje hablar."
+        },
+        {
+          "q": "¿Qué condiciones harían posible una colaboración entre antiguos socios enfrentados?",
+          "model": "Reglas claras por escrito, un mediador y un objetivo que a los dos les importe."
+        }
+      ],
+      "gaps": "Sus [lechugas] parecen tristes. No lo están: es la [sombra]. Y no hay [derecho] a que un producto bueno parezca malo por culpa de la [arquitectura]",
+      "glossary": [
+        {
+          "word": "alega",
+          "meaning": "presenta como razón"
+        },
+        {
+          "word": "atrevimiento",
+          "meaning": "falta de vergüenza"
+        },
+        {
+          "word": "adjudica",
+          "meaning": "asigna oficialmente"
+        },
+        {
+          "word": "titularidad",
+          "meaning": "condición de propietario oficial"
+        }
+      ]
+    },
+    {
+      "id": "tomates",
+      "title": "Ver con las yemas",
+      "place": "El pasillo de las verduras",
+      "context": "Una antigua vendedora con problemas de vista explica a un grupo de clientes cómo elige lo que compra.",
+      "speakers": [
+        {
+          "name": "Dolores",
+          "country": "Colombia",
+          "voice": "es-CO-SalomeNeural"
+        },
+        {
+          "name": "Iker",
+          "country": "Perú",
+          "voice": "es-PE-AlexNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Acérquense, que no muerdo. El niño me ha pedido que les explique cómo compro, porque hay un cartel que dice «Se ruega no tocar el género» y algunos me miran como si fuera una ladrona. Tengo setenta y nueve años y un glaucoma que me ha dejado los ojos para distinguir sombras y poco más. Trabajé… bueno, he trabajado en este pasillo cuarenta años, y sé que el cartel tiene razón: la gente aprieta la fruta con el pulgar como si buscara un timbre, y luego nadie la quiere."
+        },
+        {
+          "s": 0,
+          "text": "Pero yo no aprieto. Fíjense. Se pone la mano abierta, sin fuerza, como si saludaran a un pájaro dormido. Con la palma y las yemas se nota si la piel está tensa o arrugada, si hay un golpe por dentro, si la pieza está más fría que sus vecinas, que eso es señal de que viene de cámara y no del campo. Y luego se huele por el tallo, que es por donde habla la planta."
+        },
+        {
+          "s": 1,
+          "text": "Abuela, cuéntales lo de los vendedores."
+        },
+        {
+          "s": 0,
+          "text": "Ah, sí. Cuando no veía bien, me ofrecían ayuda. «Señora, este está buenísimo». Y yo pensaba: este quiere colocarme lo de anteayer. No es maldad; es oficio. Por eso prefiero mis manos. Las manos no tienen nada que vender."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿A qué compara Dolores el gesto de quien aprieta la fruta?",
+          "options": [
+            "A saludar a un pájaro",
+            "A llamar a un timbre",
+            "A tocar el piano"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué sugiere Dolores con «no es maldad; es oficio»?",
+          "options": [
+            "Que es normal que un vendedor intente colocar su género",
+            "Que los vendedores son deshonestos por naturaleza y nunca dicen la verdad",
+            "Que ella nunca hizo eso cuando vendía"
+          ],
+          "answer": 0,
+          "infer": true
+        },
+        {
+          "q": "¿Por qué se corrige Dolores al hablar de su pasado?",
+          "options": [
+            "Por un matiz de tiempo verbal",
+            "Porque miente sobre los años que ha trabajado en el pasillo",
+            "Porque olvida el año"
+          ],
+          "answer": 0,
+          "infer": true
+        },
+        {
+          "q": "¿Qué indica, según Dolores, una pieza más fría que las demás?",
+          "options": [
+            "Que está podrida por dentro, aunque no se note",
+            "Que es de temporada y viene directa del campo",
+            "Que ha estado en cámara"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué ocurre cuando una norma pensada para la mayoría excluye sin querer a una minoría?",
+          "model": "La norma pierde legitimidad; hay que reescribirla incluyendo a quien deja fuera."
+        },
+        {
+          "q": "¿Hasta qué punto confías en la recomendación de quien gana dinero con tu decisión?",
+          "model": "Con reservas: la escucho, pero contrasto con alguien que no tenga nada que ganar."
+        },
+        {
+          "q": "¿Qué saber sensorial has aprendido de alguien mayor que hoy casi nadie practica?",
+          "model": "Reconocer si va a llover por el olor de la tierra, como hacía mi abuelo en el pueblo."
+        }
+      ],
+      "gaps": "Con la palma y las yemas se nota si la piel está [tensa] o [arrugada], si hay un [golpe] por dentro, si la pieza está más [fría] que sus vecinas",
+      "glossary": [
+        {
+          "word": "yemas",
+          "meaning": "puntas de los dedos"
+        },
+        {
+          "word": "pulgar",
+          "meaning": "dedo gordo"
+        },
+        {
+          "word": "tallo",
+          "meaning": "parte de la planta que une la fruta a la rama"
+        },
+        {
+          "word": "colocarme",
+          "meaning": "venderme algo malo"
+        }
+      ]
+    },
+    {
+      "id": "turista",
+      "title": "Vendedora a vendedora",
+      "place": "El puesto de las frutas tropicales",
+      "context": "Por videollamada, una anciana panameña conversa con una vendedora del mercado mientras su hijo sostiene el teléfono.",
+      "speakers": [
+        {
+          "name": "Gilberto",
+          "country": "Panamá",
+          "voice": "es-PA-RobertoNeural"
+        },
+        {
+          "name": "Consuelo",
+          "country": "México",
+          "voice": "es-MX-DaliaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Mamá, te paso con Consuelo. Ella vende chiles, pero dice que de mangos sabe más que yo, cosa que tampoco es difícil."
+        },
+        {
+          "s": 1,
+          "text": "Doña Nidia, buenos días. Su hijo me ha contado que usted vendió fruta cuarenta años en el mercado de su barrio. Le confieso que me imaginaba a alguien más seria. Tiene usted cara de regatear muy bien."
+        },
+        {
+          "s": 0,
+          "text": "Dice que gracias, que regateaba como nadie, pero que nunca a una madre con niños."
+        },
+        {
+          "s": 1,
+          "text": "Eso es tener oficio. Mire, le enseño el mango que su hijo ha elegido. ¿Lo ve? Está pintón por fuera, pero por el pezón no huele a nada. Este lo cortaron con prisas. ¿Usted qué haría?"
+        },
+        {
+          "s": 0,
+          "text": "Dice que lo dejes dos días al lado de un plátano maduro, envuelto en papel de periódico, y que si no huele al tercero, se lo des a los pájaros."
+        },
+        {
+          "s": 1,
+          "text": "Pues fíjese, eso mismo hacía mi abuela en Puebla. Con aguacates. Dos mujeres que no se conocían, en dos continentes, con el mismo truco. Doña Nidia, cuando su hijo se suba al barco, ¿me permite que le escriba? Quiero preguntarle cosas que aquí ya no sabe nadie."
+        },
+        {
+          "s": 0,
+          "text": "Dice que sí. Y que, por favor, no le digas a nadie que se le ha escapado una lágrima, que ella era la dura del mercado."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué principio seguía doña Nidia al regatear?",
+          "options": [
+            "No bajar nunca de un precio",
+            "No hacerlo con madres de niños",
+            "Regatear solo con turistas"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué pretende Consuelo con su comentario sobre la cara de doña Nidia?",
+          "options": [
+            "Criticar su forma de vender",
+            "Romper el hielo con un elogio humorístico",
+            "Preguntar por su edad"
+          ],
+          "answer": 1,
+          "infer": true
+        },
+        {
+          "q": "¿Qué revela el ruego final de doña Nidia?",
+          "options": [
+            "Miedo a que los vendedores de aquí la engañen",
+            "Enfado con su hijo por llamarla tan temprano",
+            "Pudor ante su propia emoción"
+          ],
+          "answer": 2,
+          "infer": true
+        },
+        {
+          "q": "¿Qué truco comparten las dos mujeres?",
+          "options": [
+            "Guardar la fruta en la nevera",
+            "Cortarla antes de tiempo",
+            "Madurar fruta junto a otra pieza madura"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué tiene de particular la complicidad entre personas del mismo oficio que no se conocen?",
+          "model": "Que no necesita presentaciones: el lenguaje del trabajo compartido crea confianza en segundos."
+        },
+        {
+          "q": "¿Qué saberes de oficio desaparecen cuando no hay quien los pregunte?",
+          "model": "Los trucos de los artesanos, que nunca se escribieron porque se aprendían mirando."
+        },
+        {
+          "q": "¿Por qué algunas personas se avergüenzan de mostrar emoción en público?",
+          "model": "Porque construyeron su autoridad sobre la imagen de alguien que nunca se quiebra."
+        }
+      ],
+      "gaps": "Está [pintón] por fuera, pero por el [pezón] no huele a nada. Este lo [cortaron] con [prisas]",
+      "glossary": [
+        {
+          "word": "regatear",
+          "meaning": "discutir el precio para bajarlo"
+        },
+        {
+          "word": "pintón",
+          "meaning": "que empieza a madurar, con color"
+        },
+        {
+          "word": "pezón",
+          "meaning": "punto donde la fruta se une al árbol"
+        },
+        {
+          "word": "dura",
+          "meaning": "persona fuerte que no muestra emociones"
+        }
+      ]
+    },
+    {
+      "id": "vegana",
+      "title": "Una foto en mano",
+      "place": "La charcutería, entre los jamones",
+      "context": "Una cocinera habla para sí misma ante la entrada de la charcutería, con un paquete en la mano.",
+      "speakers": [
+        {
+          "name": "Itziar",
+          "country": "España",
+          "voice": "es-ES-XimenaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Venga, Itziar. Son treinta metros. Doscientos jamones colgados como un bosque al revés y treinta metros de pasillo. Doce años de vegana y doce años dando la vuelta por la calle para no pasar por aquí. A los demás les cuento que es por coherencia, y lo es, pero no del todo. La otra parte es que mi padre tenía un asador en Bilbao, y yo hice los deberes durante toda mi infancia con este olor metido en el jersey. Cuando lo huelo, vuelve todo: su delantal, su risa, la manera de afilar el cuchillo antes de cortar. Y vuelve también que ya no está."
+        },
+        {
+          "s": 0,
+          "text": "Hoy no hay alternativa. El pasillo central está cerrado por la pintura, y este paquete tiene que llegar a Matías en mano, no por mensajero. Es una foto de su primer día, de 1976, con veintidós años y un bigote de película. La encontró mi abuela entre sus papeles. Matías fue el único carnicero que le fiaba cuando mi abuelo se quedó sin trabajo, y ella no lo ha olvidado nunca. Así que esto no va de mí. Va de una deuda de hace cuarenta años que me toca saldar a mí. Respira. Mira al suelo. Y si lloras, que sea en el último jamón, que ahí ya no te ve nadie."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué razón admite Itziar ocultar a los demás?",
+          "options": [
+            "Una alergia alimentaria",
+            "Un conflicto con los charcuteros del mercado",
+            "Un recuerdo familiar doloroso"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué indica la expresión «un bosque al revés»?",
+          "options": [
+            "Una imagen de los jamones colgando del techo",
+            "Que el pasillo está tan desordenado que parece un bosque salvaje",
+            "Que hay árboles en el mercado"
+          ],
+          "answer": 0,
+          "infer": true
+        },
+        {
+          "q": "¿Por qué dice Itziar que «esto no va de mí»?",
+          "options": [
+            "Para culpar a su abuela",
+            "Porque no quiere entregar nada",
+            "Para centrarse en la deuda de gratitud"
+          ],
+          "answer": 2,
+          "infer": true
+        },
+        {
+          "q": "¿Qué hizo Matías por la familia de Itziar?",
+          "options": [
+            "Venderles a crédito en tiempos difíciles",
+            "Darles trabajo en la carnicería",
+            "Prestarles el puesto"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Hasta qué punto las convicciones que defendemos en público ocultan motivos más íntimos?",
+          "model": "Casi siempre hay una mezcla: la convicción es real, pero suele apoyarse en una historia personal."
+        },
+        {
+          "q": "¿Qué deudas de gratitud se transmiten de una generación a otra en tu familia?",
+          "model": "Mi familia sigue invitando cada año a la vecina que cuidó de mi madre cuando enfermó."
+        },
+        {
+          "q": "¿Qué estrategias mentales usas para atravesar un lugar que te remueve?",
+          "model": "Me fijo en un objetivo concreto y me repito por qué estoy allí."
+        }
+      ],
+      "gaps": "Matías fue el único [carnicero] que le [fiaba] cuando mi abuelo se quedó sin [trabajo], y ella no lo ha [olvidado] nunca",
+      "glossary": [
+        {
+          "word": "coherencia",
+          "meaning": "actuar según lo que se piensa"
+        },
+        {
+          "word": "afilar",
+          "meaning": "hacer que un cuchillo corte más"
+        },
+        {
+          "word": "fiaba",
+          "meaning": "vendía sin cobrar en el momento"
+        },
+        {
+          "word": "saldar",
+          "meaning": "pagar del todo una deuda"
+        }
+      ]
+    },
+    {
+      "id": "queso",
+      "title": "Discurso de un jurado",
+      "place": "La quesería",
+      "context": "Un quesero uruguayo habla ante los vecinos reunidos para un concurso.",
+      "speakers": [
+        {
+          "name": "Fausto",
+          "country": "Uruguay",
+          "voice": "es-UY-MateoNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Buenos días, vecinos. Antes de anunciar el queso con más carácter de este año, tengo que hacer una confesión que llevo dos años ensayando delante del espejo. Lo digo por fin, y miren: no se ha caído el techo. Después de una gripe, en el invierno de hace dos años, me quedé sin olfato. Del todo. No huelo el queso azul, ni el ahumado, ni el café que me trae Chelo cada mañana. Durante este tiempo he vendido queso a ciegas, o, mejor dicho, a nariz tapada."
+        },
+        {
+          "s": 0,
+          "text": "Ustedes se preguntarán cómo. Les explico mi método, que no tiene nada de científico. Primero, la textura: cómo cede la pasta bajo el dedo, si se desmorona o se estira. Segundo, el sonido del cuchillo, que en un queso curado cruje y en uno tierno se hunde con un suspiro. Y tercero, y esto es lo esencial, sus caras. Cuando alguien prueba un queso con verdadero carácter, pasa por tres estados en menos de dos segundos: recelo, sorpresa y una especie de rendición. Esa rendición es lo que he estado vendiendo. En dos años, ni una sola devolución. Así que no voy a pedir perdón. Voy a pedir otra cosa: que hoy el jurado sean ustedes. Yo solo miraré."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuándo perdió Fausto el olfato?",
+          "options": [
+            "El año pasado, en verano",
+            "Hace diez años",
+            "Hace dos inviernos"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué intención tiene la corrección «a nariz tapada»?",
+          "options": [
+            "Explicar una técnica médica",
+            "Disculparse formalmente",
+            "Dar un toque de humor a su confesión"
+          ],
+          "answer": 2,
+          "infer": true
+        },
+        {
+          "q": "¿Qué decide Fausto al final, en lugar de disculparse?",
+          "options": [
+            "Retirarse del concurso y entregar el premio a otro",
+            "Ceder la decisión al público",
+            "Cerrar la quesería después de este último sábado"
+          ],
+          "answer": 1,
+          "infer": true
+        },
+        {
+          "q": "¿Cómo suena, según Fausto, el cuchillo en un queso curado?",
+          "options": [
+            "Cruje",
+            "Se hunde con un suspiro",
+            "No hace ningún ruido"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué legitimidad tiene un experto que ha perdido el sentido que, en teoría, define su oficio?",
+          "model": "Toda la que le den sus resultados; la experiencia se apoya en muchos sentidos, no en uno solo."
+        },
+        {
+          "q": "¿Por qué confesar algo tras años de silencio puede liberar y a la vez inquietar?",
+          "model": "Libera porque acaba con el secreto, e inquieta porque no controlas cómo reaccionarán los demás."
+        },
+        {
+          "q": "¿En qué situaciones has leído las caras de los demás para tomar una decisión?",
+          "model": "En reuniones de trabajo: cuando nadie habla, las caras dicen si una propuesta ha convencido."
+        }
+      ],
+      "gaps": "Primero, la [textura]: cómo cede la [pasta] bajo el dedo, si se [desmorona] o se [estira]",
+      "glossary": [
+        {
+          "word": "ahumado",
+          "meaning": "tratado con humo"
+        },
+        {
+          "word": "se desmorona",
+          "meaning": "se rompe en trozos pequeños"
+        },
+        {
+          "word": "recelo",
+          "meaning": "desconfianza"
+        },
+        {
+          "word": "rendición",
+          "meaning": "momento en que alguien deja de resistirse"
+        }
+      ]
+    },
+    {
+      "id": "chef",
+      "title": "Fe de erratas televisiva",
+      "place": "El puesto de especias",
+      "context": "Un cocinero de televisión ensaya una introducción nueva con su productora, por teléfono, escondido tras unos sacos.",
+      "speakers": [
+        {
+          "name": "Leandro",
+          "country": "Venezuela",
+          "voice": "es-VE-SebastianNeural"
+        },
+        {
+          "name": "Itziar",
+          "country": "España",
+          "voice": "es-ES-XimenaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Carla, escucha cómo empiezo ahora y me dices. «Buenos días. Durante doscientos programas les he dicho que cultivo todo lo que cocino. No es cierto. Mi huerto es un balcón de dos metros en un sexto piso, y la única albahaca que he tenido murió en agosto por desatención mía. Hoy, en lugar de fingir, les voy a presentar a quienes sí cultivan.» ¿Qué te parece? ¿Demasiado?"
+        },
+        {
+          "s": 1,
+          "text": "Perdone que me meta, pero le estoy oyendo desde el otro lado de los sacos de comino."
+        },
+        {
+          "s": 0,
+          "text": "Ay, Dios. ¿Lo ha oído todo?"
+        },
+        {
+          "s": 1,
+          "text": "Lo suficiente. Y le diré lo que pensaría mi abuela, que le ve cada domingo: que por fin dice algo que suena a verdad. Pero cambiaría una cosa. No diga «por desatención mía». Suena a comunicado de un ministerio. Diga que se le olvidó regarla, como a todo el mundo."
+        },
+        {
+          "s": 0,
+          "text": "Carla, ¿has oído? Tenemos asesora. Y otra cosa que no te he contado: esta mañana compré una caja de melones para hacerlos pasar por míos. Resulta que, dentro, había un décimo de lotería de un grupo de vendedores. Se lo voy a devolver delante de la cámara. Con disculpas incluidas."
+        },
+        {
+          "s": 1,
+          "text": "Eso no lo haga delante de la cámara. Eso hágalo antes, en privado. Lo que se devuelve no se graba."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué le ocurrió a la albahaca?",
+          "options": [
+            "La arrancó el viento de una tormenta de verano",
+            "Se murió por falta de riego",
+            "Se la llevó la productora para un programa"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué critica la vendedora de la expresión «por desatención mía»?",
+          "options": [
+            "Su tono frío y burocrático",
+            "Que es una mentira tan grande como la primera",
+            "Que es demasiado larga para empezar un programa"
+          ],
+          "answer": 0,
+          "infer": true
+        },
+        {
+          "q": "¿Qué principio defiende la vendedora con su última frase?",
+          "options": [
+            "Que la televisión no debería grabar nunca dentro de un mercado tradicional",
+            "Que un gesto reparador pierde valor si se exhibe",
+            "Que el décimo debe quedarse con él"
+          ],
+          "answer": 1,
+          "infer": true
+        },
+        {
+          "q": "¿Qué encontró Leandro dentro de la caja?",
+          "options": [
+            "Una carta de amor de los años sesenta",
+            "Un billete de lotería",
+            "Dinero en efectivo dentro de un sobre"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué diferencia hay entre reparar un daño y convertir esa reparación en espectáculo?",
+          "model": "Reparar mira a la persona afectada; el espectáculo mira al público y busca aplausos."
+        },
+        {
+          "q": "¿Qué registro lingüístico resta credibilidad a una disculpa pública?",
+          "model": "El administrativo, lleno de fórmulas impersonales que evitan decir «me equivoqué»."
+        },
+        {
+          "q": "¿Qué te inspira más confianza: un divulgador perfecto o uno que admite sus límites?",
+          "model": "El que admite sus límites, porque me hace creer que lo demás que dice es cierto."
+        }
+      ],
+      "gaps": "Mi huerto es un [balcón] de dos metros en un [sexto piso], y la única [albahaca] que he tenido murió en agosto por [desatención] mía",
+      "glossary": [
+        {
+          "word": "fingir",
+          "meaning": "hacer como si algo fuera verdad"
+        },
+        {
+          "word": "desatención",
+          "meaning": "falta de cuidado"
+        },
+        {
+          "word": "comunicado",
+          "meaning": "texto oficial para informar"
+        },
+        {
+          "word": "asesora",
+          "meaning": "persona que da consejos"
+        }
+      ]
+    },
+    {
+      "id": "loteria",
+      "title": "Mociones de un sindicato",
+      "place": "El puesto de los melones",
+      "context": "Un vendedor guatemalteco reúne a los miembros de su grupo de lotería para exponer el problema.",
+      "speakers": [
+        {
+          "name": "Remigio",
+          "country": "Guatemala",
+          "voice": "es-GT-AndresNeural"
+        },
+        {
+          "name": "Gilberto",
+          "country": "Panamá",
+          "voice": "es-PA-RobertoNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Compañeros del sindicato, porque así nos llamamos desde 2006 aunque solo seamos ocho jubilados y medio, tengo que informar de un incidente. Esta mañana, siendo yo el custodio del décimo diecinueve mil sesenta, el número de la fundación, y en vista de la lluvia, lo resguardé entre el papel de una caja de melones. A las nueve y media, un señor con gorra y gafas de sol adquirió dicha caja, la pagó en efectivo y se dio a la fuga. Bueno, a la fuga no: se fue andando, pero muy deprisa."
+        },
+        {
+          "s": 1,
+          "text": "Disculpen que interrumpa, soy un turista, pero he visto a ese hombre. Está en el puesto de especias, escondido detrás de unos sacos y hablando por teléfono. Le he oído decir algo de devolver un décimo."
+        },
+        {
+          "s": 0,
+          "text": "Señor, usted no es del sindicato, pero acaba de ganarse la condición de miembro honorario. Propongo dos mociones. Primera: ir a buscarlo antes de que se arrepienta de arrepentirse. Segunda: que, si el número sale premiado, un décimo de la décima parte sea para el turista."
+        },
+        {
+          "s": 1,
+          "text": "Se lo agradezco, pero mi barco zarpa a las seis. Si toca, gástenlo en algo para el mercado. Mi madre vendió fruta cuarenta años; lo consideraría justo."
+        },
+        {
+          "s": 0,
+          "text": "Moción aprobada por aclamación. Incluso Benito ha levantado la mano, y eso que estaba fileteando."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Por qué guardó Remigio el décimo en la caja?",
+          "options": [
+            "Para protegerlo de la lluvia",
+            "Para esconderlo de sus compañeros",
+            "Por error, sin darse cuenta"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué efecto busca Remigio con su lenguaje de acta oficial?",
+          "options": [
+            "Dar un tono cómico y solemne al asunto",
+            "Demostrar que es abogado",
+            "Asustar a sus compañeros"
+          ],
+          "answer": 0,
+          "infer": true
+        },
+        {
+          "q": "¿Qué quiere decir «antes de que se arrepienta de arrepentirse»?",
+          "options": [
+            "Antes de que cambie de idea sobre devolverlo",
+            "Antes de que se vaya de la ciudad",
+            "Antes de que se coma los melones"
+          ],
+          "answer": 0,
+          "infer": true
+        },
+        {
+          "q": "¿Qué pide el turista que hagan con su parte?",
+          "options": [
+            "Enviarla a su madre",
+            "Destinarla al mercado",
+            "Repartirla entre los ocho"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Por qué algunos grupos adoptan rituales y lenguaje formal para asuntos informales?",
+          "model": "Porque el ritual da cohesión y convierte una simple apuesta en una pertenencia."
+        },
+        {
+          "q": "¿Qué opinas de que un desconocido renuncie a un premio en favor de una comunidad ajena?",
+          "model": "Me parece un gesto que vale más que el premio, porque crea un vínculo inesperado."
+        },
+        {
+          "q": "¿Cómo debería actuar quien encuentra por azar algo valioso que pertenece a otros?",
+          "model": "Devolverlo cuanto antes, en persona, y sin esperar nada a cambio."
+        }
+      ],
+      "gaps": "lo resguardé entre el [papel] de una caja de melones. A las nueve y media, un señor con [gorra] y gafas de sol [adquirió] dicha caja, la pagó en [efectivo]",
+      "glossary": [
+        {
+          "word": "custodio",
+          "meaning": "persona que guarda algo"
+        },
+        {
+          "word": "resguardé",
+          "meaning": "protegí"
+        },
+        {
+          "word": "moción",
+          "meaning": "propuesta para votar"
+        },
+        {
+          "word": "aclamación",
+          "meaning": "aprobación de todos a la vez, sin votar"
+        }
+      ]
+    },
+    {
+      "id": "bascula",
+      "title": "Peritaje de un jubilado",
+      "place": "La báscula pública",
+      "context": "Un antiguo inspector expone ante varios vendedores el resultado de una comprobación.",
+      "speakers": [
+        {
+          "name": "Prudencio",
+          "country": "El Salvador",
+          "voice": "es-SV-RodrigoNeural"
+        },
+        {
+          "name": "Benito",
+          "country": "Cuba",
+          "voice": "es-CU-ManuelNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Señores, les ruego atención. Esta mañana, una clienta se quejó de que su merluza pesaba menos en la báscula pública que en la del puesto. Yo, que fui inspector de pesas y medidas desde 1965 hasta 2005, di la razón a la clienta sin dudar. Me equivoqué."
+        },
+        {
+          "s": 1,
+          "text": "¿Cómo que se equivocó, Prudencio? Usted me miró como si le hubiera robado la cartera."
+        },
+        {
+          "s": 0,
+          "text": "Por eso lo digo en público, Benito. He realizado tres pruebas. Un kilo de sal precintada: novecientos ochenta gramos. Un litro de agua destilada: novecientos ochenta. Mis pesas de latón, que conservo como otros conservan medallas: el mismo desfase. Veinte gramos de menos, constantes. Eso solo ocurre cuando alguien recalibra sin pesas patrón. Anoche un técnico municipal manipuló el reloj de la entrada. Todo indica que, de paso, también manipuló esto."
+        },
+        {
+          "s": 1,
+          "text": "O sea, que ni yo robo ni la báscula miente: la báscula está mal enseñada."
+        },
+        {
+          "s": 0,
+          "text": "Es una forma de decirlo. Lo que me inquieta no es la máquina. Es que, después de cuarenta años verificando la honradez ajena, mi primer impulso haya sido sospechar de un hombre y no de un aparato. Uno se jubila del oficio, pero no de la desconfianza. Benito, le debo una disculpa y una merluza."
+        },
+        {
+          "s": 1,
+          "text": "Acepto la disculpa. La merluza, no, gracias. Por razones que algún día le contaré."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuántas pruebas realizó Prudencio?",
+          "options": [
+            "Dos, con agua y sal",
+            "Una sola, con su merluza",
+            "Tres"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué expresa Benito con «la báscula está mal enseñada»?",
+          "options": [
+            "Que alguien la entrenó durante meses para pesar menos de lo justo",
+            "Una explicación humorística del fallo técnico",
+            "Que la báscula acaba de llegar"
+          ],
+          "answer": 1,
+          "infer": true
+        },
+        {
+          "q": "¿Por qué rechaza Benito la merluza?",
+          "options": [
+            "Porque sigue enfadado con él por lo de esta mañana",
+            "Porque no come pescado",
+            "Porque ya tiene demasiada merluza en su propio puesto"
+          ],
+          "answer": 1,
+          "infer": true
+        },
+        {
+          "q": "¿Qué le inquieta a Prudencio más que la avería?",
+          "options": [
+            "Su propia tendencia a sospechar",
+            "El coste de la reparación",
+            "Las quejas de los clientes"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué deformaciones profesionales has observado en personas que han dejado su trabajo?",
+          "model": "Un antiguo policía que conozco sigue sentándose siempre de cara a la puerta."
+        },
+        {
+          "q": "¿Qué valor tiene un método riguroso cuando se trata de reparar una acusación injusta?",
+          "model": "Convierte una opinión en una prueba, y eso devuelve la reputación con argumentos, no con favores."
+        },
+        {
+          "q": "¿Por qué tendemos a desconfiar antes de las personas que de las máquinas?",
+          "model": "Porque atribuimos intención a las personas y suponemos que las máquinas son neutrales."
+        }
+      ],
+      "gaps": "Un kilo de sal [precintada]: novecientos ochenta gramos. Un litro de agua [destilada]: novecientos ochenta. Mis pesas de [latón], que conservo como otros conservan [medallas]",
+      "glossary": [
+        {
+          "word": "manipuló",
+          "meaning": "tocó y cambió sin permiso"
+        },
+        {
+          "word": "precintada",
+          "meaning": "cerrada de fábrica"
+        },
+        {
+          "word": "desfase",
+          "meaning": "diferencia, falta de ajuste"
+        },
+        {
+          "word": "pesas patrón",
+          "meaning": "pesas de referencia, exactas"
+        }
+      ]
+    },
+    {
+      "id": "flores",
+      "title": "Un ramo para el que siempre compra",
+      "place": "El puesto de las flores",
+      "context": "Una florista dominicana y un anciano conversan mientras ella improvisa algo en el mostrador.",
+      "speakers": [
+        {
+          "name": "Azucena",
+          "country": "República Dominicana",
+          "voice": "es-DO-RamonaNeural"
+        },
+        {
+          "name": "Saturnino",
+          "country": "Paraguay",
+          "voice": "es-PY-MarioNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Don Saturnino, feliz cumpleaños. Noventa, ¿verdad? Lo siento en el alma: el camión de las rosas se averió en la autopista. Siete años sin faltar un sábado, y justo hoy."
+        },
+        {
+          "s": 1,
+          "text": "No lo sientas, hija. Hoy no vengo a por rosas. Amelia y yo nos casamos un sábado de 1958, y desde que se fue, en 2019, le llevo rosas blancas a su foto cada semana. Pero esta mañana, mientras me afeitaba, me he hecho una pregunta muy tonta: ¿alguien me ha regalado flores alguna vez? La respuesta es no. Ni en la boda, ni en el hospital, ni en la jubilación. En mi época, regalarle flores a un hombre era casi un insulto."
+        },
+        {
+          "s": 0,
+          "text": "¿Y qué le gustaría recibir?"
+        },
+        {
+          "s": 1,
+          "text": "Ahí está el problema: no lo sé. Noventa años comprando flores para otros y no tengo ni idea de cuáles me gustan a mí. Amelia sí lo sabía. Decía que yo cerraba los ojos para oler el pan recién hecho y que debía de ser por eso que nunca me gustaron las rosas, que huelen a perfume de tienda."
+        },
+        {
+          "s": 0,
+          "text": "Entonces déjeme a mí. Romero, tomillo, una rama de laurel y otra de limonero. Huele a pan, a monte y a domingo. Y una cosa más: no se lo cobro. Hoy, por una vez, el regalo lo recibe usted."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿En qué momentos de su vida no recibió flores Saturnino?",
+          "options": [
+            "Solo en su jubilación",
+            "Ni en su boda ni en el hospital",
+            "En sus cumpleaños de la infancia, cada año"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué refleja la idea de que regalar flores a un hombre era «casi un insulto»?",
+          "options": [
+            "Una opinión personal de Amelia",
+            "Los códigos de género de otra época",
+            "Una costumbre de la floristería"
+          ],
+          "answer": 1,
+          "infer": true
+        },
+        {
+          "q": "¿Qué sugiere el comentario de Amelia sobre el pan y las rosas?",
+          "options": [
+            "Que odiaba las flores",
+            "Que lo conocía mejor que él mismo",
+            "Que él no sabía cocinar"
+          ],
+          "answer": 1,
+          "infer": true
+        },
+        {
+          "q": "¿Qué incluye el ramo de Azucena?",
+          "options": [
+            "Rosas rojas como las que compraba para Amelia cada semana",
+            "Tulipanes blancos",
+            "Hierbas aromáticas y ramas de árbol"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué revela sobre alguien no saber qué le gusta después de toda una vida pendiente de los demás?",
+          "model": "Que ha vivido para cuidar y nunca se ha concedido el lujo de preguntarse por sí mismo."
+        },
+        {
+          "q": "¿Qué códigos de género de generaciones anteriores te parecen hoy incomprensibles?",
+          "model": "Que los hombres no pudieran empujar el cochecito de sus hijos por la calle sin que se rieran de ellos."
+        },
+        {
+          "q": "¿Qué hace que un regalo se convierta en un acto de reconocimiento?",
+          "model": "Que demuestre que alguien te ha observado de verdad y ha entendido lo que necesitas."
+        }
+      ],
+      "gaps": "Romero, [tomillo], una rama de [laurel] y otra de [limonero]. Huele a pan, a [monte] y a domingo",
+      "glossary": [
+        {
+          "word": "lo siento en el alma",
+          "meaning": "lo siento muchísimo"
+        },
+        {
+          "word": "laurel",
+          "meaning": "árbol de hojas aromáticas"
+        },
+        {
+          "word": "tomillo",
+          "meaning": "planta aromática pequeña"
+        },
+        {
+          "word": "monte",
+          "meaning": "zona con plantas salvajes"
+        }
+      ]
+    },
+    {
+      "id": "carnicero",
+      "title": "Antología de listas",
+      "place": "La carnicería",
+      "context": "Un carnicero que se jubila lee en voz alta, ante una multitud, papeles que ha guardado durante décadas.",
+      "speakers": [
+        {
+          "name": "Matías",
+          "country": "España",
+          "voice": "es-ES-AlvaroNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Rosario me ha pedido un discurso. Yo no sé hacer discursos. Lo que sí sé es guardar papeles. Durante cincuenta años, muchos de ustedes me dejaron la lista de la compra en el mostrador, y yo nunca tiré ninguna. Hay más de tres mil en esta caja de zapatos. No las voy a leer todas, tranquilos. Solo cinco."
+        },
+        {
+          "s": 0,
+          "text": "Primera, de 1976, mi primer mes: «Carne picada sin grasa, para un niño que no come». Ese niño es hoy el pediatra del barrio y pesa noventa kilos. Segunda, de 1983: «Lo de siempre, que hoy no tengo ganas de hablar». Era de doña Encarna, que enviudó ese invierno y vino todos los jueves durante veinte años sin decir más que eso. Tercera, de 1999: «Para una boda, lo mejor que tenga, que ya pagaré». Pagó. Tardó tres años, pero pagó. Cuarta, de 2020, cuando el mercado estuvo medio cerrado: «Matías, déjelo en la puerta, que no podemos salir. Gracias por existir». Y quinta, de esta misma mañana, escrita por Rosario y metida en la caja sin que yo me diera cuenta: «Medio kilo de lo que haga falta para que te quedes un sábado más»."
+        },
+        {
+          "s": 0,
+          "text": "No me quedo, Rosario. Pero les dejo la caja."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuántas listas guardó Matías aproximadamente?",
+          "options": [
+            "Más de tres mil",
+            "Unas quinientas",
+            "Cincuenta, una por año"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué sugiere la lista de doña Encarna?",
+          "options": [
+            "Que no le caía bien Matías",
+            "Que tenía prisa siempre",
+            "Que la carnicería era un refugio silencioso"
+          ],
+          "answer": 2,
+          "infer": true
+        },
+        {
+          "q": "¿Qué tono tiene el comentario sobre el peso del pediatra?",
+          "options": [
+            "Crítico, casi como un informe médico",
+            "Triste, porque el pediatra está enfermo",
+            "Humorístico y tierno"
+          ],
+          "answer": 2,
+          "infer": true
+        },
+        {
+          "q": "¿Qué decide hacer Matías con la caja?",
+          "options": [
+            "Dejarla al mercado",
+            "Llevársela a casa para leerla con calma",
+            "Quemarla en una pequeña ceremonia privada"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué tipo de documentos cotidianos podrían convertirse en memoria colectiva de un barrio?",
+          "model": "Los tiques, las notas en los portales y los mensajes de los grupos de vecinos."
+        },
+        {
+          "q": "¿Por qué un gesto escrito con humor puede expresar un afecto difícil de decir en voz alta?",
+          "model": "Porque el humor rebaja la intensidad y permite decir «te necesito» sin que duela."
+        },
+        {
+          "q": "¿Qué relación crees que existe entre comercio de proximidad y cuidado mutuo?",
+          "model": "Muy estrecha: quien te conoce de años nota cuando faltas o cuando algo va mal."
+        }
+      ],
+      "gaps": "Era de doña Encarna, que [enviudó] ese invierno y vino todos los [jueves] durante veinte años sin decir más que [eso]. Tercera, de [1999]",
+      "glossary": [
+        {
+          "word": "caja de zapatos",
+          "meaning": "caja de cartón para zapatos"
+        },
+        {
+          "word": "enviudó",
+          "meaning": "perdió a su marido"
+        },
+        {
+          "word": "pediatra",
+          "meaning": "médico de niños"
+        },
+        {
+          "word": "picada",
+          "meaning": "cortada muy fina"
+        }
+      ]
+    },
+    {
+      "id": "aceitunas",
+      "title": "Montaje sonoro para una abuela",
+      "place": "El puesto de las aceitunas",
+      "context": "Una joven presenta a su abuela una grabación hecha con sonidos del mercado, poco antes de firmar unos papeles.",
+      "speakers": [
+        {
+          "name": "Lidia",
+          "country": "Argentina",
+          "voice": "es-AR-ElenaNeural"
+        },
+        {
+          "name": "Óscar",
+          "country": "Puerto Rico",
+          "voice": "es-PR-VictorNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Abuela Pura, antes de firmar quiero que escuches algo. Son seis años de grabaciones montadas en siete minutos. Escúchalo con los ojos cerrados, como hacías con la radio. Empieza con la persiana subiendo a las siete, luego el hielo de Benito, la discusión de Consuelo con nadie, el cuchillo de Matías en la tabla y, al final, la voz del pregonero de la radio de 1962 anunciando un concurso de locutoras. Esa grabación la encontré en el archivo municipal. Tu nombre está en la lista de seleccionadas."
+        },
+        {
+          "s": 1,
+          "text": "Perdonen que me acerque. Soy Óscar, del ayuntamiento. Lidia me pidió que estuviera aquí como testigo, aunque todavía no sé de qué."
+        },
+        {
+          "s": 0,
+          "text": "De esto. Abuela, firmo la licencia. Somos la cuarta generación y el puesto número uno no se cierra mientras yo pueda evitarlo. Pero quiero que conste, delante de alguien del ayuntamiento, que lo hago a mi manera: vendo por las tardes, contrato a alguien por las mañanas y estudio sonido. No voy a repetir tu historia. Tú no fuiste a la radio por el puesto. Yo voy a llevar el puesto a la radio."
+        },
+        {
+          "s": 1,
+          "text": "Y si me permiten, lo que acabo de oír va a figurar en mi informe. No hay estudio técnico que suene así."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Dónde encontró Lidia la grabación de 1962?",
+          "options": [
+            "En el armario de su abuela",
+            "En internet",
+            "En un archivo público"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Por qué quiere Lidia un testigo del ayuntamiento?",
+          "options": [
+            "Porque desconfía de su abuela",
+            "Para dar carácter formal a sus condiciones",
+            "Porque lo exige la ley"
+          ],
+          "answer": 1,
+          "infer": true
+        },
+        {
+          "q": "¿Qué significa «voy a llevar el puesto a la radio»?",
+          "options": [
+            "Que hará radio con lo que vive cada día",
+            "Que venderá aceitunas por la radio con anuncios de su puesto",
+            "Que cerrará el puesto pronto"
+          ],
+          "answer": 0,
+          "infer": true
+        },
+        {
+          "q": "¿Cuánto dura el montaje?",
+          "options": [
+            "Siete minutos",
+            "Seis horas, una por cada año grabado",
+            "Una hora larga, con pausas"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Cómo se puede honrar una tradición familiar sin sacrificar la propia vocación?",
+          "model": "Reinventándola: mantener lo esencial y adaptar la forma a lo que uno es."
+        },
+        {
+          "q": "¿Qué valor documental tiene el paisaje sonoro de un lugar para la historia local?",
+          "model": "Mucho: recoge oficios, acentos y rutinas que no aparecen en ningún papel."
+        },
+        {
+          "q": "¿Qué significa reparar una renuncia de una generación anterior?",
+          "model": "Hacer posible lo que a ellos se les negó, pero sin convertirlo en una obligación."
+        }
+      ],
+      "gaps": "Empieza con la [persiana] subiendo a las siete, luego el [hielo] de Benito, la [discusión] de Consuelo con nadie, el [cuchillo] de Matías en la tabla",
+      "glossary": [
+        {
+          "word": "montadas",
+          "meaning": "unidas y ordenadas"
+        },
+        {
+          "word": "pregonero",
+          "meaning": "persona que anuncia algo en voz alta"
+        },
+        {
+          "word": "testigo",
+          "meaning": "persona que ve algo y puede contarlo"
+        },
+        {
+          "word": "conste",
+          "meaning": "quede registrado"
+        }
+      ]
+    },
+    {
+      "id": "bar",
+      "title": "Economía del bote",
+      "place": "El bar del mercado",
+      "context": "Un cliente puertorriqueño y la dueña del bar hablan mientras ella cuenta lo que ha dejado la gente.",
+      "speakers": [
+        {
+          "name": "Chelo",
+          "country": "Costa Rica",
+          "voice": "es-CR-MariaNeural"
+        },
+        {
+          "name": "Óscar",
+          "country": "Puerto Rico",
+          "voice": "es-PR-VictorNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "No me lo puedo creer. Óscar, mira esto. Paco con fiebre, cero carta, todo regalado por los puestos, un bote en la barra para que cada uno pague lo que quiera. Y he hecho más caja que el sábado de la final de fútbol."
+        },
+        {
+          "s": 1,
+          "text": "Como arquitecto municipal debería decirte que eso es una anomalía estadística. Como nieto de vendedor, te digo que es lo que pasa cuando la gente siente que algo es suyo."
+        },
+        {
+          "s": 0,
+          "text": "Lo que más me ha impresionado no es el dinero. Es lo que ha pasado entre los platos. Teodoro ha mandado pimientos rellenos con los chiles de Consuelo. Con una nota pidiendo permiso. Y Consuelo le ha contestado en una servilleta. No sé qué pone, pero la ha doblado cuatro veces antes de dármela."
+        },
+        {
+          "s": 1,
+          "text": "¿Y se la has llevado?"
+        },
+        {
+          "s": 0,
+          "text": "Soy dueña de un bar, no cartera. Pero sí, se la he llevado. Teodoro la ha leído, se ha puesto rojo y ha pedido un vermú. No bebe desde 1996."
+        },
+        {
+          "s": 1,
+          "text": "Pues apunta esto también para mi informe: «Mercado como infraestructura emocional». No lo va a entender nadie en el ayuntamiento, pero voy a escribirlo igual. Y ponme otro de esos pimientos, que tengo que comprobar los datos."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Con qué compara Chelo la recaudación del día?",
+          "options": [
+            "Con un sábado de final deportiva",
+            "Con un día de fiesta del barrio",
+            "Con la Nochevieja"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué sugiere la reacción de Teodoro al leer la servilleta?",
+          "options": [
+            "Que el mensaje lo ha conmovido",
+            "Que se ha enfadado por algo que ha escrito Consuelo",
+            "Que no entiende la letra de Consuelo y le da vergüenza"
+          ],
+          "answer": 0,
+          "infer": true
+        },
+        {
+          "q": "¿Qué ironía contiene la última frase de Óscar?",
+          "options": [
+            "Critica con dureza la calidad de la comida que han mandado los puestos",
+            "Presenta su antojo como trabajo de investigación",
+            "Se burla un poco de Chelo"
+          ],
+          "answer": 1,
+          "infer": true
+        },
+        {
+          "q": "¿Desde cuándo no bebe Teodoro?",
+          "options": [
+            "Desde 1996",
+            "Desde hace un mes",
+            "Desde que llegó al mercado"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué condiciones hacen que un sistema de pago libre funcione en lugar de fracasar?",
+          "model": "Un sentimiento de pertenencia, transparencia sobre los costes y una comunidad pequeña que se conoce."
+        },
+        {
+          "q": "¿Qué significa para ti que un espacio sea una «infraestructura emocional»?",
+          "model": "Que sostiene relaciones igual que una carretera sostiene el tráfico, aunque nadie lo mida."
+        },
+        {
+          "q": "¿Por qué un intermediario puede facilitar una reconciliación?",
+          "model": "Porque reduce la tensión del encuentro directo y da a cada parte tiempo para reaccionar."
+        }
+      ],
+      "gaps": "Teodoro ha mandado pimientos [rellenos] con los chiles de Consuelo. Con una [nota] pidiendo [permiso]. Y Consuelo le ha contestado en una [servilleta]",
+      "glossary": [
+        {
+          "word": "hecho más caja",
+          "meaning": "ganado más dinero"
+        },
+        {
+          "word": "anomalía",
+          "meaning": "algo fuera de lo normal"
+        },
+        {
+          "word": "cartera",
+          "meaning": "persona que reparte cartas"
+        },
+        {
+          "word": "vermú",
+          "meaning": "bebida con vino y hierbas"
+        }
+      ]
+    },
+    {
+      "id": "oficina",
+      "title": "Informe con reservas",
+      "place": "La oficina de la administración",
+      "context": "Un arquitecto municipal dicta por teléfono el borrador de un informe mientras la administradora le escucha.",
+      "speakers": [
+        {
+          "name": "Óscar",
+          "country": "Puerto Rico",
+          "voice": "es-PR-VictorNeural"
+        },
+        {
+          "name": "Rosario",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Apunta, Marisa, que lo mando hoy mismo. «Informe técnico sobre la viabilidad del Mercado Central de Almadena. Conclusión: el mercado es viable. Ocho mil usuarios cada sábado, treinta y dos puestos con continuidad generacional, ocupación del noventa y cinco por ciento. Reservas del autor: el autor declara un conflicto de interés, dado que su abuelo fue titular del puesto treinta y siete. Por ese motivo, adjunta como anexo los datos brutos para su verificación independiente.»"
+        },
+        {
+          "s": 1,
+          "text": "¿Y el plano de los veinte bares?"
+        },
+        {
+          "s": 0,
+          "text": "Va también. Como anexo dos. Me lo encargaron y lo he hecho bien; no voy a esconderlo. Pero que se vea al lado de los números."
+        },
+        {
+          "s": 1,
+          "text": "Óscar, ¿puedo pedirte algo? Añade un anexo tres. El cuaderno del mostrador. No entero; unas páginas escaneadas. La del perro perdido, la de la boda de los del puesto ocho, la de hoy."
+        },
+        {
+          "s": 0,
+          "text": "¿La de hoy? ¿Qué pone la de hoy?"
+        },
+        {
+          "s": 1,
+          "text": "Todavía nada. La escribo al cerrar. Es la regla: lo que pasa en el mercado se escribe el mismo día y se lee al siguiente. Mi madre la escribió durante treinta años desde el puesto doce. Si los del ayuntamiento quieren cerrar este sitio, que al menos lo hagan después de leer cómo se ha vivido aquí."
+        },
+        {
+          "s": 0,
+          "text": "Marisa, anexo tres: «Testimonios de uso». Y no corrijas la ortografía de nadie."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué conclusión técnica presenta el informe?",
+          "options": [
+            "Que hay que reformarlo por completo antes de un año",
+            "Que conviene cerrarlo y vender el edificio",
+            "Que el mercado es viable"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Por qué Óscar incluye el plano de los bares?",
+          "options": [
+            "Por honestidad profesional con el encargo",
+            "Porque prefiere esa opción",
+            "Porque se lo exige Rosario"
+          ],
+          "answer": 0,
+          "infer": true
+        },
+        {
+          "q": "¿Qué pretende Óscar al pedir que no se corrija la ortografía?",
+          "options": [
+            "Ahorrar tiempo a Marisa",
+            "Burlarse de los vecinos que escriben con faltas en el cuaderno del mostrador",
+            "Preservar la autenticidad de los testimonios"
+          ],
+          "answer": 2,
+          "infer": true
+        },
+        {
+          "q": "¿Cuándo se lee lo que se escribe en el cuaderno?",
+          "options": [
+            "Cada sábado al abrir",
+            "Al día siguiente",
+            "Al final del mes"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Cómo debe gestionar un técnico un conflicto de interés sin renunciar a su trabajo?",
+          "model": "Declarándolo abiertamente y facilitando que otros puedan comprobar sus datos."
+        },
+        {
+          "q": "¿Qué aportan los testimonios no editados a un documento oficial?",
+          "model": "Una voz directa que los números no tienen y que es difícil de ignorar."
+        },
+        {
+          "q": "¿Qué lugares de tu ciudad merecerían un informe que incluyera la memoria de sus usuarios?",
+          "model": "La biblioteca de mi barrio, donde generaciones enteras aprendieron a leer."
+        }
+      ],
+      "gaps": "el autor declara un [conflicto] de interés, dado que su abuelo fue [titular] del puesto treinta y siete. Por ese motivo, adjunta como [anexo] los datos [brutos]",
+      "glossary": [
+        {
+          "word": "viabilidad",
+          "meaning": "posibilidad de funcionar"
+        },
+        {
+          "word": "anexo",
+          "meaning": "documento añadido a otro"
+        },
+        {
+          "word": "datos brutos",
+          "meaning": "datos sin procesar"
+        },
+        {
+          "word": "escaneadas",
+          "meaning": "copiadas en formato digital"
+        }
+      ]
+    },
+    {
+      "id": "cierre",
+      "title": "Lo que dice el cuaderno",
+      "place": "La entrada principal, bajo el reloj",
+      "context": "Un domingo por la mañana, la administradora lee en voz alta la página escrita al cerrar el sábado.",
+      "speakers": [
+        {
+          "name": "Rosario",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Domingo. Leo, como manda la regla, la página de ayer. «Sábado. Hoy el reloj amaneció puntual y el mercado anduvo todo el día con la sensación de llegar tarde. Benito confesó a Chelo que no come pescado; Chelo no se lo ha contado a nadie, salvo a mí, que no cuento. Lucero tiene dueña, dieta y calendario. Ezequiel perdió una masa de 1946 y recuperó once. Consuelo y Teodoro firmaron un mismo papel por segunda vez en su vida; esta vez lo leyeron entero."
+        },
+        {
+          "s": 0,
+          "text": "Fausto confesó que no huele, y el público eligió por él un queso que, según los que lo olían, olía a calcetín de futbolista. Leandro devolvió un décimo antes de que lo grabaran. Saturnino recibió su primer ramo a los noventa años. Matías leyó cinco listas y dejó tres mil. Lidia firmó a su manera. El ayuntamiento recibirá un informe con tres anexos y ninguna falta corregida.»"
+        },
+        {
+          "s": 0,
+          "text": "«A las doce y media, mientras todos comían tarta, alguien subió por la escalera de Wilson y devolvió al reloj sus siete minutos. No sé quién fue. Bueno, sí lo sé, pero esto es un cuaderno, no un juzgado. Bajamos la persiana a las dos en punto, los dos juntos. Él me dijo que sonaba a bostezo. Tenía razón. Esta noche el mercado duerme con sus siete minutos de retraso. Que no los pierda nunca.»"
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuándo se lee la página del cuaderno?",
+          "options": [
+            "Al día siguiente de escribirla",
+            "El mismo día, justo después de cerrar el mercado",
+            "Una vez al mes, en una reunión con todos los vendedores"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué implica la frase «esto es un cuaderno, no un juzgado»?",
+          "options": [
+            "Que protege al autor del cambio sin delatarlo",
+            "Que no sabe quién lo hizo",
+            "Que piensa denunciarlo"
+          ],
+          "answer": 0,
+          "infer": true
+        },
+        {
+          "q": "¿Qué tono domina en la entrada del cuaderno?",
+          "options": [
+            "Afectuoso y algo irónico",
+            "Administrativo, frío y lleno de cifras",
+            "Triste, pesimista y lleno de reproches"
+          ],
+          "answer": 0,
+          "infer": true
+        },
+        {
+          "q": "¿Qué ha cambiado en el acuerdo de Consuelo y Teodoro respecto a la primera vez?",
+          "options": [
+            "Esta vez firmó un abogado",
+            "Esta vez no hubo papeles",
+            "Esta vez leyeron todo el documento"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué tiene de valioso registrar por escrito la vida cotidiana de un lugar compartido?",
+          "model": "Convierte lo efímero en memoria y permite que otros comprendan lo que no vivieron."
+        },
+        {
+          "q": "¿Cuándo está justificado callar algo que sabes para proteger a alguien?",
+          "model": "Cuando lo que se calla no perjudica a nadie y revelarlo solo dañaría un gesto generoso."
+        },
+        {
+          "q": "¿Qué frase te gustaría encontrar escrita sobre ti en un cuaderno como este?",
+          "model": "Que llegué siempre a tiempo cuando alguien me necesitaba, aunque fuera con prisas."
+        }
+      ],
+      "gaps": "Ezequiel perdió una masa de 1946 y [recuperó] once. Consuelo y Teodoro [firmaron] un mismo [papel] por segunda vez en su [vida]",
+      "glossary": [
+        {
+          "word": "amaneció",
+          "meaning": "empezó el día"
+        },
+        {
+          "word": "juzgado",
+          "meaning": "lugar donde trabajan los jueces"
+        },
+        {
+          "word": "bostezo",
+          "meaning": "abrir la boca por sueño"
+        },
+        {
+          "word": "retraso",
+          "meaning": "tiempo que algo va por detrás de la hora real"
+        }
+      ]
+    }
+  ]
+}

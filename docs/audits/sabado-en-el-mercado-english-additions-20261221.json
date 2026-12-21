@@ -1,0 +1,3506 @@
+{
+  "version": 1,
+  "authorization": "Owner approvals cmsg_01Gr5R4j3t2Yet65UcmhcVhADwvzg9kA9GinuWu3D7FSfe and cmsg_01Gr5R4j3t2Yet65UcmhcVhAAAbp6kqDfMqxzNm3PL6f5g (2026-12-21): «Sábado en el mercado» (ID 611), a new A0–C2 3D conversation and listening class on one Saturday morning in a big old covered food market, where the student is the new helper at the information desk, whose A0 level is fully bilingual (conversation, people at the market, choices, the story and listening) and whose A1 level glosses its key words in English, plus one English line for the academies listing. This manifest approves only the exact English literals listed below; it cannot exempt any edit or deletion of existing English copy.",
+  "additions": [
+    {
+      "path": "app/academias/page.tsx",
+      "text": "A Saturday morning in a covered food market, in 3D: the market turns one hundred and twenty and the student helps the manager with eighteen problems among the stalls, in Spanish."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Two people talk at the entrance of the market."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Good morning, Rosario! I am late. Sorry!"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "No, Benito. You are on time. The clock is right now."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Right? It is always seven minutes behind."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Yes. Last night a technician changed it."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Who says he is late?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "How many minutes behind is the clock, always?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Who changed the clock?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "How is the clock now?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Are you late or early for your appointments?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Which clock do you look at in the morning?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What time do you leave home on Saturday?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "clock"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "late"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "technician"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Benito talks with Rosario at the fish stall."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Rosario, I have a problem. A customer wants a hake recipe."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "You sell fish. What do you eat?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "I do not eat fish. I do not like it. The recipes are Marta’s, my wife’s."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What does the customer want?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Which fish does Benito say?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Does Benito eat fish?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Whose are the recipes?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What fish do you never buy?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Who buys the fish at your home?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What recipe can you make?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "recipe"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "hake"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "customer"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "There is a dog at the loading dock. Wilson talks with Rosario."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Look, Rosario. It is Lucero. He comes every day at seven."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "He is very fat, Wilson."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Yes. Fourteen stalls give him food. And he has a note on his collar."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What does it say?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "«I have already had breakfast. Do not believe me»."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What is the dog called?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What time does the dog come?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "How many stalls give him food?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Where is the note?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What do you have for breakfast on Saturday morning?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Who gives you food sometimes?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What do you see from your window at seven in the morning?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "collar"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "fat"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "had breakfast"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Ezequiel is sad in the bakery. A neighbour arrives."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Chelo, I have no sourdough. Nacho threw it away last night."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Your eighty-year-old sourdough?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Yes. It was my grandfather’s."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Do not worry. I have a little in my fridge. You gave it to me."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Who threw the sourdough away?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "How old is the sourdough?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Whose was the sourdough?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Where does Chelo have a little?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What bread do you buy for Sunday?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What recipe do you have from your grandparents?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What is in your fridge today?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "sourdough starter"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "fridge"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "grandfather"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Consuelo and Teodoro sell fruit. Their stalls face each other."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Teodoro, the corner stall is for you."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "For me? No, Consuelo. I have a letter: «for Consuelo»."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "And mine says: «for Teodoro»!"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Like in 1990. Always the same."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Which stall is free?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What does Teodoro have?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Who is Consuelo’s letter for?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What year does Teodoro say?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What fruit do you buy?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What do you give to other people?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Who is your neighbour at work?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "corner"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "letter"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "stall"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "A grandmother and her grandson buy vegetables."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Grandma, there is a sign: «Please do not touch»."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Iker, I see very little. I need to smell the tomatoes."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "This one costs three euros a kilo."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Smell the stem. Does it smell green? Then it is good."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What does the sign say?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "How does the grandmother see?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "How much is a kilo?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Which part of the tomatoes does Iker smell?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What vegetable do you buy?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What do you like to smell?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Who chooses the fruit in your home?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "to smell"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "stem"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "sign"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "A tourist takes photos. Rosario talks with him."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Excuse me, sir. Are you not buying anything?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "I cannot. I am living on a cruise ship this week. No fresh food on the ship."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "And the photos?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "They are for my mother. She used to sell fruit in Panama. Now she does not travel."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Where does Gilberto live this week?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Who are the photos for?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What did his mother sell?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Why does he not buy food?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Who do you send photos to?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What photos do you take on a trip?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What do you buy on a trip?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "cruise ship"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "fresh"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "ship"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "A young woman carries a present. She is dizzy."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Dad! I am here, in the ham aisle."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Itziar! Are you OK?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "No. I am vegan. There are two hundred hams. I do not eat ham. But I have your present: a photo of your first day."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "I am coming. Do not move."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Who is Matías, for Itziar?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "How many hams are there?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What does Itziar eat?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What photo does she carry?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What market food do you not like?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What photo do you have on your fridge?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What present do you like to give?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "vegan"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "ham"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "present"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Fausto sells cheese. Today there is a contest."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Fausto, at twelve you are a judge in the contest."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Rosario, it is a secret: I cannot smell anything. For two years."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Nothing? And you sell cheese?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Yes. I remember the smells."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What time is the contest?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What can Fausto not do?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Since when?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What does Fausto remember?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What cheese do you put in a sandwich?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What smell do you remember from your home?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What small secret do you have?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "judge"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "contest"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "I smell"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "A man in sunglasses buys basil."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "You are Leandro, the TV cook!"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Shh! Yes. On TV I say: «Everything is from my garden»."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "And your garden?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "It is a balcony. It has one plant. It is dry. And at eleven the TV comes."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What job does Leandro have?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What is his garden, really?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "How is the plant?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "When does the TV come?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What herb do you use in the kitchen?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What TV show do you watch?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What spice do you use for cooking?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "vegetable garden"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "balcony"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "dry"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Don Remigio looks for something in the melon boxes."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Rosario! The lottery ticket is not here!"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "The syndicate’s ticket? Number 19060?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Yes. It was in a box of melons. And the box is gone!"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "And who has it?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Leandro bought it, the TV cook."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What number does the ticket have?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Where was the ticket?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What does Remigio sell?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Who has the box?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Who plays the lottery in your family?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Where do you keep your papers?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What do you do with a bit of extra money?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "lottery ticket"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "syndicate, club"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "box"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "An older man weighs his shopping."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Benito, the hake weighs one kilo minus twenty grams."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Don Prudencio! On my scale it weighs a kilo."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "I was a weights inspector. Forty years."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "And last night a technician changed that scale…"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "How many grams are missing?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What was Prudencio’s job?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "How many years did he work?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Who changed the scale?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "How much does your shopping bag weigh?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What do you check twice?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What job did your grandfather have?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "scale"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "grams"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "inspector"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "A very old man arrives at the flower stall."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Don Saturnino, today there are no white roses. I am sorry."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "It does not matter, Azucena. Today I turn ninety."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Happy birthday!"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Today I want a bouquet for me. Nobody ever gave me flowers."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Which flowers are there not today?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "How old is Saturnino turning?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Who is today’s bouquet for?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What does Azucena say?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What flowers are there on your street?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What cake do you ask for on your birthday?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What present is for you?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "bouquet"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "I turn (an age)"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "happy birthday"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Rosario looks for Matías. It is his last day."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Matías, where are you? The party is at twelve."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "I am in the cold room. I do not like goodbyes. It is my last day."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What do you have in your hand?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "A box. There are three thousand shopping lists. Fifty years of customers."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What time is the party?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Where is Matías?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What does he not like?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "How many lists are in the box?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What do you write on your shopping list?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What do you do at a goodbye?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What do you keep in a shoebox?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "farewell"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "cold room"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "lists"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Lidia is wearing big headphones."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Lidia, at half past one you sign the stall paper."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Rosario, I do not know. I want to be a sound technician."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "And the olives?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Listen: I record the market. Six years of sounds."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What does Lidia want to be?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "When does she sign the paper?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What does Lidia record?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "For how many years has she been recording?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What sound do you like?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What job do you want?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What music do you listen to when you go shopping?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "olives"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "I record"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "you sign"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "It is midday. Chelo has a problem in the bar."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Benito, Paco is ill. I have no cook. There are eighty customers."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "I will bring you fried fish."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "You? But you do not eat fish!"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "No, but my wife cooks very well."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Who is ill?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "How many customers are there?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What does Benito bring?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Who makes Benito's fish?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What tapa do you order in a bar?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What do you eat when you have a headache?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Which bar do you go to?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "cook"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "fried"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "ill"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "An architect talks with Rosario in the office."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Rosario, my boss wants a new market: twenty tapas bars."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "And the sixty stalls?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "There are no stalls in the plan. But my grandfather had stall thirty-seven."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Then help me."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "How many bars are in the plan?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "How many stalls does the market have?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Which stall did his grandfather have?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What does Rosario ask for?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Which market stall do you like?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What is missing in your city's market?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Where did you do your homework in your childhood?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "boss"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "plan"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "It is two o’clock. Two people close the market."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Matías, your last shutter. Shall we pull it down?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Yes. Fifty years, Rosario."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Look at the clock. Again it is seven minutes behind."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "I changed it. That is how the market is."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What do Rosario and Matías pull down?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "How many years did Matías work?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What time do you close your front door?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What do you do on the last day of a job?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "What time is it on your watch now?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "shutter"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "last"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "we pull down"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "Neighbour from the area, with her shopping trolley"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "I come every Saturday with my trolley. First the bread, then the fruit and the fish at the end. Always in the same order."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "In what order do you do your weekly shopping?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "Beekeeper, with a honey stall on the street"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "I have bees in the countryside. I sell honey out here, on the street. This honey is rosemary honey. Do you want to taste it with a spoon?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "What do you put on your bread in the morning?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "Retired woman reading the notice board"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "I read the notice board every Saturday. There are dance classes, flats for rent and a lost cat. It is my newspaper."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "Where do you read the news of your neighbourhood?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "Young fruit seller, at his uncle’s stall"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "This stall belongs to my uncle. I help him on Saturdays. The oranges are very sweet today. Three kilos, four euros."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "Which fruit do you buy in each season?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "Greengrocer, behind her boxes of vegetables"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "I get up at four. I go to my brother’s farm and bring the vegetables. These lettuces are from this morning."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "Who gets up first in your home?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "Seller of plants and seeds"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "I sell plants and seeds. This is a basil plant. It needs sun and a little water. It is easy to look after."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "What greenery do you have at your window or on your balcony?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "Egg seller at stall twelve"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "I sell eggs at stall twelve. Before, it was Rosario’s mother’s stall. A dozen costs three euros."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "How do you like eggs best?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "Ham carver, with his long knife"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "I have been carving ham for twenty years. The slices have to be very thin. Look: almost transparent."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "What food do you cut into thin slices?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "Poultry seller, at stall thirty-seven"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "I sell chicken and quail eggs at stall thirty-seven. An architect’s grandfather had this stall before."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "What do you eat on Sundays at home?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "Vermouth regular, at a high table in the bar"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "Every Saturday I have a vermouth here with my friends. Today there are tapas from every stall. Delicious!"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "Who do you eat out with at weekends?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "Cookery student, with a notebook"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "I study cooking. I taste one tapa from each stall and write in my notebook. This cheese tapa is the best."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "What do you write down when you try a new food?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "Seller of nuts and dried fruit"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "I sell almonds, walnuts and raisins. The almonds are toasted today. A hundred grams, one euro fifty."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "What do you eat between meals?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "Reporter from the local paper, for the anniversary"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "I am a journalist. I write about the market’s hundred and twenty years. I ask the vendors and the customers questions."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "What old place is there in your city?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "Benito the fishmonger’s wife"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "I am Marta, Benito’s wife. He sells the fish and I invent the recipes. He never tastes them!"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "Which family dish has your name on it?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "Spice seller, among colourful sacks"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "I sell spices from many countries: cumin, cinnamon, paprika and saffron. Smell, please. This one is from Morocco!"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "Which spice do you use most in cooking?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "Baker’s apprentice, with a box in his arms"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "I am Nacho, Ezequiel’s apprentice. I am nineteen. Last night I threw away the sourdough. It was a terrible mistake!"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "Which work mistake do you still remember?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "Amateur photographer, under the glass roof"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "I take photos of the glass roof. At ten the light is perfect. Look at this photo: the fruit looks like a painting."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/invitados.mjs",
+      "text": "What do you photograph with your phone?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "The clock tells the time"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "It is half past six. It is Saturday. The market shutters go up. Today you work at the information desk."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Hello, good morning. I am Rosario, the manager. Look at the clock at the entrance."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "It is always seven minutes slow. Not today: a technician fixed it last night. Everyone thinks they are late."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "The vendors are running. What do you say?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "We set the clock like before, seven minutes slow."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Yes! It is the market's tradition."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "The clock is seven minutes slow again. Everyone is calm."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "I write a sign: «Today the clock tells the truth»."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Very good. I have paper and tape."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "People read the sign and laugh under the clock."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Today everyone has seven minutes as a present."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "How nice! Seven minutes for a coffee."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "The vendors have a coffee. Nobody is late."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What time does your Saturday start?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Is your watch right or is it fast?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What do you do when you are late?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What do you drink first thing in the morning?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "How many minutes do you wait for a person?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the clock"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "slow (clock)"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the shutter"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "late"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "The fishmonger and the hake"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "It is five to seven. You are at the fish market. There is a lot of ice and a lot of fish. A customer has a question."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Good morning. I am Benito. I have sold fish since 1995."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "The customer asks: «What does this hake taste like?». But I do not eat fish. Never! I do not like it."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Benito is red. What do you say?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "You tell the truth. It is funny."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Okay… Madam, I do not eat fish."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "The customer laughs a lot with Benito and buys two hakes."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Who cooks at your home? Make a phone call."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "My wife, Marta! She knows all the recipes."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Marta gives the recipe on the phone. The customer writes."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "You taste a little piece. Just one."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Me? At sixty-one? Well… one."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Benito tastes the hake. He makes a very strange face."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What food do you always leave on the plate?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What fish do you eat at home?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Who makes dinner at your home on Mondays?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Who do you call to ask for a recipe?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What new food do you want to try?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the fish"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the hake"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the ice"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the recipe"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "to taste"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "A dog with many breakfasts"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "It is twenty past seven. You are at the loading dock. There are boxes and a truck. A brown dog is eating bread."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Hello. My name is Wilson. I am from Quito. This is Lucero."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Fourteen stalls give him food. He weighs nineteen kilos. That is a lot! On his collar there is a note: «I have already had breakfast»."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Lucero wants more bread. What do you say?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Lucero goes home with a new note."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Yes. He lives with Doña Petra, on Pozo Street."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Lucero goes home. The new note says: «Do not give me bread»."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "We write a timetable for the fourteen stalls."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Good idea. One breakfast, not fourteen."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "The stalls sign the timetable. Lucero eats once."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "You and Lucero walk by the river."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Now? Well, I have twenty minutes."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Wilson and Lucero walk by the river. Lucero is very happy."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Who feeds the animals in your neighbourhood?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "How many times a day do you eat?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Where do you go for a walk in your city?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What food do you give your neighbours?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What do you do before work?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the loading dock"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the collar"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "to weigh"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the timetable"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "The bread without its dough"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "It is a quarter to eight. You are at La Espiga bakery. It smells of bread, but the baker is crying."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "I am Ezequiel. My sourdough is eighty years old. It was my grandfather's."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Last night my apprentice, Nacho, threw it in the bin. There is no sourdough!"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Ezequiel is very sad. What do you say?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "You give dough to the neighbours. The neighbours have it."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "That's true! Many neighbours have a little."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Eleven neighbours bring a little sourdough. Ezequiel smiles."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Nacho is nineteen. You teach him."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Yes… I also make mistakes."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Ezequiel hugs Nacho. They make a new sourdough."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Today there is a new bread, with a new name."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "«The neighbours' bread». I like it."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "La Espiga sells «the neighbours' bread». There is a queue."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What bread do you buy?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What thing of your grandfather's do you have?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What do you do when a person cries?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What important thing do you throw in the bin by accident?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What food do you make with your family?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the sourdough"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the apprentice"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the bin"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the neighbours"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Two fruit sellers face to face"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "It is ten past eight. You are in the fruit aisle. Stall twenty-two and stall twenty-three are face to face."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "I am Consuelo. He is Teodoro. We were a couple. Now we do not talk."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Today the corner stall is free. I write: «For Consuelo»."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "And I write: «For Teodoro»!"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "They are both angry. What do you say?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "You read each other's letter. Now."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "He writes «for Consuelo»? Oh."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "They read the letters. Nobody wants the corner, but now they talk."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "One stall with two names: Consuelo and Teodoro."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Together again? Well… just the fruit."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "The corner has a fruit stall with two names."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "I have a coin. Heads or tails?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Heads. Like in 1990, remember?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "They toss the coin and they both laugh a lot."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What fruit do you buy every week?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What do you do when you get angry with someone?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Which neighbour do you not talk to much?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What do you decide with a coin?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What do you write in a letter?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the aisle"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "face to face"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the corner"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the coin"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Tomatoes with a nose"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "It is half past eight. You are in the vegetable aisle. There is a new sign: «Please do not touch the produce»."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Good morning. I am Dolores. I am seventy-nine. I see very little."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "I am Iker, her grandson. My grandma smells the tomatoes. She cannot!"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Doña Dolores cannot touch. What do you say?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "I write one more line on the sign."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What line? Read it, Iker!"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "The sign now says: «Doña Dolores, yes»."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Iker, your grandma teaches you to smell the tomatoes."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Smell here, at the stem. See?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Iker learns to choose tomatoes by their smell."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "You give a tomato class to the customers."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "A class? At seventy-nine!"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Five customers smell tomatoes with Doña Dolores."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "How do you choose good fruit?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Which food has a nice smell for you?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What do you learn from your grandmother or grandfather?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What salad do you make in summer?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Which signs do you read in your street?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the tomatoes"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "to smell"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the stem"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the sign"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the grandson"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Three hundred photos and zero purchases"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "It is nine o'clock. You are in the street, at the outside stalls. A tourist takes photos of everything. He buys nothing."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Hello. I am Gilberto, from Panama. I am on a cruise. It leaves at six in the evening."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "I cannot take fruit onto the ship. The photos are for my mother. She was a fruit seller."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "The vendors give Gilberto dirty looks. What do you say?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "A video call with your mother? She sees the market."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Yes! Mum, look at the mangoes."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Nidia, the mother, sees the market from Panama and chooses mangoes."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "There are cloth market bags. They are not food."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Perfect! A bag for Mum."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Gilberto buys a cloth bag. The vendors clap."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "The vendors pose for the photos."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Thank you! Mum is going to be happy."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Each vendor smiles in a photo for Nidia."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What photos do you take when you travel?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Who do you send photos to?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What souvenir from a trip is on your table?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What job does your mother or your father have?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Who do you make video calls with?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the cruise"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the video call"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the cloth bag"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "to pose"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Two hundred hams"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "It is twenty-five past nine. You are at the delicatessen. There are two hundred hams. The central aisle is closed for painting."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Hello. I am Itziar. I have been vegan for twelve years. I have a present for my father, Matías."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "It is a photo of his first day, in 1976. But the butcher's is behind the hams."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Itziar does not want to go through. What do you say?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "You close your eyes. We go through on my arm."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Okay. One, two, three…"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Itziar goes through with her eyes closed, on your arm."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Your father comes here, to the fruit aisle."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Yes! Among the oranges, better."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Matías comes out of the butcher's and hugs his daughter among the fruit."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "You leave the photo at the information desk. It is for the farewell."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Good idea. It is a surprise."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "The photo waits at the information desk."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What food is never in your fridge?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What present do you give your father or your mother?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "In which old photo do your father or mother appear?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Which street smell can you not stand?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What do you eat at a family party?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the ham"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "vegan"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the present"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "closed"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "A cheesemaker without a nose"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "It is ten to ten. You are at the cheese stalls. There are big, small, white and blue cheeses. It smells very strong."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Hello. I am Fausto. I sell cheese. At twelve I am a judge in the contest."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "It is a secret: I cannot smell anything. Since two years ago, after an illness."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Fausto is afraid. What do you say?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "You tell the truth. There are two judges."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Two judges? Yes… it is fair."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Fausto tells his secret. The contest has two judges."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "The public votes with their noses. You read the name."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Ha! I read, they smell."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "The public smells the cheeses. Fausto says the winner's name."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "You taste the cheese. The flavour and the texture."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "That's true. My mouth knows a lot."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Fausto tastes each cheese and chooses well."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What cheese do you buy?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What small secret do you have?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What food smells strong in your country?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What contest do you take part in?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What do you eat cheese with?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the cheese"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the judge"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the contest"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the flavour"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "The cook's vegetable garden"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "It is a quarter past ten. You are at the spice stall. A man with sunglasses and a cap is buying paprika."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Shhh. I am Leandro, the TV cook. My show is «From the garden to the table»."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "At eleven the TV comes to my garden. But my garden is a balcony with a dry basil plant."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Leandro has a problem. What do you say?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Your garden is the market. Film here."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Of course! Sixty stalls, my garden."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Leandro films in the market: «My garden is sixty stalls»."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Take off your sunglasses. Everyone knows who you are."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Everyone? Well… Hello, Samir."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Leandro greets the vendors by name."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "There are living basil plants at the plant stall."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "A living basil plant. It is a start."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Leandro buys a basil plant for his balcony."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Which fresh herbs do you use in the kitchen?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What cooking show do you watch?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Where do you buy spices?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What little lie do you sometimes tell?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What do you cook for your friends?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the vegetable garden"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the sunglasses"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the basil"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the paprika"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "to film"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "The lottery ticket among the melons"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "It is twenty to eleven. You are at the melon stall. Don Remigio is looking in all the boxes."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Oh no! The lottery ticket is not here. It belongs to eight vendors. The number is 19060."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "It was in a box of melons. The TV cook bought it at half past nine!"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "The draw is tonight. What do you say?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "We look for Leandro. The box is with him."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Let's go! He has a cap and sunglasses."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "The ticket is among Leandro's melons, dry."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Leandro can play with you all."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Nine in the syndicate? Why not!"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Leandro is now in the syndicate. There are nine of them."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "From today, the ticket goes in the wallet."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Yes. The melons, in the boxes. The ticket, here."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Don Remigio keeps the ticket in his wallet."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Which numbers are special for you?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "In which drawer do you keep your bank papers?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What do you buy with a prize of a hundred euros?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What big fruit do you buy in summer?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What game do you share with your friends?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the lottery ticket"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the melon"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the box"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the draw"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the wallet"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Twenty grams"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "It is five past eleven. You are at the public scale, next to the entrance. An older man is weighing his hake."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "I am Don Prudencio. I was a weights inspector, from 1965 to 2005."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Look: one kilo, says Benito. The scale says nine hundred and eighty grams. Twenty grams are missing!"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Don Prudencio is angry. What do you say?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "We weigh a one-litre bottle. That way we know."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Very well thought! A test."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "The scale weighs twenty grams short. Don Prudencio sees it."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "You and Benito weigh the hake together."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Fine. Two men, one hake."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Don Prudencio and Benito weigh the hake and shake hands."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "There are children here. Will you teach them to weigh?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "With pleasure! I have an old balance."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Three children learn to use the old balance."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What do you buy by the kilo and what by the piece?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What do you do when a price is wrong?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What job do you have or want to have?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What thing do you check twice?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What do you teach the children in your family?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the scale"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the grams"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the balance"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Roses for a birthday"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "It is half past eleven. You are at the flower stall. There are red, yellow and lilac flowers. There are no white roses."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "I am Azucena. Don Saturnino buys white roses every Saturday. They are for his wife Amelia's photo."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Today I turn ninety. And today I want flowers… for me."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Azucena has no white roses. What do you say?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "You choose a bouquet for yourself. It is your day."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "For me? Never! Well… yes."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Don Saturnino leaves with his first bouquet, at ninety."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "A bouquet with one flower from each stall."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What an idea! I'm going along the aisle."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Azucena makes a bouquet with flowers from the whole aisle."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Let's sing happy birthday!"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Oh, no! Well… yes."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "The whole market sings for Don Saturnino."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What colour of flowers do you put on your table?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What do you do on your birthday?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Who do you buy flowers for?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What do you buy for yourself on a special day?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Which flowers do you like for a birthday?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the roses"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the bouquet"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the birthday"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the flower"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "The butcher in the cold room"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "It is five to twelve. You are at the butcher's. At twelve it is Matías's farewell. But Matías is not here."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "I am here, in the cold room. It is cold, but I am not coming out."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Today is my last day. Fifty years. I have a box with three thousand shopping lists."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Matías is cold and sad. What do you say?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "You come out with the box. It is your story."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "My box… yes. I come out with it."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Matías comes out of the cold room with his box of lists."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Which is the oldest list?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "This one, from 1976. «A kilo of steaks, please»."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "At the farewell, Matías reads the list from 1976."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "One last steak. For Rosario."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "For Rosario, the best one."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Matías cuts his last steak for Rosario."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What do you always forget on your shopping list?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What do you do on the last day of a job?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What old letter do you have in a drawer?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What meat do you eat at home?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Where do you hide when you need calm?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the butcher's"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the cold room"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the farewell"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the shopping list"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Olives and sounds"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "It is twenty past twelve. You are at the olive stall. Lidia has headphones round her neck."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Hello. I am Lidia. This is stall one. It has belonged to my family since 1906."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "At half past one I sign the stall papers. But I want to be a sound technician."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Lidia does not know what to do. What do you say?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "You do not sign today. You ask for a year."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "A year to think… Yes."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Lidia does not sign today. She has a year to think."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "You sign, and the stall has music."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Olives with music! I like it."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Lidia signs. Stall one now has its own music."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Your grandmother listens to your sounds."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Grandma Pura? Okay, I'll call her."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Grandma Pura listens to the market sounds and cries."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What work does your family do?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What do you want to be in the future?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What sounds do you like?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What olives do you like?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What music do you put on when you cook?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the olives"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the headphones"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "to sign"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the sound"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Vermouth hour"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "It is half past twelve. You are at the bar El Reloj, in the middle of the market. There are eighty customers. They all want tapas."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "I am Chelo. The bar is mine. My cook, Paco, is ill today."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "It is vermouth hour. And I have no tapas!"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Chelo needs help. What do you say?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Every stall sends a tapa."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Yes! Cheese, olives, ham…"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Every stall sends a tapa. «The market tapa» is born."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Today there are only three tapas."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Three tapas, well made. Okay."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Chelo makes three tapas. Nobody complains."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "The customers serve themselves."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Themselves? Well… I trust them."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "The customers serve themselves and leave everything clean."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Which tapa do you order in a bar?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What do you drink with your friends?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What do you do when a colleague is ill?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What do you eat at midday?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Which bar in your neighbourhood do you like?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the vermouth"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the tapa"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the cook"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "ill"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "A plan for the market"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "It is a quarter past one. You are in Rosario's office, upstairs. A young man in a suit has a plan."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Hello. I am Óscar, a city council architect. My boss wants twenty bars for tourists. Not sixty stalls."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "But my grandfather had stall thirty-seven. I do not want this plan."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Óscar and Rosario look at you. What do you say?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "You two write another plan, with the sixty stalls."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Together? Yes, Rosario knows the market."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Óscar and Rosario write a new plan. The sixty stalls stay."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Your boss comes here and sees stall thirty-seven."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Yes! I did my homework there."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Óscar shows his boss his grandfather's stall."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "The vendors sign a letter."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "A letter? Sixty signatures!"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "The vendors sign: «Eight thousand people on Saturdays are not tourists»."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Which old building do you like?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Where do you do your homework or your work?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What is changing in your neighbourhood?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Which place in your city is for tourists?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What do you sign at your work?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the architect"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the plan (drawing)"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the city council"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the homework"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "The shutter comes down"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "It is two o'clock. The market closes. Rosario and Matías are at the door, under the clock."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "It is Matías's last closing. We lower the iron shutter together."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Fifty years. How fast."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Now I read today's page of the notebook."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "The shutter comes down. What do you say?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Matías, you lower the shutter. The last time."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Thank you. With both hands."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Matías lowers the shutter. Everyone claps."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "I write one more line: «Thank you, Matías»."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Perfect. It is the last line."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Today's page ends with «Thank you, Matías»."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Next Saturday, here, at seven."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "As a customer? Yes, at seven!"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Matías promises to come back on Saturday, now as a customer."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What do you do on Saturday afternoons?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Which part of today do you like most?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What do you write in your diary on Sundays?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "Who do you say «thank you» to this week?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "What new thing are you starting this year?"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "to close"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the iron shutter"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the notebook"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "the page"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the shutter"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "slow (clock)"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "to set the right time"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the technician"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the fish shop"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the hake"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the prawns"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the taste"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "to taste"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the loading dock"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the belly"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the bone"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the collar"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the sourdough starter"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the jar"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "rotten"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the apprentice"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "to give back"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "face to face"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "to retire"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the corner"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the letter"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the stem"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the goods / produce"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "out loud"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the trick"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the awning"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the cruise"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "fresh food"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "to pose"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "vegan"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "hanging"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "to cross"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the package"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the farewell"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the sense of smell"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the wheel (of cheese)"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the judge"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the contest"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the cumin"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the paprika"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the TV crew"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the basil"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "dry"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the lottery ticket"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the draw"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the (lottery) syndicate"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "to get wet"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the wallet"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the public scale"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "wrapped"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the complaint"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the pans (of a balance)"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the carnations"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the sunflowers"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the breakdown"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the walking stick"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the bouquet"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the balloons"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the cold room"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the minced meat"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "to say goodbye"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the pickles"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the gherkins"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "to record"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the generation"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the vermouth"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the bar counter"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the owner"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the fever"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the plan (drawing)"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "instead of"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the architect"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "to defend"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "to close"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the key"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "to lower"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a1.mjs",
+      "text": "the page"
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "The clock went back to being seven minutes slow, as in 1906."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "A sign under the clock told everyone that today the clock tells the truth."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "Nobody was late: Rosario gave every stall seven minutes as a present."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "Benito admitted he has never tasted fish, and the customer laughed with him."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "Benito phoned his wife, Marta, and the recipe arrived by phone."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "Benito tasted a piece of hake for the first time, at sixty-one."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "Lucero went back to Doña Petra’s house with a new note on his collar."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "The fourteen stalls signed a timetable: Lucero has breakfast once, not fourteen times."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "Wilson and Lucero went for a long walk by the river before work."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "Eleven neighbours gave Ezequiel back a little piece of his sourdough."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "Ezequiel forgave Nacho and taught him to look after the new sourdough."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "La Espiga sold a new bread today: «the neighbours’ bread»."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "Consuelo and Teodoro read each other’s letter, and neither wanted the corner."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "The corner went to both: a fruit stall with two names."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "The corner was drawn with a coin, and they both laughed like in 1990."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "The «do not touch» sign now has a new line: «Doña Dolores, yes»."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "Iker learned to choose tomatoes by the smell of the stem."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "Doña Dolores gave a tomato class to five customers in the aisle."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "Nidia saw the market on a video call and chose the mangoes from Panama."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "Gilberto finally bought something: a cloth market bag for his mother."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "The vendors posed for Gilberto’s photos, with their best smiles."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "Itziar crossed the ham aisle with her eyes closed, on your arm."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "Matías came out of the butcher’s to meet his daughter in the fruit aisle."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "Itziar left the photo at the information desk for the farewell."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "Fausto said he had lost his sense of smell, and the contest had two judges."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "The public voted with their noses, and Fausto announced the winner."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "Fausto judged by taste and texture, without smelling anything, and got it right."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "Leandro filmed his show in the market: «My garden is sixty stalls»."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "Leandro took off his sunglasses and greeted his vendors by name."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "Leandro bought a living basil plant for his balcony."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "The syndicate’s ticket turned up among Leandro’s melons, dry and whole."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "Leandro joined the syndicate: now there are nine on ticket 19060."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "Don Remigio now keeps the ticket in his wallet, and the melons in the boxes."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "Don Prudencio found out that the public scale weighed twenty grams short."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "Don Prudencio and Benito weighed the hake together and shook hands."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "Don Prudencio taught three children to use an old pan balance."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "Don Saturnino left with a bouquet for himself, the first of his life, at ninety."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "Azucena made a bouquet with one flower from every stall in the aisle."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "The market sang happy birthday to Don Saturnino at the flower stall."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "Matías came out of the cold room with his box of shopping lists."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "At the farewell Matías read the oldest list in the box, from 1976."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "Matías cut the last steak of his life for Rosario."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "Lidia did not sign the transfer today: she asked for a year to think about it."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "Lidia signed the transfer, and stall one will have its own music."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "Lidia played the market sounds to Grandma Pura, and Pura cried."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "Every stall sent a tapa to the bar, and «the market tapa» was born."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "Chelo made a short menu: three tapas, well made, and nobody complained."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "The vermouth customers served themselves, and left everything clean."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "Óscar and Rosario wrote another plan together: the market keeps its sixty stalls."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "Óscar showed his boss stall thirty-seven, where he used to do his homework."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/story.mjs",
+      "text": "The vendors signed a letter: eight thousand people on Saturdays are not tourists."
+    },
+    {
+      "path": "app/sabado-en-el-mercado/levels/a0.mjs",
+      "text": "I am Ezequiel. My sourdough was eighty years old. It was my grandfather's."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Right? It is always seven minutes slow."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "How many minutes slow is the clock, always?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Look at the clock. Again it is seven minutes slow. Why is that?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "I cannot. I am living on a cruise ship this week. I cannot take fresh food onto the ship."
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "How old was the sourdough?"
+    },
+    {
+      "path": "app/escucha-3d/content/mercado/a0.json",
+      "text": "Which fish does Benito talk about?"
+    }
+  ]
+}

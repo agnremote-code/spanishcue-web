@@ -63,6 +63,7 @@ test("scene totals and save keys match each world's own engine", async () => {
     "gimnasio-la-estacion": "../app/gimnasio-la-estacion/engine.mjs",
     "refugio-de-montana": "../app/refugio-de-montana/engine.mjs",
     "noche-de-los-museos": "../app/noche-de-los-museos/engine.mjs",
+    "sabado-en-el-mercado": "../app/sabado-en-el-mercado/engine.mjs",
     "el-consorcio": "../app/el-consorcio/engine.mjs",
     "marketing-de-casinos": "../app/marketing-de-casinos/engine.mjs",
   };

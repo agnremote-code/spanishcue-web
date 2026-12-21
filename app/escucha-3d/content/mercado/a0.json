@@ -1,0 +1,2135 @@
+{
+  "game": "mercado",
+  "level": "A0",
+  "items": [
+    {
+      "id": "apertura",
+      "title": "Tarde o no",
+      "place": "La entrada principal, bajo el reloj",
+      "context": "Dos personas hablan en la entrada del mercado.",
+      "contextEn": "Two people talk at the entrance of the market.",
+      "speakers": [
+        {
+          "name": "Rosario",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        },
+        {
+          "name": "Benito",
+          "country": "Cuba",
+          "voice": "es-CU-ManuelNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 1,
+          "text": "¡Buenos días, Rosario! Llego tarde. ¡Perdón!",
+          "en": "Good morning, Rosario! I am late. Sorry!"
+        },
+        {
+          "s": 0,
+          "text": "No, Benito. Llegas a tiempo. El reloj está bien ahora.",
+          "en": "No, Benito. You are on time. The clock is right now."
+        },
+        {
+          "s": 1,
+          "text": "¿Bien? Siempre va siete minutos atrasado.",
+          "en": "Right? It is always seven minutes slow."
+        },
+        {
+          "s": 0,
+          "text": "Sí. Anoche un técnico lo cambió.",
+          "en": "Yes. Last night a technician changed it."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Quién dice que llega tarde?",
+          "qEn": "Who says he is late?",
+          "options": [
+            "Rosario",
+            "Benito",
+            "El técnico"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cuántos minutos va atrasado el reloj, siempre?",
+          "qEn": "How many minutes slow is the clock, always?",
+          "options": [
+            "Diez minutos",
+            "Dos minutos",
+            "Siete"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Quién cambió el reloj?",
+          "qEn": "Who changed the clock?",
+          "options": [
+            "Benito, hoy",
+            "Un técnico, anoche",
+            "Rosario, ayer por la tarde"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cómo está el reloj ahora?",
+          "qEn": "How is the clock now?",
+          "options": [
+            "Está roto",
+            "Está bien",
+            "No tiene hora"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Llegas tarde o pronto a tus citas?",
+          "qEn": "Are you late or early for your appointments?",
+          "model": "Llego pronto, siempre."
+        },
+        {
+          "q": "¿Qué reloj miras por la mañana?",
+          "qEn": "Which clock do you look at in the morning?",
+          "model": "Miro el reloj del teléfono."
+        },
+        {
+          "q": "¿A qué hora sales de casa el sábado?",
+          "qEn": "What time do you leave home on Saturday?",
+          "model": "Salgo a las diez."
+        }
+      ],
+      "gaps": "¡Buenos días, Rosario! Llego [tarde]. ¡Perdón! No, Benito. Llegas a [tiempo]. El [reloj] está bien [ahora].",
+      "glossary": [
+        {
+          "word": "reloj",
+          "meaning": "objeto para ver la hora",
+          "en": "clock"
+        },
+        {
+          "word": "tarde",
+          "meaning": "después de la hora",
+          "en": "late"
+        },
+        {
+          "word": "técnico",
+          "meaning": "persona que arregla máquinas",
+          "en": "technician"
+        }
+      ]
+    },
+    {
+      "id": "pescado",
+      "title": "Una pregunta difícil",
+      "place": "La pescadería, junto al hielo",
+      "context": "Benito habla con Rosario en la pescadería.",
+      "contextEn": "Benito talks with Rosario at the fish stall.",
+      "speakers": [
+        {
+          "name": "Benito",
+          "country": "Cuba",
+          "voice": "es-CU-ManuelNeural"
+        },
+        {
+          "name": "Rosario",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Rosario, tengo un problema. Una clienta quiere una receta de merluza.",
+          "en": "Rosario, I have a problem. A customer wants a hake recipe."
+        },
+        {
+          "s": 1,
+          "text": "Tú vendes pescado. ¿Qué comes tú?",
+          "en": "You sell fish. What do you eat?"
+        },
+        {
+          "s": 0,
+          "text": "Yo no como pescado. No me gusta. Las recetas son de Marta, mi mujer.",
+          "en": "I do not eat fish. I do not like it. The recipes are Marta’s, my wife’s."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué quiere la clienta?",
+          "qEn": "What does the customer want?",
+          "options": [
+            "Un kilo de pan",
+            "Una receta",
+            "Una bolsa grande"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿De qué pescado habla Benito?",
+          "qEn": "Which fish does Benito talk about?",
+          "options": [
+            "Merluza",
+            "Sardinas",
+            "Atún rojo"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Benito come pescado?",
+          "qEn": "Does Benito eat fish?",
+          "options": [
+            "No, no le gusta",
+            "Sí, cada día",
+            "Sí, los sábados"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿De quién son las recetas?",
+          "qEn": "Whose are the recipes?",
+          "options": [
+            "De Rosario",
+            "De su madre, de Cuba y de su abuela",
+            "De Marta, su mujer"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué pescado no compras nunca?",
+          "qEn": "What fish do you never buy?",
+          "model": "No compro sardinas."
+        },
+        {
+          "q": "¿Quién compra el pescado en tu casa?",
+          "qEn": "Who buys the fish at your home?",
+          "model": "Lo compra mi hermana."
+        },
+        {
+          "q": "¿Qué receta sabes hacer?",
+          "qEn": "What recipe can you make?",
+          "model": "Sé hacer una tortilla."
+        }
+      ],
+      "gaps": "Yo no como [pescado]. No me [gusta]. Las [recetas] son de Marta, mi [mujer].",
+      "glossary": [
+        {
+          "word": "receta",
+          "meaning": "instrucciones para cocinar",
+          "en": "recipe"
+        },
+        {
+          "word": "merluza",
+          "meaning": "un pescado blanco",
+          "en": "hake"
+        },
+        {
+          "word": "clienta",
+          "meaning": "mujer que compra",
+          "en": "customer"
+        }
+      ]
+    },
+    {
+      "id": "muelle",
+      "title": "Un perro muy gordo",
+      "place": "El muelle de carga",
+      "context": "En el muelle hay un perro marrón. Wilson habla con Rosario.",
+      "contextEn": "There is a dog at the loading dock. Wilson talks with Rosario.",
+      "speakers": [
+        {
+          "name": "Wilson",
+          "country": "Ecuador",
+          "voice": "es-EC-LuisNeural"
+        },
+        {
+          "name": "Rosario",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Mira, Rosario. Es Lucero. Viene todos los días a las siete.",
+          "en": "Look, Rosario. It is Lucero. He comes every day at seven."
+        },
+        {
+          "s": 1,
+          "text": "Está muy gordo, Wilson.",
+          "en": "He is very fat, Wilson."
+        },
+        {
+          "s": 0,
+          "text": "Sí. Catorce puestos le dan comida. Y tiene una nota en el collar.",
+          "en": "Yes. Fourteen stalls give him food. And he has a note on his collar."
+        },
+        {
+          "s": 1,
+          "text": "¿Qué dice?",
+          "en": "What does it say?"
+        },
+        {
+          "s": 0,
+          "text": "«Ya he desayunado. No me crean».",
+          "en": "«I have already had breakfast. Do not believe me»."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cómo se llama el perro?",
+          "qEn": "What is the dog called?",
+          "options": [
+            "Wilson",
+            "Lucero",
+            "Chorizo"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿A qué hora viene el perro?",
+          "qEn": "What time does the dog come?",
+          "options": [
+            "A las siete",
+            "A las diez",
+            "A las doce y media"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cuántos puestos le dan comida?",
+          "qEn": "How many stalls give him food?",
+          "options": [
+            "Cuatro puestos",
+            "Catorce",
+            "Cuarenta puestos"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Dónde está la nota?",
+          "qEn": "Where is the note?",
+          "options": [
+            "En la puerta",
+            "En la mesa de Wilson",
+            "En el collar"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué desayunas el sábado por la mañana?",
+          "qEn": "What do you have for breakfast on Saturday morning?",
+          "model": "Desayuno churros y café."
+        },
+        {
+          "q": "¿Quién te da comida a veces?",
+          "qEn": "Who gives you food sometimes?",
+          "model": "Mi madre me da comida."
+        },
+        {
+          "q": "¿Qué ves por la ventana a las siete de la mañana?",
+          "qEn": "What do you see from your window at seven in the morning?",
+          "model": "Veo la calle y un camión."
+        }
+      ],
+      "gaps": "Sí. Catorce [puestos] le dan [comida]. Y tiene una [nota] en el [collar].",
+      "glossary": [
+        {
+          "word": "collar",
+          "meaning": "cinta en el cuello de un perro",
+          "en": "collar"
+        },
+        {
+          "word": "gordo",
+          "meaning": "que pesa mucho",
+          "en": "fat"
+        },
+        {
+          "word": "desayunado",
+          "meaning": "comido por la mañana",
+          "en": "had breakfast"
+        }
+      ]
+    },
+    {
+      "id": "pan",
+      "title": "Los vecinos del pan",
+      "place": "La panadería",
+      "context": "Ezequiel está triste en la panadería. Una vecina llega.",
+      "contextEn": "Ezequiel is sad in the bakery. A neighbour arrives.",
+      "speakers": [
+        {
+          "name": "Ezequiel",
+          "country": "Argentina",
+          "voice": "es-AR-TomasNeural"
+        },
+        {
+          "name": "Chelo",
+          "country": "Costa Rica",
+          "voice": "es-CR-MariaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Chelo, no tengo masa madre. Nacho la tiró anoche.",
+          "en": "Chelo, I have no sourdough. Nacho threw it away last night."
+        },
+        {
+          "s": 1,
+          "text": "¿Tu masa madre de ochenta años?",
+          "en": "Your eighty-year-old sourdough?"
+        },
+        {
+          "s": 0,
+          "text": "Sí. Era de mi abuelo.",
+          "en": "Yes. It was my grandfather’s."
+        },
+        {
+          "s": 1,
+          "text": "Tranquilo. Yo tengo un poco en mi nevera. Me la diste tú.",
+          "en": "Do not worry. I have a little in my fridge. You gave it to me."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Quién tiró la masa madre?",
+          "qEn": "Who threw the sourdough away?",
+          "options": [
+            "Ezequiel",
+            "El abuelo",
+            "Nacho"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cuántos años tenía la masa madre?",
+          "qEn": "How old was the sourdough?",
+          "options": [
+            "Ochenta años",
+            "Diez años",
+            "Ocho años y medio"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿De quién era la masa madre?",
+          "qEn": "Whose was the sourdough?",
+          "options": [
+            "De su abuelo",
+            "De Chelo",
+            "De Nacho"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Dónde tiene Chelo un poco?",
+          "qEn": "Where does Chelo have a little?",
+          "options": [
+            "En el bar",
+            "En su nevera",
+            "En la bolsa"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué pan compras para el domingo?",
+          "qEn": "What bread do you buy for Sunday?",
+          "model": "Compro una barra grande."
+        },
+        {
+          "q": "¿Qué receta tienes de tus abuelos?",
+          "qEn": "What recipe do you have from your grandparents?",
+          "model": "Tengo la receta de un bizcocho."
+        },
+        {
+          "q": "¿Qué hay en tu nevera hoy?",
+          "qEn": "What is in your fridge today?",
+          "model": "Hay leche y queso."
+        }
+      ],
+      "gaps": "Chelo, no tengo [masa madre]. Nacho la [tiró] anoche. ¿Tu masa madre de [ochenta] años? Sí. Era de mi [abuelo].",
+      "glossary": [
+        {
+          "word": "masa madre",
+          "meaning": "masa viva para hacer pan",
+          "en": "sourdough starter"
+        },
+        {
+          "word": "nevera",
+          "meaning": "aparato frío para la comida",
+          "en": "fridge"
+        },
+        {
+          "word": "abuelo",
+          "meaning": "el padre de tu padre o de tu madre",
+          "en": "grandfather"
+        }
+      ]
+    },
+    {
+      "id": "rivales",
+      "title": "Dos cartas iguales",
+      "place": "El pasillo de la fruta",
+      "context": "Una mujer y un hombre venden fruta. Sus puestos están frente a frente.",
+      "contextEn": "Consuelo and Teodoro sell fruit. Their stalls face each other.",
+      "speakers": [
+        {
+          "name": "Consuelo",
+          "country": "México",
+          "voice": "es-MX-DaliaNeural"
+        },
+        {
+          "name": "Teodoro",
+          "country": "Chile",
+          "voice": "es-CL-LorenzoNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Teodoro, el puesto de la esquina es para ti.",
+          "en": "Teodoro, the corner stall is for you."
+        },
+        {
+          "s": 1,
+          "text": "¿Para mí? No, Consuelo. Yo tengo una carta: «para Consuelo».",
+          "en": "For me? No, Consuelo. I have a letter: «for Consuelo»."
+        },
+        {
+          "s": 0,
+          "text": "¡Y la mía dice: «para Teodoro»!",
+          "en": "And mine says: «for Teodoro»!"
+        },
+        {
+          "s": 1,
+          "text": "Como en 1990. Siempre igual.",
+          "en": "Like in 1990. Always the same."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué puesto está libre?",
+          "qEn": "Which stall is free?",
+          "options": [
+            "El de pescado",
+            "El de la entrada",
+            "El de la esquina"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué tiene Teodoro?",
+          "qEn": "What does Teodoro have?",
+          "options": [
+            "Un precio",
+            "Un número",
+            "Una carta"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Para quién es la carta de Consuelo?",
+          "qEn": "Who is Consuelo’s letter for?",
+          "options": [
+            "Para Teodoro",
+            "Para Rosario",
+            "Para ella"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué año dice Teodoro?",
+          "qEn": "What year does Teodoro say?",
+          "options": [
+            "1990",
+            "2010",
+            "1906"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué fruta compras?",
+          "qEn": "What fruit do you buy?",
+          "model": "Compro manzanas."
+        },
+        {
+          "q": "¿Qué das a otras personas?",
+          "qEn": "What do you give to other people?",
+          "model": "Doy flores a mi madre."
+        },
+        {
+          "q": "¿Quién es tu vecino en el trabajo?",
+          "qEn": "Who is your neighbour at work?",
+          "model": "Mi vecina es Ana."
+        }
+      ],
+      "gaps": "Teodoro, el [puesto] de la [esquina] es para ti. ¿Para mí? No, Consuelo. Yo tengo una [carta]: «para [Consuelo]».",
+      "glossary": [
+        {
+          "word": "esquina",
+          "meaning": "lugar donde se unen dos calles o dos pasillos",
+          "en": "corner"
+        },
+        {
+          "word": "carta",
+          "meaning": "papel escrito para alguien",
+          "en": "letter"
+        },
+        {
+          "word": "puesto",
+          "meaning": "lugar donde vendes en el mercado",
+          "en": "stall"
+        }
+      ]
+    },
+    {
+      "id": "tomates",
+      "title": "La nariz de la abuela",
+      "place": "El pasillo de las verduras",
+      "context": "Una abuela y su nieto compran verduras.",
+      "contextEn": "A grandmother and her grandson buy vegetables.",
+      "speakers": [
+        {
+          "name": "Dolores",
+          "country": "Colombia",
+          "voice": "es-CO-SalomeNeural"
+        },
+        {
+          "name": "Iker",
+          "country": "Perú",
+          "voice": "es-PE-AlexNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 1,
+          "text": "Abuela, hay un cartel: «Se ruega no tocar».",
+          "en": "Grandma, there is a sign: «Please do not touch»."
+        },
+        {
+          "s": 0,
+          "text": "Iker, yo veo muy poco. Necesito oler los tomates.",
+          "en": "Iker, I see very little. I need to smell the tomatoes."
+        },
+        {
+          "s": 1,
+          "text": "Este cuesta tres euros el kilo.",
+          "en": "This one costs three euros a kilo."
+        },
+        {
+          "s": 0,
+          "text": "Huele el tallo. ¿Huele a verde? Entonces, es bueno.",
+          "en": "Smell the stem. Does it smell green? Then it is good."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué dice el cartel?",
+          "qEn": "What does the sign say?",
+          "options": [
+            "Que no se toca",
+            "Que está cerrado",
+            "Que hay ofertas"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cómo ve la abuela?",
+          "qEn": "How does the grandmother see?",
+          "options": [
+            "Ve muy poco",
+            "Ve muy bien",
+            "Lleva gafas nuevas"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cuánto cuesta el kilo?",
+          "qEn": "How much is a kilo?",
+          "options": [
+            "Dos euros",
+            "Tres euros",
+            "Trece euros con diez"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué parte de los tomates huele Iker?",
+          "qEn": "Which part of the tomatoes does Iker smell?",
+          "options": [
+            "La piel roja",
+            "El tallo",
+            "Las semillas"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué verdura compras?",
+          "qEn": "What vegetable do you buy?",
+          "model": "Compro tomates y cebollas."
+        },
+        {
+          "q": "¿Qué te gusta oler?",
+          "qEn": "What do you like to smell?",
+          "model": "Me gusta oler el café."
+        },
+        {
+          "q": "¿Quién elige la fruta en tu casa?",
+          "qEn": "Who chooses the fruit in your home?",
+          "model": "Hablo con mi abuela por teléfono."
+        }
+      ],
+      "gaps": "Iker, yo [veo] muy poco. Necesito [oler] los tomates. Este cuesta [tres euros] el [kilo].",
+      "glossary": [
+        {
+          "word": "oler",
+          "meaning": "usar la nariz",
+          "en": "to smell"
+        },
+        {
+          "word": "tallo",
+          "meaning": "parte verde de la planta",
+          "en": "stem"
+        },
+        {
+          "word": "cartel",
+          "meaning": "papel grande con un mensaje",
+          "en": "sign"
+        }
+      ]
+    },
+    {
+      "id": "turista",
+      "title": "Fotos para Panamá",
+      "place": "La calle de los puestos, fuera",
+      "context": "Un turista hace fotos. Rosario habla con él.",
+      "contextEn": "A tourist takes photos. Rosario talks with him.",
+      "speakers": [
+        {
+          "name": "Gilberto",
+          "country": "Panamá",
+          "voice": "es-PA-RobertoNeural"
+        },
+        {
+          "name": "Rosario",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 1,
+          "text": "Perdone, señor. ¿No compra nada?",
+          "en": "Excuse me, sir. Are you not buying anything?"
+        },
+        {
+          "s": 0,
+          "text": "No puedo. Vivo en un crucero esta semana. No puedo subir comida fresca al barco.",
+          "en": "I cannot. I am living on a cruise ship this week. I cannot take fresh food onto the ship."
+        },
+        {
+          "s": 1,
+          "text": "¿Y las fotos?",
+          "en": "And the photos?"
+        },
+        {
+          "s": 0,
+          "text": "Son para mi madre. Vendía fruta en Panamá. Ahora no viaja.",
+          "en": "They are for my mother. She used to sell fruit in Panama. Now she does not travel."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Dónde vive Gilberto esta semana?",
+          "qEn": "Where does Gilberto live this week?",
+          "options": [
+            "En un hotel",
+            "En un crucero",
+            "En casa de Rosario"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Para quién son las fotos?",
+          "qEn": "Who are the photos for?",
+          "options": [
+            "Para Rosario",
+            "Para su madre",
+            "Para su hermano mayor"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué vendía su madre?",
+          "qEn": "What did his mother sell?",
+          "options": [
+            "Fruta",
+            "Pescado",
+            "Flores rojas"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Por qué no compra comida?",
+          "qEn": "Why does he not buy food?",
+          "options": [
+            "No tiene dinero",
+            "No puede subirla al barco",
+            "No le gusta la comida"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿A quién mandas fotos?",
+          "qEn": "Who do you send photos to?",
+          "model": "Mando fotos a mi hermana."
+        },
+        {
+          "q": "¿Qué fotos haces en un viaje?",
+          "qEn": "What photos do you take on a trip?",
+          "model": "Hago fotos de la comida."
+        },
+        {
+          "q": "¿Qué compras en un viaje?",
+          "qEn": "What do you buy on a trip?",
+          "model": "Compro postales."
+        }
+      ],
+      "gaps": "No puedo. Vivo en un [crucero] esta semana. No puedo subir [comida fresca] al [barco]. ¿Y las [fotos]?",
+      "glossary": [
+        {
+          "word": "crucero",
+          "meaning": "barco grande de viajes",
+          "en": "cruise ship"
+        },
+        {
+          "word": "fresca",
+          "meaning": "que es de hoy, no de lata",
+          "en": "fresh"
+        },
+        {
+          "word": "barco",
+          "meaning": "transporte en el mar",
+          "en": "ship"
+        }
+      ]
+    },
+    {
+      "id": "vegana",
+      "title": "Un regalo para papá",
+      "place": "La charcutería, el pasillo de los jamones",
+      "context": "Una mujer joven lleva un regalo. Está mareada.",
+      "contextEn": "A young woman carries a present. She is dizzy.",
+      "speakers": [
+        {
+          "name": "Itziar",
+          "country": "España",
+          "voice": "es-ES-XimenaNeural"
+        },
+        {
+          "name": "Matías",
+          "country": "España",
+          "voice": "es-ES-AlvaroNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "¡Papá! Estoy aquí, en el pasillo de los jamones.",
+          "en": "Dad! I am here, in the ham aisle."
+        },
+        {
+          "s": 1,
+          "text": "¡Itziar! ¿Estás bien?",
+          "en": "Itziar! Are you OK?"
+        },
+        {
+          "s": 0,
+          "text": "No. Soy vegana. Hay doscientos jamones. No como jamón. Pero tengo tu regalo: una foto de tu primer día.",
+          "en": "No. I am vegan. There are two hundred hams. I do not eat ham. But I have your present: a photo of your first day."
+        },
+        {
+          "s": 1,
+          "text": "Voy yo. No te muevas.",
+          "en": "I am coming. Do not move."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Quién es Matías, para Itziar?",
+          "qEn": "Who is Matías, for Itziar?",
+          "options": [
+            "Su hermano",
+            "Su padre",
+            "Su jefe"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cuántos jamones hay?",
+          "qEn": "How many hams are there?",
+          "options": [
+            "Doce jamones",
+            "Doscientos",
+            "Dos mil jamones"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué come Itziar?",
+          "qEn": "What does Itziar eat?",
+          "options": [
+            "No come carne",
+            "Come jamón",
+            "Come pescado"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué foto lleva?",
+          "qEn": "What photo does she carry?",
+          "options": [
+            "La del primer día de su padre",
+            "Una foto de su boda",
+            "Una foto del mar"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué comida del mercado no te gusta?",
+          "qEn": "What market food do you not like?",
+          "model": "No me gustan las aceitunas negras."
+        },
+        {
+          "q": "¿Qué foto tienes en la nevera?",
+          "qEn": "What photo do you have on your fridge?",
+          "model": "Una foto de mis sobrinos."
+        },
+        {
+          "q": "¿Qué regalo te gusta dar?",
+          "qEn": "What present do you like to give?",
+          "model": "Me gusta dar libros."
+        }
+      ],
+      "gaps": "No. Soy [vegana]. Hay [doscientos] jamones. No como jamón. Pero tengo tu [regalo]: una [foto] de tu primer día.",
+      "glossary": [
+        {
+          "word": "vegana",
+          "meaning": "persona que no come carne ni nada de animales",
+          "en": "vegan"
+        },
+        {
+          "word": "jamón",
+          "meaning": "carne de cerdo curada",
+          "en": "ham"
+        },
+        {
+          "word": "regalo",
+          "meaning": "algo que das a otra persona",
+          "en": "present"
+        }
+      ]
+    },
+    {
+      "id": "queso",
+      "title": "El jurado sin nariz",
+      "place": "Los quesos",
+      "context": "Fausto vende quesos. Hoy hay un concurso.",
+      "contextEn": "Fausto sells cheese. Today there is a contest.",
+      "speakers": [
+        {
+          "name": "Fausto",
+          "country": "Uruguay",
+          "voice": "es-UY-MateoNeural"
+        },
+        {
+          "name": "Rosario",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 1,
+          "text": "Fausto, a las doce eres jurado del concurso.",
+          "en": "Fausto, at twelve you are a judge in the contest."
+        },
+        {
+          "s": 0,
+          "text": "Rosario, es un secreto: no huelo nada. Desde hace dos años.",
+          "en": "Rosario, it is a secret: I cannot smell anything. For two years."
+        },
+        {
+          "s": 1,
+          "text": "¿Nada? ¿Y vendes quesos?",
+          "en": "Nothing? And you sell cheese?"
+        },
+        {
+          "s": 0,
+          "text": "Sí. Recuerdo los olores.",
+          "en": "Yes. I remember the smells."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿A qué hora es el concurso?",
+          "qEn": "What time is the contest?",
+          "options": [
+            "A las doce",
+            "A las dos",
+            "A las diez y cuarto"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué no puede hacer Fausto?",
+          "qEn": "What can Fausto not do?",
+          "options": [
+            "Cantar en público",
+            "Comer",
+            "Oler"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Desde cuándo?",
+          "qEn": "Since when?",
+          "options": [
+            "Desde ayer",
+            "Desde hace dos años",
+            "Desde marzo"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué recuerda Fausto?",
+          "qEn": "What does Fausto remember?",
+          "options": [
+            "Los precios del queso",
+            "Los nombres",
+            "Los olores"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué queso pones en un bocadillo?",
+          "qEn": "What cheese do you put in a sandwich?",
+          "model": "Pongo queso fresco."
+        },
+        {
+          "q": "¿Qué olor recuerdas de tu casa?",
+          "qEn": "What smell do you remember from your home?",
+          "model": "Recuerdo el olor del café."
+        },
+        {
+          "q": "¿Qué secreto pequeño tienes?",
+          "qEn": "What small secret do you have?",
+          "model": "Como chocolate de noche."
+        }
+      ],
+      "gaps": "Rosario, es un [secreto]: no [huelo] nada. Desde hace [dos años]. ¿Nada? ¿Y vendes [quesos]?",
+      "glossary": [
+        {
+          "word": "jurado",
+          "meaning": "persona que decide quién gana",
+          "en": "judge"
+        },
+        {
+          "word": "concurso",
+          "meaning": "competición",
+          "en": "contest"
+        },
+        {
+          "word": "huelo",
+          "meaning": "percibo con la nariz",
+          "en": "I smell"
+        }
+      ]
+    },
+    {
+      "id": "chef",
+      "title": "Gafas de sol y albahaca",
+      "place": "El puesto de especias y frutos secos",
+      "context": "Un hombre con gafas de sol compra albahaca.",
+      "contextEn": "A man in sunglasses buys basil.",
+      "speakers": [
+        {
+          "name": "Leandro",
+          "country": "Venezuela",
+          "voice": "es-VE-SebastianNeural"
+        },
+        {
+          "name": "Rosario",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 1,
+          "text": "¡Usted es Leandro, el cocinero de la tele!",
+          "en": "You are Leandro, the TV cook!"
+        },
+        {
+          "s": 0,
+          "text": "¡Shh! Sí. En la tele digo: «Todo es de mi huerto».",
+          "en": "Shh! Yes. On TV I say: «Everything is from my garden»."
+        },
+        {
+          "s": 1,
+          "text": "¿Y su huerto?",
+          "en": "And your garden?"
+        },
+        {
+          "s": 0,
+          "text": "Es un balcón. Tiene una planta. Está seca. Y a las once viene la tele.",
+          "en": "It is a balcony. It has one plant. It is dry. And at eleven the TV comes."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué trabajo tiene Leandro?",
+          "qEn": "What job does Leandro have?",
+          "options": [
+            "Es actor de cine",
+            "Es pintor",
+            "Es cocinero"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué es su huerto, de verdad?",
+          "qEn": "What is his garden, really?",
+          "options": [
+            "Un campo grande",
+            "Un parque pequeño",
+            "Un balcón"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cómo está la planta?",
+          "qEn": "How is the plant?",
+          "options": [
+            "Seca",
+            "Muy verde y grande",
+            "Nueva"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cuándo viene la tele?",
+          "qEn": "When does the TV come?",
+          "options": [
+            "A la una",
+            "Mañana",
+            "A las once"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué hierba usas en la cocina?",
+          "qEn": "What herb do you use in the kitchen?",
+          "model": "Uso perejil."
+        },
+        {
+          "q": "¿Qué programa de tele ves?",
+          "qEn": "What TV show do you watch?",
+          "model": "Veo un programa de cocina."
+        },
+        {
+          "q": "¿Qué especia usas para cocinar?",
+          "qEn": "What spice do you use for cooking?",
+          "model": "Uso pimienta."
+        }
+      ],
+      "gaps": "Es un [balcón]. Tiene una [planta]. Está [seca]. Y a las [once] viene la tele.",
+      "glossary": [
+        {
+          "word": "huerto",
+          "meaning": "tierra para verduras",
+          "en": "vegetable garden"
+        },
+        {
+          "word": "balcón",
+          "meaning": "parte de la casa abierta a la calle",
+          "en": "balcony"
+        },
+        {
+          "word": "seca",
+          "meaning": "sin agua",
+          "en": "dry"
+        }
+      ]
+    },
+    {
+      "id": "loteria",
+      "title": "El número de la peña",
+      "place": "El puesto de los melones",
+      "context": "Don Remigio busca algo en sus cajas.",
+      "contextEn": "Don Remigio looks for something in the melon boxes.",
+      "speakers": [
+        {
+          "name": "Remigio",
+          "country": "Guatemala",
+          "voice": "es-GT-AndresNeural"
+        },
+        {
+          "name": "Rosario",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "¡Rosario! ¡No está el décimo!",
+          "en": "Rosario! The lottery ticket is not here!"
+        },
+        {
+          "s": 1,
+          "text": "¿El décimo de la peña? ¿El 19060?",
+          "en": "The syndicate’s ticket? Number 19060?"
+        },
+        {
+          "s": 0,
+          "text": "Sí. Estaba en una caja de melones. ¡Y la caja ya no está!",
+          "en": "Yes. It was in a box of melons. And the box is gone!"
+        },
+        {
+          "s": 1,
+          "text": "¿Y quién la tiene?",
+          "en": "And who has it?"
+        },
+        {
+          "s": 0,
+          "text": "La compró Leandro, el cocinero de la tele.",
+          "en": "Leandro bought it, the TV cook."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué número tiene el décimo?",
+          "qEn": "What number does the ticket have?",
+          "options": [
+            "19060",
+            "El 1906",
+            "El 60"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Dónde estaba el décimo?",
+          "qEn": "Where was the ticket?",
+          "options": [
+            "En su cartera",
+            "En una caja",
+            "En el bar"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué vende Remigio?",
+          "qEn": "What does Remigio sell?",
+          "options": [
+            "Melones",
+            "Quesos",
+            "Pan dulce"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Quién tiene la caja?",
+          "qEn": "Who has the box?",
+          "options": [
+            "Leandro, el cocinero",
+            "Rosario, la jefa",
+            "Un turista"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Quién juega a la lotería en tu familia?",
+          "qEn": "Who plays the lottery in your family?",
+          "model": "Mi tío juega todas las semanas."
+        },
+        {
+          "q": "¿Dónde guardas tus papeles?",
+          "qEn": "Where do you keep your papers?",
+          "model": "En un cajón."
+        },
+        {
+          "q": "¿Qué haces con un poco de dinero extra?",
+          "qEn": "What do you do with a bit of extra money?",
+          "model": "Compro un libro."
+        }
+      ],
+      "gaps": "Sí. Estaba en una [caja] de [melones]. ¡Y la [caja] ya no está! ¿Y [quién] la tiene?",
+      "glossary": [
+        {
+          "word": "décimo",
+          "meaning": "papel de la lotería",
+          "en": "lottery ticket"
+        },
+        {
+          "word": "peña",
+          "meaning": "grupo de amigos que juegan juntos",
+          "en": "syndicate, club"
+        },
+        {
+          "word": "caja",
+          "meaning": "objeto para guardar cosas",
+          "en": "box"
+        }
+      ]
+    },
+    {
+      "id": "bascula",
+      "title": "Un kilo que no es un kilo",
+      "place": "La báscula pública, junto a la entrada",
+      "context": "Un señor mayor pesa su compra.",
+      "contextEn": "An older man weighs his shopping.",
+      "speakers": [
+        {
+          "name": "Prudencio",
+          "country": "El Salvador",
+          "voice": "es-SV-RodrigoNeural"
+        },
+        {
+          "name": "Benito",
+          "country": "Cuba",
+          "voice": "es-CU-ManuelNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Benito, la merluza pesa un kilo menos veinte gramos.",
+          "en": "Benito, the hake weighs one kilo minus twenty grams."
+        },
+        {
+          "s": 1,
+          "text": "¡Don Prudencio! En mi balanza pesa un kilo.",
+          "en": "Don Prudencio! On my scale it weighs a kilo."
+        },
+        {
+          "s": 0,
+          "text": "Yo era inspector de pesas. Cuarenta años.",
+          "en": "I was a weights inspector. Forty years."
+        },
+        {
+          "s": 1,
+          "text": "Y anoche un técnico cambió esa báscula…",
+          "en": "And last night a technician changed that scale…"
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuántos gramos faltan?",
+          "qEn": "How many grams are missing?",
+          "options": [
+            "Doscientos gramos",
+            "Veinte",
+            "Dos"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué trabajo tenía Prudencio?",
+          "qEn": "What was Prudencio’s job?",
+          "options": [
+            "Pescador de río",
+            "Panadero en Lima",
+            "Inspector de pesas"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cuántos años trabajó?",
+          "qEn": "How many years did he work?",
+          "options": [
+            "Cuarenta",
+            "Catorce años",
+            "Cuatro años"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Quién cambió la báscula?",
+          "qEn": "Who changed the scale?",
+          "options": [
+            "Benito, hoy",
+            "Rosario, ayer",
+            "Un técnico"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Cuánto pesa tu bolsa de la compra?",
+          "qEn": "How much does your shopping bag weigh?",
+          "model": "Pesa dos kilos."
+        },
+        {
+          "q": "¿Qué miras dos veces?",
+          "qEn": "What do you check twice?",
+          "model": "Miro las llaves dos veces."
+        },
+        {
+          "q": "¿Qué trabajo tenía tu abuelo?",
+          "qEn": "What job did your grandfather have?",
+          "model": "Era profesor."
+        }
+      ],
+      "gaps": "Benito, la [merluza] pesa un [kilo] menos [veinte gramos]. ¡Don Prudencio! En mi [balanza] pesa un kilo.",
+      "glossary": [
+        {
+          "word": "báscula",
+          "meaning": "máquina para pesar",
+          "en": "scale"
+        },
+        {
+          "word": "gramos",
+          "meaning": "medida de peso pequeña",
+          "en": "grams"
+        },
+        {
+          "word": "inspector",
+          "meaning": "persona que controla",
+          "en": "inspector"
+        }
+      ]
+    },
+    {
+      "id": "flores",
+      "title": "Un cumpleaños en el puesto",
+      "place": "El puesto de las flores",
+      "context": "Un señor muy mayor llega al puesto de flores.",
+      "contextEn": "A very old man arrives at the flower stall.",
+      "speakers": [
+        {
+          "name": "Azucena",
+          "country": "República Dominicana",
+          "voice": "es-DO-RamonaNeural"
+        },
+        {
+          "name": "Saturnino",
+          "country": "Paraguay",
+          "voice": "es-PY-MarioNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Don Saturnino, hoy no hay rosas blancas. Lo siento.",
+          "en": "Don Saturnino, today there are no white roses. I am sorry."
+        },
+        {
+          "s": 1,
+          "text": "No importa, Azucena. Hoy cumplo noventa años.",
+          "en": "It does not matter, Azucena. Today I turn ninety."
+        },
+        {
+          "s": 0,
+          "text": "¡Felicidades!",
+          "en": "Happy birthday!"
+        },
+        {
+          "s": 1,
+          "text": "Hoy quiero un ramo para mí. Nunca me regalaron flores.",
+          "en": "Today I want a bouquet for me. Nobody ever gave me flowers."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué flores no hay hoy?",
+          "qEn": "Which flowers are there not today?",
+          "options": [
+            "Rosas rojas",
+            "Rosas blancas",
+            "Girasoles amarillos"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cuántos años cumple Saturnino?",
+          "qEn": "How old is Saturnino turning?",
+          "options": [
+            "Nueve",
+            "Ochenta y nueve",
+            "Noventa"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Para quién es el ramo de hoy?",
+          "qEn": "Who is today’s bouquet for?",
+          "options": [
+            "Para Azucena",
+            "Para él",
+            "Para su hija"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué dice Azucena?",
+          "qEn": "What does Azucena say?",
+          "options": [
+            "Buenas noches",
+            "¡Felicidades!",
+            "¡Adiós!"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué flores hay en tu calle?",
+          "qEn": "What flowers are there on your street?",
+          "model": "Hay geranios rojos."
+        },
+        {
+          "q": "¿Qué tarta pides para tu cumpleaños?",
+          "qEn": "What cake do you ask for on your birthday?",
+          "model": "Pido tarta de chocolate."
+        },
+        {
+          "q": "¿Qué regalo es para ti?",
+          "qEn": "What present is for you?",
+          "model": "Un libro para mí."
+        }
+      ],
+      "gaps": "Don Saturnino, hoy no hay [rosas blancas]. Lo [siento]. No importa, Azucena. Hoy [cumplo] noventa [años].",
+      "glossary": [
+        {
+          "word": "ramo",
+          "meaning": "grupo de flores",
+          "en": "bouquet"
+        },
+        {
+          "word": "cumplo",
+          "meaning": "tengo un año más",
+          "en": "I turn (an age)"
+        },
+        {
+          "word": "felicidades",
+          "meaning": "palabra para un cumpleaños",
+          "en": "happy birthday"
+        }
+      ]
+    },
+    {
+      "id": "carnicero",
+      "title": "Detrás de la puerta fría",
+      "place": "La carnicería",
+      "context": "Rosario busca a Matías. Es su último día.",
+      "contextEn": "Rosario looks for Matías. It is his last day.",
+      "speakers": [
+        {
+          "name": "Rosario",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        },
+        {
+          "name": "Matías",
+          "country": "España",
+          "voice": "es-ES-AlvaroNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Matías, ¿dónde estás? La fiesta es a las doce.",
+          "en": "Matías, where are you? The party is at twelve."
+        },
+        {
+          "s": 1,
+          "text": "Estoy en la cámara frigorífica. No me gustan las despedidas. Es mi último día.",
+          "en": "I am in the cold room. I do not like goodbyes. It is my last day."
+        },
+        {
+          "s": 0,
+          "text": "¿Qué tienes en la mano?",
+          "en": "What do you have in your hand?"
+        },
+        {
+          "s": 1,
+          "text": "Una caja. Hay tres mil listas de la compra. Cincuenta años de clientes.",
+          "en": "A box. There are three thousand shopping lists. Fifty years of customers."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿A qué hora es la fiesta?",
+          "qEn": "What time is the party?",
+          "options": [
+            "A las once",
+            "A las dos",
+            "A las doce"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Dónde está Matías?",
+          "qEn": "Where is Matías?",
+          "options": [
+            "En el bar del centro",
+            "En la cámara frigorífica",
+            "En su casa, enfermo"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué no le gusta?",
+          "qEn": "What does he not like?",
+          "options": [
+            "La fiesta del sábado",
+            "El frío",
+            "Las despedidas"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cuántas listas hay en la caja?",
+          "qEn": "How many lists are in the box?",
+          "options": [
+            "Trescientas listas",
+            "Treinta",
+            "Tres mil"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué escribes en tu lista de la compra?",
+          "qEn": "What do you write on your shopping list?",
+          "model": "Escribo pan, leche y huevos."
+        },
+        {
+          "q": "¿Qué haces en una despedida?",
+          "qEn": "What do you do at a goodbye?",
+          "model": "Doy un abrazo."
+        },
+        {
+          "q": "¿Qué guardas en una caja de zapatos?",
+          "qEn": "What do you keep in a shoebox?",
+          "model": "Guardo fotos viejas."
+        }
+      ],
+      "gaps": "Una [caja]. Hay [tres mil] listas de la [compra]. Cincuenta años de [clientes].",
+      "glossary": [
+        {
+          "word": "despedida",
+          "meaning": "momento de decir adiós",
+          "en": "farewell"
+        },
+        {
+          "word": "cámara frigorífica",
+          "meaning": "habitación muy fría para la carne",
+          "en": "cold room"
+        },
+        {
+          "word": "listas",
+          "meaning": "papeles con cosas para comprar",
+          "en": "lists"
+        }
+      ]
+    },
+    {
+      "id": "aceitunas",
+      "title": "Auriculares en el puesto uno",
+      "place": "El puesto de encurtidos y aceitunas",
+      "context": "Lidia lleva unos auriculares grandes.",
+      "contextEn": "Lidia is wearing big headphones.",
+      "speakers": [
+        {
+          "name": "Lidia",
+          "country": "Argentina",
+          "voice": "es-AR-ElenaNeural"
+        },
+        {
+          "name": "Rosario",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 1,
+          "text": "Lidia, a la una y media firmas el papel del puesto.",
+          "en": "Lidia, at half past one you sign the stall paper."
+        },
+        {
+          "s": 0,
+          "text": "Rosario, no sé. Quiero ser técnica de sonido.",
+          "en": "Rosario, I do not know. I want to be a sound technician."
+        },
+        {
+          "s": 1,
+          "text": "¿Y las aceitunas?",
+          "en": "And the olives?"
+        },
+        {
+          "s": 0,
+          "text": "Escucha: grabo el mercado. Seis años de sonidos.",
+          "en": "Listen: I record the market. Six years of sounds."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué quiere ser Lidia?",
+          "qEn": "What does Lidia want to be?",
+          "options": [
+            "Técnica de sonido",
+            "Cocinera famosa",
+            "Médica de niños"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cuándo firma el papel?",
+          "qEn": "When does she sign the paper?",
+          "options": [
+            "A la una y media",
+            "A las diez",
+            "Mañana temprano"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué graba Lidia?",
+          "qEn": "What does Lidia record?",
+          "options": [
+            "Canciones",
+            "Sus clases",
+            "El mercado"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cuántos años lleva grabando?",
+          "qEn": "For how many years has she been recording?",
+          "options": [
+            "Seis",
+            "Dieciséis años",
+            "Dos años"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué sonido te gusta?",
+          "qEn": "What sound do you like?",
+          "model": "Me gusta el sonido de la lluvia."
+        },
+        {
+          "q": "¿Qué trabajo quieres?",
+          "qEn": "What job do you want?",
+          "model": "Quiero ser profesora."
+        },
+        {
+          "q": "¿Qué música escuchas cuando haces la compra?",
+          "qEn": "What music do you listen to when you go shopping?",
+          "model": "Escucho salsa."
+        }
+      ],
+      "gaps": "Rosario, no [sé]. Quiero ser [técnica] de [sonido]. ¿Y las [aceitunas]?",
+      "glossary": [
+        {
+          "word": "aceitunas",
+          "meaning": "fruto pequeño verde o negro",
+          "en": "olives"
+        },
+        {
+          "word": "grabo",
+          "meaning": "guardo un sonido",
+          "en": "I record"
+        },
+        {
+          "word": "firmas",
+          "meaning": "escribes tu nombre en un papel",
+          "en": "you sign"
+        }
+      ]
+    },
+    {
+      "id": "bar",
+      "title": "Sin cocinero",
+      "place": "El bar del centro del mercado",
+      "context": "Es mediodía. Chelo tiene un problema en el bar.",
+      "contextEn": "It is midday. Chelo has a problem in the bar.",
+      "speakers": [
+        {
+          "name": "Chelo",
+          "country": "Costa Rica",
+          "voice": "es-CR-MariaNeural"
+        },
+        {
+          "name": "Benito",
+          "country": "Cuba",
+          "voice": "es-CU-ManuelNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Benito, Paco está enfermo. No tengo cocinero. Hay ochenta clientes.",
+          "en": "Benito, Paco is ill. I have no cook. There are eighty customers."
+        },
+        {
+          "s": 1,
+          "text": "Yo te traigo pescado frito.",
+          "en": "I will bring you fried fish."
+        },
+        {
+          "s": 0,
+          "text": "¿Tú? ¡Pero tú no comes pescado!",
+          "en": "You? But you do not eat fish!"
+        },
+        {
+          "s": 1,
+          "text": "No, pero mi mujer cocina muy bien.",
+          "en": "No, but my wife cooks very well."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Quién está enfermo?",
+          "qEn": "Who is ill?",
+          "options": [
+            "Benito",
+            "Chelo",
+            "Paco"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cuántos clientes hay?",
+          "qEn": "How many customers are there?",
+          "options": [
+            "Ocho",
+            "Ochenta",
+            "Dieciocho"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué trae Benito?",
+          "qEn": "What does Benito bring?",
+          "options": [
+            "Pan con aceite",
+            "Queso fresco",
+            "Pescado frito"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Quién prepara el pescado de Benito?",
+          "qEn": "Who makes Benito's fish?",
+          "options": [
+            "Paco, el cocinero",
+            "La mujer de Benito",
+            "Chelo, la dueña"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué tapa pides en un bar?",
+          "qEn": "What tapa do you order in a bar?",
+          "model": "Pido patatas bravas."
+        },
+        {
+          "q": "¿Qué comes cuando te duele la cabeza?",
+          "qEn": "What do you eat when you have a headache?",
+          "model": "Como sopa y bebo agua."
+        },
+        {
+          "q": "¿A qué bar vas?",
+          "qEn": "Which bar do you go to?",
+          "model": "Voy al bar de mi calle."
+        }
+      ],
+      "gaps": "Benito, Paco está [enfermo]. No tengo [cocinero]. Hay [ochenta] clientes. Yo te traigo pescado [frito].",
+      "glossary": [
+        {
+          "word": "cocinero",
+          "meaning": "persona que cocina en un bar",
+          "en": "cook"
+        },
+        {
+          "word": "frito",
+          "meaning": "cocinado en aceite",
+          "en": "fried"
+        },
+        {
+          "word": "enfermo",
+          "meaning": "que no está bien de salud",
+          "en": "ill"
+        }
+      ]
+    },
+    {
+      "id": "oficina",
+      "title": "Un plan para el mercado",
+      "place": "La oficina de la administradora, arriba",
+      "context": "Un arquitecto habla con Rosario en la oficina.",
+      "contextEn": "An architect talks with Rosario in the office.",
+      "speakers": [
+        {
+          "name": "Óscar",
+          "country": "Puerto Rico",
+          "voice": "es-PR-VictorNeural"
+        },
+        {
+          "name": "Rosario",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Rosario, mi jefe quiere un mercado nuevo: veinte bares de tapas.",
+          "en": "Rosario, my boss wants a new market: twenty tapas bars."
+        },
+        {
+          "s": 1,
+          "text": "¿Y los sesenta puestos?",
+          "en": "And the sixty stalls?"
+        },
+        {
+          "s": 0,
+          "text": "No hay puestos en el plan. Pero mi abuelo tenía el puesto treinta y siete.",
+          "en": "There are no stalls in the plan. But my grandfather had stall thirty-seven."
+        },
+        {
+          "s": 1,
+          "text": "Entonces, ayúdame.",
+          "en": "Then help me."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuántos bares hay en el plan?",
+          "qEn": "How many bars are in the plan?",
+          "options": [
+            "Veinte",
+            "Doce",
+            "Cuarenta y dos"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cuántos puestos tiene el mercado?",
+          "qEn": "How many stalls does the market have?",
+          "options": [
+            "Setenta",
+            "Seis",
+            "Sesenta"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué puesto tenía su abuelo?",
+          "qEn": "Which stall did his grandfather have?",
+          "options": [
+            "El número uno",
+            "El sesenta y uno",
+            "El treinta y siete"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué pide Rosario?",
+          "qEn": "What does Rosario ask for?",
+          "options": [
+            "Un café",
+            "Dinero",
+            "Ayuda"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué puesto del mercado te gusta?",
+          "qEn": "Which market stall do you like?",
+          "model": "Me gusta la frutería."
+        },
+        {
+          "q": "¿Qué falta en el mercado de tu ciudad?",
+          "qEn": "What is missing in your city's market?",
+          "model": "Faltan bancos para sentarse."
+        },
+        {
+          "q": "¿Dónde hacías los deberes en tu infancia?",
+          "qEn": "Where did you do your homework in your childhood?",
+          "model": "En la cocina."
+        }
+      ],
+      "gaps": "¿Y los [sesenta] puestos? No hay puestos en el [plan]. Pero mi [abuelo] tenía el puesto [treinta y siete].",
+      "glossary": [
+        {
+          "word": "abuelo",
+          "meaning": "el padre de tu padre o de tu madre",
+          "en": "grandfather"
+        },
+        {
+          "word": "jefe",
+          "meaning": "persona que manda en el trabajo",
+          "en": "boss"
+        },
+        {
+          "word": "plan",
+          "meaning": "idea para el futuro",
+          "en": "plan"
+        }
+      ]
+    },
+    {
+      "id": "cierre",
+      "title": "Hasta el lunes",
+      "place": "La entrada principal, la persiana de hierro",
+      "context": "Son las dos. Dos personas cierran el mercado.",
+      "contextEn": "It is two o’clock. Two people close the market.",
+      "speakers": [
+        {
+          "name": "Rosario",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        },
+        {
+          "name": "Matías",
+          "country": "España",
+          "voice": "es-ES-AlvaroNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Matías, tu última persiana. ¿Bajamos?",
+          "en": "Matías, your last shutter. Shall we pull it down?"
+        },
+        {
+          "s": 1,
+          "text": "Sí. Cincuenta años, Rosario.",
+          "en": "Yes. Fifty years, Rosario."
+        },
+        {
+          "s": 0,
+          "text": "Mira el reloj. Otra vez va siete minutos atrasado. ¿Y eso?",
+          "en": "Look at the clock. Again it is seven minutes slow. Why is that?"
+        },
+        {
+          "s": 1,
+          "text": "Lo cambié yo. Así es el mercado.",
+          "en": "I changed it. That is how the market is."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué bajan Rosario y Matías?",
+          "qEn": "What do Rosario and Matías pull down?",
+          "options": [
+            "Las cajas",
+            "La bandera del mercado",
+            "La persiana"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cuántos años trabajó Matías?",
+          "qEn": "How many years did Matías work?",
+          "options": [
+            "Cincuenta",
+            "Quince",
+            "Cincuenta y cinco"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cómo va el reloj ahora?",
+          "qEn": "How is the clock now?",
+          "options": [
+            "Bien, en hora",
+            "Siete minutos atrasado",
+            "Parado a las dos"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Quién cambió el reloj?",
+          "qEn": "Who changed the clock?",
+          "options": [
+            "Matías",
+            "El técnico",
+            "Rosario"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿A qué hora cierras la puerta de casa?",
+          "qEn": "What time do you close your front door?",
+          "model": "A las diez."
+        },
+        {
+          "q": "¿Qué haces el último día de un trabajo?",
+          "qEn": "What do you do on the last day of a job?",
+          "model": "Llevo un pastel."
+        },
+        {
+          "q": "¿Qué hora es en tu reloj ahora?",
+          "qEn": "What time is it on your watch now?",
+          "model": "Las cinco y diez."
+        }
+      ],
+      "gaps": "Matías, tu última [persiana]. ¿Bajamos? Sí. [Cincuenta] años, Rosario. Mira el [reloj]. Otra vez va [siete minutos] atrasado.",
+      "glossary": [
+        {
+          "word": "persiana",
+          "meaning": "puerta de metal que baja",
+          "en": "shutter"
+        },
+        {
+          "word": "última",
+          "meaning": "el final, después no hay más",
+          "en": "last"
+        },
+        {
+          "word": "bajamos",
+          "meaning": "movemos hacia abajo",
+          "en": "we pull down"
+        }
+      ]
+    }
+  ]
+}
