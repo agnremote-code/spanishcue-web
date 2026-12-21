@@ -19,7 +19,10 @@ import {
   annualCentsAt,
   founderPriceOpen,
   usd,
+  DAY_PASS_CENTS,
+  DAY_PASS_HOURS,
 } from "../site-facts";
+import { ANNUAL_PASS_CENTS, ANNUAL_PASS_THEN_CENTS } from "../promo-config";
 import styles from "../growth/growth.module.css";
 
 /**
@@ -69,6 +72,7 @@ function buildFaq(p: ReturnType<typeof prices>) {
   return [
     { question: "How much does SpanishCue cost?", answer: `SpanishCue PRO costs ${p.monthly} a month or ${p.annual} a year (about ${p.annualPerMonth} a month). A free account with ${FREE_PLAN_CLASSES} full lessons and ${FREE_PLAN_3D_WORLDS} 3D world needs no card.` },
     { question: "Is there a free plan?", answer: `Yes. The free account never expires and includes ${FREE_PLAN_CLASSES} complete lessons and ${FREE_PLAN_3D_WORLDS} 3D conversation world. No card is required.` },
+    { question: "Can I try everything before subscribing?", answer: `Yes, with the day pass: ${usd(DAY_PASS_CENTS, "en")} for ${DAY_PASS_HOURS} hours with the whole library, one payment, no renewal. If it works for you, the yearly plan costs ${usd(ANNUAL_PASS_CENTS, "en")} the first year (the pass dollar is discounted) and ${usd(ANNUAL_PASS_THEN_CENTS, "en")} after that.` },
     { question: "Is there a contract or a minimum term?", answer: "No. Monthly renews every month and yearly every year until you cancel in My account. There are no setup fees." },
     { question: "What if I pay and it isn't right for me?", answer: "You have 30 days from your first payment to ask for a full refund of that payment. Email support from your account email; the refund goes back to your card or PayPal." },
     { question: "Can I pay with PayPal?", answer: "Yes, the monthly plan. The yearly plan is paid by credit or debit card. Prices are in US dollars." },

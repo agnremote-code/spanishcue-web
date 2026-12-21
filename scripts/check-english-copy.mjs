@@ -263,6 +263,7 @@ export const APPROVAL_MANIFESTS = [
   'docs/audits/formula60-paso5-english-additions-20261210.json',
   'docs/audits/clasicas-boton-en-english-additions-20261211.json',
   'docs/audits/clasicas-formatos-english-additions-20261215.json',
+  'docs/audits/legal-ofertas-vigentes-english-additions-20261221.json',
 ];
 export function loadApprovedAdditions(root) {
   return APPROVAL_MANIFESTS.flatMap(path => {
@@ -332,6 +333,8 @@ export function checkEnglishCopy(root, base = BASE_SHA) {
   if(existsSync(pricingFaqPresentPath))reviewed.push(...JSON.parse(readFileSync(pricingFaqPresentPath,'utf8')).changes);
   const chatgptWave2Path=resolve(root,'docs/audits/chatgpt-ola2-english-20261208.json');
   if(existsSync(chatgptWave2Path))reviewed.push(...JSON.parse(readFileSync(chatgptWave2Path,'utf8')).changes);
+  const worthItPath=resolve(root,'docs/audits/vale-la-pena-english-20261221.json');
+  if(existsSync(worthItPath))reviewed.push(...JSON.parse(readFileSync(worthItPath,'utf8')).changes);
   const derived = checkDerivedCopies(after);
   const compared = compareEnglishCopy(relocateEnglishSources(before), mergeSplitSources(derived.remaining));
   return { findings: [...derived.findings, ...filterReviewedChanges(filterApprovedAdditions(compared, additions), reviewed)], files: before.size, strings: [...before].reduce((n, [path, source]) => n + extractCopy(source, path).filter(c => c.language === 'en').length, 0), base };

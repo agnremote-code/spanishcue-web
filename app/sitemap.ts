@@ -117,6 +117,8 @@ const curatedRoutes: { path: string; priority: number; changeFrequency: Frequenc
   { path: "/como-preparar-una-clase-de-espanol-en-10-minutos", priority: 0.8, changeFrequency: "monthly", lastModified: "2026-12-08" },
   { path: "/que-es-spanishcue", priority: 0.85, changeFrequency: "monthly", lastModified: "2026-12-08" },
   { path: "/spanishcue-opiniones", priority: 0.8, changeFrequency: "monthly", lastModified: "2026-12-08" },
+  { path: "/vale-la-pena-spanishcue", priority: 0.85, changeFrequency: "monthly", lastModified: "2026-12-21" },
+  { path: "/is-spanishcue-worth-it", priority: 0.85, changeFrequency: "monthly", lastModified: "2026-12-21" },
   { path: "/cuanto-cuesta-spanishcue", priority: 0.8, changeFrequency: "monthly", lastModified: "2026-12-08" },
   { path: "/cuanto-cobrar-por-clase-de-espanol", priority: 0.7, changeFrequency: "monthly", lastModified: "2026-12-10" },
   { path: "/materiales-ele-para-profesores", priority: 0.85, changeFrequency: "monthly", lastModified: "2026-12-08" },
