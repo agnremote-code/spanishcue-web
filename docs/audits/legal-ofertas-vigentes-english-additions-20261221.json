@@ -1,0 +1,42 @@
+{
+ "version": 1,
+ "authorization": "Owner standing project rule of 2026-12-04 (project instructions: «todo texto en inglés (traducciones, botón EN, copy) está APROBADO SIEMPRE … si el repo exige manifiesto de aprobación, registrar esta regla como la aprobación») and Ale 2026-12-21 (thread «Traer clicks y compras desde Google y ChatGPT»: position SpanishCue in Google and ChatGPT so that ChatGPT recommends it and suggests trying it). ChatGPT cited /terms and /subscription-terms as contradicting the live prices, so the English legal texts now state the plans sold today (monthly, three months, annual), the US$1 day pass, the closed welcome offers and founder annual price, and what the 30-day guarantee covers.",
+ "additions": [
+  {
+   "path": "app/legal/LegalDocument.tsx",
+   "text": "The conditions shown before payment—plan, currency, price, period, renewal and applicable taxes—form part of the purchase. SPANISHCUE PRO can be purchased by card through Paddle or via PayPal, depending on which methods are available. Current plans: monthly, ${usd(MONTHLY_CENTS, \"en\")}/month; annual by card, ${usd(ANNUAL_CENTS)}/year; and three months by card, ${usd(QUARTERLY_CENTS, \"en\")} every three months. All three renew automatically until cancelled. The day pass (${usd(DAY_PASS_CENTS, \"en\")}) is a single card payment: it gives full access for ${DAY_PASS_HOURS} hours and does not renew. The earlier welcome offers (10 days for US$0.99 and 10% off the first month) are no longer offered; subscriptions created with them keep their conditions. Card payments are processed by Paddle.com as authorised reseller (merchant of record): Paddle sells and invoices the order and calculates applicable taxes. Any future price change is disclosed before it applies and does not reduce rights already acquired."
+  },
+  {
+   "path": "app/legal/LegalDocument.tsx",
+   "text": "Before confirmation, checkout shows the selected method and its final amount: monthly, ${usd(MONTHLY_CENTS, \"en\")}/month by card (Paddle) or PayPal; annual, ${usd(ANNUAL_CENTS)}/year by card; three months, ${usd(QUARTERLY_CENTS, \"en\")} every three months by card. Renewal is automatic until cancellation, with the term and applicable taxes disclosed. Access begins after the relevant payment is confirmed. Subscriptions created earlier at another price keep that price while they stay active."
+  },
+  {
+   "path": "app/legal/LegalDocument.tsx",
+   "text": "Day pass"
+  },
+  {
+   "path": "app/legal/LegalDocument.tsx",
+   "text": "The day pass costs ${usd(DAY_PASS_CENTS, \"en\")} and is paid by card. It is a single payment: it gives full access for ${DAY_PASS_HOURS} hours from purchase and then ends by itself. It is not a subscription, it does not renew and nothing else is charged. Anyone who buys a pass and never had a subscription can take, once, the annual plan at ${usd(ANNUAL_PASS_CENTS, \"en\")} for the first year (the pass dollar is discounted) and ${usd(ANNUAL_PASS_THEN_CENTS, \"en\")} at each renewal."
+  },
+  {
+   "path": "app/legal/LegalDocument.tsx",
+   "text": "Earlier offers"
+  },
+  {
+   "path": "app/legal/LegalDocument.tsx",
+   "text": "Two welcome offers can no longer be taken: the 10 days for US$0.99 (until 30 November 2026) and the 10% off the first month (US$17.91). Subscriptions created with them keep their conditions: after the initial period ${usd(REGULAR_MONTHLY_CENTS, \"en\")} is charged monthly until they are cancelled."
+  },
+  {
+   "path": "app/legal/LegalDocument.tsx",
+   "text": "What it is: the price you confirm at checkout stays fixed while that same subscription remains active, even if SPANISHCUE raises its prices in the future. The annual Founder Price (${usd(FOUNDER_ANNUAL_CENTS, \"en\")}/year) could be taken until 14 December 2026: those who subscribed at it keep it at every renewal. Since 15 December 2026 the new annual plan costs ${usd(ANNUAL_CENTS)}/year. Today the only way into the annual Founder Price is after a day pass."
+  },
+  {
+   "path": "app/legal/LegalDocument.tsx",
+   "text": "First payment means your subscription’s first charge: ${usd(MONTHLY_CENTS, \"en\")} on the monthly plan, ${usd(QUARTERLY_CENTS, \"en\")} on the three-month plan, ${usd(ANNUAL_CENTS)} on the annual plan or ${usd(ANNUAL_PASS_CENTS, \"en\")} if you take the annual plan after a day pass. If you joined on an earlier welcome offer, it is the amount of that first charge."
+  },
+  {
+   "path": "app/legal/LegalDocument.tsx",
+   "text": "The day pass (${usd(DAY_PASS_CENTS, \"en\")}) is not covered by the guarantee and does not count as a first payment: it is the way to try every lesson before subscribing. If you subscribe after the pass, the guarantee covers that subscription’s first payment."
+  }
+ ]
+}

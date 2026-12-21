@@ -19,7 +19,10 @@ import {
   founderClosesLabel,
   founderPriceOpen,
   usd,
+  DAY_PASS_CENTS,
+  DAY_PASS_HOURS,
 } from "../site-facts";
+import { ANNUAL_PASS_CENTS, ANNUAL_PASS_THEN_CENTS } from "../promo-config";
 import styles from "../growth/growth.module.css";
 import ele from "../material-ele/material-ele.module.css";
 
@@ -107,6 +110,10 @@ function buildFaq(p: ReturnType<typeof prices>) {
     {
       question: "¿Hay una versión gratis?",
       answer: `Sí. La cuenta gratis no pide tarjeta, no vence e incluye ${FREE_PLAN_CLASSES} clases completas y ${FREE_PLAN_3D_WORLDS} mundo 3D de conversación.`,
+    },
+    {
+      question: "¿Puedo probar todo antes de suscribirme?",
+      answer: `Sí, con el pase de un día: ${usd(DAY_PASS_CENTS, "es")}, ${DAY_PASS_HOURS} horas con toda la biblioteca, pago único y sin renovación. Si te sirve, el anual te queda en ${usd(ANNUAL_PASS_CENTS, "es")} el primer año (te descontamos el dólar) y ${usd(ANNUAL_PASS_THEN_CENTS, "es")} después.`,
     },
     {
       question: "¿Tiene permanencia o letra chica?",

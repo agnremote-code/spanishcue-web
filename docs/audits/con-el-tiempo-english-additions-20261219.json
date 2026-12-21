@@ -1,0 +1,1550 @@
+{
+  "version": 1,
+  "authorization": "Owner approval (Ale), in his own messages: «te dejo OK ya de antemano apra textos en ingles» (cmsg_01Gr5R4j3t2Yet65UcmhcVhA9ysGcmGLWfTqy4snHtLJiH, 2026-12-03) and «basta con el OK del ingles APROBA SIEMPRE NO RPEUGNTES» (cmsg_01Gr5R4j3t2Yet65UcmhcVhALBTk5STdszKv3aM46dToPJ, 2026-12-04), recorded as the standing SpanishCue project rule of 2026-12-04 («todo texto en inglés … está APROBADO SIEMPRE … si el repo exige manifiesto de aprobación, registrar esta regla como la aprobación»). English under every Spanish line of A0–C2 (intro, topic titles, questions, sentence starters; shown with the EN switch) of the daily classic class Con el tiempo (610), plus the English labels of its new game format «globos» (balloons).",
+  "additions": [
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Pop a balloon"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "Over time is only the starting point: your hands, the window, keys, the train and the sky. Tap a balloon, it pops and you talk about your life."
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "Over time"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "Which vegetable did you hate at eight and happily eat today?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "Which clothes from ten years ago do you still wear?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "Which thing in your room is older than you?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "Which Spanish word did you learn first?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "Which old toy do you still keep in a cupboard?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "Before, I did not like…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "I still wear…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "I keep…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "Hands"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "Which small scar do you have on one hand?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "Which hand cream do you use in winter?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "Which dish do you make by yourself, with your hands, without a recipe?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "What colour do you paint your nails or would you like to paint them?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "Who do you shake hands with when you say hello?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "I have a scar on…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "I make…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "I paint my nails…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "The window"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "Which tree, building or mountain appears in your favourite window?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "Which curtains do you have in the bedroom?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "Which pots or flowers do your neighbours have on the balcony?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "Which seat do you choose on the bus: window or aisle?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "Which plant or decoration do you have next to a window?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "From my window I see…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "My curtains are…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "I prefer…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "Keys"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "Which door does the oldest key you have open?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "Which key ring do you have and who gave it to you?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "On which piece of furniture in the hall do you put your keys?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "Which neighbour or friend keeps a key of yours just in case?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "What do you do if you get locked out without keys?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "The oldest key opens…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "My key ring is…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "I put my keys on…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "The train"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "Which city in your country would you like to visit by train?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "Which book or series do you watch on a three-hour train?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "Is there a train station near your home?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "Which sandwich do you buy at the station before boarding?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "Which train in your country is very fast or very slow?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "I would like to go to…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "On the train I…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "I buy…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "The sky"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "What colour is the sky now where you are?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "What shapes do you see in the clouds when you look at them?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "In which village or beach did you see many stars together?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "Which beautiful sky do you have in a photo on your phone?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "Do you like looking at the full moon?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "Now the sky is…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "I see…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a0.mjs",
+      "text": "I like looking at…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "Six topics to talk about your life: then and now, television, the supermarket, clocks, squares and hugs."
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "Then and now"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "What did you do on Saturdays at ten and what do you do now?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "Which hairstyle did you have in the photo on your first ID?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "Which household device do you no longer use but used a lot before?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "Which habit of your parents seemed strange and you now have?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "How did you phone your friends when you were little?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "Before I…, now…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "I no longer use…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "As a child…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "Television"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "Which programme did you watch on TV with your family at night?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "Which room is the TV in at your home?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "Which song from a TV advert do you still sing?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "Where do you watch the news: on TV or on your phone?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "Which cartoons did you watch before school?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "I used to watch…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "The TV is in…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "I remember the advert for…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "The supermarket"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "Which day of the week do you do the big shop?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "Which supermarket aisle do you visit first?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "Which product do you always buy even if it is not on the list?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "Which supermarket cashier knows your name?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "Which product from your country can you not find at the supermarket?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "I do the shopping on…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "I always buy…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "I pay with…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "Clocks and watches"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "Which station or church clock do you see every day?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "Which clock was there in your family's kitchen?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "Who gave you your first watch?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "Which clock in your home is always fast or slow?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "How many clocks are there in your home, counting the oven and the microwave?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "I wear…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "In the kitchen there was…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "My first watch…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "Squares"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "What is the main square of your town called?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "What do locals do in a square in your country at sunset?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "In which square do you meet your friends?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "Which square in another country did you like a lot?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "What is in the middle of the square in your neighbourhood?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "The square is called…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "People…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "In the middle there is…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "Hugs"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "Who do you hug first when you come back from a trip?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "In your country do people hug a lot or a little?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "Which hug at an airport or a station do you remember?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "Do you hug your colleagues on their birthday?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "Which goodbye hug was very hard for you to give?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "I hug…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "In my country…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a1.mjs",
+      "text": "The best hugs come from…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "Six topics to tell and compare: collections, making plans, first love, disappearing jobs, childhood today and the age you feel."
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "Collections"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "What did you collect as a child and where is that collection now?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "Which objects do you keep in a drawer even though they are useless?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "Which person in your family collects something strange?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "What would you start collecting if you had more space at home?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "Why do you think people like collecting things?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "As a child I collected…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "I keep… because…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "My uncle collects…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "Making plans"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "Which day of the week do you spend thinking about the month's plans?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "Which cancelled plan turned out to be a stroke of luck?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "Which plan for next year do you already have in mind?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "Which friend of yours always changes plans at the last minute?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "What do you like more: preparing a trip or making it?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "I organise my week with…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "Next year I want…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "I like… more."
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "First love"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "Where did you meet the first person you really liked?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "What did you do to get the attention of someone you liked?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "Which gift did you give or receive in your first relationship?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "How does first love change when there are social networks?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "What advice would you give a teenager in love?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "I was … years old."
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "It reminds me of…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "I would tell them that…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "Disappearing jobs"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "Which trade, like a knife grinder or a milkman, do you remember from your childhood?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "Which job today do you think will not exist in twenty years?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "What does a shoemaker, watchmaker or tailor near you still repair?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "Which handmade work would you pay a lot for without hesitation?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "Which tool from an old trade is still in your family's home?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "There used to be a…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "I think … will disappear."
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "I would like to learn…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "Childhood today"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "What freedom did you have at ten that children today no longer have?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "At what age do you think a child can go to school alone?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "Which game from your childhood do you no longer see in the street?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "What good thing do children have now that you did not have?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "How many hours of screen time seem normal for a child?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "As a child I…, now children…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "I think at … years old."
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "… seems normal to me."
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "The age you feel"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "How old is your way of dressing, according to your friends?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "Which birthday suddenly made you feel older?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "What do you do that people say is not for your age?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "What age would you like to be for just one day, and what for?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "What do you want to do before your next birthday?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "Inside I am…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "The best age is…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/a2.mjs",
+      "text": "Before my birthday I want…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "Six topics to give opinions and tell stories: improvising, curiosity, rituals, living in the present, long friendships and home."
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "Improvising"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "Which improvised day ended up being one of the best of your life?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "In which situations does not having a plan make you nervous?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "Which recipe did you invent with the little there was in the fridge?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "Why do some people travel without booking anything?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "Which part of your work or studies requires improvising?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "One day, without planning it…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "It makes me nervous when…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "At work I have to…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "Curiosity"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "Which subject kept you hooked looking things up until late?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "What questions did you ask as a child that annoyed adults?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "How do you keep curiosity alive when you work all day?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "Which mystery of your neighbourhood or city would you like to solve?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "Where is the line between curiosity and getting into other people's lives?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "I got hooked on…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "As a child I used to ask…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "I would ask them…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "Rituals"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "Which small ritual do you repeat every morning without thinking?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "Which family ritual would you like to pass on to the next generation?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "What do you do before an exam, an interview or an important match?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "Why do rituals give us calm in difficult moments?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "Which ritual from another culture surprised you when you learnt about it?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "Every morning I…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "In my family we always…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "It surprised me that…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "Living in the present"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "At what moments of the day do you notice you are thinking about the future?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "Which recent conversation flew by without you looking at the clock?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "Which moment this year would you like to have enjoyed more?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "Why is it so hard for us to enjoy something without taking a photo?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "What advice about the passing of time did someone give you that you do not forget?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "I lose track of time when…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "I would like to have enjoyed…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "Someone told me that…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "Long friendships"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "Which friendship of yours survived a move or many years apart?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "What things can only an old friend tell you?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "What makes a friendship last twenty years?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "How does a friendship change when one of the two has children?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "Which tradition do you have with your oldest friends?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "My friend … and I…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "Only a lifelong friend…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "Every year we…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "Home"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "What does a place need for you to feel it is your home?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "Which object do you take to every new home to feel good?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "Where do you feel at home apart from your own home?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "Which sound or habit of your home do you miss when you travel?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "In what sense can a person be your home more than a place?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "For me home is…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "I always take…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b1.mjs",
+      "text": "I miss…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "Six topics to argue and nuance: maturity, intuition, heritage, sequels and remakes, the biological clock and obedience."
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "Maturity"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "Which decision made you feel truly adult, beyond your age?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "Which criticism that bothered you when young do you now recognise as fair?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "Which signs show that someone has matured, even if they are young?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "Which part of your personality do you think will never change?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "Why do some people become more tolerant with age and others more rigid?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "I felt adult when…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "I used to think that…, now…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "You can tell someone has matured when…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "Intuition"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "Which hunch of yours turned out right against all logic?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "In which decisions do you trust your instinct more than data?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "What does your intuition tell you when you meet someone for the first time?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "To what extent is intuition accumulated experience we cannot explain?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "What risks are there in hiring someone or choosing a partner by gut feeling?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "I had a hunch that…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "I trust my instinct when…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "The risk is that…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "Heritage"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "Which old building in your city would you defend if they wanted to knock it down?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "Who should pay to preserve monuments: the state, tourists or local residents?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "What is lost when a historic district fills with chain stores?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "Which intangible tradition in your country deserves protection like a monument?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "When is it justified to rebuild a ruin instead of leaving it as it is?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "I would defend…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "I think … should pay."
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "What is lost is…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "Sequels and remakes"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "Which sequel or remake did you think was better than the original?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "Why does the entertainment industry recycle the past so much?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "Which book or film from your youth do you not dare revisit for fear of disappointment?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "What do you think of bands that get back together after twenty years?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "Which story from your life would deserve a sequel?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "I liked … more."
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "It recycles the past because…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "I do not dare watch … again."
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "The biological clock"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "What social pressure about age do you feel, or did you feel, around thirty?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "Which goals are you supposed to reach before a certain age, and who decides that?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "What do you think of people who start a new career at fifty?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "How has the age at which people leave home changed in your country?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "What advantages are there in reaching certain stages of life late?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "I notice the pressure to…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "I find it admirable that…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "In my country people leave home…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "Obedience"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "Which absurd rule did you follow without protesting, and why?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "What were you taught at home about obeying adults?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "In which cases is it braver to disobey than to obey?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "Why do so many people follow unfair orders at work?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "Which rule in your country seems impossible to follow?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "Once we followed the rule of…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "At home I was taught that…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/b2.mjs",
+      "text": "It is braver to disobey when…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "Six topics to debate with nuance: forgetting, history, experience, obsolescence, slowness and myths."
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "Forgetting"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "Which painful memory are you grateful that time has gradually erased?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "What would a person able to remember absolutely everything lose?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "Which part of your past have you rewritten without noticing by telling it many times?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "To what extent is forgetting a necessary condition for forgiving?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "Which names or faces are you afraid of forgetting as the years go by?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "I am grateful to have forgotten…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "They would lose the ability to…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "Forgetting does not mean…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "History"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "Which lesson from your country's history do you think society has still not learnt?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "Who should decide what is taught about the past in schools?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "Which historical figure has been judged unfairly, in your view?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "What are the risks of judging our ancestors by today's values?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "Which event you are living through do you think will appear in history books?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "We still have not learnt that…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "It should be decided by…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "The risk is falling into…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "Experience"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "In which areas is experience worth more than talent, and in which is it the other way round?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "Why do companies look for youth and experience at once in the same candidate?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "Which trade or practical knowledge can only be passed on by working next to a master?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "When does experience become an obstacle to learning something new?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "What place do older people have in your community's decisions?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "Experience counts more in…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "That knowledge is learnt…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "It becomes an obstacle when…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "Obsolescence"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "Which device did you have to throw away although it worked, because it was no longer compatible with anything?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "What responsibility do manufacturers have when they design products to last a short time?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "Which skill of yours has become obsolete in recent years?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "How does knowing that objects will break soon affect our relationship with them?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "Which things used to be made better, and which is pure nostalgic myth?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "I had to throw away…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "Manufacturers should…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "… has become obsolete."
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "Slowness"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "Which activity do you do deliberately slowly although you could do it faster?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "What do we gain and lose when a letter takes days and a message takes a second?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "Why has slowness become a luxury many cannot afford?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "Which process in your life needed years and would not have worked with shortcuts?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "What would your city be like if everything ran at half speed?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "I do … slowly."
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "We gain…, but we lose…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "It needed years because…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "Myths"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "Which myth about your country's character do people repeat even though it is not true?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "What function do founding myths serve in a modern nation?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "Which family legend is told at home that nobody has ever checked?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "Why do we still need heroes and villains in such a complex world?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "Which modern myth, about technology or success, do you think will soon be debunked?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "It is said that in my country…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "Myths serve to…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c1.mjs",
+      "text": "In my family they say that…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "Six topics to think aloud about: lived time, the debt between generations, consciousness, revolution or reform, changing language and fleeting beauty."
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "Lived time"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "Why do the years seem to speed up as we get older?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "What is the difference between clock time and the time one feels?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "What makes a single summer weigh more in memory than a whole decade?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "To what extent do we own our time in an economy that measures everything?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "What would it mean to live a long life in intensity rather than in length?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "The years speed up because…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "The time one feels…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "Owning one's time implies…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "The debt between generations"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "What does one generation owe the next, and what can it demand from the previous one?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "With what argument are young people asked to fund pensions they may never receive?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "Which invisible inheritance, of values or fears, did you receive from your parents?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "How do you repair environmental damage whose victims have not yet been born?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "What voice should future generations have in today's decisions?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "A generation owes the next…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "I inherited from my parents…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "They should be given a voice through…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "Consciousness"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "What makes us think another person feels the same inside as we do?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "What would have to happen for you to accept that a machine is conscious?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "How far does our moral obligation to sentient animals extend?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "What remains of the self when memory is lost to illness?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "Why does subjective experience remain a mystery for science?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "We deduce it because…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "I would accept it is conscious if…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "What remains of the self is…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "Revolution or reform"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "Which deep social changes were achieved gradually and which needed a rupture?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "Why do so many revolutions end up reproducing what they wanted to destroy?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "What price is a society willing to pay to speed up a fair change?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "At what point does patience with injustice become complicity?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "Which institution in your country needs a radical transformation rather than a touch-up?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "… was achieved gradually."
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "They end up reproducing… because…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "Patience becomes complicity when…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "Changing language"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "Which new word annoys you and which did you happily adopt?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "Who has the authority to decide what is correct in a living language?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "What does the way its vocabulary changes reveal about a society?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "To what extent does changing words change the way people think?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "Which expression of your grandparents' hardly anyone understands now but deserves to survive?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "The word … annoys me."
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "Authority lies with…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "Changing words…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "Fleeting beauty"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "Why does what lasts briefly move us more than what is permanent?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "Which ephemeral work or moment moved you precisely because it could not be repeated?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "What changes in an experience when we save it on our phone forever?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "Does it make sense to create something knowing it will vanish within hours?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "What would our relationship with life be like if we were immune to the passing of time?"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "It moves us because…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "… moved me because…"
+    },
+    {
+      "path": "app/con-el-tiempo/content/c2.mjs",
+      "text": "Saving it changes…"
+    }
+  ]
+}

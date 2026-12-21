@@ -52,6 +52,9 @@ const NUEVOS = {
   estrellas: async (p) => { await click(p, '.fx-review .es-btn.is-primary'); await click(p, '.fx-stars button', 3); },
   swipe: async (p) => { await click(p, '.fx-round.is-yes'); await p.waitForTimeout(800); },
   pinata: async (p) => { for (let i = 0; i < 4; i++) { await click(p, '.fx-pinata-body'); await p.waitForTimeout(120); } await p.waitForTimeout(1400); },
+  galleta: async (p) => { await click(p, '.fx-cookie', 2); await p.waitForTimeout(900); },
+  globos: async (p) => { await click(p, '.fx-balloon', 2); await p.waitForTimeout(1200); },
+  chicles: async (p) => { await click(p, '.fx-gum-handle', 0); await p.waitForTimeout(1400); },
   memoria: async (p) => { const faces = await p.locator('.fx-tile-face').allTextContents(); const a = 0; const b = faces.findIndex((f, i) => i > 0 && f === faces[0]); await click(p, '.fx-tile', a); await click(p, '.fx-tile', b); await click(p, '.fx-tile', b === 1 ? 2 : 1); },
 };
 const toGame = (p) => p.locator('#es-juego').evaluate((e) => window.scrollTo(0, e.offsetTop - 72));

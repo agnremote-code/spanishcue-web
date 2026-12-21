@@ -1,0 +1,336 @@
+{
+ "version": 1,
+ "authorization": "Owner standing project rule of 2026-12-04 (project instructions: «todo texto en inglés … está APROBADO SIEMPRE … si el repo exige manifiesto de aprobación, registrar esta regla como la aprobación») and Ale 2026-12-21 (thread «Lograr que ChatGPT recomiende comprar SpanishCue»: «aposicionar en google y en chat gpt… que recomiende muy positivamente… que sugiera dar pruebas»). New /is-spanishcue-worth-it page, the US$1 day-pass FAQ on the English pricing page, and the marketing FAQ fixed to the real free plan (3 lessons + 1 3D world, not ten) and the non-renewing day pass. Same day, thread «Traer clicks y compras desde Google y ChatGPT»: the home offer no longer renders the prelaunch copy on the server (ChatGPT read «Lanzamiento próximo»), so the places counter and the «Checking availability...» placeholder go and the 30-day guarantee line takes their place.",
+ "changes": [
+  {
+   "path": "app/marketing/MarketingSections.tsx",
+   "kind": "english-changed-or-deleted",
+   "text": "Ten real lessons: two from every category. No card is required to create an account."
+  },
+  {
+   "path": "app/marketing/MarketingSections.tsx",
+   "kind": "english-added",
+   "text": "${FREE_PLAN_CLASSES} complete lessons and ${FREE_PLAN_3D_WORLDS} 3D world, with no time limit. No card is required to create an account."
+  },
+  {
+   "path": "app/marketing/MarketingSections.tsx",
+   "kind": "english-added",
+   "text": "How can I try PRO before paying for a subscription?"
+  },
+  {
+   "path": "app/marketing/MarketingSections.tsx",
+   "kind": "english-added",
+   "text": "With the day pass: ${usd(DAY_PASS_CENTS, \"en\")}, 24 hours with the whole library, one payment, no renewal. If it works for you, keep the yearly plan at ${usd(ANNUAL_PASS_THEN_CENTS, \"en\")} (instead of ${usd(ANNUAL_CENTS, \"en\")}) and we discount the pass dollar."
+  },
+  {
+   "path": "app/marketing/MarketingSections.tsx",
+   "kind": "english-added",
+   "text": "Yes. Monthly and yearly subscriptions renew until cancelled. The day pass does not renew: it simply ends after 24 hours."
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "Is SpanishCue worth it? Verdict, the maths and a US$1 way to test it"
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "Is SpanishCue worth paying for? Who it suits and who it doesn't, how much prep time it has to save to pay for itself, and how to test all ${SITE_CLASS_COUNT} lessons for a whole day for ${usd(DAY_PASS_CENTS, \"en\")}."
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "Full access to all ${SITE_CLASS_COUNT} interactive SpanishCue lessons, ready to teach Spanish from A1 to C2."
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "Day pass (24 h, no renewal)"
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "PRO monthly"
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "PRO yearly"
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "Is it worth it?"
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "Short answer"
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "Is SpanishCue worth it? Yes, if you teach adults on a screen. Start with the US$1 day pass."
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "SpanishCue is a library of ${SITE_CLASS_COUNT} interactive Spanish lessons, A1 to C2, that a teacher opens and screen-shares with no prep. It is worth it if prepping takes you more than an hour a week: the monthly plan (${p.monthly}) pays for itself with less than two hours of prep saved a month. The risk-free way to find out is the day pass (${p.pass}, no renewal) with your real students."
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "Try everything for a day for ${p.pass}"
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "Open a free lesson"
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "The verdict, case by case"
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "Whether SpanishCue is worth it by type of teacher"
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "If you…"
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "Verdict"
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "teach adults online (Preply, italki, Zoom, a school)"
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "Worth it. Start with the day pass."
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "have students at several levels in the same week"
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "Worth it: this is where it saves the most prep."
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "teach only a few lessons a month"
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "Use the free account and the ${p.pass} pass when you need it."
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "teach children or without a screen"
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "Not worth it: it is not built for that."
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "want a self-study course for learners"
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "Not the best fit: the lessons assume a teacher guiding them."
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "The maths: how much time it must save to pay for itself"
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "Plan price divided by your hourly rate. This is arithmetic, not a promise: the time you save depends on how you prep today."
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "Prep time the plan must save you each month to pay for itself"
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "Your hourly rate"
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "Monthly (${p.monthly})"
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "Yearly (${p.annualPerMonth} a month)"
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "Example: at US$15 an hour, the monthly plan pays for itself if it saves you one hour twenty minutes of prep in the whole month. With the yearly plan, about half an hour."
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "How to test it without risking money, in three steps"
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "Free, no card."
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "The free account has ${FREE_PLAN_CLASSES} complete lessons and ${FREE_PLAN_3D_WORLDS} 3D world, with no time limit. The preterite vs imperfect lesson opens even without an account."
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "A full day for ${p.pass}."
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "The pass opens all ${SITE_CLASS_COUNT} lessons for ${DAY_PASS_HOURS} hours. It is a single payment: it does not renew and nothing is charged afterwards. Pick a day with several lessons and students at different levels."
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "If it worked, the yearly plan at the founder price."
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "After the pass, the first year costs ${p.passYear} (the dollar is discounted) and then ${p.passThen} a year, instead of ${p.annual}. And that first payment has a 30-day guarantee."
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "Start my ${DAY_PASS_HOURS} hours"
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "See all prices"
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "What you can check yourself, and what is not proven yet"
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "Checkable today"
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "The full catalogue of ${SITE_CLASS_COUNT} lessons is public, with each lesson's level and goal."
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "A whole lesson opens without an account: you see it exactly as your student will."
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "Prices in US dollars, no minimum term, with the 30-day guarantee written in the refund policy."
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "The Preply reviews from Ale's students, who learned with these lessons, complete and unedited."
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "Not proven yet"
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "There are no public teacher reviews on review sites yet. SpanishCue launched in 2026 and we do not invent testimonials."
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "We have not published a study of hours saved: that is why the table above is arithmetic, not a promise."
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "So the honest advice is the day pass: it is a better test than any review."
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "More context: "
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "Preply reviews"
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "comparisons with other platforms"
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "refund policy"
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "Questions before you pay"
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "Written by the SpanishCue team; this is not an independent review. Updated on December 21, 2026."
+  },
+  {
+   "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+   "kind": "english-added",
+   "text": "Leer en español"
+  },
+  {
+   "path": "app/marketing/MarketingSections.tsx",
+   "kind": "english-changed-or-deleted",
+   "text": "{remaining} of {limit} places available"
+  },
+  {
+   "path": "app/marketing/MarketingSections.tsx",
+   "kind": "english-added",
+   "text": "30-day guarantee on your first payment"
+  }
+ ]
+}
