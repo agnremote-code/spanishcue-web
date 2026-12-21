@@ -1,3 +1,3 @@
-import NocheMuseosGame from './ClientOnlyGame';
+import MercadoGame from './ClientOnlyGame';
 
-export default function Page() { return <NocheMuseosGame />; }
+export default function Page() { return <MercadoGame />; }

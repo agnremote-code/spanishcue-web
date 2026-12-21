@@ -1,9 +1,9 @@
 'use client';
 
-// La Noche de los Museos · the 3D runtime: renderer, camera, controls and the
-// SpanishCue mascot as night guide at the Museo de Valdelira, which opens free
-// from eight in the evening until three in the morning. The
-// lesson (NocheMuseosGame.tsx) owns the state; this component reports circles, the
+// Sábado en el mercado · the 3D runtime: renderer, camera, controls and the
+// SpanishCue mascot as guide for a Saturday morning at the Mercado Central de
+// Almadena, from half past six until the shutter comes down at two. The
+// lesson (MercadoGame.tsx) owns the state; this component reports circles, the
 // people you walk up to and where the player is, and follows its props. Realistic on computers (photographic surfaces, HDRI light,
 // people with real bodies); phones stay light, and ?real=0 turns it off.
 import * as THREE from 'three';
@@ -16,7 +16,7 @@ import { canUseKeys, followYaw, inputFrom, keyAction, stepPlayer, angleBetween, 
 import { animateHero, createHero } from '../noche-abierta/hero3d';
 import { putMascot } from '../mundo-real/mascota';
 import { BOUNDS, LANDMARKS, SPAWN, cameraBlockers, ceilingAt, circleStep, jumpSpeedFor, sceneById, sceneFraming, sectorAt, solidsFor, spotAt } from './layout.mjs';
-import { buildMuseo, talking as talkingNow, type Museo, type Npc, type Mover } from './museo3d';
+import { buildMercado, talking as talkingNow, type Mercado, type Npc, type Mover } from './mercado3d';
 import { createBumpClock, pushOut } from '../escucha-3d/bump.mjs';
 import { insultFor, shout } from '../escucha-3d/shout';
 import { setMood } from '../noche-abierta/people3d';
@@ -40,9 +40,9 @@ export type WorldProps = {
   personId: string | null;
   onPose: (pose: Pose) => void;
   onFail: () => void;
-  /** The sky: 0 the blue dusk when the doors open, 1 the dark of the night, 2 after closing at three. */
+  /** The sky: 0 the blue light before dawn at half past six, 1 the midday sun, 2 the shutter at two. */
   sky: number;
-  /** How full the museum is: 1 the crowd and the queue of the evening, 0 the last visitors. */
+  /** How full the market is: 1 from ten to one, lower at dawn and before closing. */
   crowd: number;
 };
 
@@ -81,7 +81,7 @@ export default function World3D(props: WorldProps) {
     renderer.shadowMap.enabled = !low;
     renderer.shadowMap.type = real ? THREE.VSMShadowMap : THREE.PCFSoftShadowMap;
     renderer.domElement.tabIndex = 0;
-    renderer.domElement.setAttribute('aria-label', 'El Museo de Valdelira en 3D, un palacio antiguo en la plaza de una ciudad, durante la Noche de los Museos: abre gratis de las ocho de la tarde a las tres de la madrugada. Flechas o WASD para caminar, arrastra para mirar, E para hablar, espacio para saltar, N para el nitro.');
+    renderer.domElement.setAttribute('aria-label', 'El Mercado Central de Almadena en 3D, una nave de ladrillo, hierro y cristal llena de puestos, un sábado por la mañana: abre a las seis y media y cierra a las dos de la tarde. Flechas o WASD para caminar, arrastra para mirar, E para hablar, espacio para saltar, N para el nitro.');
     host.appendChild(renderer.domElement);
     // If the browser takes the GPU away (too many tabs, screen recording, a driver reset) and does not
     // give it back within a few seconds, fall back to the 2D class instead of a dark empty canvas.
@@ -90,14 +90,14 @@ export default function World3D(props: WorldProps) {
     renderer.domElement.addEventListener('webglcontextrestored', () => window.clearTimeout(lostTimer));
 
     const scene = skipHiddenMatrices(new THREE.Scene());
-    scene.background = new THREE.Color('#1d1826');
-    scene.fog = new THREE.Fog('#2a2436', 40, 260);
+    scene.background = new THREE.Color('#c8b0a8');
+    scene.fog = new THREE.Fog('#c8d8e4', 60, 320);
     const camera = new THREE.PerspectiveCamera(58, 1, 0.08, 1200);
-    let building: Museo;
+    let building: Mercado;
     let hero: ReturnType<typeof createHero>;
     // Realistic mode gives every visitor a real body (skin, hair, clothes) that follows the same poses.
     enableRealPeople(real || (low && realParam !== '0'), undefined, low);
-    try { building = buildMuseo(scene, { low, shadows: !low, real }); hero = createHero(!low); putMascot(hero, !low); }
+    try { building = buildMercado(scene, { low, shadows: !low, real }); hero = createHero(!low); putMascot(hero, !low); }
     catch (error) {
       console.error(error);
       renderer.dispose(); renderer.forceContextLoss(); renderer.domElement.remove();
@@ -112,14 +112,14 @@ export default function World3D(props: WorldProps) {
     let disposeEnv = () => {};
     let disposed = false;
     if (real) void loadEnvironment(renderer, scene, 'canary_wharf_512.hdr', 0.2).then(d => { if (disposed) d(); else disposeEnv = d; });
-    // Night light: the violet of the city sky above and the warm stone of the plaza below.
+    // Daylight: the sky above and the warm tiles of the market below.
     const hemiBase = real ? 0.75 : 1.05;
-    const hemi = new THREE.HemisphereLight('#a8a0d0', '#c8b8a0', hemiBase);
+    const hemi = new THREE.HemisphereLight('#d8e8f8', '#c8b8a0', hemiBase);
     scene.add(hemi);
-    // The last light of dusk, then the moon over the cathedral, then the dark after closing: it follows the
+    // The low sun at dawn, the high sun at midday, the warm light of two o'clock: it follows the
     // mascot so he and the people near him cast soft shadows.
     const sunBase = real ? 1.6 : 1.3;
-    const key = new THREE.DirectionalLight('#b8c8f0', sunBase);
+    const key = new THREE.DirectionalLight('#ffe8c8', sunBase);
     key.castShadow = !low;
     key.shadow.mapSize.set(real ? 2048 : 1024, real ? 2048 : 1024);
     Object.assign(key.shadow.camera, { left: -12, right: 12, top: 12, bottom: -12, near: 1, far: 40 });
@@ -195,7 +195,7 @@ export default function World3D(props: WorldProps) {
 
     // Everyone without a story of their own, and the landmarks, have a conversation circle.
     const charlas = createCharlas({
-      parent: scene, host: host.parentElement ?? host, world: 'museos', level: () => live.current.level,
+      parent: scene, host: host.parentElement ?? host, world: 'mercado', level: () => live.current.level,
       people: function* () {
         for (const n of building.npcs) if (n.key && !n.hidden) yield { key: n.key, x: n.x, z: n.z };
         for (const m of building.movers) yield { key: m.key, x: m.x, z: m.z };
@@ -290,11 +290,11 @@ export default function World3D(props: WorldProps) {
       if (mk !== moodKey) { moodKey = mk; building.setSceneMood(p.sceneId, p.mood); }
       if (p.sky !== skyKey) { skyKey = p.sky; building.setSky(p.sky); }
       if (p.crowd !== crowdKey) { crowdKey = p.crowd; building.setCrowd(p.crowd); }
-      // Dusk fades into the night; after closing only the street lamps are left.
+      // Dawn grows into the full morning; at two the light turns warm.
       const k = Math.min(2, Math.max(0, p.sky));
-      const wantHemi = hemiBase * (k > 1 ? 0.55 - (k - 1) * 0.1 : 1 - k * 0.45);
-      const wantSun = sunBase * (k > 1 ? 0.25 : Math.max(0.25, 1 - k * 0.75));
-      key.color.set(k > 0.5 ? '#c0c8f0' : '#e8c8b0');
+      const wantHemi = hemiBase * (k > 1 ? 1.1 - (k - 1) * 0.1 : 0.7 + k * 0.4);
+      const wantSun = sunBase * (k > 1 ? 1.05 - (k - 1) * 0.15 : 0.55 + k * 0.5);
+      key.color.set(k < 0.3 ? '#ffc8a0' : k > 1.5 ? '#ffe0b8' : '#fff4e4');
       hemi.intensity += (wantHemi - hemi.intensity) * Math.min(1, dt * 2);
       key.intensity += (wantSun - key.intensity) * Math.min(1, dt * 2);
 

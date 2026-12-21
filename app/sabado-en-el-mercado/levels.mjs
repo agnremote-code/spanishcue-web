@@ -1,4 +1,4 @@
-// Museo de Valdelira · the scenes of every level, loaded on demand (one chunk
+// Mercado Central de Almadena · the scenes of every level, loaded on demand (one chunk
 // per level, so the Worker and the first paint never carry them). A0 is
 // bilingual: every text is { es, en }; A1 keeps its scene words as { es, en };
 // the rest is Spanish only.
@@ -17,10 +17,10 @@ export const loadLevel = (level) => (LOADERS[level] ? LOADERS[level]().then((m) 
 // The seven levels (labels only, no scene text).
 export const LEVELS = [
   { id: 'A0', label: 'A0', hint: 'Español e inglés, frase a frase' },
-  { id: 'A1', label: 'A1', hint: 'El museo, la familia y la hora' },
-  { id: 'A2', label: 'A2', hint: 'Describir, pedir ayuda y proponer' },
-  { id: 'B1', label: 'B1', hint: 'Contar, opinar y convencer' },
-  { id: 'B2', label: 'B2', hint: 'Hipótesis, matices y quejas corteses' },
-  { id: 'C1', label: 'C1', hint: 'Memoria, verdad y decisiones' },
-  { id: 'C2', label: 'C2', hint: 'La voz del museo: registros y tesis' },
+  { id: 'A1', label: 'A1', hint: 'Los puestos, la comida y la hora' },
+  { id: 'A2', label: 'A2', hint: 'Comprar, describir y proponer' },
+  { id: 'B1', label: 'B1', hint: 'Contar, opinar y negociar' },
+  { id: 'B2', label: 'B2', hint: 'Hipótesis, matices y mediación' },
+  { id: 'C1', label: 'C1', hint: 'Oficio, herencia y decisiones' },
+  { id: 'C2', label: 'C2', hint: 'La voz del mercado: registros y tesis' },
 ];

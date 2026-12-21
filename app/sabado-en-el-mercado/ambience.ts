@@ -1,12 +1,11 @@
-// La Noche de los Museos · ambient sound made live with WebAudio, so no audio
-// files are downloaded for it: the murmur of thousands of visitors under the
-// vaults of the palace (it fills up until midnight and thins out towards
-// three), footsteps echoing on marble, cups and saucers in the café, the
-// little taps and scrapes of the restoration workshop, the hum of the
-// ventilation of the basement, the November wind on the roof and in the
-// courtyard, and the traffic of the square outside. Each sector kind has its
-// own mix; the mix glides when you walk into another sector. While a
-// listening plays the whole bed ducks so the voices stay clear.
+// Sábado en el mercado · ambient sound made live with WebAudio, so no audio
+// files are downloaded for it: the murmur of customers under the iron and
+// glass roof (it fills up towards ten and thins out before two), footsteps on
+// the tiles, cups and spoons at the bar El Reloj, the knocks and scrapes of
+// boxes and hand trucks at the loading dock, the hum of the cold rooms and
+// the office, the breeze in the street and the traffic of the town outside.
+// Each sector kind has its own mix; the mix glides when you walk into another
+// sector. While a listening plays the whole bed ducks so the voices stay clear.
 
 type Mix = { wind: number; murmur: number; hum: number; traffic: number; steps: number; cups: number; tools: number; creak: number };
 const SILENT: Mix = { wind: 0, murmur: 0, hum: 0, traffic: 0, steps: 0, cups: 0, tools: 0, creak: 0 };
@@ -27,14 +26,14 @@ export const MIXES: Record<string, Mix> = {
 export type Ambience = {
   start: () => void;
   setKind: (kind: string | null) => void;
-  /** phase: 0 the doors open, 1 the small hours, 2 the bronze door closes; crowd 0–1 is how full the museum is. */
+  /** phase: 0 the shutters go up at dawn, 1 midday, 2 the shutter comes down at two; crowd 0–1 is how full the market is. */
   setSky: (phase: number, crowd?: number) => void;
   /** 1 = full ambience; lower while a card is open or a voice plays. */
   duck: (level: number) => void;
   setMuted: (muted: boolean) => void;
   /** Music/ambience volume chosen by the teacher, 0–1. */
   setVolume: (volume: number) => void;
-  /** The three notes of the museum's public address before an announcement. */
+  /** The three notes of the market's public address before an announcement. */
   chime: () => void;
   dispose: () => void;
 };
@@ -120,7 +119,7 @@ export function createAmbience(): Ambience {
     layers.wind.gain.setTargetAtTime(mix.wind * 0.35, t, 1.2);
     layers.murmur.gain.setTargetAtTime(mix.murmur * 0.22 * Math.max(0.2, crowd) * closing, t, 1.5);
     layers.hum.gain.setTargetAtTime(0.004 + mix.hum * 0.05, t, 1.2);
-    layers.traffic.gain.setTargetAtTime(mix.traffic * 0.06 * (1 - Math.min(1, sky) * 0.5), t, 1.2);
+    layers.traffic.gain.setTargetAtTime(mix.traffic * 0.06 * (0.6 + Math.min(1, sky) * 0.4), t, 1.2);
   }
   function tick() {
     if (!ctx || muted) return;

@@ -3,4 +3,4 @@
 import dynamic from 'next/dynamic';
 import GameLoading from '../client-only/GameLoading';
 
-export default dynamic(() => import('./NocheMuseosGame'), { ssr: false, loading: () => <GameLoading title="Museo de Valdelira" /> });
+export default dynamic(() => import('./MercadoGame'), { ssr: false, loading: () => <GameLoading title="Mercado Central de Almadena" /> });
