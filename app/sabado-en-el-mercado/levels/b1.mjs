@@ -260,7 +260,7 @@ export default {
       "¿Cómo pides perdón cuando acusaste a alguien sin razón?",
       "¿Qué costumbre de tu antiguo trabajo no has perdido?",
       "¿Qué haces cuando sospechas que alguien de confianza te ha engañado?",
-      "¿En qué situaciones prefieres comprobar las cosas tú mismo?",
+      "¿En qué situaciones prefieres comprobar las cosas con tus propios ojos?",
       "¿Qué oficio que ya no existe te parece fascinante?",
     ],
     words: ["compruebe", "anota", "las tapas negras", "me había engañado", "los testigos"],
