@@ -65,8 +65,7 @@ const copy = {
     founderLaunchTitle: "Conoce SPANISHCUE PRO.",
     founderLaunchCopy: "Consulta la disponibilidad de pagos en Precios. Cuando los pagos no estén habilitados, reservar no produce cargos.",
     founderBenefits: ["Biblioteca completa", "A1–C2", "5 rutas", "Modo Play + Universos"],
-    remaining: "{remaining} de {limit} lugares disponibles",
-    founderFallback: "Consultando disponibilidad...",
+    guarantee: "Garantía de 30 días en tu primer pago",
     founderFull: "La oferta fundadora ya completó sus lugares",
     checkoutNotLive: "El checkout todavía no está habilitado para cobros reales",
     proActive: "Tu acceso PRO ya está activo",
@@ -167,8 +166,7 @@ const copy = {
     founderLaunchTitle: "Explore SPANISHCUE PRO.",
     founderLaunchCopy: "See current payment availability on Pricing. When payments are disabled, reserving does not create a charge.",
     founderBenefits: ["Full library", "A1–C2", "5 content paths", "Play Mode + Worlds"],
-    remaining: "{remaining} of {limit} places available",
-    founderFallback: "Checking availability...",
+    guarantee: "30-day guarantee on your first payment",
     founderFull: "All Founder Price places have been claimed",
     checkoutNotLive: "Checkout is not yet enabled for real charges",
     proActive: "Your PRO access is active",
@@ -349,19 +347,23 @@ export function FounderOffer({ audience, primary, primaryLabel }: { audience: Ma
       .catch(() => undefined);
     return () => controller.abort();
   }, [audience]);
-  const checkoutLive = Boolean(status?.available && status.mode === "live" && status.publicCheckoutAvailable);
-  const priceLabel = checkoutLive && !status?.paddleCheckoutAvailable
-    ? `US$${(status?.paypalPriceUsd ?? 15).toFixed(2)}`
+  // The server render and the first paint (what search engines and AI assistants read) show the live offer.
+  // Checkout has been open since launch; until 2026-12-21 this section rendered the prelaunch copy («Lanzamiento
+  // próximo», «Reservar sin pago») while the status loaded, and ChatGPT read the product as not launched yet.
+  // The prelaunch copy now shows only when the API answers that public checkout is closed.
+  const checkoutLive = status ? Boolean(status.available && status.mode === "live" && status.publicCheckoutAvailable) : true;
+  const annualLive = status ? Boolean(status.annualCheckoutAvailable) : true;
+  const priceLabel = status && checkoutLive && !status.paddleCheckoutAvailable
+    ? `US$${(status.paypalPriceUsd ?? 15).toFixed(2)}`
     : usd(MONTHLY_CENTS, "en");
   const subscriptionCta = subscriptionCtaFor(audience);
   const launchCta: MarketingCta = { href: "/pricing", labelKey: "nav.subscribe", event: "cta_click", intent: "subscribe" };
+  // No places counter (owner decision 2026-12-11: «998 de 1.000» read as «nobody buys»): the line carries the guarantee.
   const availability = status && !status.publicCheckoutAvailable
     ? c.checkoutNotLive
-    : status
-    ? status.available
-      ? c.remaining.replace("{remaining}", String(status.remaining)).replace("{limit}", String(status.limit))
-      : c.founderFull
-    : c.founderFallback;
+    : status && !status.available
+      ? c.founderFull
+      : c.guarantee;
   return <section className="mk-section mk-founder" id="pricing" aria-labelledby="mk-founder-title" ref={ref}>
     <div className="mk-founder-glow" aria-hidden="true" />
     <div className="mk-founder-copy"><span>{c.founderKicker}</span><h2 id="mk-founder-title">{audience === "pro" ? c.proActive : checkoutLive ? c.founderTitle : c.founderLaunchTitle}</h2><p>{audience === "pro" ? c.proCopy : checkoutLive ? c.founderCopy : c.founderLaunchCopy}</p>{audience !== "pro" && <><ul>{c.founderBenefits.map((benefit) => <li key={benefit}>✓ {benefit}</li>)}</ul><dl className="mk-billing-facts">{(checkoutLive ? c.billingFacts : c.launchBillingFacts).map(([term, description]) => <div key={term}><dt>{term}</dt><dd>{description}</dd></div>)}</dl></>}</div>
@@ -369,7 +371,7 @@ export function FounderOffer({ audience, primary, primaryLabel }: { audience: Ma
       <small className={status && !status.available ? "closed" : ""}><i />{availability}</small>
       {audience !== "pro" && <div className="mk-founder-price"><b>{priceLabel}</b><span>/ {locale === "es" ? "mes" : "month"}</span></div>}
       {audience !== "pro" && priceLabel === usd(MONTHLY_CENTS, "en") && <ArsPrice usd={MONTHLY_CENTS / 100} />}
-      {audience !== "pro" && status?.annualCheckoutAvailable && <p className="mk-founder-annual">{locale === "es" ? <>o <b>{PRICE_LABELS.es.annual}</b> <span className="sc-hero-save">{PRICE_LABELS.es.save}</span></> : <>or <b>{PRICE_LABELS.en.annual}</b> <span className="sc-hero-save">{PRICE_LABELS.en.save}</span></>}<ArsPrice usd={ANNUAL_CENTS / 100} /></p>}
+      {audience !== "pro" && checkoutLive && annualLive && <p className="mk-founder-annual">{locale === "es" ? <>o <b>{PRICE_LABELS.es.annual}</b> <span className="sc-hero-save">{PRICE_LABELS.es.save}</span></> : <>or <b>{PRICE_LABELS.en.annual}</b> <span className="sc-hero-save">{PRICE_LABELS.en.save}</span></>}<ArsPrice usd={ANNUAL_CENTS / 100} /></p>}
       {audience !== "pro" && checkoutLive && status?.promoWeek?.available && status.promoWeek.eligible !== false && <p className="mk-founder-promo">{locale === "es"
         ? <>10 días por <b>US$0,99</b>. Luego {PRICE_LABELS.es.monthly}. Cancelas cuando quieras.</>
         : <>10 days for <b>US$0.99</b>. Then {PRICE_LABELS.en.monthly}. Cancel anytime.</>}</p>}
@@ -443,7 +445,7 @@ export function FAQ() {
   }, []);
   const paymentAnswer = billing === "both"
     ? (locale === "es" ? `Sí. Con tarjeta pagas ${PRICE_LABELS.es.annual} (${PRICE_LABELS.es.save.toLowerCase()}) o ${PRICE_LABELS.es.monthly}, o eliges PayPal. Tienes garantía de 30 días en tu primer pago y cancelas cuando quieras.` : `Yes. By card you pay ${PRICE_LABELS.en.annual} (${PRICE_LABELS.en.save.toLowerCase()}) or ${PRICE_LABELS.en.monthly}, or choose PayPal. Your first payment has a 30-day guarantee and you can cancel anytime.`)
-    : billing === "card"
+    : billing === "card" || billing === "checking"
       ? (locale === "es" ? `Sí. Con tarjeta pagas ${PRICE_LABELS.es.annual} (${PRICE_LABELS.es.save.toLowerCase()}) o ${PRICE_LABELS.es.monthly}. Tienes garantía de 30 días en tu primer pago y cancelas cuando quieras.` : `Yes. By card you pay ${PRICE_LABELS.en.annual} (${PRICE_LABELS.en.save.toLowerCase()}) or ${PRICE_LABELS.en.monthly}. Your first payment has a 30-day guarantee and you can cancel anytime.`)
       : billing === "paypal"
         ? (locale === "es" ? "Sí. Puedes suscribirte con PayPal. Su precio se muestra antes del pago." : "Yes. You can subscribe with PayPal; its price is shown before payment.")

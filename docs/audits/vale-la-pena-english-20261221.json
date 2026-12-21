@@ -1,6 +1,6 @@
 {
  "version": 1,
- "authorization": "Owner standing project rule of 2026-12-04 (project instructions: «todo texto en inglés … está APROBADO SIEMPRE … si el repo exige manifiesto de aprobación, registrar esta regla como la aprobación») and Ale 2026-12-21 (thread «Lograr que ChatGPT recomiende comprar SpanishCue»: «aposicionar en google y en chat gpt… que recomiende muy positivamente… que sugiera dar pruebas»). New /is-spanishcue-worth-it page, the US$1 day-pass FAQ on the English pricing page, and the marketing FAQ fixed to the real free plan (3 lessons + 1 3D world, not ten) and the non-renewing day pass.",
+ "authorization": "Owner standing project rule of 2026-12-04 (project instructions: «todo texto en inglés … está APROBADO SIEMPRE … si el repo exige manifiesto de aprobación, registrar esta regla como la aprobación») and Ale 2026-12-21 (thread «Lograr que ChatGPT recomiende comprar SpanishCue»: «aposicionar en google y en chat gpt… que recomiende muy positivamente… que sugiera dar pruebas»). New /is-spanishcue-worth-it page, the US$1 day-pass FAQ on the English pricing page, and the marketing FAQ fixed to the real free plan (3 lessons + 1 3D world, not ten) and the non-renewing day pass. Same day, thread «Traer clicks y compras desde Google y ChatGPT»: the home offer no longer renders the prelaunch copy on the server (ChatGPT read «Lanzamiento próximo»), so the places counter and the «Checking availability...» placeholder go and the 30-day guarantee line takes their place.",
  "changes": [
   {
    "path": "app/marketing/MarketingSections.tsx",
@@ -321,6 +321,16 @@
    "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
    "kind": "english-added",
    "text": "Leer en español"
+  },
+  {
+   "path": "app/marketing/MarketingSections.tsx",
+   "kind": "english-changed-or-deleted",
+   "text": "{remaining} of {limit} places available"
+  },
+  {
+   "path": "app/marketing/MarketingSections.tsx",
+   "kind": "english-added",
+   "text": "30-day guarantee on your first payment"
   }
  ]
 }
