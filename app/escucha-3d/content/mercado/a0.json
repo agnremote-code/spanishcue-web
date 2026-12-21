@@ -1271,9 +1271,9 @@
       ],
       "open": [
         {
-          "q": "¿Qué número compras para la lotería de Navidad?",
-          "qEn": "What number do you buy for the Christmas lottery?",
-          "model": "Compro el número trece."
+          "q": "¿Quién juega a la lotería en tu familia?",
+          "qEn": "Who plays the lottery in your family?",
+          "model": "Mi tío juega todas las semanas."
         },
         {
           "q": "¿Dónde guardas tus papeles?",
