@@ -1,0 +1,7 @@
+{
+ "version": 1,
+ "authorization": "Ale's standing rule of 2026-12-04 (English copy always approved) and his request of 2026-12-21 that SpanishCue must not read as «3D only» (project thread cmsg_01Gr5R4j3t2Yet65UcmhcVhAKKJUvBB92eFk5VUeths31S). The PRO benefit «Play Mode + Worlds» is replaced by «Grammar, listening and conversation».",
+ "changes": [
+  {"path": "app/marketing/MarketingSections.tsx", "kind": "english-changed-or-deleted", "text": "Play Mode + Worlds"}
+ ]
+}
