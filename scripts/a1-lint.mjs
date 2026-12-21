@@ -66,7 +66,7 @@ const RUBRIC_DENY = new Set(['pasado', 'condicional', 'subjuntivo']);
 // entry fails, and an entry whose task no longer has it fails too.
 export const RUBRIC_EXTRA_KNOWN = new Set(['m5-informe:pasado', 'm6-crisis:pasado', 'm6-mensaje:pasado']);
 
-const SKIP = new Set(['en', 'mood', 'id', 'voice', 'country', 'name', 'answer', 'game', 'level', 'speakers', 'need', 'extra', 'min', 'kind', 'candidate', 's']);
+const SKIP = new Set(['en', 'mood', 'id', 'voice', 'country', 'name', 'answer', 'game', 'level', 'speakers', 'need', 'extra', 'must', 'min', 'kind', 'candidate', 's']);
 
 // Role maps. `key` is the string's own key (or the key of the array holding
 // it), `parent` the key above that.
@@ -131,7 +131,8 @@ export async function units() {
   for (const file of HR_FILES) {
     const mod = await import(pathToFileURL(join(ROOT, file)));
     const tasks = Object.values(mod).find(Array.isArray) ?? [];
-    out.push({ file, shape: 'hr', data: tasks.map((task) => ({ [task.id]: task.levels?.A1 })), known: HR_KNOWN, rubric: tasks.map((task) => ({ id: task.id, write: task.levels?.A1?.write ?? {} })) });
+    out.push({ file, shape: 'hr', data: tasks.map((task) => ({ [task.id]: task.levels?.A1 })), known: HR_KNOWN, // `must` sits on the level object (interview tasks), need/extra on `write`.
+    rubric: tasks.map((task) => ({ id: task.id, write: { ...(task.levels?.A1?.write ?? {}), must: task.levels?.A1?.must ?? task.levels?.A1?.write?.must ?? [] } })) });
   }
   return out;
 }
