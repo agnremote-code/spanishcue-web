@@ -92,7 +92,7 @@ function buildFaq(annual: string) {
     },
     {
       question: "¿Cómo me formo mi propia opinión antes de pagar?",
-      answer: `Dando una clase. La de indefinido e imperfecto se abre sin cuenta, y la cuenta gratis, sin tarjeta, suma ${FREE_PLAN_CLASSES} clases completas y ${FREE_PLAN_3D_WORLDS} mundo 3D.`,
+      answer: `Dando una clase. La cuenta gratis, sin tarjeta, incluye ${FREE_PLAN_CLASSES} clases completas, entre ellas la de indefinido e imperfecto, y ${FREE_PLAN_3D_WORLDS} mundo 3D.`,
     },
     {
       question: "¿Cuánto cuesta si decido quedarme?",

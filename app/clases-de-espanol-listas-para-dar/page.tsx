@@ -102,7 +102,7 @@ function buildFaq(annual: string) {
     },
     {
       question: "¿Hay clases listas para enseñar gratis?",
-      answer: `Sí. La cuenta gratis de SpanishCue no pide tarjeta e incluye ${FREE_PLAN_CLASSES} clases completas y ${FREE_PLAN_3D_WORLDS} mundo 3D. La clase de indefinido e imperfecto se abre incluso sin cuenta.`,
+      answer: `Sí. La cuenta gratis de SpanishCue no pide tarjeta e incluye ${FREE_PLAN_CLASSES} clases completas y ${FREE_PLAN_3D_WORLDS} mundo 3D. Una de esas clases es la de indefinido e imperfecto.`,
     },
     {
       question: "¿Cuánto cuesta tener todas las clases?",

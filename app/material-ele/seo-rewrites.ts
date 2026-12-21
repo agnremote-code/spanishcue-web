@@ -119,7 +119,7 @@ const rewrites: Record<string, PageRewrite> = {
   "/material-ele/formatos/comprension-auditiva/a1": {
     lote: "L1",
     title: "Comprensión auditiva A1 en español: audios con transcripción",
-    description: "Audios de español A1 con transcripción y preguntas con soluciones, más {n} clases interactivas para practicar la escucha en clase, sin registro.",
+    description: "Audios de español A1 sin registro, con transcripción y preguntas con soluciones, más {n} clases interactivas para practicar la escucha en clase.",
     h1: "Comprensión auditiva A1: audios y {n} clases para practicar la escucha",
     intro: "En A1 el alumno no entiende frases sueltas: entiende situaciones. Si sabe dónde está (un hotel, el metro, un puesto de comida) y qué necesita quien habla, reconoce números, horas y lugares aunque se le escapen muchas palabras. Aquí tienes cuatro audios gratis de ese tipo, con transcripción y preguntas, una guía para trabajar cada uno en clase y las {n} clases de A1 que tienen escucha.",
     sections: [
@@ -174,7 +174,7 @@ const rewrites: Record<string, PageRewrite> = {
   "/material-ele/formatos/comprension-auditiva/a2": {
     lote: "L1", // titles: tanda material-ele 1/12 reverted 9/12/2026, CTR fell (docs/seo-plan/material-ele-titulos.md)
     title: "Comprensión auditiva A2 en español: audios con transcripción",
-    description: "Audios de español A2 con transcripción y preguntas con soluciones, más {n} clases interactivas para practicar la escucha en clase, sin registro.",
+    description: "Audios de español A2 sin registro, con transcripción y preguntas con soluciones, más {n} clases interactivas para practicar la escucha en clase.",
     h1: "Comprensión auditiva A2: audios y {n} clases para practicar la escucha",
     intro: "En A2 el alumno ya sigue un relato corto si los hechos van en orden: primero, después, al final. La dificultad pasa de los datos a los tiempos verbales, porque tiene que oír si algo pasaba o pasó, y quién lo cuenta. Aquí tienes cuatro audios gratis de A2 con transcripción y preguntas, una guía para trabajar cada uno y las {n} clases de A2 que tienen escucha.",
     sections: [
@@ -229,7 +229,7 @@ const rewrites: Record<string, PageRewrite> = {
   "/material-ele/formatos/comprension-auditiva/b1": {
     lote: "L1",
     title: "Comprensión auditiva B1 en español: audios con transcripción",
-    description: "Audios de español B1 con transcripción y preguntas con soluciones, más {n} clases interactivas para practicar la escucha en clase, sin registro.",
+    description: "Audios de español B1 sin registro, con transcripción y preguntas con soluciones, más {n} clases interactivas para practicar la escucha en clase.",
     h1: "Comprensión auditiva B1: audios y {n} clases para practicar la escucha",
     intro: "En B1 la pregunta deja de ser «qué pasó» y pasa a ser «qué piensa quien habla». Los cuatro audios gratis de esta página son entrevistas y testimonios sobre problemas reales (el turismo, la vivienda, el agua) en los que cada persona tiene una postura con matices. Con su transcripción, sus preguntas y una guía de uso, sirven para trabajar la opinión al oído antes de pedirla en la conversación.",
     sections: [

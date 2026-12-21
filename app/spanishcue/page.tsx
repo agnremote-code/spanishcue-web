@@ -104,7 +104,7 @@ function buildFaq(annual: string) {
   return [
     {
       question: "¿Puedo probar SpanishCue sin pagar?",
-      answer: `Sí. La cuenta gratis no pide tarjeta e incluye ${FREE_PLAN_CLASSES} clases completas y ${FREE_PLAN_3D_WORLDS} mundo 3D de conversación. La clase de indefinido e imperfecto se abre sin cuenta, así que la podés usar hoy con un alumno.`,
+      answer: `Sí. La cuenta gratis no pide tarjeta e incluye ${FREE_PLAN_CLASSES} clases completas y ${FREE_PLAN_3D_WORLDS} mundo 3D de conversación. Una es la clase de indefinido e imperfecto, así que la podés usar hoy con un alumno.`,
     },
     {
       question: "¿Funciona con Zoom, Meet o Teams?",
@@ -339,7 +339,7 @@ export default function SpanishCuePage() {
           <section className={styles.section} aria-labelledby="cierre-title">
             <h2 id="cierre-title">Probá una clase con tu próximo alumno</h2>
             <div className={styles.panel}>
-              <p>La forma más rápida de saber si SpanishCue te sirve es usarlo en una clase real. La clase de indefinido e imperfecto se abre sin cuenta y sin tarjeta. Si te sirve, la cuenta gratis suma {FREE_PLAN_CLASSES} clases y un mundo 3D. Si no, no perdiste nada.</p>
+              <p>La forma más rápida de saber si SpanishCue te sirve es usarlo en una clase real. La clase de indefinido e imperfecto se abre entera con la cuenta gratis, que no pide tarjeta y trae {FREE_PLAN_CLASSES} clases y un mundo 3D. Si no te sirve, no perdiste nada.</p>
               <div className={styles.heroActions}>
                 <Link className={styles.primaryButton} href={FREE_CLASS_HREF}>Abrir la clase gratis</Link>
               </div>

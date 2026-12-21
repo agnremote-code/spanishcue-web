@@ -31,7 +31,7 @@ export default function RecursosPage() {
             <h1>Clases de español listas para dar, por nivel y por destreza.</h1>
             <p>
               Cada recurso muestra el nivel, el objetivo, qué practica el alumno y el enlace directo a la clase
-              interactiva de SpanishCue. Las clases marcadas como gratis se abren sin registro.
+              interactiva de SpanishCue. Las clases marcadas como gratis se abren con una cuenta gratuita, sin tarjeta.
             </p>
             <p>
               <Link className={styles.backLink} href="/material-ele">Actividades y fichas de material ELE →</Link>

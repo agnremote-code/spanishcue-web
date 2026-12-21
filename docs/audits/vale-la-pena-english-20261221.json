@@ -205,7 +205,7 @@
   {
    "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
    "kind": "english-added",
-   "text": "The free account has ${FREE_PLAN_CLASSES} complete lessons and ${FREE_PLAN_3D_WORLDS} 3D world, with no time limit. The preterite vs imperfect lesson opens even without an account."
+   "text": "The free account has ${FREE_PLAN_CLASSES} complete lessons and ${FREE_PLAN_3D_WORLDS} 3D world, with no time limit. One of them is the preterite vs imperfect lesson."
   },
   {
    "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
@@ -255,7 +255,7 @@
   {
    "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
    "kind": "english-added",
-   "text": "A whole lesson opens without an account: you see it exactly as your student will."
+   "text": "With the free account a whole lesson opens exactly as your student will see it."
   },
   {
    "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",

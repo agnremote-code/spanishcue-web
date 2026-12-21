@@ -87,7 +87,7 @@ export default async function TemaPageRoute({ params }: Props) {
             </Section>
           ) : null}
 
-          <Section id="clases" title={`Clases para enseñar ${lower}`} intro={`${lessons.length === 1 ? "Una clase interactiva" : `${lessons.length} clases interactivas`} para compartir en pantalla, ordenadas de lo más básico a lo más avanzado. Las gratis se abren sin registro.`}>
+          <Section id="clases" title={`Clases para enseñar ${lower}`} intro={`${lessons.length === 1 ? "Una clase interactiva" : `${lessons.length} clases interactivas`} para compartir en pantalla, ordenadas de lo más básico a lo más avanzado. Las gratis se abren con una cuenta gratuita, sin tarjeta.`}>
             <EleLessonGrid lessons={lessons} compact={Boolean(rewrite)} />
           </Section>
 

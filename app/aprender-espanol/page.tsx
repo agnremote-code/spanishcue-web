@@ -15,11 +15,11 @@ import "../top-area.css";
 const meta: Record<Locale, { title: string; description: string }> = {
   es: {
     title: "Aprender español online con experiencias interactivas | SPANISHCUE",
-    description: "Aprende español explorando una ciudad en 3D, practicando situaciones reales, escuchando español en contexto y practicando gramática. Empieza gratis, sin registro.",
+    description: "Aprende español explorando una ciudad en 3D, practicando situaciones reales, escuchando español en contexto y practicando gramática. Empieza gratis, sin tarjeta.",
   },
   en: {
     title: "Learn Spanish Online Through Immersion | SPANISHCUE",
-    description: "Learn Spanish by exploring a 3D city, practising real situations, listening to Spanish in context and practising grammar. Start free, no sign-up.",
+    description: "Learn Spanish by exploring a 3D city, practising real situations, listening to Spanish in context and practising grammar. Start free, no card.",
   },
 };
 
@@ -43,11 +43,11 @@ const AUTOESTUDIO_FIRST_WEEK = "/autoestudio/a1/semana-1";
 
 /**
  * Only experiences that work without a teacher today. `access` is what the
- * visitor needs: nothing (the public demo), or a free account after the first
- * minutes (free lessons). The test keeps every entry free.
+ * visitor needs: nothing, or a free account after the 30 s sample (the 3D demo
+ * and the free lessons). The test keeps every entry free.
  */
 const experiences = [
-  { key: "demo", href: STUDENT_DEMO_PATH, image: "/lp/noche-3d.webp", title: "Noche abierta", level: "A1–C2", access: "open" as const, es: ["Ciudad en 3D", "Recorre el centro: diez lugares, una situación distinta en cada uno."], en: ["3D city", "Walk the city centre: ten places, a different situation in each one."] },
+  { key: "demo", href: STUDENT_DEMO_PATH, image: "/lp/noche-3d.webp", title: "Noche abierta", level: "A1–C2", access: "account" as const, es: ["Ciudad en 3D", "Recorre el centro: diez lugares, una situación distinta en cada uno."], en: ["3D city", "Walk the city centre: ten places, a different situation in each one."] },
   { key: "autoestudio", href: AUTOESTUDIO_FIRST_WEEK, image: "/lp/autoestudio.webp", title: "Autoestudio · A1", level: "A1", access: "open" as const, es: ["Semana 1", "Lectura, escritura, escucha y expresión oral, paso a paso."], en: ["Week 1", "Reading, writing, listening and speaking, step by step."] },
   { key: "hotel", href: "/el-hotel-de-lo-imposible", lessonId: 105, image: "/lp/hotel.webp", title: "El hotel de lo imposible", level: "A2", access: "account" as const, es: ["Escucha", "Diez habitaciones con audios y preguntas de comprensión."], en: ["Listening", "Ten rooms with audio and comprehension questions."] },
   { key: "fabrica", href: "/la-fabrica-de-los-nombres", lessonId: 40, image: "/lp/fabrica.webp", title: "La Fábrica de los Nombres", level: "A1", access: "account" as const, es: ["Gramática", "Sustantivos, género y número en una fábrica 3D, con desafíos que se corrigen solos."], en: ["Grammar", "Nouns, gender and number in a 3D factory, with self-checking challenges."] },
@@ -63,7 +63,7 @@ const copy = {
     pairLang: "en",
     lead: "Camina por una ciudad en 3D, resuelve situaciones reales en sus lugares, escucha español en contexto y practica gramática con actividades interactivas.",
     cta: "EXPLORAR UNA EXPERIENCIA GRATIS",
-    reassurance: "Gratis · Sin registro · Sin tarjeta",
+    reassurance: "Gratis · Sin tarjeta",
     see: "Ver qué puedes hacer",
     waysKicker: "Cinco formas de aprender",
     waysTitle: "Aprendes haciendo cosas en español.",
@@ -79,9 +79,9 @@ const copy = {
     open: "Sin registro",
     account: "Gratis con cuenta gratuita",
     go: "Entrar",
-    note: "Algunas clases piden una cuenta gratuita para seguir después de los primeros minutos. Nunca pedimos tarjeta para probar.",
+    note: "La ciudad y las clases gratis piden una cuenta gratuita para seguir después de una muestra de 30 segundos. Nunca pedimos tarjeta para probar.",
     stepsTitle: "Así empiezas",
-    steps: [["Entra a la ciudad", "sin registrarte"], ["Elige un lugar", "cada lugar es una situación"], ["Sigue practicando", "con escucha, gramática y autoestudio"]],
+    steps: [["Entra a la ciudad", "gratis y sin tarjeta"], ["Elige un lugar", "cada lugar es una situación"], ["Sigue practicando", "con escucha, gramática y autoestudio"]],
     closeTitle: "Tu primera conversación en español empieza aquí.",
     teacher: "¿Enseñas español? Conoce SpanishCue para profesores",
   },
@@ -94,7 +94,7 @@ const copy = {
     pairLang: "es",
     lead: "Walk through a 3D city, handle real situations in its places, listen to Spanish in context and practise grammar with interactive activities.",
     cta: "EXPLORE A FREE EXPERIENCE",
-    reassurance: "Free · No sign-up · No card",
+    reassurance: "Free · No card",
     see: "See what you can do",
     waysKicker: "Five ways to learn",
     waysTitle: "You learn by doing things in Spanish.",
@@ -110,9 +110,9 @@ const copy = {
     open: "No sign-up",
     account: "Free with a free account",
     go: "Start",
-    note: "Some lessons ask for a free account to continue after the first minutes. We never ask for a card to try.",
+    note: "The city and the free lessons ask for a free account to continue after a 30-second sample. We never ask for a card to try.",
     stepsTitle: "How you start",
-    steps: [["Enter the city", "no sign-up"], ["Choose a place", "each place is a situation"], ["Keep practising", "with listening, grammar and self-study"]],
+    steps: [["Enter the city", "free, no card"], ["Choose a place", "each place is a situation"], ["Keep practising", "with listening, grammar and self-study"]],
     closeTitle: "Your first conversation in Spanish starts here.",
     teacher: "Teach Spanish? See SpanishCue for teachers",
   },
