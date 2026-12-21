@@ -126,7 +126,7 @@ export default {
       { say: "Usted sabe algo que nadie sabe aquí. ¿Por qué no lo enseña?", reply: "¿Yo, de profesora? A mi edad… Bueno, que se acerquen.", end: "Doña Dolores ha dado una clase de tomates a cinco clientes en medio del pasillo.", mood: "smile" },
     ],
     talk: [
-      "¿Qué regla te parece justa en general pero injusta en algún caso?",
+      "¿Qué norma de tu casa cambiaste cuando cumpliste más años?",
       "¿Qué truco de cocina te enseñó una persona mayor?",
       "¿Cómo ayudas a una persona que no ve bien?",
       "¿Qué sentido usas más cuando eliges comida?",
@@ -170,7 +170,7 @@ export default {
       { say: "Podríamos guardar la foto en el mostrador de información para la despedida de las doce.", reply: "Una sorpresa delante de todos… A papá le va a dar vergüenza, pero le va a gustar.", end: "Itziar ha dejado la foto en el mostrador de información para la despedida.", mood: "smile" },
     ],
     talk: [
-      "¿Cómo convives con alguien que come muy distinto a ti?",
+      "¿Qué plato preparas cuando cocinas para alguien con una dieta especial?",
       "¿Qué zona de tu ciudad cruzas siempre con prisa?",
       "¿Qué foto enmarcada de tu familia tiene una historia especial?",
       "¿En qué se parece tu trabajo al de tus padres?",
@@ -217,7 +217,7 @@ export default {
       "¿Qué imagen tuya en las redes no es del todo real?",
       "¿Qué haces cuando te reconocen donde no quieres?",
       "¿Qué especia no puede faltar en tu cocina?",
-      "¿Qué opinas de los famosos que exageran su vida?",
+      "¿Qué famoso te parece más natural en las redes?",
       "¿Qué has cultivado o te gustaría cultivar en casa?",
     ],
     words: ["el comino", "de incógnito", "el equipo de televisión", "guiña un ojo", "la albahaca"],
@@ -280,7 +280,7 @@ export default {
       { say: "Noventa años merecen una canción. ¿Cantamos aquí mismo?", reply: "¡Ay, no! Bueno… pero que sea corta.", end: "El mercado le ha cantado el cumpleaños feliz a Don Saturnino en el puesto de flores.", mood: "laugh" },
     ],
     talk: [
-      "¿Qué te gustaría recibir pero nunca te regalan?",
+      "¿Qué detalle pequeño te hace ilusión en tu cumpleaños?",
       "¿Qué costumbre mantienes para recordar a alguien?",
       "¿Cómo te gustaría celebrar un cumpleaños muy especial?",
       "¿Qué flores asocias con un momento de tu vida?",
@@ -304,7 +304,7 @@ export default {
     talk: [
       "¿Cómo te sientes en las despedidas largas?",
       "¿Qué objeto has guardado durante muchos años sin saber por qué?",
-      "¿Qué dirías el último día después de muchos años en un trabajo?",
+      "¿Cómo te despediste de tu primer trabajo?",
       "¿Dónde buscas un rato de calma en un día difícil?",
       "¿Qué detalle de una persona recuerdas por su letra?",
     ],
@@ -369,8 +369,8 @@ export default {
     ],
     talk: [
       "¿Qué calle de tu infancia está irreconocible hoy?",
-      "¿Qué tienda de tu barrio te parece necesaria?",
-      "¿Cuándo has defendido una idea contra la opinión de tu jefe?",
+      "¿Qué comercio de tu calle visitas casi todos los días?",
+      "¿Qué propuesta tuya aceptaron al final en el trabajo?",
       "¿Qué opinas del turismo en los barrios tradicionales?",
       "¿Qué cosa de tu ciudad cambiarías y qué cosa protegerías?",
     ],

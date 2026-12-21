@@ -80,9 +80,9 @@ export default {
       { say: "¿Y si hoy vende un pan distinto y cuenta la historia en el cartel?", reply: "«El pan de los vecinos». Que la gente sepa lo que ha pasado.", end: "La Espiga vendió hoy un pan nuevo: «el pan de los vecinos».", mood: "smile" },
     ],
     talk: [
-      "¿Qué tradición de tu familia pasa de mano en mano?",
-      "¿Cómo reaccionas cuando alguien joven se equivoca gravemente contigo?",
-      "¿Qué regalo pequeño que hiciste volvió a ti de alguna manera?",
+      "¿Qué receta se ha heredado en tu familia sin escribirla nunca?",
+      "¿Qué segunda oportunidad recibiste después de un error serio?",
+      "¿Qué favor que hiciste hace años te devolvieron cuando menos lo esperabas?",
       "¿Qué cosa valiosa tiraste por error sin saber lo que era?",
       "¿Qué habilidad te enseñó alguien con mucha paciencia?",
     ],
@@ -106,7 +106,7 @@ export default {
       "¿Qué cedes siempre a los demás, aunque lo quieras?",
       "¿Qué relación del pasado se ha convertido en amistad?",
       "¿Por qué crees que a veces cuidamos a alguien sin que lo sepa?",
-      "¿Cómo actúas cuando dos personas que quieres no se hablan?",
+      "¿Qué papel tienes en tu familia cuando hay una discusión?",
       "¿Qué decisión importante dejaste en manos del azar?",
     ],
     words: ["frente a frente", "una competición", "no se dirigen la palabra", "la espalda mal", "el azar"],
@@ -125,8 +125,8 @@ export default {
       { say: "Doña Dolores sabe algo que casi nadie sabe ya. Debería enseñarlo a los clientes.", reply: "¿Dar una clase, a mi edad? Bueno, que se acerquen los curiosos.", end: "Doña Dolores dio una clase de tomates a cinco clientes en el pasillo.", mood: "smile" },
     ],
     talk: [
-      "¿Qué norma de una tienda te parece injusta para algunas personas?",
-      "¿Qué te ha enseñado una persona mayor sin darse cuenta?",
+      "¿Qué servicio público debería adaptarse mejor a las personas mayores?",
+      "¿Qué consejo de un abuelo recuerdas en momentos difíciles?",
       "¿Cómo distingues un producto de temporada de uno que no lo es?",
       "¿Cómo te sientes cuando alguien te trata con desconfianza sin motivo?",
       "¿Qué saber práctico de tu familia te gustaría conservar?",
@@ -147,7 +147,7 @@ export default {
       { say: "Si los vendedores supieran para quién son las fotos, posarían encantados.", reply: "¿Me ayuda a explicárselo? Yo me pongo nervioso.", end: "Los vendedores posaron para las fotos de Gilberto con su mejor sonrisa.", mood: "smile" },
     ],
     talk: [
-      "¿Cómo compartes tus viajes con alguien que no puede ir?",
+      "¿Qué foto de un viaje enviaste a alguien especial y por qué?",
       "¿Qué opinas de los turistas que fotografían a la gente sin preguntar?",
       "¿Qué lugar de tu ciudad enseñarías a una persona mayor que no puede caminar?",
       "¿Qué oficio de tus padres te hace sentir orgullo?",
@@ -235,7 +235,7 @@ export default {
       { say: "Cuando aparezca, deberían guardarlo en un sitio más seguro que la fruta.", reply: "En la cartera, pegado a mi corazón. Se acabaron los melones.", end: "Don Remigio guarda ahora el décimo en la cartera, y los melones en las cajas.", mood: "smile" },
     ],
     talk: [
-      "¿Qué responsabilidad de grupo te pesa más?",
+      "¿Qué tarea compartida acabas haciendo siempre sin que nadie te la pida?",
       "¿Qué harías si perdieras algo que pertenece a varias personas?",
       "¿Qué opinas de compartir un boleto de lotería con tus compañeros?",
       "¿Dónde guardas las cosas de valor y por qué allí?",
@@ -258,7 +258,7 @@ export default {
     ],
     talk: [
       "¿Cómo pides perdón cuando acusaste a alguien sin razón?",
-      "¿Qué costumbre de tu antiguo trabajo no has perdido?",
+      "¿Qué rutina de tus primeros años de trabajo sigues repitiendo?",
       "¿Qué haces cuando sospechas que alguien de confianza te ha engañado?",
       "¿En qué situaciones prefieres comprobar las cosas con tus propios ojos?",
       "¿Qué oficio que ya no existe te parece fascinante?",
@@ -279,7 +279,7 @@ export default {
       { say: "Noventa años no se cumplen todos los días. Yo organizaría una canción.", reply: "Que no sea muy larga, que a mi edad me emociono enseguida.", end: "El mercado le cantó el cumpleaños feliz a Don Saturnino en el puesto de flores.", mood: "laugh" },
     ],
     talk: [
-      "¿Qué te gustaría que alguien te regalara por fin?",
+      "¿Qué capricho te concederías si cumplieras noventa años?",
       "¿Qué gesto repites para recordar a una persona que ya no está?",
       "¿Qué cambia en una persona cuando empieza a cuidarse a sí misma?",
       "¿Cómo te gustaría pasar tu cumpleaños número noventa?",
@@ -302,7 +302,7 @@ export default {
     ],
     talk: [
       "¿Qué ritual tienes para despedirte de una casa antes de mudarte?",
-      "¿Qué objeto cotidiano guarda la historia de tu familia?",
+      "¿Qué utensilio de cocina de tu casa tiene más años que tú?",
       "¿Por qué crees que a algunas personas les cuesta tanto terminar una etapa?",
       "¿Por qué crees que guardamos papeles de otras personas?",
       "¿Qué tipo de homenaje te gustaría recibir algún día?",
@@ -324,7 +324,7 @@ export default {
     ],
     talk: [
       "¿Qué deseo profesional de tus abuelos se quedó sin cumplir?",
-      "¿Qué presión sientes por la historia de tu familia?",
+      "¿Qué expectativa familiar has decidido no cumplir?",
       "¿Qué sonido grabarías para recordar tu barrio dentro de treinta años?",
       "¿Cómo decides cuándo seguir una tradición y cuándo romperla?",
       "¿Qué habría pasado si hubieras seguido el camino que tu familia esperaba?",
@@ -345,8 +345,8 @@ export default {
       { say: "Sus clientes de siempre conocen el bar mejor que nadie. Que se sirvan ellos.", reply: "Autoservicio en El Reloj… Si mi madre lo viera.", end: "Los clientes del vermú se sirvieron solos y lo dejaron todo limpio.", mood: "surprised" },
     ],
     talk: [
-      "¿Qué haces cuando estás desbordado de trabajo?",
-      "¿Cómo responde tu comunidad cuando alguien tiene un problema?",
+      "¿Qué te ayuda a seguir cuando todo se complica a la vez?",
+      "¿Qué vecino tuyo aparece siempre primero cuando hay un problema?",
       "¿Qué tradición de comida compartida existe en tu ciudad?",
       "¿Qué opinas de los negocios que dependen de una sola persona?",
       "¿Qué cafetería de tu barrio has visto cambiar con los años?",
@@ -368,8 +368,8 @@ export default {
     ],
     talk: [
       "¿Dónde está para ti la frontera entre modernizar una ciudad y destruirla?",
-      "¿Cuándo has defendido algo contra la opinión de tu jefe?",
-      "¿Qué lugar de tu infancia te gustaría proteger?",
+      "¿Qué decisión de un superior te costó aceptar?",
+      "¿Qué rincón de tu barrio debería seguir igual dentro de cincuenta años?",
       "¿Qué opinas de los barrios que viven solo del turismo?",
       "¿Cómo convencerías a una autoridad de que algo pequeño es importante?",
     ],
@@ -390,7 +390,7 @@ export default {
       { say: "Matías, el sábado que viene le esperamos a las siete. Como cliente.", reply: "Voy a ser el cliente más pesado del mercado. Avisa a Benito.", end: "Matías prometió volver el sábado que viene, esta vez como cliente.", mood: "laugh" },
     ],
     talk: [
-      "¿Qué dirías en tu último día después de muchos años en un lugar?",
+      "¿Qué ritual harías para cerrar una etapa larga de tu vida?",
       "¿Qué escena de esta mañana recordarás dentro de un año?",
       "¿Qué relación tienes con los comercios de tu barrio?",
       "¿Qué has cambiado en tu forma de comprar en los últimos años?",
