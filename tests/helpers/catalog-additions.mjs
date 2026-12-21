@@ -14,6 +14,21 @@ const courseLessons=[...readFileSync(new URL('../../app/grammar-classroom/catalo
 const additions = [
   ...courseLessons,
   {
+    // 2026-12-21: Altibajos (ID 611, A0–C2), daily new classic on the escenas engine (formato ascensor), 42 different life topics, question banks like IDs 246–255.
+    id:611,path:'/altibajos',files:/^(?:app\/altibajos\/|public\/conversation-classics\/altibajos\.webp$|scripts\/covers\/art\/altibajos\.webp$|public\/conversation-previews\/611\.mp4$|docs\/audits\/altibajos-english-additions-20261221\.json$)/,
+    edits:{
+      'app/lesson-catalog.ts':[text=>{
+        const lines=text.split('\n');
+        const at=lines.flatMap((line,i)=>line.startsWith('  {id:611,')&&line.includes('path:"/altibajos"')?[i]:[]);
+        assert.equal(at.length,1,'one altibajos catalog entry');lines.splice(at[0],1);return lines.join('\n');
+      },[',600,601,602,603,604,605,606,607,608,609,610,611],',',600,601,602,603,604,605,606,607,608,609,610],']],
+      'app/conversation-preview-videos.ts':[[',602,603,604,605,606,607,608,609,610,611]);',',602,603,604,605,606,607,608,609,610]);']],
+      'scripts/check-english-copy.mjs':[["\n  'docs/audits/altibajos-english-additions-20261221.json',",'']],
+      'tests/level-cleanup.test.mjs':[['assert.equal(lessons.length, 398);','assert.equal(lessons.length, 397);'],['296,297,301,302,216,11,17,600,601,602,603,604,605,606,607,608,609,610,611].includes(lesson.id)','296,297,301,302,216,11,17,600,601,602,603,604,605,606,607,608,609,610].includes(lesson.id)'],["l.levels?.includes('A0')).length,67);","l.levels?.includes('A0')).length,66);"],['assert.equal(a1Lessons.length, 147);','assert.equal(a1Lessons.length, 146);'],["relative.startsWith('app/altibajos/')||",'']],
+      'tests/rendered-html.test.mjs':[['assert.match(html,/391(?:<!-- -->|\\s)+clases totales/);','assert.match(html,/390(?:<!-- -->|\\s)+clases totales/);']],
+    },
+  },
+  {
     // 2026-12-19: Con el tiempo (ID 610, A0–C2), daily new classic on the escenas engine (formato globos), 42 different life topics, question banks like IDs 246–255.
     id:610,path:'/con-el-tiempo',files:/^(?:app\/con-el-tiempo\/|public\/conversation-classics\/con-el-tiempo\.webp$|scripts\/covers\/art\/con-el-tiempo\.webp$|public\/conversation-previews\/610\.mp4$|docs\/audits\/con-el-tiempo-english-additions-20261219\.json$)/,
     edits:{
@@ -1258,7 +1273,7 @@ export function withoutApprovedAdditions(path, bytes) {
     bytes = Buffer.from(text);
   }
   // Undo the latest additive lessons in reverse order before the grammar snapshot.
-  for (const addition of additions.filter(item=>item.id===610||item.id===609||item.id===608||item.id===607||item.id===606||item.id===286||item.id===287||item.id===288||item.id===289||item.id===290||item.id===291||item.id===292||item.id===293||item.id===294||item.id===295||item.id===296||item.id===297||item.id===298||item.id===301||item.id===302||item.id===603||item.id===604||item.id===605||item.id===600||(item.id>=265&&item.id<=284)||item.id===300||item.id===264||item.id===263||item.id===262||item.id===260||item.id===261||item.id===258||item.id===259||item.id===256||item.id===257||(item.id>=246&&item.id<=255)||item.id===245||item.id===244||item.id===243||item.id===242||item.id===241||item.id===240||item.id===239||item.id===238||item.id===237||item.id===236)) {
+  for (const addition of additions.filter(item=>item.id===611||item.id===610||item.id===609||item.id===608||item.id===607||item.id===606||item.id===286||item.id===287||item.id===288||item.id===289||item.id===290||item.id===291||item.id===292||item.id===293||item.id===294||item.id===295||item.id===296||item.id===297||item.id===298||item.id===301||item.id===302||item.id===603||item.id===604||item.id===605||item.id===600||(item.id>=265&&item.id<=284)||item.id===300||item.id===264||item.id===263||item.id===262||item.id===260||item.id===261||item.id===258||item.id===259||item.id===256||item.id===257||(item.id>=246&&item.id<=255)||item.id===245||item.id===244||item.id===243||item.id===242||item.id===241||item.id===240||item.id===239||item.id===238||item.id===237||item.id===236)) {
     const latestSteps=addition.edits[path]||[];
     if(!latestSteps.length)continue;
     let latest=bytes.toString('utf8');
@@ -1269,7 +1284,7 @@ export function withoutApprovedAdditions(path, bytes) {
     bytes=Buffer.from(latest);
   }
   bytes=beforeGrammarBytes(path,bytes);
-  const steps = [...additions.filter(item=>item.id!==610&&item.id!==609&&item.id!==608&&item.id!==607&&item.id!==606&&item.id!==286&&item.id!==287&&item.id!==288&&item.id!==289&&item.id!==290&&item.id!==291&&item.id!==292&&item.id!==293&&item.id!==294&&item.id!==295&&item.id!==296&&item.id!==297&&item.id!==298&&item.id!==301&&item.id!==302&&item.id!==603&&item.id!==604&&item.id!==605&&item.id!==600&&!(item.id>=265&&item.id<=284)&&item.id!==300&&item.id!==264&&item.id!==263&&item.id!==262&&item.id!==260&&item.id!==261&&item.id!==258&&item.id!==259&&item.id!==256&&item.id!==257&&!(item.id>=246&&item.id<=255)&&item.id!==245&&item.id!==244&&item.id!==236&&item.id!==237&&item.id!==238&&item.id!==239&&item.id!==240&&item.id!==241&&item.id!==242&&item.id!==243), ...repairs.filter(item => !item.latest)].flatMap(item => item.edits[path] || []);
+  const steps = [...additions.filter(item=>item.id!==611&&item.id!==610&&item.id!==609&&item.id!==608&&item.id!==607&&item.id!==606&&item.id!==286&&item.id!==287&&item.id!==288&&item.id!==289&&item.id!==290&&item.id!==291&&item.id!==292&&item.id!==293&&item.id!==294&&item.id!==295&&item.id!==296&&item.id!==297&&item.id!==298&&item.id!==301&&item.id!==302&&item.id!==603&&item.id!==604&&item.id!==605&&item.id!==600&&!(item.id>=265&&item.id<=284)&&item.id!==300&&item.id!==264&&item.id!==263&&item.id!==262&&item.id!==260&&item.id!==261&&item.id!==258&&item.id!==259&&item.id!==256&&item.id!==257&&!(item.id>=246&&item.id<=255)&&item.id!==245&&item.id!==244&&item.id!==236&&item.id!==237&&item.id!==238&&item.id!==239&&item.id!==240&&item.id!==241&&item.id!==242&&item.id!==243), ...repairs.filter(item => !item.latest)].flatMap(item => item.edits[path] || []);
   if (!steps.length) return bytes;
   let text = bytes.toString('utf8');
   for (const step of steps) {
