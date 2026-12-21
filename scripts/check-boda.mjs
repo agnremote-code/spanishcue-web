@@ -7,6 +7,7 @@ import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { CAST, LEVEL_IDS, MOODS, SCENE_WORDS, STORY, STORY_IDS } from '../app/la-boda/story.mjs';
 import { scanSource } from './neutral-spanish.mjs';
+import { pastForms } from './a1-past.mjs';
 
 const words = (text) => (String(text).match(/[\p{L}\p{N}]+/gu) ?? []).length;
 // Questions that stay at the wedding: at most two of five per scene.
@@ -62,19 +63,12 @@ export function choiceBalance(level, file) {
 }
 
 // A1 is present tense (see the header of levels/a1.mjs). Past forms that an
-// A1 student would have to read or say are refused: preterites in -aste,
-// -iste, -aron, -ieron and an accented final -ó, the common strong preterites
-// and past forms of ser, estar, tener, hacer, decir, poder and haber, and the
-// present perfect (he/ha/han… + -ado/-ido). «murió» is the one fixed chunk the
-// scene needs (Facundo's father). Words such as «triste» and «chiste» end like
-// a preterite but are not verbs, so they are allowed by name. Known gaps:
-// regular first-person preterites (-é, -í) and -aba / -ía imperfects are not
-// caught, because their forms collide with A1 vocabulary (café, aquí, día,
-// tía); «viste» is allowed because it is also the present of «vestir».
-const PAST_A1 = /(?<![\p{L}])(\p{L}+(?:aste|iste|aron|ieron|ó)|eras|era|eran|estuvo|estuviste|estuvimos|estaba|estabas|fue|fuiste|fuimos|fueron|tuvo|tuviste|tuvimos|tuve|hizo|hice|hiciste|dijo|dije|dijiste|puso|pudo|quiso|supo|trajo|hubo|había|habías|(?:he|has|ha|hemos|han)\s+\p{L}+(?:ado|ido))(?![\p{L}])/giu;
-const PAST_A1_OK = new Set(['murió', 'triste', 'tristes', 'chiste', 'chistes', 'existe', 'insiste', 'consiste', 'resiste', 'viste', 'alpiste', 'contraste', 'despiste', 'quiste', 'capó', 'dominó', 'bistró']);
+// A1 student would have to read or say are refused. The detector is shared
+// with the A1 lint (scripts/a1-past.mjs, which documents what it catches and
+// its known gaps). «murió» is the one fixed chunk the scene needs (Facundo's
+// father), so La boda allows it on top of the shared list.
 export function pastAtA1(text) {
-  return [...String(text).matchAll(PAST_A1)].map((m) => m[1]).filter((t) => !PAST_A1_OK.has(t.toLocaleLowerCase('es')));
+  return pastForms(text, ['murió']);
 }
 
 export function checkLevel(level, content) {
