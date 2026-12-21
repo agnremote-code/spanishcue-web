@@ -241,6 +241,7 @@ export const APPROVAL_MANIFESTS = [
   'docs/audits/gimnasio-la-estacion-english-additions-20261203.json',
   'docs/audits/refugio-de-montana-english-additions-20261207.json',
   'docs/audits/noche-de-los-museos-english-additions-20261214.json',
+  'docs/audits/sabado-en-el-mercado-english-additions-20261221.json',
   'docs/audits/habla-ya-presentarte-english-additions-20261208.json',
   'docs/audits/habla-ya-restaurante-english-additions-20261208.json',
   'docs/audits/habla-ya-presentarte-todo-junto-english-additions-20261209.json',
