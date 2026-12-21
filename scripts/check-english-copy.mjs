@@ -336,6 +336,8 @@ export function checkEnglishCopy(root, base = BASE_SHA) {
   if(existsSync(chatgptWave2Path))reviewed.push(...JSON.parse(readFileSync(chatgptWave2Path,'utf8')).changes);
   const worthItPath=resolve(root,'docs/audits/vale-la-pena-english-20261221.json');
   if(existsSync(worthItPath))reviewed.push(...JSON.parse(readFileSync(worthItPath,'utf8')).changes);
+  const homeSin3dPath=resolve(root,'docs/audits/home-sin-3d-english-reviewed-20261221.json');
+  if(existsSync(homeSin3dPath))reviewed.push(...JSON.parse(readFileSync(homeSin3dPath,'utf8')).changes);
   const derived = checkDerivedCopies(after);
   const compared = compareEnglishCopy(relocateEnglishSources(before), mergeSplitSources(derived.remaining));
   return { findings: [...derived.findings, ...filterReviewedChanges(filterApprovedAdditions(compared, additions), reviewed)], files: before.size, strings: [...before].reduce((n, [path, source]) => n + extractCopy(source, path).filter(c => c.language === 'en').length, 0), base };

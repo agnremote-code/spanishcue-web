@@ -327,11 +327,11 @@ test('only allowlisted free audio collections are public; every other current pr
  assert.match(head.headers.get('cache-control')||'',/private, no-store/);
 });
 
-test('home featured lessons: Noche abierta and hospital demos, the whole first class and a free listening',()=>{
+test('home featured lessons: the whole first class and a free listening first, then the Noche abierta and hospital demos',()=>{
  const catalog=p.lessons.map(lesson=>({...lesson,free:p.isFreeLesson(lesson.id),href:p.localLessonPath(lesson)||''}));
  const featured=p.selectHomeFeatured(catalog);
  assert.deepEqual(featured.map(({lesson})=>lesson.id),[239,28,223,240]);
- assert.deepEqual(featured.map(({lesson})=>lesson.href),['/demo/noche-abierta','/demo/hospital-san-casi-vivo','/gramatica/clase-inicial','/latinoamerica-al-oido']);
+ assert.deepEqual(featured.map(({lesson})=>lesson.href),['/gramatica/clase-inicial','/latinoamerica-al-oido','/demo/noche-abierta','/demo/hospital-san-casi-vivo']);
  assert.equal(p.isFreeLesson(223),false);assert.equal(p.isFreeLesson(240),false);
  for(const {lesson} of featured)assert.ok(lesson.image,lesson.title);
 });

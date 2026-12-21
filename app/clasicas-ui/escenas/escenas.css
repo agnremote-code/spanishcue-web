@@ -342,3 +342,78 @@ main.es.es.es :is(.es-bank-cat,.es-ideas,.es-circuito-meter){border:1px solid va
 main.es.es.es .es-stage:fullscreen{background:#f7f7fa}
 /* EN on: the topic pill grows a second line, so the card leaves room under it. */
 main.es.es.es .es-screen:has(.es-screen-label .es-en){padding-top:clamp(76px,7vw,92px)}
+
+/* ——— Cine (2026-12-21) ———
+   Ale: the «limpio» classics look «muy básicas… horrendas»; he wants them
+   modern, beautiful and different every time, with no instruction text.
+   Every classic becomes a night-time cinematic stage built from its own
+   ChatGPT cover: the cover fills the hero, a blurred, colour-graded copy of it
+   lights the whole page, so each class has its own palette and mood. Panels are
+   dark glass, questions are set big in an editorial serif. Quadruple class so
+   it wins over «Limpio» and every theme above. */
+main.es.es.es.es{
+  --es-ink:#f6f4ef;--es-ink-2:rgba(246,244,239,.72);
+  --es-surface:rgba(255,255,255,.07);--es-surface-ink:#f6f4ef;--es-surface-line:rgba(255,255,255,.14);
+  --es-screen:rgba(14,14,22,.62);--es-screen-ink:#f6f4ef;--es-screen-2:rgba(246,244,239,.66);
+  --es-primary:#f6f4ef;--es-primary-ink:#0b0b12;
+  --es-serif:"Fraunces","DM Serif Display",Georgia,serif;
+  --es-chip:rgba(255,255,255,.1);--es-chip-ink:#f6f4ef;
+  --es-topic-size:clamp(32px,4.2vw,64px);
+  background:#0b0b12;color:var(--es-ink);min-height:100vh
+}
+main.es.es.es.es::before{content:"";position:fixed;inset:-12vmax;z-index:-2;background:var(--es-cover) center/cover no-repeat;filter:blur(70px) saturate(1.5) brightness(.55);transform:translateZ(0);pointer-events:none}
+main.es.es.es.es::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:radial-gradient(900px 600px at 80% 0%,color-mix(in srgb,var(--cx-accent) 30%,transparent),transparent 65%),
+    radial-gradient(1000px 700px at 0% 100%,rgba(0,0,0,.55),transparent 70%),linear-gradient(180deg,rgba(11,11,18,.25),rgba(11,11,18,.7))}
+main.es.es.es.es .cx-top{background:rgba(11,11,18,.55);backdrop-filter:blur(18px) saturate(1.4);border-bottom-color:rgba(255,255,255,.08);color:var(--es-ink)}
+main.es.es.es.es .cx-top :is(a,span,small,strong,.cx-top-title,.cx-top-brand small){color:var(--es-ink)}
+main.es.es.es.es .cx-top img{filter:brightness(0) invert(1)}
+main.es.es.es.es .cx-seg{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.12)}
+main.es.es.es.es .cx-seg button{color:var(--es-ink)}
+main.es.es.es.es .cx-seg button[aria-checked="true"]{background:var(--es-ink);color:#0b0b12}
+main.es.es.es.es .es-en-toggle{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.14);color:var(--es-ink)}
+main.es.es.es.es .es-en-toggle.is-on{background:var(--es-ink);color:#0b0b12}
+
+/* Hero: the cover is the stage */
+main.es.es.es.es .es-hero{position:relative;display:flex;align-items:flex-end;min-height:clamp(440px,74vh,780px);max-width:min(1400px,calc(100% - 2*var(--cx-pad)));margin:clamp(14px,2vw,24px) auto 0;padding:clamp(28px,5vw,72px);border-radius:36px;overflow:hidden;isolation:isolate;box-shadow:0 60px 120px -50px rgba(0,0,0,.9)}
+main.es.es.es.es .es-cover{position:absolute;inset:0;z-index:-1;margin:0;border-radius:0;aspect-ratio:auto;box-shadow:none;background:none}
+main.es.es.es.es .es-cover img{border-radius:0;transform:scale(1.04);animation:es-kenburns 24s ease-in-out infinite alternate}
+main.es.es.es.es .es-cover::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,8,14,.88) 0%,rgba(8,8,14,.55) 42%,rgba(8,8,14,0) 75%),linear-gradient(0deg,rgba(8,8,14,.8) 0%,rgba(8,8,14,0) 45%)}
+main.es.es.es.es .es-hero-text{max-width:min(660px,100%);gap:22px;padding:clamp(24px,3vw,40px);margin:calc(-1*clamp(4px,1vw,16px));border-radius:30px;background:rgba(10,10,16,.5);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(30px) saturate(1.4);-webkit-backdrop-filter:blur(30px) saturate(1.4);box-shadow:0 30px 80px -30px rgba(0,0,0,.8)}
+main.es.es.es.es .es-hero-text::before{display:none}
+main.es.es.es.es .es-hero h1{font-family:var(--es-serif);font-weight:700;font-size:clamp(54px,8vw,128px);line-height:.92;letter-spacing:-.035em;color:#fff;text-wrap:balance}
+main.es.es.es.es .es-kicker{background:rgba(255,255,255,.12);color:#fff;backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.18)}
+main.es.es.es.es .es-btn{background:rgba(255,255,255,.08);color:var(--es-ink);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(10px)}
+main.es.es.es.es .es-btn.is-primary{background:#fff;border-color:#fff;color:#0b0b12;box-shadow:0 14px 40px -14px color-mix(in srgb,var(--cx-accent) 80%,transparent)}
+main.es.es.es.es .es-btn.is-ghost{background:rgba(255,255,255,.06);color:var(--es-ink);border-color:rgba(255,255,255,.2)}
+main.es.es.es.es .es-btn:not(:disabled):hover{transform:translateY(-2px)}
+
+/* Play area: dark glass, one big question */
+main.es.es.es.es .es-play-area{max-width:min(1400px,calc(100% - 2*var(--cx-pad)));padding:clamp(28px,4vw,56px) 0 40px}
+/* The games keep their own light objects (balloons, tickets, chats…): inside
+   the play area the ink goes back to dark, the panels become big white cards
+   floating over the cinematic backdrop, and every question is set in the serif. */
+main.es.es.es.es .es-play-area{--es-chip:color-mix(in srgb,var(--cx-accent) 12%,#fff);--es-chip-ink:color-mix(in srgb,var(--cx-accent) 70%,#12121c);--es-ink:#12121c;--es-ink-2:#4a4f60;--es-surface:#fff;--es-surface-ink:#12121c;--es-surface-line:rgba(18,18,28,.1);--es-screen:#fff;--es-screen-ink:#12121c;--es-screen-2:#5b6070;--es-primary:#12121c;--es-primary-ink:#fff;color:#12121c}
+main.es.es.es.es .es-play-area > .es-game > :is(div,section):not(.fx-hint):not(.fx-tagcard-wrap):not(.es-wheel-wrap):not(.es-dado-wrap){border-radius:32px}
+main.es.es.es.es .es-play-area :is(.es-frame,.fx-tagcard,.fx-sky){border-radius:32px;box-shadow:0 50px 110px -45px rgba(0,0,0,.95)}
+main.es.es.es.es .es-play-area .es-btn{background:#fff;color:#12121c;border:1px solid rgba(18,18,28,.12);backdrop-filter:none}
+main.es.es.es.es .es-play-area .es-btn.is-primary{--es-acc:color-mix(in srgb,var(--cx-accent) 82%,#000);background:var(--es-acc);border-color:var(--es-acc);color:#fff;box-shadow:0 14px 34px -14px color-mix(in srgb,var(--cx-accent) 90%,transparent)}
+main.es.es.es.es .es-play-area > .es-game > .es-btn,main.es.es.es.es .es-play-area .fx-tagcard-wrap > .es-btn{background:#fff;color:#12121c}
+main.es.es.es.es :is(.es-topic,.es-question,.es-game h2){font-family:var(--es-serif);font-weight:600;letter-spacing:-.02em;line-height:1.08}
+main.es.es.es.es .es-game h2{font-size:clamp(30px,3.6vw,56px)}
+main.es.es.es.es .es-ideas li{background:rgba(18,18,28,.05);color:#12121c}
+main.es.es.es.es :is(.es-bank-cat){background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);backdrop-filter:blur(26px);color:var(--es-ink)}
+main.es.es.es.es .fx-hint{min-height:clamp(160px,24vh,260px);border:0;background:transparent;color:var(--es-ink)}
+main.es.es.es.es .fx-hint span{font-size:clamp(64px,8vw,110px);filter:drop-shadow(0 20px 30px rgba(0,0,0,.5));animation:es-float 4s ease-in-out infinite}
+main.es.es.es.es :is(.es-ruleta-hint,.es-dado-hint){border:0;background:transparent;color:#fff}
+main.es.es.es.es :is(.es-ruleta-hint,.es-dado-hint) b{display:none}
+main.es.es.es.es .fx-hint{color:#fff}
+main.es.es.es.es .es-bank-wrap{color:var(--es-ink)}
+main.es.es.es.es .es-bank-cat ol{color:var(--es-ink-2)}
+main.es.es.es.es .es-stage:fullscreen{background:#0b0b12}
+@keyframes es-kenburns{to{transform:scale(1.12) translate(-1.5%,-1%)}}
+@keyframes es-float{50%{transform:translateY(-10px)}}
+@media (max-width:820px){main.es.es.es.es .es-hero{min-height:72vh;border-radius:26px}main.es.es.es.es .es-cover::after{background:linear-gradient(0deg,rgba(8,8,14,.92) 0%,rgba(8,8,14,.5) 55%,rgba(8,8,14,.1) 100%)}}
+@media (prefers-reduced-motion:reduce){main.es.es.es.es .es-cover img,main.es.es.es.es .fx-hint span{animation:none}}
+/* Counters and captions that sit straight on the dark backdrop stay light. */
+main.es.es.es.es .es-play-area :is(.fx-read,.fx-swipe-count,.fx-swipe-help,.fx-tower-count,.fx-memo-score,.fx-hits,.fx-puertas-round,.fx-reviews-sum){color:#f6f4ef}

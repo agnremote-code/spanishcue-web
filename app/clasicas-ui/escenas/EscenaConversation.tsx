@@ -303,7 +303,7 @@ export default function EscenaConversation({ meta, content }: { meta: EscenaMeta
   };
   const cats = content[level].categorias;
   const deck = useDeck(level, cats);
-  const style = { '--cx-accent': meta.accent } as CSSProperties;
+  const style = { '--cx-accent': meta.accent, '--es-cover': `url("${meta.image}")` } as CSSProperties;
   const play = () => document.getElementById('es-juego')?.scrollIntoView({ behavior: reduced() ? 'auto' : 'smooth', block: 'start' });
 
   const f = FORMATO[meta.formato];
@@ -318,7 +318,7 @@ export default function EscenaConversation({ meta, content }: { meta: EscenaMeta
 
     <header className="es-hero">
       <div className="es-hero-text cx-rise">
-        <p className="es-kicker">{f.label} · <L es={`Nivel ${level}`} en={`Level ${level}`} /></p>
+        <p className="es-kicker"><L es="Conversación" en="Conversation" /> · <L es={`Nivel ${level}`} en={`Level ${level}`} /></p>
         <h1>{meta.title}</h1>
         <button type="button" className="es-btn is-primary es-play" onClick={play}><L es={f.cta} en={f.ctaEn} /> <span aria-hidden="true">↓</span></button>
       </div>

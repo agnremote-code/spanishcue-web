@@ -50,8 +50,10 @@ function Starters({ items, className = 'fx-starters' }: { items: Bi[]; className
   return <ul className={className} aria-label="Para empezar">{items.map((s, i) => <li key={i}><Text value={s} /></li>)}</ul>;
 }
 
-function Hint({ icon, es: text, en: english }: { icon: string; es: string; en: string }) {
-  return <div className="fx-hint"><span aria-hidden="true">{icon}</span><b><L es={text} en={english} /></b></div>;
+// 2026-12-21 Ale: «tampoco me des cosas con instrucciones». The empty state keeps
+// only the format's icon, big; the object itself shows what to do.
+function Hint({ icon }: { icon: string; es?: string; en?: string }) {
+  return <div className="fx-hint" aria-hidden="true"><span>{icon}</span></div>;
 }
 
 /* 🚇 Metro: a metro line with one station per topic. The train travels stop by stop; the platform sign shows the question. */
@@ -569,7 +571,6 @@ function Noticias({ cats, deck }: P) {
       </div>
     </div>
     {ch !== null && <div className="fx-tv-under">
-      <p className="fx-tag">🎤 <L es="Eres el corresponsal. Para empezar:" en="You are the correspondent. To start:" /></p>
       <Starters items={cats[ch].starters} />
       <div className="fx-actions">
         <button type="button" className="es-btn is-primary" onClick={() => zap()}>📺 <L es="Cambiar de canal" en="Change the channel" /></button>
@@ -764,7 +765,6 @@ function Galleta({ cats, deck }: P) {
   const refill = () => { if (open !== null) deck.next(open); setOrder(shuffle(cats.map((_, i) => i))); setEaten([]); setOpen(null); };
   return <div className={`es-game fx-galleta${open !== null ? ' is-open' : ''}`}>
     <div className="fx-plate">
-      <p className="fx-plate-title">🥠 <L es="Elige una galleta y pártela" en="Pick a cookie and crack it" /></p>
       <div className="fx-cookies">
         {order.map((c, k) => <button key={c} type="button" className={`fx-cookie${eaten.includes(c) ? ' is-eaten' : ''}${open === c ? ' is-cracked' : ''}`} onClick={() => crack(c)} aria-label={eaten.includes(c) ? es(cats[c].title) : `Galleta ${k + 1}`}>
           <span className="fx-half is-l" aria-hidden="true">🥠</span><span className="fx-half is-r" aria-hidden="true">🥠</span>
