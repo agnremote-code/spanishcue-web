@@ -291,7 +291,7 @@
     },
     {
       "id": "pan",
-      "title": "Once tarros en el mostrador",
+      "title": "Un barrio que guardaba el pan",
       "place": "La panadería",
       "context": "El panadero argentino habla con su aprendiz mientras van llegando vecinos con algo en las manos.",
       "speakers": [
@@ -1362,7 +1362,7 @@
     },
     {
       "id": "aceitunas",
-      "title": "Una firma a la una y media",
+      "title": "Ensayo para la abuela",
       "place": "El puesto de las aceitunas",
       "context": "Una joven vendedora ensaya en voz alta lo que le va a decir a su abuela.",
       "speakers": [
@@ -1674,7 +1674,7 @@
     },
     {
       "id": "cierre",
-      "title": "Siete minutos de regalo",
+      "title": "Persiana abajo",
       "place": "La entrada principal, bajo el reloj",
       "context": "Al final de la jornada, la administradora y el carnicero hablan mientras bajan la persiana.",
       "speakers": [
