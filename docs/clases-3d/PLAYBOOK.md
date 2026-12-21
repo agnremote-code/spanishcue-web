@@ -127,3 +127,7 @@ touched), story (each scene has a real problem and a funny/moving twist,
 consequences differ per answer), 3D (ghosts, collisions, camera, mobile,
 performance on low-end, readable signs), Ale's rules above, wiring and tests,
 cover in the right style, and "is this better than last week's?".
+
+Also check the premise's cause and effect before the seven levels are
+written: one wrong premise repeats in every level and listening (week 8: a
+clock that ran fast and was set right made people feel early, not late).
