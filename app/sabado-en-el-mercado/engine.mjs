@@ -1,14 +1,14 @@
-// Museo de Valdelira · lesson state without React or WebGL: level, circles played
-// per level, the answer chosen in each (it writes a line in the visitors' book
-// of the museum) and the open scene. A scene is one choice among three answers;
+// Mercado Central de Almadena · lesson state without React or WebGL: level, circles played
+// per level, the answer chosen in each (it writes a line on today's page of the
+// desk notebook) and the open scene. A scene is one choice among three answers;
 // each answer has its own reaction, consequence and mood. The scene texts are
 // loaded per level (levels.mjs) and passed in.
 import { LEVELS } from './levels.mjs';
 import { SCENE_IDS, sceneById } from './layout.mjs';
-import { CAST, LIBRO, bookLines } from './story.mjs';
+import { CAST, CUADERNO, notebookLines } from './story.mjs';
 import { INVITADOS } from './invitados.mjs';
 
-export const STORAGE_KEY = 'spanishcue:noche-de-los-museos:v1';
+export const STORAGE_KEY = 'spanishcue:sabado-en-el-mercado:v1';
 export const DEFAULT_LEVEL = 'B1';
 export const FINAL = 'cierre';
 export const invitadoById = (id) => INVITADOS[id] ?? null;
@@ -39,7 +39,7 @@ export function choose(state, index) {
   const picks = { ...state.picks, [state.level]: { ...picksFor(state), [open.id]: index } };
   return { ...state, done, picks, scene: { ...open, pick: index } };
 }
-// Go back to try another answer (the line in the book changes with it).
+// Go back to try another answer (the line in the notebook changes with it).
 export const undo = (state) => (state.scene && state.scene.pick !== null ? { ...state, scene: { ...state.scene, pick: null } } : state);
 
 export function setLevel(state, level) {
@@ -51,8 +51,8 @@ export const resetLevel = (state) => ({ ...state, done: { ...state.done, [state.
 
 const speaker = (id) => (id.startsWith('*') ? id.slice(1) : CAST[id]?.name ?? id);
 
-// The lines of tonight's page of the book, in the order the circles were played.
-export const logFor = (state) => bookLines(doneFor(state), picksFor(state));
+// The lines of today's page of the notebook, in the order the circles were played.
+export const logFor = (state) => notebookLines(doneFor(state), picksFor(state));
 
 // Everything the scene card shows, in order. `content` is the level's scenes.
 export function sceneView(state, content) {
@@ -68,7 +68,7 @@ export function sceneView(state, content) {
     title: text.title, line: text.line, dialogue: text.dialogue.map(([who, line]) => ({ who: speaker(who), line })),
     ask: text.ask, options: text.options, pick: open.pick, chosen, ended: Boolean(chosen),
     mood: chosen?.mood ?? null, talk: text.talk, words: text.words,
-    note: chosen && LIBRO[open.id] ? LIBRO[open.id][open.pick] : null,
+    note: chosen && CUADERNO[open.id] ? CUADERNO[open.id][open.pick] : null,
     log: open.id === FINAL && chosen ? logFor(state).map((n) => n.line) : null,
   };
 }
