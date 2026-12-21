@@ -249,7 +249,7 @@ export default function QueEsSpanishCuePage() {
                 ))}
               </ol>
               <p>El orden es una guía, no una obligación. Si tu alumno ya domina la teoría, saltás de Entender a Practicar. Si la conversación se pone buena, la estirás y dejás Escribir como tarea. La clase está dividida en etapas justamente para eso: vos ves dónde estás y decidís adónde ir. Una clase completa dura alrededor de una hora.</p>
-              <p>Para verlo con un caso real, abrí la clase de <Link className={styles.textLink} href={FREE_CLASS_HREF}>indefinido e imperfecto (A2, gratis y sin cuenta)</Link>. Gira alrededor de un accidente de tránsito chiquito: el alumno separa la escena de los hechos, practica con corrección inmediata, escucha el mensaje de voz de uno de los testigos y termina contando lo que vio.</p>
+              <p>Para verlo con un caso real, abrí la clase de <Link className={styles.textLink} href={FREE_CLASS_HREF}>indefinido e imperfecto (A2, gratis con la cuenta gratuita)</Link>. Gira alrededor de un accidente de tránsito chiquito: el alumno separa la escena de los hechos, practica con corrección inmediata, escucha el mensaje de voz de uno de los testigos y termina contando lo que vio.</p>
               <h3 style={{ marginTop: 18 }}>Y las clases de conversación</h3>
               <p>Las clases de conversación giran alrededor de un tema o una situación de la vida adulta y traen vocabulario, frases útiles, preguntas que van de lo concreto a lo personal y, en muchas, juegos de rol. Las preguntas están pensadas para que el alumno opine y cuente, no para que repita.</p>
             </div>
@@ -336,7 +336,7 @@ export default function QueEsSpanishCuePage() {
           <section className={styles.section} aria-labelledby="cierre-title">
             <h2 id="cierre-title">Miralo por dentro con una clase real</h2>
             <div className={styles.panel}>
-              <p>Leer qué es SpanishCue ayuda; darlo una vez con un alumno ayuda más. La clase de indefinido e imperfecto se abre sin cuenta. Recorré las siete etapas, fijate cuáles usarías y cuáles saltearías, y con eso vas a saber si te sirve.</p>
+              <p>Leer qué es SpanishCue ayuda; darlo una vez con un alumno ayuda más. La clase de indefinido e imperfecto se abre entera con la cuenta gratis, sin tarjeta. Recorré las siete etapas, fijate cuáles usarías y cuáles saltearías, y con eso vas a saber si te sirve.</p>
               <div className={styles.heroActions}>
                 <Link className={styles.primaryButton} href={FREE_CLASS_HREF}>Abrir la clase gratis</Link>
               </div>

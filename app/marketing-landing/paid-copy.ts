@@ -65,7 +65,7 @@ export const paidCopy = {
   secure: 'Card checkout by Paddle. Access unlocks once the payment is verified.',
   faqTitle: 'Questions before you start',
   faq: [
-   ['Is there a free version?', 'Yes. Explore free 3D city conversations without an account or card. PRO unlocks more stories and VIP districts.'],
+   ['Is there a free version?', 'Yes. Explore free 3D city conversations with a free account, no card. PRO unlocks more stories and VIP districts.'],
    ['Do I need an account to pay?', 'No. Pay first, then link the purchase to your account to open PRO. You can also create the account before paying.'],
    ['How do I cancel?', 'Online, in My account. Renewal terms are shown before you pay.'],
    ['Can I try something first?', 'Yes. Several real lessons are free, with no card required.'],
@@ -123,7 +123,7 @@ export const paidCopy = {
   secure: 'Pago con tarjeta mediante Paddle. El acceso se activa cuando el pago queda verificado.',
   faqTitle: 'Preguntas antes de empezar',
   faq: [
-   ['¿Hay una versión gratis?', 'Sí. Puedes recorrer la ciudad 3D y practicar conversaciones sin cuenta ni tarjeta. PRO abre más historias y barrios VIP.'],
+   ['¿Hay una versión gratis?', 'Sí. Puedes recorrer la ciudad 3D y practicar conversaciones con una cuenta gratuita, sin tarjeta. PRO abre más historias y barrios VIP.'],
    ['¿Necesito una cuenta para pagar?', 'No. Paga primero y después vincula la compra a tu cuenta para entrar a PRO. También puedes crear la cuenta antes de pagar.'],
    ['¿Cómo cancelo?', 'Online, en Mi cuenta. Las condiciones de renovación se muestran antes del pago.'],
    ['¿Puedo probar algo antes?', 'Sí. Varias clases reales son gratis, sin tarjeta.'],

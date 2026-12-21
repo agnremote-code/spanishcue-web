@@ -223,7 +223,7 @@ export default function Page() {
             <h2 id="cero-title">Cuando no tenés ni 10 minutos</h2>
             <div className={styles.panel}>
               <p>Pasa: el alumno anterior se alargó, alguien pidió una clase de último momento, el día se desarmó. Para esos casos conviene tener una clase que se dé sola: una secuencia completa con teoría, práctica, escucha, conversación y cierre, donde tu única decisión es el nivel.</p>
-              <p>Probalo con la clase de <Link className={styles.textLink} href={FREE_CLASS_HREF}>indefinido e imperfecto (A2)</Link>, que se abre sin cuenta. Si la das sin preparar nada y funciona, ya sabés que tenés un plan de emergencia para cada nivel.</p>
+              <p>Probalo con la clase de <Link className={styles.textLink} href={FREE_CLASS_HREF}>indefinido e imperfecto (A2)</Link>, que se abre entera con la cuenta gratis, sin tarjeta. Si la das sin preparar nada y funciona, ya sabés que tenés un plan de emergencia para cada nivel.</p>
             </div>
           </section>
 

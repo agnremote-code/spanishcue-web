@@ -16485,7 +16485,7 @@
     },
     {
       "path": "app/spanishcue/page.tsx",
-      "text": "Sí. La cuenta gratis no pide tarjeta e incluye ${FREE_PLAN_CLASSES} clases completas y ${FREE_PLAN_3D_WORLDS} mundo 3D de conversación. La clase de indefinido e imperfecto se abre sin cuenta, así que la podés usar hoy con un alumno.",
+      "text": "Sí. La cuenta gratis no pide tarjeta e incluye ${FREE_PLAN_CLASSES} clases completas y ${FREE_PLAN_3D_WORLDS} mundo 3D de conversación. Una es la clase de indefinido e imperfecto, así que la podés usar hoy con un alumno.",
       "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
       "category": "regional-pedagogy"
     },
@@ -16773,7 +16773,7 @@
     },
     {
       "path": "app/que-es-spanishcue/page.tsx",
-      "text": "Leer qué es SpanishCue ayuda; darlo una vez con un alumno ayuda más. La clase de indefinido e imperfecto se abre sin cuenta. Recorré las siete etapas, fijate cuáles usarías y cuáles saltearías, y con eso vas a saber si te sirve.",
+      "text": "Leer qué es SpanishCue ayuda; darlo una vez con un alumno ayuda más. La clase de indefinido e imperfecto se abre entera con la cuenta gratis, sin tarjeta. Recorré las siete etapas, fijate cuáles usarías y cuáles saltearías, y con eso vas a saber si te sirve.",
       "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 2): the /que-es-spanishcue entity page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
       "category": "regional-pedagogy"
     },
@@ -17373,7 +17373,7 @@
     },
     {
       "path": "app/como-preparar-una-clase-de-espanol-en-10-minutos/page.tsx",
-      "text": ", que se abre sin cuenta. Si la das sin preparar nada y funciona, ya sabés que tenés un plan de emergencia para cada nivel.",
+      "text": ", que se abre entera con la cuenta gratis, sin tarjeta. Si la das sin preparar nada y funciona, ya sabés que tenés un plan de emergencia para cada nivel.",
       "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 7): the /como-preparar-una-clase-de-espanol-en-10-minutos page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
       "category": "regional-pedagogy"
     },

@@ -217,7 +217,7 @@ export default function Page() {
                 <li><strong>Al cerrar:</strong> dejás de compartir y volvés a la cámara. El alumno te cuenta en tres frases qué puede decir ahora.</li>
                 <li><strong>Después:</strong> mandás la tarea y anotás en una línea qué le costó.</li>
               </ol>
-              <p>Para verlo funcionando, abrí la clase de <Link className={styles.textLink} href={FREE_CLASS_HREF}>indefinido e imperfecto (A2)</Link>: se abre sin cuenta y está hecha para compartir en pantalla.</p>
+              <p>Para verlo funcionando, abrí la clase de <Link className={styles.textLink} href={FREE_CLASS_HREF}>indefinido e imperfecto (A2)</Link>: se abre entera con la cuenta gratis y está hecha para compartir en pantalla.</p>
             </div>
           </section>
 
