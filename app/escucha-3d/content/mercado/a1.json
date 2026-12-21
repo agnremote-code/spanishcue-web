@@ -4,7 +4,7 @@
   "items": [
     {
       "id": "apertura",
-      "title": "Todos corren esta mañana",
+      "title": "Mañana de prisas",
       "place": "La entrada principal, bajo el reloj",
       "context": "La administradora habla con un vendedor muy nervioso.",
       "speakers": [
@@ -1299,7 +1299,7 @@
     {
       "id": "flores",
       "title": "Rosas que no llegan",
-      "place": "El puesto de flores",
+      "place": "El puesto de las flores",
       "context": "Una florista habla con un cliente de muchos años.",
       "speakers": [
         {

@@ -49,7 +49,7 @@ export const STORY = [
   { id: 'chef', at: '10:15', sector: 'El puesto de especias y frutos secos', cast: ['leandro'] },
   { id: 'loteria', at: '10:40', sector: 'El puesto de los melones', cast: ['remigio'] },
   { id: 'bascula', at: '11:05', sector: 'La báscula pública, junto a la entrada', cast: ['prudencio'] },
-  { id: 'flores', at: '11:30', sector: 'El puesto de flores', cast: ['azucena', 'saturnino'] },
+  { id: 'flores', at: '11:30', sector: 'El puesto de las flores', cast: ['azucena', 'saturnino'] },
   { id: 'carnicero', at: '11:55', sector: 'La carnicería', cast: ['matias'] },
   { id: 'aceitunas', at: '12:20', sector: 'El puesto de encurtidos y aceitunas', cast: ['lidia'] },
   { id: 'bar', at: '12:45', sector: 'El bar del centro del mercado', cast: ['chelo'] },
