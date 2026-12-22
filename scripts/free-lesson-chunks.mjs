@@ -51,6 +51,18 @@ if (!freeLessons.length) throw new Error("No free lessons found; refusing to pas
 for (const path of ["/conjugacion", "/conjugacion/tener", "/conjugacion/ser", "/practicar-conjugacion", "/spanish-conjugation-practice"]) {
   freeLessons.push({ id: `public ${path}`, path });
 }
+// 2026-12-22: the four worksheet families went blank for visitors without an account (FichaPassBar, rendered by
+// the root layout, was not a public root) and /material-ele/conjugador-para-tu-web showed the error screen
+// (MentionSnippet). One page of each Material ELE and download family, so the real build is checked too
+// (tests/public-client-roots.test.mjs checks every page from the sources).
+for (const path of [
+  "/material-ele", "/material-ele/fichas", "/material-ele/fichas-gratis", "/material-ele/fichas-para-profes", "/material-ele/ficha/estar-gerundio",
+  "/material-ele/conjugador-para-tu-web", "/material-ele/condicional", "/material-ele/ejercicio/futuro",
+  "/material-ele/guia/actividades-de-navidad-para-clase-de-espanol", "/material-ele/comprension-lectora/a1",
+  "/material-ele/prueba-de-nivel-de-espanol", "/descargas", "/descargas/material-ele-de-navidad",
+]) {
+  freeLessons.push({ id: `public ${path}`, path });
+}
 
 let server;
 let state;

@@ -34,6 +34,7 @@ import {
 import { redirectsLanguageQuery, isEdgeCacheablePath, robotsHeaderFor } from "../app/seo";
 /** Cloudflare Worker entry point for the vinext-starter template. */
 import { handleImageOptimization, DEFAULT_DEVICE_SIZES, DEFAULT_IMAGE_SIZES } from "vinext/server/image-optimization";
+import { snapImageWidth } from "./image-width";
 import handler from "vinext/server/app-router-entry";
 import { setCacheHandler } from "vinext/shims/cache";
 import { BoundedCacheHandler } from "./bounded-cache-handler";
@@ -513,7 +514,9 @@ const app = {
     }
     if (url.pathname === "/_vinext/image") {
       const allowedWidths = [...DEFAULT_DEVICE_SIZES, ...DEFAULT_IMAGE_SIZES];
-      return handleImageOptimization(verifiedRequest, {
+      // A tag's own `src` carries the width the component declares (720, 960…): serve it at the next allowed size.
+      const imageUrl = snapImageWidth(verifiedRequest.url, allowedWidths);
+      return handleImageOptimization(imageUrl === verifiedRequest.url ? verifiedRequest : new Request(imageUrl, verifiedRequest), {
         fetchAsset: async (path) => {
           const assetUrl = new URL(path, request.url);
           return assetResponse(await env.ASSETS.fetch(new Request(assetUrl)), assetUrl.pathname);

@@ -56,6 +56,9 @@ test('the pre-launch Founder reservation works without starting checkout',async(
 test('public images and the vinext optimizer return inline image MIME types',async()=>{
  const direct=await fetch(root+'/brand/spanishcue-hero-online.webp');assert.equal(direct.status,200);assert.match(direct.headers.get('content-type')||'',/^image\/webp/i);assert.notEqual(direct.headers.get('content-disposition'),'attachment');
  const optimized=await fetch(root+'/_vinext/image?url=%2Fbrand%2Fspanishcue-hero-online.webp&w=640&q=75');assert.equal(optimized.status,200);assert.match(optimized.headers.get('content-type')||'',/^image\//i);assert.notEqual(optimized.headers.get('content-disposition'),'attachment');
+ // A tag's own `src` carries the width its component declares (720, 960…), which is not a responsive size: crawlers read `src`, so it must answer with the picture too (400 until 2026-12-22, worker/image-width.ts).
+ for(const declared of [720,960,1280,1536]){const own=await fetch(root+`/_vinext/image?url=%2Fbrand%2Fspanishcue-hero-online.webp&w=${declared}&q=75`);assert.equal(own.status,200,`w=${declared}`);assert.match(own.headers.get('content-type')||'',/^image\//i);}
+ const tooWide=await fetch(root+'/_vinext/image?url=%2Fbrand%2Fspanishcue-hero-online.webp&w=9000&q=75');assert.equal(tooWide.status,400);
 });
 
 test('lesson cards expose real links and explain view results versus the complete catalog',async()=>{
