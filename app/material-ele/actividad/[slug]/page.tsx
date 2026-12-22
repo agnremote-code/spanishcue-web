@@ -5,6 +5,8 @@ import { Section } from "../../../growth/components";
 import { eleMetadata } from "../../components";
 import { actividadBySlug, actividadPages } from "../../actividades";
 import { BancoFrame } from "../../banco-components";
+import { EleNewsletterInline } from "../../PopularLinks";
+import print from "../../print.module.css";
 import styles from "../../../growth/growth.module.css";
 import grammar from "../../../growth/grammar.module.css";
 
@@ -35,6 +37,7 @@ export default async function ActividadPage({ params }: Props) {
           <p className={grammar.teacherTip}><strong>Online o en grupo: </strong>{activity.online}</p>
         </article>
       </Section>
+      <div className={print.noPrint}><EleNewsletterInline source={page.path} /></div>
       {page.siblings.length ? (
         <Section title={`Más actividades de ${page.parent.label.replace(/^Material ELE /, "").toLowerCase()}`}>
           <div className={styles.cardGrid}>

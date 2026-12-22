@@ -3,7 +3,7 @@ import Link from "next/link";
 import CheckoutButton from "../acceso/CheckoutButton";
 import { lessonCards } from "../growth/lessons";
 import { DAY_PASS_CENTS, DAY_PASS_HOURS, SITE_CLASS_COUNT, annualCentsAt, dollars, usd } from "../site-facts";
-import { demandForPath, demandLessons, type Demand } from "./demand";
+import { demandForPath, demandLessons, grammarClassCount, wantsTopicPdf, type Demand } from "./demand";
 
 /**
  * Mission «primera venta» (2026-12-11). GA4 28 d: 787 users, only 61 ever saw an offer (7.8 %) and /pase had ONE user:
@@ -16,6 +16,8 @@ import { demandForPath, demandLessons, type Demand } from "./demand";
  * 2026-12-15 («vender lo que más se busca»): `path` picks what the visitor came for (app/marketing/demand.ts). On
  * listening, conversation and seasonal pages the card sells THAT, names how many classes of that kind exist and shows
  * three real covers; placement becomes inline_offer_<demand> so each one is measured apart.
+ *
+ * 2026-12-22: on exercise pages the card names the full-topic PDF of every grammar class (placement inline_offer_pdf).
  */
 export default function InlineProOffer({ topic, locale = "es", path }: { topic?: string; locale?: "es" | "en"; path?: string }) {
   const annual = annualCentsAt();
@@ -23,8 +25,9 @@ export default function InlineProOffer({ topic, locale = "es", path }: { topic?:
   const demand = path ? demandForPath(path) : undefined;
   const all = demand ? lessonCards(demandLessons(demand).map((lesson) => lesson.id), es ? "es" : "en") : [];
   const cards = all.filter((card) => !card.free);
-  const copy = demand ? demandCopy(demand, all.length, es) : null;
-  const placement = demand ? `inline_offer_${demand}` : "inline_offer";
+  const pdf = es && !demand && path !== undefined && wantsTopicPdf(path);
+  const copy = demand ? demandCopy(demand, all.length, es) : pdf ? pdfCopy() : null;
+  const placement = demand ? `inline_offer_${demand}` : pdf ? "inline_offer_pdf" : "inline_offer";
   return <section className={`inline-pro-offer${demand ? " inline-pro-offer-demand" : ""}`} aria-label={es ? "Clases completas" : "Complete lessons"} data-placement={placement}>
     <div>
       <h2>{copy ? copy.title : es ? (topic ? `¿Das ${topic} esta semana? La clase ya está montada.` : "¿Das clase esta semana? Ya está montada.") : "Teaching this week? The lesson is ready."}</h2>
@@ -47,6 +50,14 @@ export default function InlineProOffer({ topic, locale = "es", path }: { topic?:
       <small>{es ? "Al pagar pides acceso inmediato y aceptas que, al empezar a usarlo, pierdes el derecho de desistimiento de 14 días." : "By paying you ask for immediate access and accept that, once it starts, you lose the 14-day right of withdrawal."}</small>
     </div>
   </section>;
+}
+
+function pdfCopy(): { title: string; body: string; button: string } {
+  return {
+    title: "¿Buscas el tema entero para imprimir? Cada clase de gramática trae su PDF.",
+    body: `Hay ${grammarClassCount} clases de gramática y cada una se descarga como PDF del tema completo: teoría, vocabulario, ejercicios y respuestas.`,
+    button: `Abrir las clases y sus PDF · ${DAY_PASS_HOURS} h · ${dollars(DAY_PASS_CENTS)}`,
+  };
 }
 
 function demandCopy(demand: Demand, count: number, es: boolean): { title: string; body: string; button: string } {

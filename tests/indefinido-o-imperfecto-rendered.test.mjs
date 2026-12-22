@@ -16,7 +16,7 @@ for(const [path,h1,items] of [['/indefinido-o-imperfecto','¿Indefinido o imperf
  assert.ok([...d.querySelectorAll('script[type="application/ld+json"]')].some(s=>s.textContent.includes('FAQPage')));
  const groups=d.querySelectorAll('[role="group"]');assert.equal(groups.length,items);
  for(const g of groups)assert.equal(g.querySelectorAll('button').length,2);
- assert.ok(d.querySelector('section[aria-label="Newsletter de SpanishCue"] input[type="email"]'));
+ assert.ok(d.querySelector('section[data-pdf-door] input[type="email"]'));
  if(path==='/indefinido-o-imperfecto')assert.ok(d.querySelectorAll('a[href^="/indefinido-o-imperfecto/"]').length>=26);
 });
 test('an unknown marker is a 404 and the indefinido tense page links the markers',async()=>{

@@ -121,6 +121,65 @@ test('newsletter signup stores consented emails, unlocks only the gift class and
   assert.equal((await mod.admin(new Request('https://spanishcue.test/api/admin/newsletter?format=csv'))).status, 403);
 });
 
+// 2026-12-22 «PDF, después clase, después pago»: the PDF asked for with the email travels in the mail.
+test('a PDF asked for with the email arrives by mail: as the welcome for a new contact, as one delivery mail for a known one', async () => {
+  const { sqlite, mod, calls } = await setup();
+  sqlite.exec(await readFile('drizzle/0022_funnel_events.sql', 'utf8'));
+  const mails = () => calls.filter(c => c.url === 'https://api.resend.com/emails');
+  const events = () => calls.filter(c => c.url === 'https://api.resend.com/events/send');
+  const first = await mod.POST(request({ email: 'reyes@example.test', consent: true, source: '/material-ele/guia/actividades-de-reyes-magos-en-clase-de-espanol', download: 'material-ele-de-reyes-magos' }));
+  assert.equal(first.status, 201);
+  // The gift class opens in this browser exactly as before.
+  assert.match(first.headers.get('set-cookie'), /^__Host-sc-regalo=v1\./);
+  const row = sqlite.prepare("SELECT * FROM newsletter_subscribers WHERE normalized_email='reyes@example.test'").get();
+  // The lead keeps the page it came from; the PDF is the funnel variant.
+  assert.equal(row.source_path, '/material-ele/guia/actividades-de-reyes-magos-en-clase-de-espanol');
+  const lead = sqlite.prepare("SELECT source_page, variant FROM funnel_events WHERE event='teacher_lead'").get();
+  assert.deepEqual({ ...lead }, { source_page: '/material-ele/guia/actividades-de-reyes-magos-en-clase-de-espanol', variant: 'pdf:reyes' });
+  assert.equal(mails().length, 1);
+  const sent = JSON.parse(mails()[0].init.body);
+  assert.equal(sent.subject, 'Tu PDF: Material ELE de Reyes Magos: 8 actividades A1–B2');
+  assert.equal(mails()[0].init.headers['idempotency-key'], `newsletter-welcome/${row.id}`);
+  assert.deepEqual(sent.tags, [{ name: 'category', value: 'newsletter_download' }]);
+  assert.equal(sent.headers['List-Unsubscribe'], `<https://spanishcue.test/api/newsletter/baja?t=${row.unsubscribe_token}>`);
+  // Three steps in order: the PDF, the gift class, the US$1 pass.
+  const pdf = sent.html.indexOf('https://spanishcue.test/descargas/material-ele-reyes-magos-a1-b2-spanishcue.pdf');
+  const gift = sent.html.indexOf(`https://spanishcue.test${mod.GIFT_LESSON_PATH}`);
+  const pass = sent.html.indexOf('https://spanishcue.test/pase?utm_source=email&amp;utm_medium=email&amp;utm_campaign=descarga_reyes');
+  assert.ok(pdf > 0 && gift > pdf && pass > gift, `${pdf}/${gift}/${pass}`);
+  for (const body of [sent.html, sent.text]) {
+    assert.match(body, /Abrir todo 24 horas por US\$1/);
+    assert.match(body, /Pago único: no es una suscripción y no se renueva/);
+    assert.match(body, /PRO cuesta US\$99 al año o US\$19,90 al mes/);
+    assert.doesNotMatch(body, /10 %|sin cuenta|sin registr|mes gratis/i);
+  }
+  assert.match(sent.html, /Darme de baja/);
+  // A new contact enters the sequence once.
+  assert.equal(events().length, 1);
+  assert.deepEqual(JSON.parse(events()[0].init.body), { event: mod.NURTURE_EVENT, email: 'reyes@example.test', payload: { source: 'newsletter' } });
+
+  // The same teacher asks for another PDF: one delivery mail with its own key, and the sequence does not start again.
+  assert.equal((await mod.POST(request({ email: 'Reyes@example.test', consent: true, source: '/material-ele/ejercicio/ser-y-estar', download: 'cuaderno-de-ejercicios-ele' }))).status, 201);
+  assert.equal(mails().length, 2);
+  const second = JSON.parse(mails()[1].init.body);
+  assert.equal(second.subject, 'Tu PDF: Cuaderno de ejercicios ELE: 980 frases con soluciones');
+  assert.equal(mails()[1].init.headers['idempotency-key'], `newsletter-download/${row.id}/ejercicios`);
+  assert.match(second.html, /cuaderno-de-ejercicios-ele-a1-c1-spanishcue\.pdf/);
+  assert.equal(events().length, 1);
+  assert.equal(sqlite.prepare("SELECT count(*) n FROM funnel_events WHERE event='teacher_lead'").get().n, 1);
+  // Without a PDF a known contact gets nothing, as before.
+  assert.equal((await mod.POST(request({ email: 'reyes@example.test', consent: true, source: '/clase-gratis' }))).status, 201);
+  assert.equal(mails().length, 2);
+
+  // An unknown or malformed slug is a plain signup: the gift welcome.
+  for (const [email, download] of [['otra@example.test', 'no-existe'], ['mas@example.test', { slug: 'material-ele-de-navidad' }], ['larga@example.test', 'x'.repeat(200)]]) {
+    assert.equal((await mod.POST(request({ email, consent: true, source: '/descargas', download }))).status, 201);
+    assert.equal(JSON.parse(mails().at(-1).init.body).subject, `Tu clase de regalo: ${mod.GIFT_LESSON_TITLE}`);
+  }
+  assert.equal(mod.requestedDownload('material-ele-de-navidad').key, 'navidad');
+  assert.equal(mod.requestedDownload(undefined), undefined);
+});
+
 test('signup refuses to store emails when the class cannot be unlocked', async () => {
   const { sqlite, mod } = await setup();
   globalThis.__NEWSLETTER_TEST_ENV.AUTOESTUDIO_SHARE_SECRET = '';

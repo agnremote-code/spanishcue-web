@@ -1,4 +1,5 @@
-import { ANNUAL_CENTS, MONTHLY_CENTS, usd as usdLabel } from "../site-facts";
+import { ANNUAL_CENTS, DAY_PASS_CENTS, DAY_PASS_HOURS, MONTHLY_CENTS, SITE_CLASS_COUNT, usd as usdLabel } from "../site-facts";
+import { descargaBySlug, descargaLabel, type Descarga } from "../descargas/data";
 import { DISCOUNT_10_OFFERED, DISCOUNT_10_CENTS, DISCOUNT_10_PERCENT, DISCOUNT_10_THEN_CENTS, PROMO_WEEK_CENTS, PROMO_WEEK_DAYS, PROMO_WEEK_THEN_CENTS, PROMO_WEEK_UNTIL, promoWeekActive } from '../promo-config';
 import { withOrigin } from '../marketing/signup-origin';
 import { GIFT_AUDIO_PATH, GIFT_LESSON_ID, GIFT_LESSON_LEVEL, GIFT_LESSON_PATH, GIFT_LESSON_PITCH, GIFT_LESSON_TITLE } from './gift';
@@ -162,6 +163,72 @@ export function welcomeEmail(origin: string, unsubscribeToken: string) {
   return { subject, text, html, leave };
 }
 
+/** The PDF a visitor asked for with the email (app/descargas). Anything else is a plain newsletter signup. */
+export function requestedDownload(value: unknown): Descarga | undefined {
+  return typeof value === 'string' && value.length <= 80 ? descargaBySlug.get(value) : undefined;
+}
+
+/**
+ * «PDF, después clase, después pago» (2026-12-22): the mail a visitor gets after asking for a PDF. It replaces the
+ * gift welcome for a new contact and is the only mail a known contact gets. Three steps in the order the screen
+ * shows them: the PDF, the gift class and the US$1 pass (one payment), with the plans one link away.
+ */
+export function downloadEmail(origin: string, unsubscribeToken: string, download: Descarga) {
+  const label = descargaLabel(download);
+  const utm = `utm_source=email&utm_medium=email&utm_campaign=descarga_${download.key.replace(/-/g, '_')}`;
+  const pdf = `${origin}${download.file}`;
+  const lesson = `${origin}${GIFT_LESSON_PATH}`;
+  const pass = `${origin}/pase?${utm}`;
+  const pricing = `${origin}/pricing?${utm}`;
+  const leave = `${origin}/api/newsletter/baja?t=${unsubscribeToken}`;
+  const pages = download.pages === 1 ? '1 página' : `${download.pages} páginas`;
+  const passCta = `Abrir todo ${DAY_PASS_HOURS} horas por ${usdLabel(DAY_PASS_CENTS)}`;
+  const plans = `PRO cuesta ${usdLabel(ANNUAL_CENTS)} al año o ${usdLabel(MONTHLY_CENTS, "es")} al mes`;
+  const subject = `Tu PDF: ${label}`;
+  const text = [
+    '¡Hola!',
+    '',
+    `Aquí tienes el PDF que pediste: «${label}» (${pages}, para imprimir).`,
+    `Descargar el PDF: ${pdf}`,
+    '',
+    `Además tienes una clase de regalo abierta en el navegador donde dejaste tu email: «${GIFT_LESSON_TITLE}» (${GIFT_LESSON_LEVEL}). Es una clase completa para proyectar: explicación, audio, práctica con corrección y conversación.`,
+    `Abrir la clase de regalo: ${lesson}`,
+    'Si la abres desde otro dispositivo, vuelve a dejar tu email en la página de la clase y se abre ahí también.',
+    '',
+    `Y si quieres ver todo lo demás antes de decidir, el pase de ${DAY_PASS_HOURS} horas abre las ${SITE_CLASS_COUNT} clases, con el PDF completo de cada tema de gramática.`,
+    `${passCta}: ${pass}`,
+    `Pago único: no es una suscripción y no se renueva. Si después quieres quedarte, ${plans}: ${pricing}`,
+    '',
+    'De vez en cuando te voy a escribir con ideas para tus clases de ELE y las clases nuevas de SpanishCue.',
+    '',
+    'Ale',
+    'SpanishCue',
+    '',
+    `Darte de baja: ${leave}`,
+  ].join('\n');
+  const html = `<!doctype html><html lang="es"><body style="margin:0;background:#f5f7fb;font-family:Arial,Helvetica,sans-serif;color:#17233b">
+<div style="max-width:560px;margin:0 auto;padding:28px 20px">
+<p style="font-size:13px;color:#2457c5;font-weight:bold;letter-spacing:.04em;margin:0 0 18px">SPANISHCUE</p>
+<div style="background:#fff;border-radius:14px;padding:28px 26px;border:1px solid #e3e8f2">
+<p style="font-size:17px;margin:0 0 14px">¡Hola!</p>
+<p style="font-size:15px;line-height:1.6;margin:0 0 8px">Aquí tienes el PDF que pediste:</p>
+<p style="font-size:18px;line-height:1.4;margin:0 0 6px;font-weight:bold">${escapeHtml(label)}</p>
+<p style="font-size:15px;line-height:1.6;margin:0 0 18px;color:#4a5875">${pages}, para imprimir.</p>
+<p style="margin:0 0 26px"><a href="${escapeHtml(pdf)}" style="display:inline-block;background:#2457c5;color:#fff;text-decoration:none;padding:13px 22px;border-radius:10px;font-size:15px;font-weight:bold">Descargar el PDF</a></p>
+<p style="font-size:15px;line-height:1.6;margin:0 0 10px">Además tienes <strong>una clase de regalo</strong> abierta en el navegador donde dejaste tu email: «${escapeHtml(GIFT_LESSON_TITLE)}» (${GIFT_LESSON_LEVEL}). Es una clase completa para proyectar: explicación, audio, práctica con corrección y conversación.</p>
+<p style="font-size:15px;line-height:1.6;margin:0 0 10px"><a href="${escapeHtml(lesson)}" style="color:#2457c5;font-weight:bold">Abrir la clase de regalo</a></p>
+<p style="font-size:14px;line-height:1.6;margin:0 0 22px;color:#4a5875">Si la abres desde otro dispositivo, vuelve a dejar tu email en la página de la clase y se abre ahí también.</p>
+<p style="font-size:15px;line-height:1.6;margin:0">Y si quieres ver todo lo demás antes de decidir, el pase de ${DAY_PASS_HOURS} horas abre las ${SITE_CLASS_COUNT} clases, con el PDF completo de cada tema de gramática.</p>
+<p style="margin:18px 0 0"><a href="${escapeHtml(pass)}" style="display:inline-block;background:#f6c343;color:#06152f;text-decoration:none;padding:13px 22px;border-radius:10px;font-size:15px;font-weight:bold">${escapeHtml(passCta)}</a></p>
+<p style="font-size:13px;line-height:1.6;margin:8px 0 0;color:#4a5875">Pago único: no es una suscripción y no se renueva. Si después quieres quedarte, ${escapeHtml(plans)}: <a href="${escapeHtml(pricing)}" style="color:#2457c5">ver los planes</a>.</p>
+<p style="font-size:15px;line-height:1.6;margin:22px 0 0">De vez en cuando te voy a escribir con ideas para tus clases de ELE y las clases nuevas de SpanishCue.</p>
+<p style="font-size:15px;line-height:1.6;margin:18px 0 0">Ale<br>SpanishCue</p>
+</div>
+<p style="font-size:12px;color:#7a869e;margin:18px 0 0;text-align:center"><a href="${escapeHtml(leave)}" style="color:#7a869e">Darme de baja</a></p>
+</div></body></html>`;
+  return { subject, text, html, leave };
+}
+
 /**
  * One offer per mail, the one the site shows a signed-in FREE teacher at send time:
  * the US$0.99 first 10 days while it runs (until 30-nov), then the 10% first month by card while offered,
@@ -239,8 +306,12 @@ function errorName(error: unknown) {
   return error instanceof Error ? `${error.name}: ${error.message}`.slice(0, 160) : 'error';
 }
 
-/** Best effort: the subscriber is already saved in D1, so mail or sync failures never fail the signup. */
-export async function deliverWelcome(env: NewsletterEnvironment, fetcher: Fetcher, origin: string, subscriber: { id: string; email: string; unsubscribeToken: string; created: boolean }, variant: 'newsletter' | 'account' = 'newsletter') {
+/**
+ * Best effort: the subscriber is already saved in D1, so mail or sync failures never fail the signup.
+ * With `download` (a PDF asked for with the email) the PDF goes in the mail: instead of the gift welcome for a new
+ * contact, and as a single delivery mail, outside the sequence, for a contact who was already in the list.
+ */
+export async function deliverWelcome(env: NewsletterEnvironment, fetcher: Fetcher, origin: string, subscriber: { id: string; email: string; unsubscribeToken: string; created: boolean }, variant: 'newsletter' | 'account' = 'newsletter', download?: Descarga) {
   if (!env.RESEND_API_KEY?.trim()) { console.warn('newsletter_delivery', { reason: 'no_resend_key' }); return { sent: false, synced: false }; }
   let synced = false, sent = false, newContact = subscriber.created;
   // Sanitized diagnostics: Resend HTTP statuses and error class names only, never keys or addresses.
@@ -260,23 +331,24 @@ export async function deliverWelcome(env: NewsletterEnvironment, fetcher: Fetche
       trace.contact = `${created.status}/${updated.status}/${joined.status}`;
     }
   } catch (error) { synced = false; trace.contact = errorName(error); }
-  if (!newContact) return { sent, synced };
+  if (!newContact && !download) return { sent, synced };
   try {
-    const mail = variant === 'account' ? accountWelcomeEmail(origin, subscriber.unsubscribeToken) : welcomeEmail(origin, subscriber.unsubscribeToken);
+    const mail = variant === 'account' ? accountWelcomeEmail(origin, subscriber.unsubscribeToken) : download ? downloadEmail(origin, subscriber.unsubscribeToken, download) : welcomeEmail(origin, subscriber.unsubscribeToken);
     const response = await resend(env, fetcher, '/emails', {
       method: 'POST',
-      idempotencyKey: `${variant === 'account' ? 'account' : 'newsletter'}-welcome/${subscriber.id}`,
+      // A known contact gets each PDF once a day at most (Resend keeps idempotency keys for 24 hours).
+      idempotencyKey: newContact ? `${variant === 'account' ? 'account' : 'newsletter'}-welcome/${subscriber.id}` : `newsletter-download/${subscriber.id}/${download!.key}`,
       body: {
         from: NEWSLETTER_FROM, to: [subscriber.email], subject: mail.subject, html: mail.html, text: mail.text,
         headers: { 'List-Unsubscribe': `<${mail.leave}>`, 'List-Unsubscribe-Post': 'List-Unsubscribe=One-Click' },
-        tags: [{ name: 'category', value: variant === 'account' ? 'account_welcome' : 'newsletter_welcome' }],
+        tags: [{ name: 'category', value: variant === 'account' ? 'account_welcome' : download ? 'newsletter_download' : 'newsletter_welcome' }],
       },
     });
     sent = response.ok;
     trace.mail = response.status;
   } catch (error) { sent = false; trace.mail = errorName(error); }
-  // Only after the welcome went out: the automation sends the rest of the sequence to this contact.
-  if (sent) {
+  // Only after the welcome went out: the automation sends the rest of the sequence to this contact (never twice).
+  if (sent && newContact) {
     try {
       const started = await resend(env, fetcher, '/events/send', { method: 'POST', idempotencyKey: `newsletter-nurture/${subscriber.id}`, body: { event: NURTURE_EVENT, email: subscriber.email, payload: { source: variant } } });
       if (!started.ok) console.warn('newsletter_nurture', { status: started.status });

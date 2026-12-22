@@ -1,6 +1,8 @@
 import InlineProOffer from "../../../marketing/InlineProOffer";
 import Link from "next/link";
 import { EleNewsletterInline } from "../../PopularLinks";
+import PdfDoor from "../../../descargas/PdfDoor";
+import { descargaForPath } from "../../../descargas/data";
 import { notFound } from "next/navigation";
 import { ListoParaClase, Respuesta } from "../../ListoParaClase";
 import { guiaExtractable } from "../../listo-para-clase";
@@ -54,6 +56,8 @@ export default async function GuiaPage({ params }: Props) {
   const preview = elePreviewLesson(page.lessonIds);
   const respuesta = guiaRespuestas[page.slug];
   const frescura = guiaFrescura[page.slug];
+  const door = descargaForPath(page.path);
+  const topDoor = door.top ? door : undefined;
   const extract = guiaExtractable(page, respuesta);
   const words = page.sections.reduce((sum, section) => sum + blockWords(section.blocks) + (section.subsections ?? []).reduce((n, sub) => n + blockWords(sub.blocks), 0), 0);
   const minutes = Math.max(3, Math.round(words / 220));
@@ -97,7 +101,9 @@ export default async function GuiaPage({ params }: Props) {
             <CatalogFact className={gd.lead} />
             </div>
           </section>
-          <InlineProOffer path={page.path} />
+          {/* 2026-12-22: where the PDF is this guide on paper (Navidad, Reyes, año nuevo) the email form takes the slot under
+              the hero and the US$1 pass comes after the email; the other guides keep the pass card here and the PDF at the end. */}
+          {topDoor ? <div className={print.noPrint}><PdfDoor source={page.path} item={topDoor} top /></div> : <InlineProOffer path={page.path} />}
 
           {frescura ? (
             <section className={gd.card} id="resumen" aria-labelledby="resumen-title">

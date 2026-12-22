@@ -31,3 +31,12 @@ export function demandLessons(demand: Demand): Lesson[] {
 }
 
 export const demandCount = (demand: Demand): number => demandLessons(demand).length;
+
+/**
+ * 2026-12-22: the exercise pages get the most Google clicks, from teachers who want something to print, and the
+ * card under their hero sold «clases para proyectar». Every grammar class has its full-topic PDF (theory, vocabulary,
+ * exercises and answers; tests/grammar-pdf), which is PRO and opens with the US$1 pass: that is what the card names
+ * there. Spanish pages only.
+ */
+export const wantsTopicPdf = (path: string): boolean => /^\/material-ele\/ejercicio\/|^\/descargas\/cuaderno-de-ejercicios/.test(path.toLowerCase());
+export const grammarClassCount = lessons.filter((lesson) => lesson.category === "Gramática").length;

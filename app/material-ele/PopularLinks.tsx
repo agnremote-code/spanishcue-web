@@ -1,8 +1,7 @@
 import Link from "next/link";
-import { GiftPitch, GiftSignupForm } from "../newsletter/GiftSignup";
+import PdfDoor from "../descargas/PdfDoor";
 import { Section } from "../growth/components";
 import styles from "../growth/growth.module.css";
-import gift from "../newsletter/newsletter.module.css";
 
 /** The Material ELE pages teachers open most (Search Console, 2026-11-25), linked from every bank, exercise and conjugation page. */
 const popular = [
@@ -36,13 +35,11 @@ export function ElePopularLinks({ current }: { current?: string }) {
   );
 }
 
-/** Inline newsletter signup (same gift offer as the popup) for pages where readers practise. */
-export function EleNewsletterInline({ source, topic }: { source: string; topic?: string }) {
-  return (
-    <section className={gift.card} aria-label="Newsletter de SpanishCue" style={{ margin: "34px 0 0" }}>
-      <GiftPitch topic={topic} />
-      <img className={gift.mascot} src="/brand/mascot/pointing.webp" alt="" width={140} height={186} loading="lazy" />
-      <GiftSignupForm source={source} />
-    </section>
-  );
+/**
+ * Inline email form for pages where readers practise. Until 2026-12-22 it offered the gift class («Desbloquea gratis
+ * una clase PRO») and about 1 visitor in 60 left an email; the one page that gave a PDF got 1 in 4. Now it gives the
+ * PDF that matches the page (app/descargas/data.ts → descargaForPath), and the gift class opens right after.
+ */
+export function EleNewsletterInline({ source }: { source: string }) {
+  return <PdfDoor source={source} />;
 }

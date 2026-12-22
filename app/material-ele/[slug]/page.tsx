@@ -122,7 +122,7 @@ export default async function ElePage({ params }: Props) {
             <EleActivities activities={page.activities} />
           </Section>
 
-          <div className={print.noPrint}><EleNewsletterInline source={page.path} topic={page.kind === "topic" ? page.label.toLowerCase() : undefined} /></div>
+          <div className={print.noPrint}><EleNewsletterInline source={page.path} /></div>
 
           {page.exercise ? (
             <Section id="ejercicio" title={page.exercise.title} intro={exercisePreview ? `Las primeras ${exercisePreview.items.length} de ${page.exercise.items.length} frases. Las ${page.exercise.items.length}, con corrección automática y ficha en PDF, están en la página del ejercicio.` : undefined}>
