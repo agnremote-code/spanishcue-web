@@ -2,7 +2,7 @@ import type { YearReview } from './review';
 
 /** Fictional answers for the «Ver ejemplo» mode of /admin/balance (never stored, clearly labelled). */
 const base: YearReview = {
-  name: '', email: '', level: '', time: '', mood: 0, word: '', progress: -1, skills: {}, highlights: [], proud: '', hardest: '',
+  name: '', level: '', time: '', mood: 0, word: '', progress: -1, skills: {}, highlights: [], proud: '', hardest: '',
   classes: {}, style: {}, grammar: {}, goals: [], goalText: '', targetLevel: '', frequency: '', improve: {}, improveText: '', message: '', recommend: -1,
 };
 export const sampleReviews: YearReview[] = [

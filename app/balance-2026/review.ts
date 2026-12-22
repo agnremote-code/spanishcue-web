@@ -7,7 +7,6 @@ import {
 /** One student's answers, as stored (JSON) and read by the owner summary. */
 export type YearReview = {
   name: string;
-  email: string;
   level: string;
   time: string;
   mood: number;
@@ -61,8 +60,6 @@ export function cleanReview(input: unknown): YearReview {
   const value = obj(input);
   const name = text(value.name, 80);
   if (!name) throw new ReviewError('Escribe tu nombre para que Ale sepa que eres tú.');
-  const email = text(value.email, 254).toLowerCase();
-  if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) throw new ReviewError('Revisa tu email (o déjalo vacío).');
   const feels = keysOf(FEELS), wants = keysOf(WANTS);
   const classes: YearReview['classes'] = {};
   for (const type of CLASS_TYPES) {
@@ -84,7 +81,7 @@ export function cleanReview(input: unknown): YearReview {
   const mood = typeof value.mood === 'number' && Number.isInteger(value.mood) && value.mood >= 1 && value.mood <= 5 ? value.mood : 0;
   const recommend = typeof value.recommend === 'number' && Number.isInteger(value.recommend) && value.recommend >= 0 && value.recommend <= 10 ? value.recommend : -1;
   return {
-    name, email,
+    name,
     level: pick(value.level, LEVELS),
     time: pick(value.time, keysOf(TIME_WITH_ALE)),
     mood,
@@ -125,7 +122,7 @@ export async function readReviewRequest(request: Request): Promise<{ key: string
 /** Idempotent: a retried send with the same browser key keeps the first row. */
 export async function saveReview(db: D1Database, key: string, review: YearReview, now = Date.now()) {
   await db.prepare('INSERT OR IGNORE INTO student_year_reviews (id, year, student_name, student_email, payload, created_at) VALUES (?, ?, ?, ?, ?, ?)')
-    .bind(key, BALANCE_YEAR, review.name, review.email || null, JSON.stringify(review), Math.floor(now / 1000)).run();
+    .bind(key, BALANCE_YEAR, review.name, null, JSON.stringify(review), Math.floor(now / 1000)).run();
   return { ok: true };
 }
 

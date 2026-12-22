@@ -11,14 +11,14 @@ type Topic = { code: string; level: Level; category: string; title: string; intr
 const topics = topicsData as Topic[];
 type Lang = 'es' | 'en';
 type Review = {
-  name: string; email: string; level: string; time: string; mood: number; word: string; progress: number;
+  name: string; level: string; time: string; mood: number; word: string; progress: number;
   skills: Record<string, number>; highlights: string[]; proud: string; hardest: string;
   classes: Record<string, { feel?: string; want?: string }>; style: Record<string, string>;
   grammar: Record<string, number>; goals: string[]; goalText: string; targetLevel: string; frequency: string;
   improve: Record<string, string>; improveText: string; message: string; recommend: number;
 };
 const EMPTY: Review = {
-  name: '', email: '', level: '', time: '', mood: 0, word: '', progress: -1, skills: {}, highlights: [], proud: '', hardest: '',
+  name: '', level: '', time: '', mood: 0, word: '', progress: -1, skills: {}, highlights: [], proud: '', hardest: '',
   classes: {}, style: {}, grammar: {}, goals: [], goalText: '', targetLevel: '', frequency: '', improve: {}, improveText: '', message: '', recommend: -1,
 };
 const DRAFT = 'spanishcue-balance-2026';
@@ -142,8 +142,6 @@ export default function BalanceForm() {
         {step === 1 && <Card kicker="01" title={{ es: '¡Hola! Empecemos por ti', en: "Hi! Let's start with you" }} lang={lang}>
           <label className="bal-field"><span>{t({ es: 'Tu nombre', en: 'Your name' })} *</span>
             <input autoFocus value={review.name} maxLength={80} onChange={event => set('name', event.target.value)} placeholder={t({ es: 'Como te llamo en clase', en: 'What I call you in class' })} /></label>
-          <label className="bal-field"><span>{t({ es: 'Tu email (opcional)', en: 'Your email (optional)' })}</span>
-            <input type="email" value={review.email} maxLength={254} onChange={event => set('email', event.target.value)} placeholder="nombre@email.com" /></label>
           <Question lang={lang} label={{ es: '¿En qué nivel sientes que estás hoy?', en: 'What level do you feel you are at today?' }}>
             <div className="bal-levels">{LEVELS.map(level => <button type="button" key={level} className={review.level === level ? 'is-on' : ''}
               onClick={() => { set('level', level); setGrammarLevel(level === 'A0' ? 'A1' : level); }}><b>{level}</b><small>{t(LEVEL_LABELS[level])}</small></button>)}</div>

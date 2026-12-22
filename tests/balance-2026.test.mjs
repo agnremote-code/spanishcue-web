@@ -35,7 +35,7 @@ test('every grammar-course unit is in the form, each with a student intro', asyn
 
 test('answers are cleaned: unknown keys dropped, numbers bounded, name required', () => {
   assert.throws(() => m.cleanReview({ name: '  ' }), /nombre/);
-  assert.throws(() => m.cleanReview({ name: 'Ana', email: 'nope' }), /email/);
+  assert.equal('email' in m.cleanReview({ name: 'Ana', email: 'ana@example.com' }), false);
   const review = m.cleanReview({
     name: '  Ana   López ', level: 'B1', mood: 9, progress: 140, skills: { speaking: 55.4, hack: 3 }, grammar: { G050: -5, G999: 50, G048: 'x' },
     classes: { worlds3d: { feel: 'love', want: 'more' }, evil: { feel: 'love' }, grammar: { feel: 'bad' } }, style: { pace: 'faster', corrections: 'never' },
