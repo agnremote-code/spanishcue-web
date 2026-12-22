@@ -194,7 +194,6 @@ export function buildNavidad(scene: THREE.Scene, opts: { low: boolean; shadows: 
   const warmTiles = real ? surface('large_floor_tiles_02', '#c8a888') : std('#a88a6a', 0.9);
   const cobbles = real ? surface('cobblestone_floor_04', '#a8a0a0') : std('#8a8480', 0.92);
   const grass = real ? surface('leafy_grass', '#7a8a5a') : std('#4a6a3a', 0.98);
-  const plaster = real ? surface('plastered_wall_04', '#ffffff') : std('#e8dcc8', 0.92);
   const brick = real ? surface('red_brick_03', '#c88a6a') : std('#a8583a', 0.85);
   const wood = real ? surface('wood_planks', '#8a6a4a') : std('#7a5a3a', 0.8);
   const darkWood = real ? surface('wood_table_001', '#6a4a30') : std('#5a3a22', 0.75);
