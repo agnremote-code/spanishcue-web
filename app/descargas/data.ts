@@ -2,6 +2,12 @@
  * Descargas CC BY con captura de email (plan SEO 2026-12-08, nivel 5 punto 18). The PDFs are built from the
  * site's own data (scripts/descargas/). The email goes to the existing newsletter (/api/newsletter → D1 +
  * Resend segment «SpanishCue · Newsletter profes ELE»), tagged with the source path of the download page.
+ *
+ * 2026-12-22 («PDF, después clase, después pago»): GSC 28 d gave 2.157 clicks and not one sale from Google. The only
+ * page that turned visitors into contacts was a PDF for an email (/descargas/material-ele-de-navidad: 522 clicks,
+ * 134 emails) while the other pages got about 27 emails from 1.620 clicks with the «clase de regalo» block. So
+ * every page with that block now offers the PDF that matches what the visitor came for (descargaForPath), the
+ * screen after the email opens the gift class and shows the US$1 pass, and the PDF also arrives by email.
  */
 export const DESCARGAS_PATH = "/descargas";
 export const DESCARGAS_DATE = "2026-12-08";
@@ -23,6 +29,17 @@ export type Descarga = {
   keywords: string[];
   /** Fórmula 60 d (13/12): enlaces internos de la descarga a la guía y a las clases del mismo tema. */
   related?: { href: string; label: string; note: string }[];
+  /** Short name: funnel_events.variant is «pdf:<key>» for a lead that asked for this PDF (24 characters at most). */
+  key: string;
+  /** First page of the PDF, shown next to the email form (480 px wide WebP; 621 px tall for US Letter, 679 for A4). */
+  preview: string;
+  previewHeight: number;
+  /** The offer on other pages (PdfDoor): what the teacher takes away, in one line each. */
+  door: { title: string; lead: string };
+  /** Publication date when it is not DESCARGAS_DATE. */
+  date?: string;
+  /** The PDF is its guide on paper (seasonal material): the guide offers it right under the hero. */
+  top?: true;
 };
 
 export const descargas: Descarga[] = [
@@ -43,6 +60,10 @@ export const descargas: Descarga[] = [
       { question: "¿Sirven para clases particulares online?", answer: "Sí. Cada actividad incluye cómo hacerla en clase individual online y cómo adaptarla a un grupo." },
       { question: "¿Puedo compartir el PDF con otros profes?", answer: "Sí. La licencia Creative Commons BY 4.0 permite copiarlo, adaptarlo y compartirlo, también con fines comerciales, citando a SpanishCue." },
     ],
+    key: "actividades",
+    preview: "/descargas/preview-actividades.webp",
+    previewHeight: 621,
+    door: { title: "Llévate 35 actividades de conversación en PDF", lead: "Siete por nivel, de A1 a C2, con pasos, frase modelo, corrección y versión para clase online." },
     keywords: ["actividades de conversación ELE", "actividades de conversación por nivel", "actividades para hablar en clase de español PDF"],
   },
   {
@@ -62,6 +83,10 @@ export const descargas: Descarga[] = [
       { question: "¿Cómo las uso sin que la clase sea un interrogatorio?", answer: "Elige dos o tres por clase y repregunta con «¿por qué?» o «¿y entonces qué pasó?». Comparte también tu respuesta para que sea una conversación." },
       { question: "¿Puedo usarlas en mis materiales?", answer: "Sí, con licencia Creative Commons BY 4.0: cita a SpanishCue con un enlace." },
     ],
+    key: "preguntas",
+    preview: "/descargas/preview-preguntas.webp",
+    previewHeight: 621,
+    door: { title: "Llévate las 200 preguntas de conversación en PDF", lead: "De A1 a C2, numeradas para elegir rápido en clase, con un truco de repregunta para alargar cada respuesta." },
     keywords: ["preguntas de conversación en español", "preguntas de conversación ELE por nivel", "banco de preguntas de conversación PDF"],
   },
   {
@@ -81,6 +106,10 @@ export const descargas: Descarga[] = [
       { question: "¿Hay una versión con ejemplos?", answer: "Sí: la guía «Cómo preparar una clase de español en 10 minutos» tiene un ejemplo por nivel, de principiantes absolutos a C2." },
       { question: "¿Puedo traducirla o adaptarla?", answer: "Sí. La licencia Creative Commons BY 4.0 permite adaptarla citando a SpanishCue." },
     ],
+    key: "checklist",
+    preview: "/descargas/preview-checklist.webp",
+    previewHeight: 621,
+    door: { title: "Llévate la checklist para preparar una clase en 10 minutos", lead: "Una página para imprimir con 11 casillas: objetivo, material, conversación, plan B y cierre." },
     keywords: ["checklist clase ELE", "preparar una clase de español en 10 minutos", "plantilla para preparar clases de español"],
   },
   {
@@ -100,6 +129,11 @@ export const descargas: Descarga[] = [
       { question: "¿Cuántas actividades caben en una clase?", answer: "Tres en una clase de 45 minutos: una corta de entrada, una larga en el centro y una de cierre." },
       { question: "¿Hay una versión web?", answer: "Sí: la guía «Actividades de Navidad para clase de español» tiene las mismas ocho actividades con enlaces a la ficha completa de cada una." },
     ],
+    key: "navidad",
+    top: true,
+    preview: "/descargas/preview-navidad.webp",
+    previewHeight: 621,
+    door: { title: "Llévate las 8 actividades de Navidad en PDF", lead: "De A1 a B2, con nivel, minutos, objetivo y la frase para arrancar, más 7 datos de la Navidad hispana." },
     keywords: ["material ELE navidad", "material ELE de Navidad PDF", "actividades de Navidad para clase de español A1 B2"],
     related: [
       { href: "/material-ele/guia/actividades-de-navidad-para-clase-de-espanol", label: "Actividades de Navidad para clase de español", note: "La guía web con las mismas 8 actividades y la ficha completa de cada una (gratis)." },
@@ -108,7 +142,151 @@ export const descargas: Descarga[] = [
       { href: "/material-ele/guia/actividades-de-reyes-magos-en-clase-de-espanol", label: "Actividades de Reyes Magos en clase de español", note: "Para la primera clase de enero (gratis)." },
     ],
   },
+  {
+    slug: "material-ele-de-reyes-magos",
+    title: "Material ELE de Reyes Magos A1–B2 (PDF gratis)",
+    description: "Material ELE de Reyes Magos gratis en PDF: 8 actividades para la primera clase de enero, de A1 a B2, con objetivo, minutos y una sesión de 45 minutos. CC BY.",
+    h1: "Material ELE de Reyes Magos: 8 actividades A1–B2 (PDF gratis)",
+    answer: "Un PDF gratis de 2 páginas con 8 actividades del Día de Reyes para la primera clase de español de enero, de A1 a B2. Cada actividad dice nivel, minutos (de 8 a 12), objetivo gramatical y la frase para arrancar, y al final hay una sesión de 45 minutos. Licencia CC BY: puedes imprimirlo, adaptarlo y compartirlo.",
+    definition: "El material ELE de Reyes Magos es un cuadernillo de actividades sobre el Día de Reyes que hace hablar a los alumnos en la primera clase de español de enero, ordenado por nivel del MCER.",
+    file: "/descargas/material-ele-reyes-magos-a1-b2-spanishcue.pdf",
+    pages: 2,
+    og: "/descargas/og-reyes.jpg",
+    includes: ["8 actividades: 2 de A1–A2, 2 de A2, 1 de A2–B1, 2 de B1 y 1 de B2", "Objetivo gramatical y minutos de cada una", "Qué cambia de un nivel a otro", "España y América: perfecto o indefinido, roscón o rosca y quién trae los regalos", "Una sesión de 45 minutos para A2–B1"],
+    table: { head: ["Nivel", "Actividades"], rows: [["A1–A2", "¿Qué te trajeron los Reyes?, El regalo perfecto"], ["A2", "La carta a los Reyes, El roscón y la sorpresa"], ["A2–B1", "La cabalgata en imperfecto"], ["B1", "La carta en versión B1, Tres países, una fiesta"], ["B2", "¿Carbón o regalos?"]] },
+    faq: [
+      { question: "¿Sirve si mis alumnos no celebran Reyes?", answer: "Sí. «Tres países, una fiesta» compara las costumbres de México, Puerto Rico y España con la fiesta de invierno de cada alumno, sin dar nada por supuesto." },
+      { question: "¿Cuándo conviene usarlo?", answer: "En la primera clase de enero. Los Reyes llegan la noche del 5 al 6 de enero, así que el tema sigue vivo toda esa semana." },
+      { question: "¿Hay una versión web?", answer: "Sí: la guía «Actividades de Reyes Magos para clase de español» tiene las mismas ocho actividades con enlaces a la ficha y a la clase de cada una." },
+    ],
+    key: "reyes",
+    top: true,
+    preview: "/descargas/preview-reyes.webp",
+    previewHeight: 679,
+    door: { title: "Llévate las 8 actividades de Reyes en PDF", lead: "De A1 a B2, con nivel, minutos y objetivo de cada una, y una sesión de 45 minutos ya ordenada." },
+    date: "2026-12-22",
+    keywords: ["material ELE Reyes Magos", "actividades de Reyes Magos para clase de español PDF", "Día de Reyes en clase de ELE"],
+    related: [
+      { href: "/material-ele/guia/actividades-de-reyes-magos-en-clase-de-espanol", label: "Actividades de Reyes Magos para clase de español", note: "La guía web con las mismas 8 actividades y la ficha completa de cada una (gratis)." },
+      { href: "/gramatica/indefinido-e-imperfecto", label: "Indefinido e imperfecto: evento y contexto", note: "La clase interactiva para «La cabalgata en imperfecto». Con la cuenta gratis, sin tarjeta, se abre entera." },
+      { href: "/descargas/material-ele-de-ano-nuevo", label: "Material ELE de Año Nuevo", note: "8 actividades de propósitos para la misma semana, de A2 a C1 (PDF gratis)." },
+    ],
+  },
+  {
+    slug: "material-ele-de-ano-nuevo",
+    title: "Material ELE de Año Nuevo: propósitos A2–C1 (PDF gratis)",
+    description: "PDF gratis con 8 actividades de propósitos de año nuevo para clase de español, de A2 a C1, con errores típicos y una sesión de 45 minutos. Licencia CC BY.",
+    h1: "Propósitos de año nuevo: 8 actividades ELE A2–C1 (PDF gratis)",
+    answer: "Un PDF gratis de 2 páginas con 8 actividades de propósitos de año nuevo para clases de español, de A2 a C1. Cada una practica un punto, desde «ir a» + infinitivo hasta ojalá con subjuntivo, en 8 a 15 minutos. Incluye errores típicos, cuatro tradiciones de fin de año y una sesión de 45 minutos. Licencia CC BY.",
+    definition: "El material ELE de Año Nuevo es un cuadernillo de actividades sobre propósitos y balance del año que hace hablar a los alumnos en las primeras clases de español de enero, ordenado por nivel del MCER.",
+    file: "/descargas/material-ele-ano-nuevo-a2-c1-spanishcue.pdf",
+    pages: 2,
+    og: "/descargas/og-ano-nuevo.jpg",
+    includes: ["8 actividades: 1 de A2, 3 de A2–B1, 3 de B1 y 1 de B2–C1", "Qué cambia de un nivel a otro, de A2 a C1", "4 errores típicos al hablar de propósitos", "4 tradiciones de fin de año del mundo hispano", "Una sesión de 45 minutos para B1"],
+    table: { head: ["Nivel", "Actividades"], rows: [["A2", "«Este año voy a…»"], ["A2–B1", "«El balance del año», «Mi plan de estudio», «El horóscopo de la clase»"], ["B1", "«Dejar de, empezar a, volver a», «Si cumplo mi propósito…», «Ojalá este año…»"], ["B2–C1", "«¿Por qué fallan los propósitos?»"]] },
+    faq: [
+      { question: "¿Sirve para la última clase de diciembre?", answer: "Sí. «El balance del año» y «Este año voy a…» funcionan igual de bien antes de las fiestas; el resto encaja mejor en las primeras clases de enero." },
+      { question: "¿Qué gramática se practica?", answer: "Ir a + infinitivo, pretérito perfecto o indefinido, perífrasis (dejar de, empezar a, volver a), condicionales reales, futuro simple, ojalá con subjuntivo y futuro de probabilidad." },
+      { question: "¿Hay una versión web?", answer: "Sí: la guía «Propósitos de año nuevo: actividades para clase de español» tiene las mismas ocho actividades con enlaces a la ficha y a la clase de cada una." },
+    ],
+    key: "ano-nuevo",
+    top: true,
+    preview: "/descargas/preview-ano-nuevo.webp",
+    previewHeight: 679,
+    door: { title: "Llévate las 8 actividades de propósitos de año nuevo en PDF", lead: "De A2 a C1, con los errores típicos, cuatro tradiciones de fin de año y una sesión de 45 minutos ya ordenada." },
+    date: "2026-12-22",
+    keywords: ["propósitos de año nuevo ELE", "actividades de año nuevo para clase de español PDF", "material ELE año nuevo"],
+    related: [
+      { href: "/material-ele/guia/propositos-de-ano-nuevo-actividades-ele", label: "Propósitos de año nuevo: actividades para clase de español", note: "La guía web con las mismas 8 actividades y la ficha completa de cada una (gratis)." },
+      { href: "/material-ele/ejercicio/futuro", label: "Ejercicio de futuro: ir a, presente o futuro simple", note: "20 frases con soluciones para después de «El horóscopo de la clase» (gratis)." },
+      { href: "/descargas/material-ele-de-reyes-magos", label: "Material ELE de Reyes Magos", note: "8 actividades del Día de Reyes para la misma semana, de A1 a B2 (PDF gratis)." },
+    ],
+  },
+  {
+    slug: "comprension-auditiva-audios-con-preguntas",
+    title: "Comprensión auditiva ELE: 12 audios con preguntas (PDF gratis)",
+    description: "PDF gratis con las hojas de 12 audios de comprensión auditiva en español, de A1 a B1: preguntas, soluciones, transcripción y conversación. Licencia CC BY.",
+    h1: "Comprensión auditiva: 12 audios con preguntas A1–B1 (PDF gratis)",
+    answer: "Un PDF gratis de 9 páginas para trabajar 12 audios cortos de comprensión auditiva en español, cuatro por nivel de A1 a B1. Cada audio dura entre 22 y 46 segundos y trae cuatro preguntas de opción múltiple, tres preguntas para conversar, las soluciones y la transcripción completa. Los audios se escuchan gratis en SpanishCue. Licencia CC BY.",
+    definition: "El cuadernillo de comprensión auditiva es un conjunto de hojas de trabajo que acompaña a doce audios cortos en español con voces de distintos países, ordenado por nivel del MCER.",
+    file: "/descargas/comprension-auditiva-12-audios-a1-b1-spanishcue.pdf",
+    pages: 9,
+    og: "/descargas/og-escucha.jpg",
+    includes: ["12 hojas para el alumno: 4 de A1, 4 de A2 y 4 de B1", "4 preguntas de opción múltiple y 3 preguntas para conversar por audio", "Las soluciones de los 12 audios en una tabla", "La transcripción completa de cada audio, con el nombre de quien habla", "El enlace para escuchar cada audio gratis en el navegador"],
+    table: { head: ["Nivel", "Audios"], rows: [["A1", "¿Dónde está mi pasaporte?, El metro a Coyoacán, Primera vez con patines, La torta ahogada"], ["A2", "Dejé el banco por una mochila, La trajinera perdida, Boda en la gasolinera, El mole de la abuela"], ["B1", "Los efectos del turismo, La Guelaguetza de verdad, La casa amarilla, Chapala se seca"]] },
+    faq: [
+      { question: "¿Dónde están los audios?", answer: "En las páginas de comprensión auditiva de SpanishCue, por nivel (A1, A2 y B1). Se escuchan gratis en el navegador y el PDF enlaza cada uno." },
+      { question: "¿Cuánto dura la actividad con cada audio?", answer: "Unos quince minutos: primera escucha sin texto, las cuatro preguntas, segunda escucha con la transcripción y cinco minutos de conversación." },
+      { question: "¿De qué países son las voces?", answer: "De doce: Colombia, Costa Rica, Cuba, Ecuador, El Salvador, Estados Unidos, Honduras, México, Perú, Puerto Rico, Uruguay y Venezuela." },
+    ],
+    key: "escucha",
+    preview: "/descargas/preview-escucha.webp",
+    previewHeight: 679,
+    door: { title: "Llévate los 12 audios en un PDF: preguntas, soluciones y transcripción", lead: "Una hoja por audio para el alumno, de A1 a B1, con cuatro preguntas de comprensión y tres para conversar, más las soluciones y las transcripciones completas." },
+    date: "2026-12-22",
+    keywords: ["comprensión auditiva ELE PDF", "audios en español con preguntas", "ejercicios de comprensión auditiva A1 A2 B1"],
+    related: [
+      { href: "/material-ele/formatos/comprension-auditiva/a1", label: "Comprensión auditiva A1: audios con preguntas", note: "Los cuatro audios de A1 para escuchar en el navegador (gratis)." },
+      { href: "/material-ele/formatos/comprension-auditiva/a2", label: "Comprensión auditiva A2: audios con preguntas", note: "Los cuatro audios de A2 (gratis)." },
+      { href: "/material-ele/formatos/comprension-auditiva/b1", label: "Comprensión auditiva B1: audios con preguntas", note: "Los cuatro audios de B1 (gratis)." },
+      { href: "/latinoamerica-al-oido", label: "Latinoamérica al Oído", note: "Una clase de escucha completa, con voces regionales y 10 preguntas por país. Con la cuenta gratis, sin tarjeta, se abre entera." },
+    ],
+  },
+  {
+    slug: "cuaderno-de-ejercicios-ele",
+    title: "Cuaderno de ejercicios ELE con soluciones A1–C1 (PDF gratis)",
+    description: "PDF gratis con 51 ejercicios de español para extranjeros, de A1 a C1: 980 frases de gramática, vocabulario y ortografía con todas las soluciones. CC BY.",
+    h1: "Cuaderno de ejercicios ELE: 980 frases con soluciones (PDF gratis)",
+    answer: "Un PDF gratis de 30 páginas con 51 ejercicios de español para extranjeros, de A1 a C1: 980 frases para completar sobre gramática, vocabulario y ortografía, con todas las soluciones al final. Cada ejercicio entra entero en una página, así que se puede fotocopiar suelto. Licencia CC BY: puedes imprimirlo, adaptarlo y compartirlo citando a SpanishCue.",
+    definition: "El cuaderno de ejercicios ELE es una colección de ejercicios de rellenar huecos que repasa la gramática del español por temas, de A1 a C1, con las soluciones al final.",
+    file: "/descargas/cuaderno-de-ejercicios-ele-a1-c1-spanishcue.pdf",
+    pages: 30,
+    og: "/descargas/og-ejercicios.jpg",
+    includes: ["4 repasos cortos de 8 frases, uno por nivel de A1 a B2", "47 ejercicios por tema, de 20 a 22 frases cada uno", "Un índice con el nivel de cada ejercicio", "El solucionario completo, con la razón entre paréntesis donde suele haber dudas"],
+    table: { head: ["Empiezan en", "Algunos de los temas"], rows: [["A1", "Ser y estar, gustar, artículos, presente de indicativo, hay y estar, preposiciones de lugar"], ["A2", "Indefinido e imperfecto, por y para, imperativo, futuro, conectores, oraciones de relativo"], ["B1", "Subjuntivo, estilo indirecto, condicional, perífrasis verbales, verbos de cambio, oraciones concesivas"], ["B2", "Si hubiera sabido: pluscuamperfecto de subjuntivo y condicional compuesto"]] },
+    faq: [
+      { question: "¿Los ejercicios traen soluciones?", answer: "Sí. Las 980 soluciones están al final, numeradas por ejercicio, y muchas llevan entre paréntesis la razón o la alternativa que también vale." },
+      { question: "¿Puedo imprimir un solo ejercicio?", answer: "Sí. Ningún ejercicio queda partido entre dos páginas, así que basta con imprimir la página que lo contiene." },
+      { question: "¿Hay una versión para hacer en pantalla?", answer: "Sí: cada ejercicio tiene su página en SpanishCue, donde se pulsa cada frase para ver la solución." },
+    ],
+    key: "ejercicios",
+    preview: "/descargas/preview-ejercicios.webp",
+    previewHeight: 679,
+    door: { title: "Llévate el cuaderno de ejercicios en PDF: 980 frases con soluciones", lead: "51 ejercicios de gramática, vocabulario y ortografía, de A1 a C1. Cada uno entra entero en una página y el solucionario va al final." },
+    date: "2026-12-22",
+    keywords: ["ejercicios ELE con soluciones PDF", "cuaderno de ejercicios de español para extranjeros", "ejercicios de gramática española PDF"],
+    related: [
+      { href: "/material-ele/guia/ejercicios-ele-con-soluciones", label: "Ejercicios ELE con soluciones: por nivel y por tema", note: "La guía con el enlace a la página de cada ejercicio (gratis)." },
+      { href: "/gramatica/indefinido-e-imperfecto", label: "Indefinido e imperfecto: evento y contexto", note: "Una clase de gramática completa para proyectar. Con la cuenta gratis, sin tarjeta, se abre entera." },
+      { href: "/material-ele/fichas-gratis", label: "100 fichas ELE completas y gratis", note: "Fichas con soluciones por nivel, de A1 a C2, para imprimir o proyectar." },
+    ],
+  },
 ];
 
 export const descargaBySlug = new Map(descargas.map((item) => [item.slug, item]));
 export const descargaPath = (item: Descarga) => `${DESCARGAS_PATH}/${item.slug}`;
+/** The name a teacher reads on the button and in the email: the H1 without the «(PDF gratis)» tail. */
+export const descargaLabel = (item: Descarga) => item.h1.replace(/ \(PDF gratis\)$/, "");
+export const descargaDate = (item: Descarga) => item.date ?? DESCARGAS_DATE;
+/** Newest publication date, for the /descargas index. */
+export const DESCARGAS_UPDATED = descargas.map(descargaDate).sort().at(-1) ?? DESCARGAS_DATE;
+
+/**
+ * The PDF a page offers for an email: the one that matches what the visitor searched for. First match wins; grammar,
+ * exercise and conjugation pages (most of the Google clicks) fall through to the exercise workbook.
+ */
+const DOORS: [RegExp, string][] = [
+  [/reyes/, "material-ele-de-reyes-magos"],
+  [/ano-nuevo|nochevieja/, "material-ele-de-ano-nuevo"],
+  [/navidad/, "material-ele-de-navidad"],
+  [/comprension-auditiva|escucha|listening/, "comprension-auditiva-audios-con-preguntas"],
+  [/^\/material-ele\/(preguntas|vocabulario|cultura)(\/|$)|preguntas-de-conversacion|conversation-questions/, "banco-de-200-preguntas-de-conversacion"],
+  [/^\/material-ele\/(actividad|funciones)(\/|$)|conversacion|roleplays|juegos-|alumno-de-espanol-que-no-habla/, "35-actividades-de-conversacion-por-nivel"],
+  [/preparar-una-clase|clase-de-prueba|como-dar-clases|primera-clase/, "checklist-clase-ele-en-10-minutos"],
+];
+export const DEFAULT_DOOR_SLUG = "cuaderno-de-ejercicios-ele";
+export function descargaForPath(path: string): Descarga {
+  const clean = path.toLowerCase().split(/[?#]/)[0];
+  const slug = DOORS.find(([pattern]) => pattern.test(clean))?.[1] ?? DEFAULT_DOOR_SLUG;
+  return descargaBySlug.get(slug) ?? descargas[0];
+}

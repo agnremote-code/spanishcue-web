@@ -20,7 +20,7 @@ for(const [path,h1,items] of [['/indicativo-o-subjuntivo','¿Indicativo o subjun
  const choices=d.querySelectorAll('[role="group"]');assert.equal(choices.length,items);
  for(const g of choices)assert.equal(g.querySelectorAll('button').length,2);
  assert.equal(d.querySelectorAll('details').length>=items,true,'every sentence keeps its solution without JavaScript');
- assert.ok(d.querySelector('section[aria-label="Newsletter de SpanishCue"] input[type="email"]'));
+ assert.ok(d.querySelector('section[data-pdf-door] input[type="email"]'));
  if(path==='/indicativo-o-subjuntivo')assert.ok(d.querySelectorAll('a[href^="/indicativo-o-subjuntivo/"]').length>=36);
  else assert.ok(d.querySelector('a[href^="/conjugacion/"]'),'links the conjugation of its verbs');
 });

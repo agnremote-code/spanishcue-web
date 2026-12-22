@@ -8,7 +8,8 @@ import { EleBuyBand, ElePageDates, EleTopbar, eleMetadata } from "../../material
 import { Respuesta } from "../../material-ele/ListoParaClase";
 import { canonicalUrl } from "../../seo";
 import DownloadSignup from "../DownloadSignup";
-import { DESCARGAS_DATE, DESCARGAS_PATH, LICENSE_URL, descargaBySlug, descargaPath, descargas } from "../data";
+import { DESCARGAS_PATH, LICENSE_URL, descargaBySlug, descargaDate, descargaLabel, descargaPath, descargas } from "../data";
+import door from "../pdf-door.module.css";
 import styles from "../../growth/growth.module.css";
 import ele from "../../material-ele/material-ele.module.css";
 
@@ -23,12 +24,12 @@ export async function generateMetadata({ params }: Props) {
   return item ? { ...eleMetadata(descargaPath(item), item.title, item.description, item.og), keywords: item.keywords } : {};
 }
 
-const dates = { datePublished: DESCARGAS_DATE, dateModified: DESCARGAS_DATE };
-
 export default async function DescargaPage({ params }: Props) {
   const item = descargaBySlug.get((await params).slug);
   if (!item) notFound();
   const path = descargaPath(item);
+  const label = descargaLabel(item);
+  const dates = { datePublished: descargaDate(item), dateModified: descargaDate(item) };
   const crumbs = [{ name: "SpanishCue", href: "/" }, { name: "Descargas", href: DESCARGAS_PATH }, { name: item.h1, href: path }];
   const resource = {
     "@context": "https://schema.org",
@@ -45,7 +46,7 @@ export default async function DescargaPage({ params }: Props) {
     learningResourceType: "Material para el profesor",
     audience: { "@type": "EducationalAudience", educationalRole: "teacher" },
     publisher: { "@id": "https://spanishcue.com/#organization" },
-    datePublished: DESCARGAS_DATE,
+    datePublished: descargaDate(item),
   };
   return (
     <>
@@ -64,10 +65,14 @@ export default async function DescargaPage({ params }: Props) {
             <p className={styles.sectionIntro}><strong>Qué es:</strong> {item.definition}</p>
             <ElePageDates dates={dates} />
           </section>
-          <InlineProOffer path={path} />
-          <Section id="descargar" title="Recíbelo gratis" intro="Deja tu email y el PDF se descarga al instante. Lo usamos para la newsletter de SpanishCue para profes de ELE (una o dos veces al mes); puedes darte de baja cuando quieras.">
-            <div className={styles.panel}><DownloadSignup source={path} file={item.file} label={item.h1.replace(/ \(PDF gratis\)$/, "")} /></div>
+          <Section id="descargar" title="Recíbelo gratis" intro="Deja tu email y el PDF se descarga al instante; también te lo enviamos por email. Lo usamos para la newsletter de SpanishCue para profes de ELE (una o dos veces al mes); puedes darte de baja cuando quieras.">
+            <div className={`${door.door} ${door.top}`} data-pdf-door={item.key}>
+              <div className={door.copy}><DownloadSignup source={path} slug={item.slug} file={item.file} label={label} /></div>
+              <img className={door.preview} src={item.preview} alt={`Primera página de «${label}»`} width={480} height={item.previewHeight} />
+            </div>
           </Section>
+          {/* 2026-12-22: the PDF first; the US$1 pass card comes after the form (and inside it once the email is in). */}
+          <InlineProOffer path={path} />
           <Section id="incluye" title="Qué incluye">
             <ul>{item.includes.map((line) => <li key={line}>{line}</li>)}</ul>
           </Section>

@@ -1,11 +1,25 @@
 "use client";
+import Link from "next/link";
 import { useState, type FormEvent } from "react";
-import styles from "../newsletter/newsletter.module.css";
-import { rememberGiftPopup } from "../newsletter/GiftSignup";
+import CheckoutButton from "../acceso/CheckoutButton";
+import { trackMarketingEvent } from "../marketing/analytics";
 import { signupOrigin } from "../marketing/signup-origin-client";
+import { rememberGiftPopup } from "../newsletter/GiftSignup";
+import { GIFT_LESSON_LEVEL, GIFT_LESSON_PATH, GIFT_LESSON_TITLE } from "../newsletter/gift";
+import styles from "../newsletter/newsletter.module.css";
+import { DAY_PASS_CENTS, DAY_PASS_HOURS, SITE_CLASS_COUNT, annualCentsAt, dollars, usd } from "../site-facts";
+import door from "./pdf-door.module.css";
 
-/** Email → download link. Same newsletter endpoint and consent as the gift class (lead lands in the ELE segment). */
-export default function DownloadSignup({ source, file, label }: { source: string; file: string; label: string }) {
+/**
+ * Email → PDF. Same newsletter endpoint and consent as the gift class (the lead lands in the ELE segment); `slug`
+ * tells the API which PDF to send by email.
+ *
+ * 2026-12-22: until now the screen after the email was a dead end (one download link), and none of the 140 people
+ * who downloaded a PDF ever opened a class. Now it gives three steps in order: the PDF, the gift class (already
+ * open in this browser, no account needed) and the US$1 pass in one click. The pass card reuses `inline-pro-offer`,
+ * so visitors with PRO and a teacher's students never see it.
+ */
+export default function DownloadSignup({ source, slug, file, label }: { source: string; slug: string; file: string; label: string }) {
   const [state, setState] = useState<"idle" | "sending" | "done">("idle");
   const [error, setError] = useState("");
   async function submit(event: FormEvent<HTMLFormElement>) {
@@ -16,22 +30,43 @@ export default function DownloadSignup({ source, file, label }: { source: string
       const response = await fetch("/api/newsletter", {
         method: "POST",
         headers: { "content-type": "application/json" },
-        body: JSON.stringify({ email: data.get("email"), consent: data.get("consent") === "on", website: data.get("website"), source, origin: signupOrigin() }),
+        body: JSON.stringify({ email: data.get("email"), consent: data.get("consent") === "on", website: data.get("website"), source, download: slug, origin: signupOrigin() }),
       });
       const body = (await response.json().catch(() => ({}))) as { message?: string };
       if (!response.ok) { setError(body.message || "No pudimos guardar tu email. Inténtalo de nuevo."); setState("idle"); return; }
       rememberGiftPopup("joined");
+      trackMarketingEvent("cta_click", { placement: "pdf_door", cta_type: "lead_submitted", destination: slug });
       setState("done");
     } catch {
       setError("No hay conexión. Inténtalo de nuevo."); setState("idle");
     }
   }
-  if (state === "done") return (
-    <div className={styles.done} role="status">
-      <p className={styles.lesson}>¡Listo! Tu descarga está aquí. Si es tu primera vez en la newsletter, también te llega por email una clase PRO de regalo.</p>
-      <a className={styles.open} href={file} download>Descargar {label} (PDF)</a>
-    </div>
-  );
+  if (state === "done") {
+    const annual = annualCentsAt();
+    return (
+      <div className={styles.done} role="status">
+        <p className={styles.lesson}>¡Listo! Tu PDF está aquí y también te lo enviamos por email.</p>
+        <a className={`${styles.open} ${door.download}`} href={file} download onClick={() => trackMarketingEvent("cta_click", { placement: "pdf_door", cta_type: "pdf_download", destination: slug })}>Descargar {label} (PDF)</a>
+        <div className={door.next}>
+          <p className={door.nextTitle}>Tu clase de regalo ya está abierta en este navegador</p>
+          <p className={door.nextBody}>«{GIFT_LESSON_TITLE}» · {GIFT_LESSON_LEVEL}. Una clase completa para proyectar: explicación, audio, práctica con corrección y conversación.</p>
+          <a className={door.nextLink} href={GIFT_LESSON_PATH} onClick={() => trackMarketingEvent("cta_click", { placement: "pdf_door", cta_type: "gift_class", destination: GIFT_LESSON_PATH })}>Abrir la clase de regalo →</a>
+        </div>
+        <section className="inline-pro-offer pdf-next-offer" aria-label="Pase de 24 horas" data-placement="post_download">
+          <div>
+            <h3>¿Quieres ver todo lo demás antes de decidir?</h3>
+            <p>{SITE_CLASS_COUNT} clases interactivas listas para proyectar, y cada tema de gramática con su PDF completo para imprimir. Ábrelas todas {DAY_PASS_HOURS} horas por {dollars(DAY_PASS_CENTS)}: pago único, no se renueva.</p>
+          </div>
+          <div className="inline-pro-offer-actions">
+            {/* After paying, /pro/claim binds the pass to the account (or creates it). */}
+            <CheckoutButton signedIn={false} returnTo="/pase/gracias" only="daypass" inlineConsent placement="post_download" label={`Abrir todo ${DAY_PASS_HOURS} h · ${dollars(DAY_PASS_CENTS)} · sin suscripción`} />
+            <Link href="/pricing#anual" data-placement="post_download_annual">o todo el año por {usd(annual, "es")} ({usd(Math.round(annual / 12), "es")}/mes) →</Link>
+            <small>Al pagar pides acceso inmediato y aceptas que, al empezar a usarlo, pierdes el derecho de desistimiento de 14 días.</small>
+          </div>
+        </section>
+      </div>
+    );
+  }
   return (
     <form className={styles.form} onSubmit={submit}>
       <label className={styles.honeypot} aria-hidden="true">Sitio web<input name="website" tabIndex={-1} autoComplete="off" /></label>

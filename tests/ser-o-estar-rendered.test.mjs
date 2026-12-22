@@ -16,7 +16,7 @@ for(const [path,h1,items] of [['/ser-o-estar','¿Ser o estar? Usos y ejercicios'
  assert.ok([...d.querySelectorAll('script[type="application/ld+json"]')].some(s=>s.textContent.includes('FAQPage')));
  const groups=d.querySelectorAll('[role="group"]');assert.equal(groups.length,items);
  for(const g of groups)assert.equal(g.querySelectorAll('button').length,2);
- assert.ok(d.querySelector('section[aria-label="Newsletter de SpanishCue"] input[type="email"]'));
+ assert.ok(d.querySelector('section[data-pdf-door] input[type="email"]'));
  if(path==='/ser-o-estar')assert.ok(d.querySelectorAll('a[href^="/ser-o-estar/"]').length>=33);
 });
 test('an unknown slug is a 404 and the ser and estar verb pages link the family',async()=>{

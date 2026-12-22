@@ -82,12 +82,14 @@ export default async function TemaLevelRoute({ params }: Props) {
           <InlineProOffer path={page.path} />
           {preview ? <ElePreviewVideo lesson={preview} pathname={page.path} /> : null}
           {audios.length ? <EleFreeAudios audios={audios} pathname={page.path} title={audios.length > 1 ? `${audios.length} audios gratis de comprensión auditiva ${page.level}` : `Audio gratis de comprensión auditiva ${page.level}`} intro="Para escuchar ahora, sin registro: el audio, las preguntas con sus respuestas, preguntas para conversar y la transcripción." /> : null}
+          {/* 2026-12-22: after listening, the teacher wants the sheet on paper: the PDF door goes right under the audios. */}
+          {audios.length ? <EleNewsletterInline source={page.path} /> : null}
           {featured ? <EleFeaturedLesson lesson={featured} /> : null}
           <RewriteSections rewrite={rewrite} />
           <Section id="clases" title={`Clases de ${lower} para ${page.level}`} intro={page.order}>
             <EleLessonGrid lessons={lessons} compact={Boolean(rewrite)} />
           </Section>
-          <EleNewsletterInline source={page.path} topic={`${lower} ${page.level}`} />
+          {audios.length ? null : <EleNewsletterInline source={page.path} />}
           <EleFichaLinks lessonIds={page.lessonIds} name={`${lower} ${page.level}`} />
           {page.goals.length ? (
             <Section title={`Qué aprende un alumno de ${page.level}`} intro="Objetivos tomados de las propias clases.">

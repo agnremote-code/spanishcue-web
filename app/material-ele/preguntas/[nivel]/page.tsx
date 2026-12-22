@@ -5,6 +5,8 @@ import { Section } from "../../../growth/components";
 import { EleQuestions, eleMetadata } from "../../components";
 import { preguntasBySlug, preguntasPages } from "../../actividades";
 import { BancoFrame } from "../../banco-components";
+import { EleNewsletterInline } from "../../PopularLinks";
+import print from "../../print.module.css";
 import styles from "../../../growth/growth.module.css";
 
 type Props = { params: Promise<{ nivel: string }> };
@@ -22,6 +24,7 @@ export default async function PreguntasPage({ params }: Props) {
       <Section id="preguntas" title={`Las ${page.set.items.length} preguntas`} intro="Suben de dificultad dentro de la lista. Elige tres o cuatro por clase.">
         <EleQuestions sets={[page.set]} />
       </Section>
+      <div className={print.noPrint}><EleNewsletterInline source={page.path} /></div>
       <Section title="Otros niveles">
         <div className={styles.cardGrid}>
           {preguntasPages.filter((other) => other.slug !== page.slug).map((other) => <Link className={styles.levelCard} key={other.path} href={other.path}><em>{other.set.items.length} preguntas</em><b>Conversación {other.level}</b></Link>)}

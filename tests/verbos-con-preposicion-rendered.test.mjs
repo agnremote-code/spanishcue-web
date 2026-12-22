@@ -17,7 +17,7 @@ for(const [path,h1,items] of [['/verbos-con-preposicion','Verbos con preposició
  const groups=d.querySelectorAll('[role="group"]');assert.equal(groups.length,items);
  for(const g of groups)assert.equal(g.querySelectorAll('button').length,5);
  assert.ok(d.querySelectorAll('details').length>=items,'every sentence keeps its solution without JavaScript');
- assert.ok(d.querySelector('section[aria-label="Newsletter de SpanishCue"] input[type="email"]'));
+ assert.ok(d.querySelector('section[data-pdf-door] input[type="email"]'));
  if(path.endsWith('-con'))assert.ok(d.querySelector('a[href="/conjugacion/so%C3%B1ar"]'),'links the verb conjugation');
 });
 test('an unknown preposition page is a 404',async()=>{assert.equal((await fetch(origin+'/verbos-con-preposicion/nope')).status,404);});

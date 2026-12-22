@@ -91,7 +91,7 @@ export default async function TemaPageRoute({ params }: Props) {
             <EleLessonGrid lessons={lessons} compact={Boolean(rewrite)} />
           </Section>
 
-          <EleNewsletterInline source={page.path} topic={lower} />
+          <EleNewsletterInline source={page.path} />
           <EleFichaLinks lessonIds={page.lessonIds} name={lower} />
 
           {!rewrite && page.goals.length ? (

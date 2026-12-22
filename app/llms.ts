@@ -145,7 +145,7 @@ export function llmsTxt(): string {
     link("Banco de actividades ELE", ACTIVIDADES_PATH, "fichas, ejercicios con soluciones y preguntas de conversación"),
     link("Actividades de 10 minutos para clase de ELE", CORTAS_PATH, "actividades cortas de A1 a B2 para calentar, cerrar o rellenar una clase"),
     link("Presente de subjuntivo B1: ficha y secuencia de clase", "/material-ele/gramatica/presente-de-subjuntivo/b1", "ficha gratis, secuencia en cuatro pasos, errores frecuentes y tabla por niveles"),
-    link("Descargas gratis para profesores de ELE", DESCARGAS_PATH, `${descargas.length} PDF gratis con licencia CC BY: actividades, preguntas de conversación, checklist y material de Navidad`),
+    link("Descargas gratis para profesores de ELE", DESCARGAS_PATH, `${descargas.length} PDF gratis con licencia CC BY: cuaderno de 51 ejercicios con soluciones, hojas de 12 audios de comprensión auditiva, actividades y preguntas de conversación, checklist y material de Navidad, Reyes Magos y Año Nuevo`),
     link("Infografías ELE gratis", INFOGRAFIAS_PATH, `${infografias.length} infografías con licencia CC BY para descargar, imprimir o insertar en una web: mapa del sistema verbal y clase ELE en 10 pasos`),
     ...["A1", "A2", "B1"].filter((level) => freeAudioClips.some((clip) => clip.level === level)).map((level) => link(`Comprensión auditiva ${level}: audios gratis con preguntas`, `/material-ele/formatos/comprension-auditiva/${level.toLowerCase()}`, `${freeAudioClips.filter((clip) => clip.level === level).length} audios gratis sin registro, con preguntas, respuestas y transcripción, y clases de escucha ${level}`)),
     link("Índice completo de Material ELE", INDICE_PATH, "todas las páginas abiertas en una lista"),
