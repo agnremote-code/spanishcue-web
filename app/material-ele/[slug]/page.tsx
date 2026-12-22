@@ -18,6 +18,7 @@ import { isPrunedPath, livePath } from "../../seo-prune";
 import { temaGroupById, temaLevelsForTopic, temasByGroup, type TemaGroupId } from "../temas";
 import { EleFichaLinks } from "../ficha-links";
 import { fillCount, pageRewrites } from "../seo-rewrites";
+import { LECTURA_PATH, lecturaLevelBySlug, lecturas } from "../lecturas";
 import { RewriteSections } from "../rewrite-components";
 import styles from "../../growth/growth.module.css";
 import PrintButton from "../PrintButton";
@@ -73,6 +74,7 @@ export default async function ElePage({ params }: Props) {
   const preview = elePreviewLesson(page.lessonIds);
   const levelPages = temaLevelsForTopic(page.slug).filter((level) => !isPrunedPath(level.path));
   const ejercicio = ejercicioBySlug.get(page.slug);
+  const lectura = page.kind === "level" ? lecturaLevelBySlug.get(page.slug) : undefined;
   // A long topic exercise lives in full on its own page (the one built for «ejercicios de …» searches);
   // the guide shows the first sentences so the two pages are not duplicates of each other.
   const exercisePreview = page.kind === "topic" && ejercicio && page.exercise && page.exercise.items.length > 12 ? { ...page.exercise, items: page.exercise.items.slice(0, 8) } : undefined;
@@ -179,6 +181,8 @@ export default async function ElePage({ params }: Props) {
               {teachingGuidesForTopic(page.slug).map((guide) => (
                 <p key={guide.path}>Guía para profesores: <Link className={styles.textLink} href={guide.path}>{guide.h1} →</Link></p>
               ))}
+              {lectura ? <p>Para leer en clase: <Link className={styles.textLink} href={lectura.path}>Comprensión lectora {lectura.level}: {lectura.texts.length} textos con preguntas y soluciones →</Link></p> : null}
+              {page.slug === "comprension-auditiva" ? <p>La otra destreza de comprensión: <Link className={styles.textLink} href={LECTURA_PATH}>Comprensión lectora por nivel: {lecturas.length} textos con preguntas y soluciones →</Link></p> : null}
               <EleTopicCards slugs={page.related} />
             </Section>
             <EleBuyBand path={page.path} trialReturnTo={heroClass?.lessonPath} />

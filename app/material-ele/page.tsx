@@ -15,6 +15,7 @@ import { FICHAS_PATH } from "./fichas";
 import { FICHAS_GRATIS_PATH, fichasGratis } from "./fichas-gratis";
 import { PLANTILLAS_PATH } from "./plantillas";
 import { ACTIVIDADES_PATH, actividadPages, ejercicioPages } from "./actividades";
+import { LECTURA_PATH, lecturaLevelPages, lecturas } from "./lecturas";
 import styles from "../growth/growth.module.css";
 import ele from "./material-ele.module.css";
 
@@ -97,6 +98,7 @@ export default function MaterialElePage() {
             <Link className={styles.secondaryButton} href={FICHAS_GRATIS_PATH}>{fichasGratis.length} fichas completas y gratis</Link>
             <Link className={styles.secondaryButton} href={FICHAS_PATH}>Fichas de gramática con soluciones</Link>
             <Link className={styles.secondaryButton} href={PLANTILLAS_PATH}>Plantillas para profesores en PDF</Link>
+            <Link className={styles.secondaryButton} href={LECTURA_PATH}>Comprensión lectora: {lecturas.length} textos con preguntas</Link>
           </Section>
 
           <Section id="temas" title="Actividades ELE por tema" intro="Los temas que más se buscan antes de preparar una clase: los usos difíciles de la gramática, la conversación y los juegos.">
@@ -147,6 +149,7 @@ export default function MaterialElePage() {
             <Link href="/material-ele/formatos/comprension-auditiva/a1">Comprensión auditiva A1</Link>
             <Link href="/material-ele/formatos/comprension-auditiva/a2">Comprensión auditiva A2</Link>
             <Link href="/material-ele/formatos/comprension-auditiva/b1">Comprensión auditiva B1</Link>
+            {lecturaLevelPages.map((page) => <Link key={page.path} href={page.path}>Comprensión lectora {page.level}</Link>)}
             <Link href="/material-ele/guia/materiales-para-ensenar-espanol">Materiales para enseñar español: guía</Link>
             <Link href="/conjugacion">Conjugación de más de 1.200 verbos</Link>
             <Link href="/sistema-verbal">Sistema verbal del español</Link>

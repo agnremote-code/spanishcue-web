@@ -1,0 +1,23 @@
+/* Comprensión lectora por nivel: the text reads like a page of a book, the tasks like a worksheet. */
+.text {
+  background: #fff; border: 1px solid var(--g-line); border-left: 5px solid var(--g-blue); border-radius: 16px;
+  padding: 22px 24px; font-size: 18px; line-height: 1.7; color: var(--g-ink);
+}
+.text p { margin: 0 0 12px; max-width: 72ch; }
+.text p:last-child { margin: 0; }
+.meta { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; padding: 0; list-style: none; }
+.meta li { font-size: 13px; font-weight: 700; padding: 5px 11px; border-radius: 999px; background: var(--g-paper); border: 1px solid var(--g-line); color: var(--g-blue-dark); }
+.task { margin-top: 26px; }
+.task h3 { margin: 0 0 6px; }
+.task > p { margin: 0 0 10px; color: var(--g-muted); }
+.trueFalse { margin: 0; padding-left: 22px; display: grid; gap: 12px; }
+.trueFalse summary { cursor: pointer; font-size: 14px; color: var(--g-muted); }
+.trueFalse details p { margin: 6px 0 0; color: var(--g-blue-dark); }
+.glossary { margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 8px 28px; }
+.glossary div { margin: 0; }
+.glossary dt { display: inline; font-weight: 800; }
+.glossary dd { display: inline; margin: 0; color: var(--g-muted); }
+.talk { margin: 0; padding-left: 22px; display: grid; gap: 6px; }
+.titles { margin: 0; padding-left: 18px; display: grid; gap: 4px; font-size: 14px; color: var(--g-muted); }
+@media (max-width: 640px) { .text { padding: 16px 16px; font-size: 17px; } }
+@media print { .text { border-color: #06152f; font-size: 12pt; line-height: 1.5; } }

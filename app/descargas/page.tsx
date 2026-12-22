@@ -7,7 +7,7 @@ import { DESCARGAS_DATE, DESCARGAS_PATH, DESCARGAS_UPDATED, descargaDate, descar
 import styles from "../growth/growth.module.css";
 
 const title = "Descargas gratis para profesores de ELE (PDF, CC BY) | SpanishCue";
-const description = `${descargas.length} PDF gratis para clase de español: ejercicios con soluciones, comprensión auditiva con preguntas, conversación por nivel y material de Navidad, Reyes y Año Nuevo.`;
+const description = `${descargas.length} PDF gratis para clase de español: ejercicios con soluciones, comprensión lectora y auditiva con preguntas, conversación por nivel y material de Navidad, Reyes y Año Nuevo.`;
 export const metadata = eleMetadata(DESCARGAS_PATH, title, description, "/descargas/og-descargas.jpg");
 const dates = { datePublished: DESCARGAS_DATE, dateModified: DESCARGAS_UPDATED };
 /** Newest first: the seasonal material and the last additions lead the page. */
@@ -26,7 +26,7 @@ export default function DescargasPage() {
           <section className={styles.hero}>
             <p className={styles.eyebrow}>PDF gratis · Creative Commons BY 4.0</p>
             <h1 className={styles.title}>Descargas gratis para profesores de ELE</h1>
-            <Respuesta text={`${descargas.length} PDF gratis de SpanishCue para preparar clases de español: un cuaderno de 51 ejercicios con soluciones, las hojas de 12 audios de comprensión auditiva, 35 actividades y 200 preguntas de conversación, una checklist para preparar una clase en 10 minutos y material de Navidad, Reyes Magos y Año Nuevo. Tienen licencia CC BY, así que puedes compartirlos y adaptarlos citando a SpanishCue.`} />
+            <Respuesta text={`${descargas.length} PDF gratis de SpanishCue para preparar clases de español: un cuaderno de 51 ejercicios con soluciones, 20 textos de comprensión lectora con preguntas, las hojas de 12 audios de comprensión auditiva, 35 actividades y 200 preguntas de conversación, una checklist para preparar una clase en 10 minutos y material de Navidad, Reyes Magos y Año Nuevo. Tienen licencia CC BY, así que puedes compartirlos y adaptarlos citando a SpanishCue.`} />
             <ElePageDates dates={dates} />
           </section>
           <div style={{ display: "grid", gap: 24, gridTemplateColumns: "repeat(auto-fit,minmax(280px,1fr))", marginBottom: 32 }}>
