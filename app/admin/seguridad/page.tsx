@@ -4,6 +4,7 @@ import { redirect } from "next/navigation";
 import Link from "next/link";
 import { ownerFromHeaders, signedInFromHeaders } from "../../access-policy";
 import { traceWatermark, WATERMARK_META } from "../../license-watermark";
+import { TRIAL_LAUNCH_SECONDS, trialLicensee } from "../../prueba/trial";
 import { DAILY_OPENS_ALERT_THRESHOLD, DAILY_WINDOW_DAYS, DEVICE_ALERT_THRESHOLD, DEVICE_WINDOW_DAYS, listSharingAlerts, type SharingAlert } from "../../../db/account-security";
 import "../../teachers.css";
 
@@ -17,10 +18,15 @@ async function trace(token: string): Promise<TraceResult> {
   if (!secret) return { state: "unavailable" };
   const rows = await env.DB.prepare("SELECT id, email FROM users").all<{ id: string; email: string }>();
   const accounts = rows.results ?? [];
-  const found = await traceWatermark(secret, token, accounts.map((row) => row.id));
+  // A free trial opened with an email only has no account: its pages carry the mark of that email's list entry
+  // (worker/index.ts). Only emails from the launch of the trial on can have one.
+  const leads = (await env.DB.prepare("SELECT id, email FROM newsletter_subscribers WHERE created_at >= ?")
+    .bind(new Date(TRIAL_LAUNCH_SECONDS * 1000).toISOString()).all<{ id: string; email: string }>()).results ?? [];
+  const found = await traceWatermark(secret, token, [...accounts.map((row) => row.id), ...leads.map((row) => trialLicensee(row.id))]);
   if (!found) return { state: "unknown" };
   const day = `${found.day.slice(6, 8)}/${found.day.slice(4, 6)}/${found.day.slice(0, 4)}`;
-  return { state: "found", email: accounts.find((row) => row.id === found.accountId)?.email ?? found.accountId, day };
+  const lead = leads.find((row) => trialLicensee(row.id) === found.accountId);
+  return { state: "found", email: lead ? `${lead.email} (prueba gratis por email, sin cuenta)` : accounts.find((row) => row.id === found.accountId)?.email ?? found.accountId, day };
 }
 
 export default async function SecurityAdmin({ searchParams }: { searchParams: Promise<{ marca?: string }> }) {
@@ -39,7 +45,7 @@ export default async function SecurityAdmin({ searchParams }: { searchParams: Pr
           <p>SOLO TÚ · SEGURIDAD</p>
           <h1>Rastrear una copia.</h1>
           <div>
-            Cada clase PRO que abre una cuenta lleva una marca invisible con la cuenta y el día. Si encuentras una copia,
+            Cada clase PRO que abre una cuenta, o un email en su prueba gratis, lleva una marca invisible con la cuenta y el día. Si encuentras una copia,
             busca en su código la etiqueta <code>{WATERMARK_META}</code> y pega aquí su valor (empieza por <code>v1.</code>).
           </div>
         </section>

@@ -1,5 +1,6 @@
 import { env } from "cloudflare:workers";
-import { accountIdFromHeaders, emailFromHeaders, fullAccessFromHeaders } from "../../../../access-policy";
+import { accountIdFromHeaders, emailFromHeaders } from "../../../../access-policy";
+import { paidAccessFromHeaders } from "../../../../prueba/trial";
 import { billingConfig, billingReadiness } from "../../../../billing-config";
 import { legalOperator } from "../../../../legal/operator";
 import { PACK_LEVELS, PACK_OFFER, packId, type PackLevel } from "../../../../lesson-packs";
@@ -17,7 +18,8 @@ export async function POST(request: Request) {
   if (request.headers.get("origin") !== new URL(request.url).origin) {
     return Response.json({ error: "Origen no válido." }, { status: 403, headers: noStore });
   }
-  if (fullAccessFromHeaders(request.headers)) {
+  // Paid or owner access only: during the free trial (app/prueba/trial.ts) buying stays open.
+  if (paidAccessFromHeaders(request.headers)) {
     return Response.json({ error: "Tu cuenta ya tiene acceso PRO a todas las clases." }, { status: 409, headers: noStore });
   }
   const billing = billingConfig(env);

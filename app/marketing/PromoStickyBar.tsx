@@ -1,6 +1,8 @@
 "use client";
 import { isStudentView } from "./student-view";
-import { DAY_PASS_CENTS, REGULAR_MONTHLY_CENTS, annualCentsAt, dollars, usd } from "../site-facts";
+import { TRIAL_DAYS } from "../prueba/trial";
+import { isTrialView, useTrialAvailable } from "../prueba/trial-client";
+import { DAY_PASS_CENTS, DAY_PASS_HOURS, REGULAR_MONTHLY_CENTS, annualCentsAt, dollars, usd } from "../site-facts";
 
 import { useEffect, useState } from "react";
 import { promoWeekActive } from "../promo-config";
@@ -19,11 +21,17 @@ const QUIET_PATHS = ["/material-ele/fichas-gratis", "/material-ele/fichas-para-p
  * plan as the second link; English pages go to /pricing (the pass page is Spanish only).
  * It appears once the reader has scrolled past the first screen or after 6 s, never over the
  * cookie banner, and a close lasts for the browser session.
+ * 2026-12-22 («7 días gratis sin tarjeta», app/prueba/trial.ts): a browser that never had the free trial is offered
+ * the trial first, with the pass as the second link; during a trial the bar stays away (the trial bar is on top);
+ * after it, the pass and the annual plan lead again.
  */
 export default function PromoStickyBar() {
   const [locale, setLocale] = useState<"es" | "en" | null>(null);
+  // No readable end of a trial in this browser: it can still take the 7 free days.
+  const trialOpen = useTrialAvailable();
   useEffect(() => {
     if (isStudentView()) return;
+    if (isTrialView()) return;
     const path = window.location.pathname;
     if (QUIET_PATHS.some((quiet) => path.startsWith(quiet))) return;
     const lang = document.querySelector("main[lang]")?.getAttribute("lang") || document.documentElement.lang || "es";
@@ -54,6 +62,17 @@ export default function PromoStickyBar() {
     try { window.sessionStorage.setItem(CLOSED_KEY, "1"); } catch { /* ignore */ }
     setLocale(null);
   };
+  if (trialOpen && !promo) {
+    return (
+      <aside className="promo-sticky-bar" aria-label={es ? "Prueba gratis de SpanishCue PRO" : "SpanishCue PRO free trial"}>
+        <p><b>{es ? `Todas las clases enteras, ${TRIAL_DAYS} días gratis` : `Every complete lesson, free for ${TRIAL_DAYS} days`}</b><span>{es
+          ? <>Sin tarjeta y sin renovación: solo pide tu email. ¿Solo un día? <a className="promo-sticky-secondary" href="/pase" onClick={() => trackMarketingEvent("cta_click", { placement: "seo_sticky_bar_pass", cta_type: "day_pass", destination: "/pase" })}>Pase de {DAY_PASS_HOURS} h por {dollars(DAY_PASS_CENTS, "es")}</a></>
+          : "No card and no renewal: it only asks for your email. Grammar, listening and conversation, A1 to C2."}</span></p>
+        <a href="/prueba" onClick={() => trackMarketingEvent("cta_click", { placement: es ? "seo_sticky_bar" : "seo_sticky_bar_en", cta_type: "trial", destination: "/prueba" })}>{es ? `Probar ${TRIAL_DAYS} días gratis →` : `Try ${TRIAL_DAYS} days free →`}</a>
+        <button type="button" onClick={close} aria-label={es ? "Cerrar" : "Close"}>×</button>
+      </aside>
+    );
+  }
   if (promo) {
     return (
       <aside className="promo-sticky-bar" aria-label="SpanishCue PRO">

@@ -12,6 +12,8 @@ import { Respuesta } from "../../material-ele/ListoParaClase";
 import { recursoPathForLesson } from "../../resource-seo";
 import { packIdForLesson, packLevelFromId, packPath, packPriceLabel } from "../../lesson-packs";
 import { monthlyLabel, passLabel, previewAnswer, previewCourseSchema, previewDescription, previewExamples, previewLesson, previewLessons, previewLevel } from "../data";
+import TrialLink from "../../prueba/TrialLink";
+import { TRIAL_DAYS } from "../../prueba/trial";
 import styles from "../../growth/growth.module.css";
 
 type Props = { params: Promise<{ id: string }> };
@@ -76,9 +78,16 @@ export default async function VistaPreviaPage({ params }: Props) {
           </div>
           <section className={styles.section} id="muro" data-muro>
             <h2>El resto de la clase es PRO</h2>
+            {/* «7 días gratis sin tarjeta» (owner, 2026-12-22; app/prueba/trial.ts). This page is the same HTML for every
+                visitor, so the trial is offered with `trial-cta` (hidden once the browser has or had a trial) and the
+                ended note and the pass as first button show with html.sc-trial-ended (app/marketing/marketing.css). */}
+            <p className={`${styles.sectionIntro} trial-cta`}><strong>Puedes abrirla entera gratis:</strong> la prueba de {TRIAL_DAYS} días abre esta clase y todas las demás, sin tarjeta. Solo pide tu email, no se renueva y no se cobra nada.</p>
+            <p className={`${styles.sectionIntro} trial-ended-note`}>Tu prueba gratis de {TRIAL_DAYS} días ya terminó.</p>
             <p className={styles.sectionIntro}>La clase completa, con toda la teoría, la práctica con corrección, el audio y la conversación, se abre con una cuenta PRO ({monthlyLabel}) o con el pase de 24 horas ({passLabel}).</p>
             <div className={styles.heroActions}>
-              <Link className={styles.primaryButton} href="/pase">Abrir con el pase de 24 h ({passLabel})</Link>
+              <TrialLink className={`${styles.primaryButton} trial-cta`} href={`/prueba?returnTo=${encodeURIComponent(path)}`} placement="preview_wall_trial">Probar {TRIAL_DAYS} días gratis, sin tarjeta</TrialLink>
+              <Link className={`${styles.secondaryButton} trial-cta`} href="/pase">Abrir con el pase de 24 h ({passLabel})</Link>
+              <Link className={`${styles.primaryButton} trial-ended-only`} href="/pase">Abrir con el pase de 24 h ({passLabel})</Link>
               {packLevel ? <Link className={styles.secondaryButton} href={packPath(packLevel)} data-pack-offer={packLevel}>{`Pack de gramática ${packLevel}: todas las clases del nivel (${packPriceLabel()})`}</Link> : null}
               <Link className={styles.secondaryButton} href="/pricing">Ver planes</Link>
               <Link className={styles.secondaryButton} href={returnTo}>Ya tengo cuenta</Link>

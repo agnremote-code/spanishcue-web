@@ -8,6 +8,7 @@ import { SITE_ORIGIN } from "../seo";
 import {
   FREE_PLAN_3D_WORLDS,
   FREE_PLAN_CLASSES,
+  FREE_TRIAL_DAYS,
   MONTHLY_CENTS,
   SITE_CLASS_COUNT,
   amount,
@@ -92,7 +93,7 @@ function buildFaq(annual: string) {
     },
     {
       question: "¿Cómo me formo mi propia opinión antes de pagar?",
-      answer: `Dando una clase. La cuenta gratis, sin tarjeta, incluye ${FREE_PLAN_CLASSES} clases completas, entre ellas la de indefinido e imperfecto, y ${FREE_PLAN_3D_WORLDS} mundo 3D.`,
+      answer: `Dando clases con ella una semana. La prueba gratis abre todas las clases durante ${FREE_TRIAL_DAYS} días, sin tarjeta y sin renovación; solo pide tu email. Después sigue la cuenta gratis, sin tarjeta, con ${FREE_PLAN_CLASSES} clases completas, entre ellas la de indefinido e imperfecto, y ${FREE_PLAN_3D_WORLDS} mundo 3D.`,
     },
     {
       question: "¿Cuánto cuesta si decido quedarme?",

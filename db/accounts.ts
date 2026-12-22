@@ -1,6 +1,7 @@
 import type { AccountAccess, AccessLevel, TeacherAccount } from "../app/account-types";
 import { TEACHER_LIBRARY_PRODUCT } from "../app/account-types";
 import { PRO_PRODUCT_CODE } from "../app/billing-config";
+import { TRIAL_GRANT_SOURCE } from "../app/prueba/trial";
 import {
   isOwnerUser,
   type FirebaseUser,
@@ -9,8 +10,9 @@ import {
 
 const FIREBASE_PROVIDER = "firebase";
 
-// A grant entitles full access when it is an owner/manual library grant, or a
-// billing grant whose backing subscription is a Live provider subscription.
+// A grant entitles full access when it is an owner/manual library grant, a
+// billing grant whose backing subscription is a Live provider subscription,
+// a paid day pass, or the account's free trial (always with an end).
 // access_grants has no environment column, so the environment comes from the
 // subscription the grant references (provider subscription ID). Sandbox
 // payments never unlock PRO.
@@ -33,7 +35,16 @@ const ENTITLED_GRANT_SQL = `(
     AND g.source_reference LIKE 'txn_%'
     AND g.expires_at IS NOT NULL
   )
+  OR (
+    g.product_code = '${PRO_PRODUCT_CODE}'
+    AND g.source = '${TRIAL_GRANT_SOURCE}'
+    AND g.expires_at IS NOT NULL
+  )
 )`;
+
+// Which grant names the access: the owner's, then a subscription, then any other paid or manual grant. The free
+// trial (db/trial.ts, 7 days, always with an end) comes last, so «access from a trial» means nothing else gives it.
+const GRANT_ORDER_SQL = `CASE g.source WHEN 'owner' THEN 0 WHEN 'billing' THEN 1 WHEN '${TRIAL_GRANT_SOURCE}' THEN 3 ELSE 2 END, g.id`;
 
 type AccountRow = {
   userId: string;
@@ -104,7 +115,7 @@ async function readAccessBySubject(
             AND g.status = 'active'
             AND g.starts_at <= ?
             AND (g.expires_at IS NULL OR g.expires_at > ?)
-          ORDER BY CASE g.source WHEN 'owner' THEN 0 WHEN 'billing' THEN 1 ELSE 2 END, g.id
+          ORDER BY ${GRANT_ORDER_SQL}
           LIMIT 1
         ) AS accessSource,
         (
@@ -115,7 +126,7 @@ async function readAccessBySubject(
             AND g.status = 'active'
             AND g.starts_at <= ?
             AND (g.expires_at IS NULL OR g.expires_at > ?)
-          ORDER BY CASE g.source WHEN 'owner' THEN 0 WHEN 'billing' THEN 1 ELSE 2 END, g.id
+          ORDER BY ${GRANT_ORDER_SQL}
           LIMIT 1
         ) AS accessExpiresAt
       FROM auth_identities i
@@ -299,7 +310,7 @@ export async function listTeacherAccounts(
             AND g.status = 'active'
             AND g.starts_at <= ?
             AND (g.expires_at IS NULL OR g.expires_at > ?)
-          ORDER BY CASE g.source WHEN 'owner' THEN 0 WHEN 'billing' THEN 1 ELSE 2 END, g.id
+          ORDER BY ${GRANT_ORDER_SQL}
           LIMIT 1
         ) AS accessSource,
         (
@@ -310,7 +321,7 @@ export async function listTeacherAccounts(
             AND g.status = 'active'
             AND g.starts_at <= ?
             AND (g.expires_at IS NULL OR g.expires_at > ?)
-          ORDER BY CASE g.source WHEN 'owner' THEN 0 WHEN 'billing' THEN 1 ELSE 2 END, g.id
+          ORDER BY ${GRANT_ORDER_SQL}
           LIMIT 1
         ) AS accessExpiresAt,
         u.created_at AS createdAt,

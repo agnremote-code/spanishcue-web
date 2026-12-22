@@ -1,4 +1,4 @@
-import { ANNUAL_CENTS, MONTHLY_CENTS, usd } from "../site-facts";
+import { ANNUAL_CENTS, FREE_TRIAL_DAYS, MONTHLY_CENTS, usd } from "../site-facts";
 /**
  * Copy for the paid-traffic landings (/lp/spanish-teacher-resources and
  * /lp/online-spanish-teaching-resources). Every product claim maps to a real
@@ -68,7 +68,7 @@ export const paidCopy = {
    ['Is there a free version?', 'Yes. Explore free 3D city conversations with a free account, no card. PRO unlocks more stories and VIP districts.'],
    ['Do I need an account to pay?', 'No. Pay first, then link the purchase to your account to open PRO. You can also create the account before paying.'],
    ['How do I cancel?', 'Online, in My account. Renewal terms are shown before you pay.'],
-   ['Can I try something first?', 'Yes. Several real lessons are free, with no card required.'],
+   ['Can I try something first?', `Yes. The free trial opens every lesson for ${FREE_TRIAL_DAYS} days with no card: it only asks for your email and does not renew.`],
   ],
   finalTitle: 'Your next Spanish class can be the one they remember.',
   finalCta: `Subscribe to PRO · ${usd(MONTHLY_CENTS, "en")}/month`,
@@ -126,7 +126,7 @@ export const paidCopy = {
    ['¿Hay una versión gratis?', 'Sí. Puedes recorrer la ciudad 3D y practicar conversaciones con una cuenta gratuita, sin tarjeta. PRO abre más historias y barrios VIP.'],
    ['¿Necesito una cuenta para pagar?', 'No. Paga primero y después vincula la compra a tu cuenta para entrar a PRO. También puedes crear la cuenta antes de pagar.'],
    ['¿Cómo cancelo?', 'Online, en Mi cuenta. Las condiciones de renovación se muestran antes del pago.'],
-   ['¿Puedo probar algo antes?', 'Sí. Varias clases reales son gratis, sin tarjeta.'],
+   ['¿Puedo probar algo antes?', `Sí. La prueba gratis abre todas las clases ${FREE_TRIAL_DAYS} días, sin tarjeta: solo pide tu email y no se renueva.`],
   ],
   finalTitle: 'Abre tu próxima clase 3D. Deja los PDF para otra ocasión.',
   finalCta: `Suscríbete a PRO · ${usd(MONTHLY_CENTS, "en")}/mes`,

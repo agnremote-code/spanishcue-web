@@ -1,5 +1,6 @@
 import { env } from "cloudflare:workers";
-import { accountIdFromHeaders, fullAccessFromHeaders } from "../../../access-policy";
+import { accountIdFromHeaders } from "../../../access-policy";
+import { paidAccessFromHeaders } from "../../../prueba/trial";
 import { billingConfig, billingReadiness, checkoutAllowed } from "../../../billing-config";
 import { getFounderOfferStatus, promoWeekEligible } from "../../../../db/billing";
 import { ensurePaypalPromoPlan } from "../../../paypal-server";
@@ -51,7 +52,7 @@ export async function GET(request: Request) {
         priceUsd: DISCOUNT_10_CENTS / 100,
         thenPriceUsd: DISCOUNT_10_THEN_CENTS / 100,
         // null: not signed in yet.
-        eligible: userId ? !fullAccessFromHeaders(request.headers) : null,
+        eligible: userId ? !paidAccessFromHeaders(request.headers) : null,
       },
       // «Pase de un día · US$1»: card only, no account needed before paying.
       dayPass: { cardAvailable: paddleCheckoutAvailable, priceUsd: DAY_PASS_CENTS / 100 },

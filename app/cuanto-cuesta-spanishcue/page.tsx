@@ -10,6 +10,7 @@ import {
   FOUNDER_LIMIT,
   FREE_PLAN_3D_WORLDS,
   FREE_PLAN_CLASSES,
+  FREE_TRIAL_DAYS,
   MONTHLY_CENTS,
   FOUNDER_ANNUAL_CENTS,
   POST_FOUNDER_ANNUAL_CENTS,
@@ -113,7 +114,7 @@ function buildFaq(p: ReturnType<typeof prices>) {
     },
     {
       question: "¿Puedo probar todo antes de suscribirme?",
-      answer: `Sí, con el pase de un día: ${usd(DAY_PASS_CENTS, "es")}, ${DAY_PASS_HOURS} horas con toda la biblioteca, pago único y sin renovación. Si te sirve, el anual te queda en ${usd(ANNUAL_PASS_CENTS, "es")} el primer año (te descontamos el dólar) y ${usd(ANNUAL_PASS_THEN_CENTS, "es")} después.`,
+      answer: `Sí, y gratis: la prueba de ${FREE_TRIAL_DAYS} días abre toda la biblioteca, sin tarjeta y sin renovación; solo pide tu email. También está el pase de un día: ${usd(DAY_PASS_CENTS, "es")}, ${DAY_PASS_HOURS} horas con toda la biblioteca, pago único y sin renovación. Con el pase, el anual te queda en ${usd(ANNUAL_PASS_CENTS, "es")} el primer año (te descontamos el dólar) y ${usd(ANNUAL_PASS_THEN_CENTS, "es")} después.`,
     },
     {
       question: "¿Tiene permanencia o letra chica?",
@@ -347,9 +348,10 @@ export default function CuantoCuestaSpanishCuePage() {
           <section className={styles.section} aria-labelledby="cierre-title">
             <h2 id="cierre-title">Probalo antes de pagar un dólar</h2>
             <div className={styles.panel}>
-              <p>La forma más honesta de saber si vale lo que cuesta es usarlo una vez. La clase de indefinido e imperfecto se abre entera con la cuenta gratis, que no pide tarjeta y trae {FREE_PLAN_CLASSES} clases y un mundo 3D. Si después de eso decidís pagar, tenés 30 días de garantía.</p>
+              <p>La forma más honesta de saber si vale lo que cuesta es usarlo una semana entera: la prueba gratis abre todas las clases {FREE_TRIAL_DAYS} días, sin tarjeta y sin renovación. Después sigue la cuenta gratis, que no pide tarjeta y trae {FREE_PLAN_CLASSES} clases y un mundo 3D. Si después de eso decidís pagar, tenés 30 días de garantía.</p>
               <div className={styles.heroActions}>
-                <Link className={styles.primaryButton} href="/pricing#anual">Quiero el anual a {p.annual}</Link>
+                <Link className={`${styles.primaryButton} trial-cta`} href="/prueba" data-placement="cuanto_cuesta_cierre_trial">Probar {FREE_TRIAL_DAYS} días gratis, sin tarjeta</Link>
+                <Link className={styles.secondaryButton} href="/pricing#anual">Quiero el anual a {p.annual}</Link>
                 <Link className={styles.secondaryButton} href={FREE_CLASS_HREF}>Abrir la clase gratis</Link>
               </div>
             </div>

@@ -33,6 +33,9 @@ import LessonPurchase from "./LessonPurchase";
 import { lessonGallery, lessonSaleCopy, lessonOnSale } from "../lesson-sale";
 import { packIdForLesson, packLevelFromId, packPath, packPriceLabel } from "../lesson-packs";
 import { ownsLesson } from "../../db/lesson-purchases";
+import TrialOfferBlock from "../prueba/TrialOfferBlock";
+import { trialOffer } from "../prueba/state";
+import { trialExpiresFromHeaders } from "../prueba/trial";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
@@ -49,7 +52,9 @@ export default async function Access({
 }) {
   const [requestHeaders, params] = await Promise.all([headers(), searchParams]);
   const returnTo = safeRelativeReturnPath(params.returnTo);
-  if (fullAccessFromHeaders(requestHeaders)) redirect(returnTo);
+  // Whoever already has access goes on to what they asked for. A teacher in the free trial (app/prueba/trial.ts) who
+  // comes here without a destination came to pay: the trial never hides the plans.
+  if (fullAccessFromHeaders(requestHeaders) && !(trialExpiresFromHeaders(requestHeaders) && returnTo === "/")) redirect(returnTo);
 
   const locale = localeFromHeaders(requestHeaders);
   const t = (key: MessageKey, values?: Record<string, string | number>) =>
@@ -87,6 +92,8 @@ export default async function Access({
   const ownsSaleLesson = Boolean(saleLesson && accountId &&
     await ownsLesson(env.DB, { userId: accountId, email: accountEmail }, saleLesson.id).catch(() => false));
   const saleCopy = lessonSaleCopy();
+  // «7 días gratis sin tarjeta» (owner, 2026-12-22): the wall of a PRO class offers the trial before any payment.
+  const trial = await trialOffer(requestHeaders);
   // «El pack de su nivel» (Ale, 2026-12-03): a PRO grammar class also opens with its level pack (Spanish only until Ale approves its English).
   const packLevel = requestedLesson ? packLevelFromId(packIdForLesson(requestedLesson.id)) : null;
   const claimCookies = requestHeaders.get("cookie") || "";
@@ -148,6 +155,8 @@ export default async function Access({
 
         <aside className="founder-card" aria-labelledby="founder-title">
           <div className="founder-card-shine" aria-hidden="true" />
+          <TrialOfferBlock offer={trial} returnTo={returnTo} locale={locale === "es" ? "es" : "en"} placement="paywall_trial" lessonTitle={requestedLesson?.title} />
+          {trial.state === "signup" || trial.state === "start" ? <p className="trial-offer-or">{saleLesson ? (locale === "es" ? "O compra solo esta clase" : "Or buy just this lesson") : (locale === "es" ? "O suscríbete ahora" : "Or subscribe now")}</p> : null}
           {saleLesson ? <>
           <h2 id="founder-title">{saleLesson.title}</h2>
           <LessonPurchase lessonId={saleLesson.id} openHref={returnTo} owned={ownsSaleLesson}
@@ -170,7 +179,7 @@ export default async function Access({
           <div className="acceso-plan acceso-plan-annual"><CheckoutButton signedIn={signedIn} returnTo={returnTo} variant="plan" plan="annual" /></div>
           <p className="acceso-plan-or">{locale === "es" ? `O mes a mes: ${priceLabel}/mes, cancelas cuando quieras.` : `Or month to month: ${priceLabel}/month, cancel anytime.`}</p>
           <div className="acceso-plan acceso-plan-monthly"><CheckoutButton signedIn={signedIn} returnTo={returnTo} variant="plan" plan="monthly" planExtras={false} /></div>
-          {locale === "es" && <p className="acceso-plan-pass"><Link href="/pase" data-placement="paywall_daypass">{`¿Prefieres probar antes? Todo PRO ${DAY_PASS_HOURS} horas por ${dollars(DAY_PASS_CENTS)} →`}</Link></p>}
+          {locale === "es" && <p className="acceso-plan-pass"><Link href="/pase" data-placement="paywall_daypass">{trial.state === "signup" || trial.state === "start" ? `¿Solo necesitas un día? Todo PRO ${DAY_PASS_HOURS} horas por ${dollars(DAY_PASS_CENTS)} →` : `¿Prefieres probar antes? Todo PRO ${DAY_PASS_HOURS} horas por ${dollars(DAY_PASS_CENTS)} →`}</Link></p>}
           <p className="acceso-plan-consent">{locale === "es" ? "Al pagar pides acceso inmediato a PRO y aceptas que, al empezar a usarlo, pierdes el derecho de desistimiento de 14 días. La garantía de 30 días de tu primer pago sigue vigente." : "By paying you ask for immediate access to PRO and accept that, once it starts, you lose the 14-day right of withdrawal. The 30-day guarantee on your first payment still applies."} <Link href="/refunds">{locale === "es" ? "Cómo funciona la garantía" : "How the guarantee works"}</Link></p>
           </> : <>
           <div className="founder-badge">

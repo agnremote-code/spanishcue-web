@@ -343,6 +343,9 @@ export function checkEnglishCopy(root, base = BASE_SHA) {
   if(existsSync(worthItPath))reviewed.push(...JSON.parse(readFileSync(worthItPath,'utf8')).changes);
   const homeSin3dPath=resolve(root,'docs/audits/home-sin-3d-english-reviewed-20261221.json');
   if(existsSync(homeSin3dPath))reviewed.push(...JSON.parse(readFileSync(homeSin3dPath,'utf8')).changes);
+  // Free 7-day trial without a card (owner decision 2026-12-22, app/prueba/trial.ts): its English strings.
+  const freeTrialPath=resolve(root,'docs/audits/prueba-gratis-english-20261222.json');
+  if(existsSync(freeTrialPath))reviewed.push(...JSON.parse(readFileSync(freeTrialPath,'utf8')).changes);
   const derived = checkDerivedCopies(after);
   const compared = compareEnglishCopy(relocateEnglishSources(before), mergeSplitSources(derived.remaining));
   return { findings: [...derived.findings, ...filterReviewedChanges(filterApprovedAdditions(compared, additions), reviewed)], files: before.size, strings: [...before].reduce((n, [path, source]) => n + extractCopy(source, path).filter(c => c.language === 'en').length, 0), base };

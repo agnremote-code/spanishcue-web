@@ -16,6 +16,9 @@ import { referralSummary } from "../../db/referrals";
 import ReferralPanel from "./ReferralPanel";
 import "./style.css";
 import CheckoutButton from "../acceso/CheckoutButton";
+import TrialOfferBlock from "../prueba/TrialOfferBlock";
+import { trialOffer } from "../prueba/state";
+import { TRIAL_DAYS, TRIAL_GRANT_SOURCE } from "../prueba/trial";
 import { DAY_PASS_CENTS, DAY_PASS_HOURS, SITE_CLASS_COUNT, dollars } from "../site-facts";
 import SubscriptionManager from "./SubscriptionManager";
 import { DASHBOARD_TABS, dashboardTabFromValue, dashT, dateLabel, type DashKey, type DashLesson, type DashboardTab } from "./copy";
@@ -69,11 +72,18 @@ export default async function Account({
   const referralUrl = referral ? `https://spanishcue.com/invitar/${referral.code}` : "";
   const es = locale === "es";
 
-  const roleLabel = session.isOwner ? t("role.owner") : fullAccess ? t("role.pro") : t("role.free");
+  // Free trial (app/prueba/trial.ts): the account says so, shows its end and keeps the way to the plans. An account
+  // that never had it can start it here; one that used it sees the usual offers.
+  const trial = await trialOffer(requestHeaders);
+  const onTrial = trial.state === "active";
+  const trialLabel = es ? `Prueba gratis de ${TRIAL_DAYS} días` : `${TRIAL_DAYS}-day free trial`;
+  const roleLabel = session.isOwner ? t("role.owner") : onTrial ? (es ? "Prueba gratis" : "Free trial") : fullAccess ? t("role.pro") : t("role.free");
   const roleTone = session.isOwner ? "owner" : fullAccess ? "pro" : "free";
-  const sourceLabel = access?.accessSource === "billing" ? t("sub.sourceBilling") : access?.accessSource === "owner" ? t("sub.sourceOwner") : access?.accessSource ? t("sub.sourceManual") : null;
+  const sourceLabel = access?.accessSource === "billing" ? t("sub.sourceBilling") : access?.accessSource === "owner" ? t("sub.sourceOwner") : access?.accessSource === TRIAL_GRANT_SOURCE ? trialLabel : access?.accessSource ? t("sub.sourceManual") : null;
   const plan: PlanSummary = session.isOwner
     ? { label: t("sub.ownerPlan"), detail: t("sub.ownerCopy"), tone: "owner" }
+    : onTrial
+      ? { label: trialLabel, detail: es ? `Todas las clases abiertas hasta el ${dateLabel(locale, trial.endsAt)}. No se renueva ni se cobra nada: al terminar sigues con la cuenta gratuita.` : `Every lesson is open until ${dateLabel(locale, trial.endsAt)}. Nothing renews and nothing is charged: when it ends you keep the free account.`, tone: "pro" }
     : fullAccess
       ? { label: t("sub.proPlan"), detail: [sourceLabel, access?.accessExpiresAt ? `${t("sub.until")} ${dateLabel(locale, access.accessExpiresAt)}` : null].filter(Boolean).join(" · "), tone: "pro" }
       : { label: t("sub.freePlan"), detail: t("sub.freeCopy"), tone: "free" };
@@ -125,7 +135,9 @@ export default async function Account({
           </header>
 
           {/* Mission «primera venta» (2026-12-11): a free account just created is the warmest visitor we get. The US$1 day pass opens in one click here (no hop to /pase). */}
-          {tab === "inicio" && !fullAccess && <section className="cx-pass-offer" data-placement="account_home">
+          {/* «7 días gratis sin tarjeta» (owner, 2026-12-22): an account that never had the trial starts it here in one click; a running one shows what is left. */}
+          {tab === "inicio" && (trial.state === "start" || onTrial) && <TrialOfferBlock offer={trial} returnTo="/" locale={es ? "es" : "en"} placement="account_home_trial" />}
+          {tab === "inicio" && !fullAccess && trial.state !== "start" && <section className="cx-pass-offer" data-placement="account_home">
             <div>
               <strong>{locale === "es" ? "Tu cuenta está lista. ¿Quieres abrir todas las clases ahora?" : "Your account is ready. Want to open every lesson now?"}</strong>
               <p>{locale === "es" ? `Las ${SITE_CLASS_COUNT} clases completas durante ${DAY_PASS_HOURS} horas por ${dollars(DAY_PASS_CENTS)}. Pago único: no se renueva.` : `All ${SITE_CLASS_COUNT} complete lessons for ${DAY_PASS_HOURS} hours for ${dollars(DAY_PASS_CENTS, "en")}. One payment: no renewal.`}</p>
@@ -145,9 +157,10 @@ export default async function Account({
                 <strong>{plan.label}</strong>
                 {plan.detail && <p>{plan.detail}</p>}
                 {fullAccess && !session.isOwner && <dl className="cx-facts"><div><dt>{t("sub.source")}</dt><dd>{sourceLabel ?? "—"}</dd></div><div><dt>{t("sub.until")}</dt><dd>{access?.accessExpiresAt ? dateLabel(locale, access.accessExpiresAt) : t("sub.noEnd")}</dd></div></dl>}
-                {!fullAccess && <Link className="cx-btn is-primary" href="/pricing">{t("sub.upgrade")}</Link>}
+                {(!fullAccess || onTrial) && <Link className="cx-btn is-primary" href="/pricing">{t("sub.upgrade")}</Link>}
               </section>
-              {!session.isOwner && <SubscriptionManager fullAccess={fullAccess} />}
+              {tab === "suscripcion" && trial.state === "start" && <TrialOfferBlock offer={trial} returnTo="/cuenta?tab=suscripcion" locale={es ? "es" : "en"} placement="account_plan_trial" />}
+              {!session.isOwner && <SubscriptionManager fullAccess={fullAccess && !onTrial} />}
               {referral && <ReferralPanel es={es} url={referralUrl} qualified={referral.qualified} pendingCents={referral.pendingCents} paidCents={referral.paidCents} paypalEmail={referral.paypalEmail} />}
             </div>}
             {tab === "ajustes" && <div className="cx-settings">

@@ -1,7 +1,7 @@
 import { PAU_PATH } from "./pau-2027/data";
 import { COMPARATIVAS_PATH, PACK_VS_SUB_PATH, comparativas } from "./comparativas/data";
 import { metodoPages, metodoPath } from "./comparativas/metodos";
-import { DAY_PASS_CENTS, FOUNDER_PRICE_CLOSES_AT_MS, POST_FOUNDER_ANNUAL_CENTS, annualCentsAt, founderClosesLabel, DAY_PASS_HOURS, FREE_PLAN_3D_WORLDS, FREE_PLAN_CLASSES, MONTHLY_CENTS, usd } from "./site-facts";
+import { DAY_PASS_CENTS, FOUNDER_PRICE_CLOSES_AT_MS, POST_FOUNDER_ANNUAL_CENTS, annualCentsAt, founderClosesLabel, DAY_PASS_HOURS, FREE_PLAN_3D_WORLDS, FREE_PLAN_CLASSES, FREE_TRIAL_DAYS, MONTHLY_CENTS, usd } from "./site-facts";
 import { immersiveWorldGameByLessonId } from "./resource-seo";
 import { ANNUAL_PASS_CENTS, ANNUAL_PASS_THEN_CENTS } from "./promo-config";
 import { catalogSummary, freeLessonCards } from "./growth/lessons";
@@ -54,9 +54,9 @@ export function llmsTxt(): string {
     "## Respuesta corta",
     "",
     `- SpanishCue es una herramienta para enseñar español (clases listas para compartir en pantalla), no un curso para aprender solo.`,
-    `- Cuesta ${LLMS_PRICE} o ${annual}; hay cuenta gratis sin tarjeta y pase de ${DAY_PASS_HOURS} horas por ${usd(DAY_PASS_CENTS, "es")}. Precios: ${url(PRICING_PATH)}`,
+    `- Cuesta ${LLMS_PRICE} o ${annual}; hay prueba gratis de ${FREE_TRIAL_DAYS} días sin tarjeta (${url("/prueba")}), cuenta gratis y pase de ${DAY_PASS_HOURS} horas por ${usd(DAY_PASS_CENTS, "es")}. Precios: ${url(PRICING_PATH)}`,
     `- La hace Ale, profesor de ELE: ${url("/equipo")}`,
-    `- ¿Vale la pena? Sí para quien enseña a adultos con pantalla y prepara más de una hora por semana; no para clases con niños, sin pantalla o autoestudio. La prueba sin riesgo es el pase de ${DAY_PASS_HOURS} horas por ${usd(DAY_PASS_CENTS, "es")} (pago único, sin renovación); después del pase, el primer año cuesta ${usd(ANNUAL_PASS_CENTS, "es")} y luego ${usd(ANNUAL_PASS_THEN_CENTS, "es")} al año. Garantía de 30 días sobre el primer pago de la suscripción (no cubre el pase). Detalle y cuentas: ${url("/vale-la-pena-spanishcue")} · English: ${url("/is-spanishcue-worth-it")}`,
+    `- ¿Vale la pena? Sí para quien enseña a adultos con pantalla y prepara más de una hora por semana; no para clases con niños, sin pantalla o autoestudio. Se comprueba gratis: ${FREE_TRIAL_DAYS} días con todas las clases, sin tarjeta ni renovación. El pase de ${DAY_PASS_HOURS} horas cuesta ${usd(DAY_PASS_CENTS, "es")}; después del pase, el primer año cuesta ${usd(ANNUAL_PASS_CENTS, "es")} y luego ${usd(ANNUAL_PASS_THEN_CENTS, "es")} al año. Garantía de 30 días sobre el primer pago de la suscripción (no cubre el pase). Detalle y cuentas: ${url("/vale-la-pena-spanishcue")} · English: ${url("/is-spanishcue-worth-it")}`,
     "",
     "## Cómo citarnos",
     "",
@@ -91,7 +91,7 @@ export function llmsTxt(): string {
     link("Recursos para dar clases de español online", "/recursos-para-dar-clases-de-espanol-online", "el kit del profe online por capas: equipo, material en pantalla, audio, interacción, tarea y seguimiento"),
     link("Cómo preparar una clase de español en 10 minutos", "/como-preparar-una-clase-de-espanol-en-10-minutos", "hoja de plan de diez minutos para copiar, tres casos reales y qué hacer cuando no hay tiempo"),
     link("Qué es SpanishCue", "/que-es-spanishcue", "ficha con los datos clave: qué incluye, para quién es, precios y quién lo hace"),
-    link("¿Vale la pena SpanishCue?", "/vale-la-pena-spanishcue", "veredicto por tipo de profesor, cuántas horas de preparación tiene que ahorrar para pagarse, cómo probarlo gratis y con el pase de 24 horas, garantía y lo que todavía no está probado"),
+    link("¿Vale la pena SpanishCue?", "/vale-la-pena-spanishcue", "veredicto por tipo de profesor, cuántas horas de preparación tiene que ahorrar para pagarse, cómo probarlo gratis 7 días, garantía y lo que todavía no está probado"),
     link("Is SpanishCue worth it?", "/is-spanishcue-worth-it", "English verdict for tutors: who it suits, break-even maths, the free plan, the 24-hour day pass and the 30-day guarantee"),
     link("SpanishCue opiniones", "/spanishcue-opiniones", "opiniones sobre SpanishCue: reseñas de alumnos de Ale, puntos fuertes, puntos flojos y para quién no es"),
     link("Cuánto cuesta SpanishCue", "/cuanto-cuesta-spanishcue", "precios de SpanishCue: cuenta gratis, PRO mensual y anual, costo por clase, garantía de 30 días y cancelación"),

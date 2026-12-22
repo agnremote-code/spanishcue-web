@@ -32,12 +32,15 @@ test('owner values (2026-12-01, monthly 19,90 again since 2026-12-03, 3-month pl
   assert.equal(f.PRICE_LABELS.en.annual, 'US$99/year');
 });
 
-test('floors: the annual never goes below US$79, and no free trial month exists while the pass is on sale', () => {
+test('floors: the annual never goes below US$79, and the only free trial is the 7 days without a card', () => {
   assert.ok(f.ANNUAL_CENTS >= f.ANNUAL_FLOOR_CENTS);
   assert.equal(f.ANNUAL_FLOOR_CENTS, 7900);
   assert.ok(f.promo.ANNUAL_PASS_CENTS >= f.ANNUAL_FLOOR_CENTS, 'the year after a pass stays above the floor');
   assert.equal(f.promo.ANNUAL_PASS_THEN_CENTS, f.FOUNDER_ANNUAL_CENTS, 'the pass holder keeps the founder year; existing annual88 renewals stay recognised');
-  assert.ok(!f.promo.TRIAL_CHARGE_CENTS.includes(0), 'no free trial');
+  // Owner, 2026-12-22: «7 días gratis sin tarjeta» (app/prueba/trial.ts). A paid first period at checkout is never free:
+  // nothing that takes a card starts at zero and renews by itself.
+  assert.equal(f.FREE_TRIAL_DAYS, 7);
+  assert.ok(!f.promo.TRIAL_CHARGE_CENTS.includes(0), 'no free trial that takes a card');
   assert.equal(f.promo.DISCOUNT_10_OFFERED, false, 'the 10% month is retired while the cheaper launch monthly is on sale');
 });
 

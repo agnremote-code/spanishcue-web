@@ -1,4 +1,4 @@
-import { annualCentsAt, annualLabels, CENTRO_ANNUAL_CENTS, DAY_PASS_CENTS, DAY_PASS_HOURS, dollars, CENTRO_STUDENTS, CENTRO_TEACHERS, LEVEL_PACK_CENTS, FREE_PLAN_3D_WORLDS, FREE_PLAN_CLASSES, MONTHLY_CENTS, PRICE_LABELS, SITE_CLASS_COUNT, usd } from "../site-facts";
+import { annualCentsAt, annualLabels, CENTRO_ANNUAL_CENTS, DAY_PASS_CENTS, DAY_PASS_HOURS, dollars, CENTRO_STUDENTS, CENTRO_TEACHERS, LEVEL_PACK_CENTS, FREE_PLAN_3D_WORLDS, FREE_PLAN_CLASSES, FREE_TRIAL_DAYS, MONTHLY_CENTS, PRICE_LABELS, SITE_CLASS_COUNT, usd } from "../site-facts";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PACKS_PATH, packPriceLabel } from "../lesson-packs";
@@ -6,7 +6,9 @@ import { headers } from "next/headers";
 import { referralCodeFromCookie } from "../referrals-server";
 import { REFERRAL_HALF_CENTS } from "../promo-config";
 import CheckoutButton from "../acceso/CheckoutButton";
-import { emailFromHeaders, fullAccessFromHeaders, signedInFromHeaders } from "../access-policy";
+import { emailFromHeaders, signedInFromHeaders } from "../access-policy";
+import TrialOfferBlock from "../prueba/TrialOfferBlock";
+import { trialOffer } from "../prueba/state";
 import LanguageSwitcher from "../i18n/LanguageSwitcher";
 import { localeFromHeaders } from "../i18n/messages";
 import { MarketingLink } from "../marketing/MarketingSections";
@@ -89,7 +91,11 @@ export default async function PricingPage() {
   const requestHeaders = await headers();
   const locale = localeFromHeaders(requestHeaders);
   const signedIn = signedInFromHeaders(requestHeaders);
-  const fullAccess = fullAccessFromHeaders(requestHeaders);
+  // «7 días gratis sin tarjeta» (owner, 2026-12-22; app/prueba/trial.ts): the trial is offered above the plans to
+  // whoever can still take it. Only paid or owner access hides the checkouts: a teacher in the trial can buy today.
+  const trial = await trialOffer(requestHeaders);
+  const fullAccess = trial.state === "paid";
+  const trialRunning = trial.state === "active";
   const es = locale === "es";
   const config = billingConfig(env);
   const checkoutLive = config.paypalEnv === "live" && config.publicCheckoutEnabled && paypalReady(config) && Boolean(legalOperator(env));
@@ -121,6 +127,10 @@ export default async function PricingPage() {
       {/* 2026-12-11 (fuga de precios): verifiable reassurance above the cards, before the decision, never invented counts. */}
       {cardCheckoutLive && <ul className="pricing-trust" aria-label={es ? "Garantías" : "Guarantees"}><li>✓ {es ? `${SITE_CLASS_COUNT} clases listas para enseñar` : `${SITE_CLASS_COUNT} ready-to-teach lessons`}</li><li>✓ {es ? "Garantía de 30 días" : "30-day guarantee"}</li><li>✓ {es ? "Sin permanencia: cancelas online" : "No lock-in: cancel online"}</li><li>✓ {es ? "Pago seguro con Paddle" : "Secure payment with Paddle"}</li></ul>}
     </section>
+
+    {trial.state !== "paid" && <section className="pricing-trial" aria-label={es ? "Prueba gratis" : "Free trial"}>
+      <TrialOfferBlock offer={trial} returnTo="/" locale={es ? "es" : "en"} placement="pricing_trial" />
+    </section>}
 
     {/* Three plans side by side, nothing else in the way: Free, Monthly, Annual (featured). One «Contratar» per paid plan
         opens the checkout in one click; PayPal is the quiet alternative (Ale, 2026-12-04). */}
@@ -172,7 +182,7 @@ export default async function PricingPage() {
         (GA4 28 d: 59 users saw prices, 1 opened a checkout). One measurable change: the US$1 day pass, until now a small
         link at the bottom, sits right under the plans with its own one-click checkout, for the teacher who is not ready
         to pay a year yet. Measured by checkout_start plan=daypass on /pricing and day_pass_purchase in /admin/embudo. */}
-    {es && cardCheckoutLive && !fullAccess && <section className="pricing-pass" id="pase" aria-labelledby="pricing-pass-title" data-placement="pricing_pass_card">
+    {es && cardCheckoutLive && !fullAccess && !trialRunning && <section className="pricing-pass" id="pase" aria-labelledby="pricing-pass-title" data-placement="pricing_pass_card">
       <div>
         <h2 id="pricing-pass-title">¿Todavía no sabes si te sirve? Prueba todo PRO {DAY_PASS_HOURS} horas por {dollars(DAY_PASS_CENTS)}.</h2>
         <p>Las {SITE_CLASS_COUNT} clases completas y los mundos 3D durante {DAY_PASS_HOURS} horas. Pago único, no se renueva y no hace falta cuenta hasta después. Si te quedas con el anual, te descontamos el dólar.</p>
@@ -199,7 +209,7 @@ export default async function PricingPage() {
     </section>
 
 
-    <section className="pricing-faq" aria-labelledby="pricing-faq-title"><span>FAQ</span><h2 id="pricing-faq-title">{es ? "Antes de elegir." : "Before you choose."}</h2><div><details><summary>{es ? "¿Necesito tarjeta para probar?" : "Do I need a card to try it?"}</summary><p>{es ? "No. La cuenta gratuita y las tres clases incluidas no piden tarjeta." : "No. The free account and its three included lessons do not require a card."}</p></details><details><summary>{es ? "¿Qué significa acceso ilimitado?" : "What does unlimited access mean?"}</summary><p>{es ? "Con PRO abres cualquier clase de la biblioteca, sin límite de usos, mientras tu suscripción esté activa." : "With PRO you can open any lesson in the library, with no usage limit, while your subscription is active."}</p></details><details><summary>{es ? "¿Puedo pagar ahora?" : "Can I pay now?"}</summary><p>{checkoutLive
+    <section className="pricing-faq" aria-labelledby="pricing-faq-title"><span>FAQ</span><h2 id="pricing-faq-title">{es ? "Antes de elegir." : "Before you choose."}</h2><div><details><summary>{es ? "¿Necesito tarjeta para probar?" : "Do I need a card to try it?"}</summary><p>{es ? `No. La prueba gratis de ${FREE_TRIAL_DAYS} días abre todas las clases sin tarjeta: solo pide tu email y termina sola, sin ningún cobro. La cuenta gratuita y las tres clases incluidas tampoco piden tarjeta.` : `No. The free ${FREE_TRIAL_DAYS}-day trial opens every lesson with no card: it only asks for your email and ends by itself, with no charge. The free account and its three included lessons need no card either.`}</p></details><details><summary>{es ? "¿Qué significa acceso ilimitado?" : "What does unlimited access mean?"}</summary><p>{es ? "Con PRO abres cualquier clase de la biblioteca, sin límite de usos, mientras tu suscripción esté activa." : "With PRO you can open any lesson in the library, with no usage limit, while your subscription is active."}</p></details><details><summary>{es ? "¿Puedo pagar ahora?" : "Can I pay now?"}</summary><p>{checkoutLive
   ? cardCheckoutLive
     ? (es ? `Sí. Con tarjeta pagas ${annual.annual} (${annual.save.toLowerCase()}) o ${PRICE_LABELS.es.monthly}. PayPal muestra su precio antes de confirmar. Tu primer pago tiene garantía de 30 días.` : `Yes. By card you pay ${annual.annual} (${annual.save.toLowerCase()}), ${PRICE_LABELS.en.quarterly} or ${PRICE_LABELS.en.monthly}. PayPal shows its price before confirmation. Your first payment has a 30-day guarantee.`)
     : (es ? `Sí. Puedes suscribirte mediante PayPal por ${priceLabel}/mes; el importe final se muestra antes de confirmar.` : `Yes. You can subscribe via PayPal for ${priceLabel}/month; the final amount is shown before confirmation.`)

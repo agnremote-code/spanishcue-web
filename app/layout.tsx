@@ -35,6 +35,8 @@ import GoogleAnalytics from "./marketing/GoogleAnalytics";
 import { FreeLessonConversionBar } from "./marketing/MarketingSections";
 import FreeVersionBar from "./marketing/FreeVersionBar";
 import { STUDENT_VIEW_BOOT } from "./marketing/student-view";
+import TrialBar from "./prueba/TrialBar";
+import { TRIAL_BOOT, trialExpiresFromHeaders } from "./prueba/trial";
 import FreeLessonRegistrationGate from "./marketing/FreeLessonRegistrationGate";
 import { demoGateLesson } from "./marketing/demo-gate";
 import { audienceFromAccess, primaryCtaFor } from "./marketing/cta-state";
@@ -121,13 +123,21 @@ export default async function RootLayout({
   // The free worksheets section carries nothing that leads to a payment (owner rule 2026-11-19), so no Bauti and no free-version bar there.
   const freeSection = /^\/material-ele\/fichas-gratis(\/|$)/.test(pathname);
   const bautiRoute = !currentLesson && !freeSection && !/^\/(demo|admin|autoestudio|balance-2026|clase|gramatica|ingresar|jugar|pro\/claim)(\/|$)/.test(pathname);
-  // The free-version bar follows Bauti's browsing pages, minus the pages that already are a checkout or a campaign.
-  const freeVersionBar = !fullAccess && bautiRoute && !/^\/(lp|pricing|acceso|academias|pase)(\/|$)/.test(pathname);
+  // The free-version bar follows Bauti's browsing pages, minus the pages that already are a checkout, a campaign or
+  // the free-trial page itself (the bars lead there).
+  const browsingBar = bautiRoute && !/^\/(lp|pricing|acceso|academias|pase|prueba)(\/|$)/.test(pathname);
+  const freeVersionBar = !fullAccess && browsingBar;
+  // Free trial (app/prueba/trial.ts): while it runs, the same slot holds the trial bar. Where the Worker resolved the
+  // trial (private pages) the bar is on from the server; on pages kept at the edge it waits for the boot script below.
+  const trialExpires = trialExpiresFromHeaders(requestHeaders);
+  const trialBar = browsingBar && (Boolean(trialExpires) || !fullAccess);
   return (
     <html lang={locale}>
-      <body className={freeVersionBar ? "has-free-bar" : undefined}>
+      <body className={freeVersionBar ? "has-free-bar" : trialBar && trialExpires ? "has-trial-bar" : undefined}>
         {/* A teacher's student never sees an offer to pay (Ale, 2026-12-15): app/marketing/student-view.ts. */}
         <script dangerouslySetInnerHTML={{ __html: STUDENT_VIEW_BOOT }} />
+        {/* During the free trial the offers give way to the trial bar; after it, the walls say it ended. */}
+        <script dangerouslySetInnerHTML={{ __html: TRIAL_BOOT }} />
         <LocaleProvider initialLocale={locale}>
           <AuthSessionSync serverSignedIn={signedIn} identityChecked={requestHeaders.get("x-spanishcue-identity-checked") === "1"} />
           <GoogleAnalytics />
@@ -138,6 +148,7 @@ export default async function RootLayout({
             lessonTitle={currentLesson?.title}
           />
           {freeVersionBar && <FreeVersionBar />}
+          {trialBar && <TrialBar end={trialExpires} />}
           {children}
           {!fullAccess && FICHA_PASS_PATHS.test(pathname) && <FichaPassBar />}
           {/* Owner 2026-12-09 «más CTA para no suscriptos»: bottom offer bar + one leaving offer per session on every browsing page (conjugator included), never for PRO or an active day pass. */}

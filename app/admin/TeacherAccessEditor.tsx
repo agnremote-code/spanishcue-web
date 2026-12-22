@@ -2,6 +2,10 @@
 
 import { useMemo, useState } from "react";
 import type { TeacherAccount } from "../account-types";
+import { TRIAL_GRANT_SOURCE } from "../prueba/trial";
+
+/** Full access that comes only from the free 7-day trial (app/prueba/trial.ts): it ends by itself, there is nothing to remove. */
+const onFreeTrial = (account: TeacherAccount) => account.accessLevel === "full" && account.accessSource === TRIAL_GRANT_SOURCE;
 
 function readableDate(timestamp: number) {
   return new Intl.DateTimeFormat("es-AR", {
@@ -27,7 +31,7 @@ export default function TeacherAccessEditor({ initial }: { initial: TeacherAccou
   }, [accounts, query]);
 
   const changeAccess = async (account: TeacherAccount) => {
-    const accessLevel = account.accessLevel === "full" ? "free" : "full";
+    const accessLevel = account.accessLevel === "full" && !onFreeTrial(account) ? "free" : "full";
     setWorkingId(account.userId);
     setMessage("");
     try {
@@ -83,7 +87,7 @@ export default function TeacherAccessEditor({ initial }: { initial: TeacherAccou
               </div>
               <div className="teacher-access-status">
                 <span data-level={account.accessLevel}>
-                  {account.role === "owner" ? "PROPIETARIO" : account.accessLevel === "full" ? "COMPLETO" : "GRATUITO"}
+                  {account.role === "owner" ? "PROPIETARIO" : onFreeTrial(account) ? `PRUEBA GRATIS${account.accessExpiresAt ? ` · hasta ${readableDate(account.accessExpiresAt)}` : ""}` : account.accessLevel === "full" ? "COMPLETO" : "GRATUITO"}
                 </span>
                 <button
                   type="button"
@@ -92,7 +96,7 @@ export default function TeacherAccessEditor({ initial }: { initial: TeacherAccou
                 >
                   {workingId === account.userId
                     ? "GUARDANDO…"
-                    : account.accessLevel === "full"
+                    : account.accessLevel === "full" && !onFreeTrial(account)
                       ? "QUITAR ACCESO COMPLETO"
                       : "DAR ACCESO COMPLETO"}
                 </button>

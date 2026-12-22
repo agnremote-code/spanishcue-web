@@ -1,0 +1,21 @@
+/* /prueba: the free-trial page on the /pase and /pricing look (app/pase/PassShell.tsx). */
+.pase-page .prueba-cta{width:min(520px,100%)}
+.trial-form{display:grid;gap:12px;text-align:left}
+.trial-form-honeypot{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.trial-form-input{width:100%;box-sizing:border-box;min-height:52px;padding:0 16px;border:1px solid #54ceff8f;border-radius:14px;background:#04142f;color:#fff;font:inherit;font-size:17px}
+.trial-form-input::placeholder{color:#8fa4bf}
+.trial-form-input:focus-visible{outline:3px solid #67dcff;outline-offset:2px}
+.trial-form-consent{display:flex;gap:10px;align-items:flex-start;color:#c6d7e8;font-size:13.5px;line-height:1.45}
+.trial-form-consent input{flex:none;width:18px;height:18px;margin:2px 0 0;accent-color:#f5c43b}
+.trial-form-submit{display:inline-flex;align-items:center;justify-content:center;width:100%;min-height:56px;padding:0 24px;border:0;border-radius:999px;background:#f5c43b;color:#1d1600;font:inherit;font-size:18px;font-weight:900;cursor:pointer}
+.trial-form-submit:hover,.trial-form-submit:focus-visible{background:#ffd75e}
+.trial-form-submit:disabled{opacity:.7;cursor:progress}
+.trial-form-note{margin:10px 0 0;color:#b8cae0;font-size:13px;line-height:1.5;text-align:center}
+.trial-form-error,.trial-activate-error{margin:0;padding:10px 14px;border-radius:12px;background:#4a1420;color:#ffd9de;font-size:14px;line-height:1.45;text-align:left}
+.pase-page .pase-micro a{color:#67dcff;font-weight:800}
+.pase-page .trial-opened{padding:22px 24px;border:1px solid #54ceff8f;border-radius:20px;background:#081b3cdb;text-align:left}
+.pase-page .trial-opened-title{margin:0 0 8px;color:#fff;font-size:20px;font-weight:900;line-height:1.25}
+.pase-page .trial-opened p{margin:0;color:#d6e3f2;font-size:15px;line-height:1.55}
+.pase-page .trial-opened-links{display:grid;gap:8px;margin-top:14px!important}
+.pase-page .trial-opened-links a{color:#67dcff;font-weight:850;text-decoration:none}
+.pase-page .trial-opened-links a:first-child{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;border-radius:999px;background:#f5c43b;color:#1d1600}

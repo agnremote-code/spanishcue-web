@@ -4,6 +4,8 @@ import CheckoutButton from "../acceso/CheckoutButton";
 import { lessonCards } from "../growth/lessons";
 import { DAY_PASS_CENTS, DAY_PASS_HOURS, SITE_CLASS_COUNT, annualCentsAt, dollars, usd } from "../site-facts";
 import { demandForPath, demandLessons, grammarClassCount, wantsTopicPdf, type Demand } from "./demand";
+import TrialLink from "../prueba/TrialLink";
+import { TRIAL_DAYS } from "../prueba/trial";
 
 /**
  * Mission «primera venta» (2026-12-11). GA4 28 d: 787 users, only 61 ever saw an offer (7.8 %) and /pase had ONE user:
@@ -18,6 +20,10 @@ import { demandForPath, demandLessons, grammarClassCount, wantsTopicPdf, type De
  * three real covers; placement becomes inline_offer_<demand> so each one is measured apart.
  *
  * 2026-12-22: on exercise pages the card names the full-topic PDF of every grammar class (placement inline_offer_pdf).
+ *
+ * 2026-12-22 («7 días gratis sin tarjeta», app/prueba/trial.ts): the free trial is the first button and the pass
+ * stays under it. The page is the same HTML for everyone, so the trial parts carry `trial-cta` (hidden once this
+ * browser has or had a trial) and the pass sentence returns with `trial-ended-only`. Placement <placement>_trial.
  */
 export default function InlineProOffer({ topic, locale = "es", path }: { topic?: string; locale?: "es" | "en"; path?: string }) {
   const annual = annualCentsAt();
@@ -31,9 +37,11 @@ export default function InlineProOffer({ topic, locale = "es", path }: { topic?:
   return <section className={`inline-pro-offer${demand ? " inline-pro-offer-demand" : ""}`} aria-label={es ? "Clases completas" : "Complete lessons"} data-placement={placement}>
     <div>
       <h2>{copy ? copy.title : es ? (topic ? `¿Das ${topic} esta semana? La clase ya está montada.` : "¿Das clase esta semana? Ya está montada.") : "Teaching this week? The lesson is ready."}</h2>
-      <p>{copy ? `${copy.body} ${es ? `Ábrelas todas ${DAY_PASS_HOURS} horas por ${dollars(DAY_PASS_CENTS)}: pago único, no se renueva.` : `Try them all for ${DAY_PASS_HOURS} hours for ${dollars(DAY_PASS_CENTS, "en")}: one payment, no renewal.`}` : es
-        ? `${SITE_CLASS_COUNT} clases interactivas listas para proyectar: teoría, audio, ejercicios con corrección y conversación, de A1 a C2. Pruébalas todas ${DAY_PASS_HOURS} horas por ${dollars(DAY_PASS_CENTS)}: pago único, no se renueva.`
-        : `${SITE_CLASS_COUNT} interactive Spanish lessons ready to screen-share: grammar, audio, self-correcting practice and conversation, A1 to C2. Try them all for ${DAY_PASS_HOURS} hours for ${dollars(DAY_PASS_CENTS, "en")}: one payment, no renewal.`}</p>
+      <p>{copy ? copy.body : es
+        ? `${SITE_CLASS_COUNT} clases interactivas listas para proyectar: teoría, audio, ejercicios con corrección y conversación, de A1 a C2.`
+        : `${SITE_CLASS_COUNT} interactive Spanish lessons ready to screen-share: grammar, audio, self-correcting practice and conversation, A1 to C2.`}{" "}
+        <span className="trial-cta">{es ? `Ábrelas todas ${TRIAL_DAYS} días gratis, sin tarjeta: solo pide tu email y no se renueva.` : `Open them all free for ${TRIAL_DAYS} days, no card: it only asks for your email and nothing renews.`}</span>
+        <span className="trial-ended-only">{es ? `Ábrelas todas ${DAY_PASS_HOURS} horas por ${dollars(DAY_PASS_CENTS)}: pago único, no se renueva.` : `Try them all for ${DAY_PASS_HOURS} hours for ${dollars(DAY_PASS_CENTS, "en")}: one payment, no renewal.`}</span></p>
       {cards.length ? <ul className="inline-pro-offer-covers">
         {cards.slice(0, 3).map((card) => <li key={card.id}>
           <Link href={card.href} data-placement={`${placement}_cover`}>
@@ -44,6 +52,8 @@ export default function InlineProOffer({ topic, locale = "es", path }: { topic?:
       </ul> : null}
     </div>
     <div className="inline-pro-offer-actions">
+      <TrialLink className="inline-pro-offer-trial trial-cta" href="/prueba" placement={`${placement}_trial`}>{es ? `Probar ${TRIAL_DAYS} días gratis, sin tarjeta` : `Try ${TRIAL_DAYS} days free, no card`}</TrialLink>
+      <span className="inline-pro-offer-or trial-cta">{es ? "o sin dejar tu email" : "or without leaving your email"}</span>
       {/* No request headers: these pages are prerendered. After paying, /pro/claim binds the pass to the account (or creates it). */}
       <CheckoutButton signedIn={false} returnTo="/pase/gracias" only="daypass" inlineConsent placement={placement} label={copy ? copy.button : es ? `Abrir todo ${DAY_PASS_HOURS} h · ${dollars(DAY_PASS_CENTS)} · sin suscripción` : `Open everything ${DAY_PASS_HOURS} h · ${dollars(DAY_PASS_CENTS, "en")} · no subscription`} />
       <Link href="/pricing#anual" data-placement={`${placement}_annual`}>{es ? `o todo el año por ${usd(annual, "es")} (${usd(Math.round(annual / 12), "es")}/mes) →` : `or the whole year for ${usd(annual, "en")} →`}</Link>

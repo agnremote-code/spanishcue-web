@@ -99,6 +99,15 @@ const publicRoots = new Set([
   // Fixed offer bar at the bottom of the public SEO pages: copy and a /pricing link only.
   "app/marketing/PromoStickyBar.tsx",
   "app/marketing/SiteExitOffer.tsx",
+  // «Prueba gratis de 7 días» (app/prueba/trial.ts): the trial bar of every browsing page, the email form and
+  // account button of /prueba, the block a form shows once the trial is open, and the links to /prueba on public
+  // walls and offers. Copy, links and the date of the trial only: no lesson content.
+  "app/prueba/TrialBar.tsx",
+  "app/prueba/TrialSignup.tsx",
+  "app/prueba/TrialActivate.tsx",
+  "app/prueba/TrialOpened.tsx",
+  "app/prueba/TrialLink.tsx",
+  "app/prueba/TrialHintSync.tsx",
   // Material ELE share card (copy HTML / link) on public topic and activity pages.
   "app/material-ele/ShareSnippet.tsx",
   "app/immersive/PremiumPanel.tsx",
