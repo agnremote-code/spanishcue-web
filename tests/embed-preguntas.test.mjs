@@ -90,6 +90,7 @@ test("PDF doors: each download has a key, a preview and an offer line, and pages
   // The pass card after a download is an .inline-pro-offer: hidden for PRO and for a teacher's students.
   assert.ok(css.includes("html.sc-student .inline-pro-offer"));
   assert.match(guide, /topDoor \? <div className=\{print\.noPrint\}><PdfDoor source=\{page\.path\} item=\{topDoor\} top \/><\/div> : <InlineProOffer path=\{page\.path\} \/>/);
+  assert.match(guide, /\{topDoor \? <InlineProOffer path=\{page\.path\} \/> : <EleNewsletterInline source=\{page\.path\} \/>\}/);
   assert.match(level, /\{audios\.length \? <EleNewsletterInline source=\{page\.path\} \/> : null\}/);
   // The free worksheet pages stay without forms or prices (tests/material-ele-fichas).
   for (const file of ["app/material-ele/fichas-gratis/page.tsx", "app/material-ele/fichas-gratis/free-components.tsx"]) assert.doesNotMatch(await readFile(file, "utf8"), /PdfDoor|EleNewsletterInline|DownloadSignup/, file);

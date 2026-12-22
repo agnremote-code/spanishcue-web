@@ -2801,12 +2801,12 @@ export const guiaPages: GuiaPage[] = [
         title: "Ocho actividades de Navidad, de A1 a B2",
         blocks: [
           { type: "ol", items: [
-            "**La mesa de Nochebuena (A1, 10 min).** Objetivo: gustar y vocabulario de comida. Cada alumno dibuja o enumera lo que se come el 24 en su casa y dice qué le gusta y qué no. Qué decir: «En mi casa cenamos… A mí me encanta… No me gusta nada…». Repaso previo: [gustar y encantar](/gramatica/gustar-y-encantar), la clase gratis de A1.",
+            "**La mesa de Nochebuena (A1, 10 min).** Objetivo: gustar y vocabulario de comida. Cada alumno dibuja o enumera lo que se come el 24 en su casa y dice qué le gusta y qué no. Qué decir: «En mi casa cenamos… A mí me encanta… No me gusta nada…». Repaso previo: [gustar y encantar](/gramatica/gustar-y-encantar), la clase de A1.",
             "**Mi familia en Navidad (A1, 8 min).** Objetivo: familia y presente. ¿Quién viene a casa, quién cocina, quién llega tarde? Se apoya en la actividad [Mi familia, tu familia](/material-ele/actividad/mi-familia-tu-familia).",
             "**Regalos para todos (A2, 8 min).** Objetivo: pronombres de objeto indirecto. El alumno reparte regalos imaginarios: «A mi hermana le regalo un libro». La versión completa está en [Regalos para todos](/material-ele/actividad/regalos-para-todos).",
             "**¿A quién se lo regalas? (A2–B1, 12 min).** Objetivo: pronombres dobles. Con tarjetas de objetos, cada alumno decide a quién se lo da y por qué: «Se lo regalo a mi padre porque…». Actividad del banco: [¿A quién se lo regalas?](/material-ele/actividad/a-quien-se-lo-regalas).",
             "**El peor regalo de mi vida (A2–B1, 10 min).** Objetivo: indefinido e imperfecto. «Tenía ocho años, era Navidad y me regalaron…». El fondo en imperfecto, la acción en indefinido. Repaso gratis: [indefinido e imperfecto](/gramatica/indefinido-e-imperfecto).",
-            "**Deseos para el año que viene (B1, 8 min).** Objetivo: ojalá y querer que + subjuntivo. Cada alumno escribe tres deseos para otra persona de la clase y se los lee. Actividad: [Ojalá, ojalá](/material-ele/actividad/ojala-ojala); teoría en la clase gratis [Deseos: querer que, esperar que, ojalá](/gramatica/deseos-querer-que-esperar-que-ojala).",
+            "**Deseos para el año que viene (B1, 8 min).** Objetivo: ojalá y querer que + subjuntivo. Cada alumno escribe tres deseos para otra persona de la clase y se los lee. Actividad: [Ojalá, ojalá](/material-ele/actividad/ojala-ojala); teoría en la clase [Deseos: querer que, esperar que, ojalá](/gramatica/deseos-querer-que-esperar-que-ojala).",
             "**En mi país se celebra así (B1, 8 min).** Objetivo: se impersonal. «En mi país se cena el 24, se abren los regalos el 25…». Comparan costumbres sin juzgar. Base: [En mi país se](/material-ele/actividad/en-mi-pais-se).",
             "**Debate: ¿Papá Noel o los Reyes? (B2, 15 min).** Objetivo: opinar y conceder. Dos equipos defienden cuándo deben llegar los regalos, con «aunque», «es verdad que… pero» y «no creo que». Para preparar el lenguaje: [indicativo o subjuntivo](/material-ele/indicativo-o-subjuntivo).",
           ] },
@@ -2871,7 +2871,7 @@ export const guiaPages: GuiaPage[] = [
       { question: "¿Qué actividad de Navidad hago con alumnos adultos de A1?", answer: "La mesa de Nochebuena: cada alumno cuenta qué se come el 24 en su casa y qué le gusta. Solo necesita gustar, presente y vocabulario de comida, y dura diez minutos." },
       { question: "¿Cómo trabajo la Navidad si mis alumnos no la celebran?", answer: "Con la actividad «En mi país se celebra así»: cada uno explica su fiesta familiar más importante y la compara con la Navidad. El objetivo lingüístico es el mismo y nadie queda fuera." },
       { question: "¿Cuántas actividades caben en una clase de 45 minutos?", answer: "Tres: una corta de entrada (8 o 10 minutos), una larga en el centro (12 a 15) y una de cierre. Con la corrección final, cubren la sesión entera." },
-      { question: "¿Las actividades de Navidad son gratis?", answer: "Sí. Esta guía y todas las actividades enlazadas se abren e imprimen sin registro. Solo las dos clases 3D de temporada son PRO." },
+      { question: "¿Las actividades de Navidad son gratis?", answer: "Sí. Esta guía y todas las actividades enlazadas se abren e imprimen sin registro. Las clases interactivas completas son PRO, salvo «Indefinido e imperfecto», que se abre entera con la cuenta gratis." },
     ],
     related: ["subjuntivo", "pronombres-de-objeto", "preguntas-de-conversacion", "juegos-para-clase-de-espanol"],
   },

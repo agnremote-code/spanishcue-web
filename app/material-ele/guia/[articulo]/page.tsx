@@ -162,7 +162,8 @@ export default async function GuiaPage({ params }: Props) {
           <RewriteSections rewrite={pageRewrites.get(page.path)} />
 
           <div className={print.noPrint}>
-            <EleNewsletterInline source={page.path} />
+            {/* A guide with the form under its hero shows the pass card here, not a second copy of the same form. */}
+            {topDoor ? <InlineProOffer path={page.path} /> : <EleNewsletterInline source={page.path} />}
             <article className={gd.card} id="clases" aria-labelledby="clases-title">
               <h2 id="clases-title">Clases que se citan en esta guía</h2>
               <p className={styles.sectionIntro}>Las clases GRATIS se abren ya. Las PRO están incluidas en la suscripción de {PRICE_LABEL}.</p>
