@@ -11,8 +11,13 @@ export const GIFT_COOKIE = '__Host-sc-regalo';
 /** Resend segment «SpanishCue · Newsletter profes ELE»; broadcasts go to this segment only. */
 export const NEWSLETTER_SEGMENT_ID = '0cc01e46-2405-4064-b35b-999ed0c27026';
 export const NEWSLETTER_FROM = 'Ale de SpanishCue <novedades@spanishcue.com>';
-/** Starts the Resend automation «SpanishCue · Secuencia profes» (emails on days 2, 4, 7 and 10; the welcome is day 0). */
-export const NURTURE_EVENT = 'spanishcue.newsletter.subscribed';
+/**
+ * Starts the Resend automation «SpanishCue · Serie PDF (4 emails en 10 días) · v2» (emails on days 2, 4, 7 and 10; the
+ * welcome is day 0). The `.v2` name is on purpose (2026-12-22): Resend does not let the steps of an enabled automation
+ * change, and stopping one cancels the runs in progress. So a new series = a new automation on a new event name; the
+ * contacts who entered with `spanishcue.newsletter.subscribed` finish the old one by themselves. Details: docs/newsletter.md.
+ */
+export const NURTURE_EVENT = 'spanishcue.newsletter.subscribed.v2';
 export const ACCOUNT_SOURCE_PATH = '/cuenta';
 export const ACCOUNT_FREE_CLASS_PATH = '/gramatica/indefinido-e-imperfecto';
 export const ACCOUNT_FREE_CLASS_TITLE = 'Indefinido e imperfecto';
