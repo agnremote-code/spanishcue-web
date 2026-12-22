@@ -1,4 +1,5 @@
 import InlineProOffer from "../../../marketing/InlineProOffer";
+import { HeroWithClass } from "../../../marketing/ClassOffer";
 import { demandForPath } from "../../../marketing/demand";
 import Link from "next/link";
 import { EleNewsletterInline } from "../../PopularLinks";
@@ -7,7 +8,7 @@ import { temaExtractable } from "../../listo-para-clase";
 import { notFound } from "next/navigation";
 import { Breadcrumbs, Faq, GrowthFooter, JsonLd, Section } from "../../../growth/components";
 import { faqPageSchema, webPageSchema } from "../../../growth/schema";
-import { EleBuyBand, EleLessonGrid, ElePageDates, ElePreviewVideo, EleTopbar, eleLessonCards, eleMetadata, elePreviewLesson, featuredGrammarLesson, featuredLessonFor, EleFeaturedLesson, pageImage } from "../../components";
+import { EleBuyBand, EleLessonGrid, ElePageDates, ElePreviewVideo, EleTopbar, eleLessonCards, eleMetadata, elePreviewLesson, featuredGrammarLesson, featuredLessonFor, heroClassFor, EleFeaturedLesson, pageImage } from "../../components";
 import { pageDates } from "../../indice";
 import { MATERIAL_ELE_PATH, elePageBySlug } from "../../data";
 import { ejercicioBySlug } from "../../actividades";
@@ -50,6 +51,7 @@ export default async function TemaPageRoute({ params }: Props) {
   const dates = pageDates(page.path);
   const extract = temaExtractable(page);
   const preview = elePreviewLesson(page.lessonIds);
+  const heroClass = heroClassFor(page.lessonIds, page.path);
   const rewrite = pageRewrites.get(page.path);
   const fill = (text: string) => fillCount(text, page.lessonIds.length);
   const title = fill(rewrite?.title ?? page.title);
@@ -63,6 +65,7 @@ export default async function TemaPageRoute({ params }: Props) {
           <JsonLd data={faqPageSchema(faq, "es")} />
           <EleTopbar current={MATERIAL_ELE_PATH} />
           <Breadcrumbs items={[{ name: "SpanishCue", href: "/" }, { name: "Material ELE", href: MATERIAL_ELE_PATH }, { name: group.label, href: group.path }, { name: page.name, href: page.path }]} />
+          <HeroWithClass lesson={heroClass}>
           <section className={styles.hero}>
             <p className={styles.eyebrow}>{group.label} · {page.parent} · {page.levels.join(" · ")}</p>
             <h1 className={styles.title}>{fill(rewrite?.h1 ?? page.h1)}</h1>
@@ -75,7 +78,8 @@ export default async function TemaPageRoute({ params }: Props) {
             </div>
             <ElePageDates dates={dates} />
           </section>
-          <InlineProOffer path={page.path} />
+          </HeroWithClass>
+          <InlineProOffer path={page.path} trialReturnTo={heroClass?.lessonPath} />
           {preview ? <ElePreviewVideo lesson={preview} pathname={page.path} /> : null}
           {featured ? <EleFeaturedLesson lesson={featured} /> : null}
           <RewriteSections rewrite={rewrite} />
@@ -136,7 +140,7 @@ export default async function TemaPageRoute({ params }: Props) {
             <TemaGroupCards current={page.group} />
             <TemaLevelLinks />
           </Section>
-          <EleBuyBand path={page.path} />
+          <EleBuyBand path={page.path} trialReturnTo={heroClass?.lessonPath} />
         </div>
       </main>
       <GrowthFooter />

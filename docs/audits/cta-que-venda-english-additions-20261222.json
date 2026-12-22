@@ -1,0 +1,10 @@
+{
+ "version": 1,
+ "authorization": "Owner standing project rule of 2026-12-04 (project instructions: «todo texto en inglés (traducciones, botón EN, copy) está APROBADO SIEMPRE … si el repo exige manifiesto de aprobación, registrar esta regla como la aprobación») and Ale 2026-12-22 in the project chat: «NECESITAMOS CTA QUE VENDA» (thread «Convertir los clicks de SEO en ventas»). The buttons of the landing pages now send the teacher to /prueba with the class they chose; this is the English version of the line that names that class above the form, mirroring the Spanish one next to it.",
+ "additions": [
+  {
+   "path": "app/prueba/page.tsx",
+   "text": "This is the lesson you are opening: as soon as the trial starts, you go straight to it."
+  }
+ ]
+}

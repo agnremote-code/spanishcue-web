@@ -4,6 +4,9 @@
   background: #ffc936; color: #06152f; font-weight: 900; font-size: 15px; text-decoration: none; box-shadow: 0 8px 20px rgba(255, 201, 54, .3);
 }
 .buyButton:hover { transform: translateY(-1px); }
+/* EleBuyBand: the annual plan is the second button while the free trial is on offer, and the main one (yellow) once
+   this browser has a trial running or ended. */
+:global(html.sc-trial) .bandPay, :global(html.sc-trial-ended) .bandPay { background: #ffc936; color: #06152f; border-color: transparent; font-weight: 900; box-shadow: 0 8px 20px rgba(255, 201, 54, .3); }
 .promoNote { margin: 8px 0 0; font-size: 13px; color: var(--g-muted); }
 .exercise { background: #fff; border: 1px solid var(--g-line); border-radius: 16px; padding: 18px 20px; }
 .exercise > p { margin: 0 0 10px; color: var(--g-muted); }
@@ -54,6 +57,9 @@
 .preview { margin: 0 0 28px; padding: 14px; background: #fff; border: 1px solid var(--g-line); border-radius: 20px; box-shadow: 0 14px 34px rgba(6, 21, 47, .08); }
 .preview video { display: block; width: 100%; max-width: 720px; height: auto; border-radius: 14px; background: #06152f; margin: 0 auto; }
 .preview figcaption { margin: 10px 0 0; font-size: 14px; color: var(--g-muted); text-align: center; }
+/* «CTA que venda» (2026-12-22): the way into the class, right under its recording. */
+.previewGo { display: flex; align-items: center; justify-content: center; width: fit-content; min-height: 46px; margin: 12px auto 2px; padding: 8px 22px; border-radius: 12px; background: #0f8f47; color: #fff !important; font-size: 16px; font-weight: 850; text-decoration: none; box-shadow: 0 12px 26px -14px #0f8f47; }
+.previewGo:hover, .previewGo:focus-visible { filter: brightness(1.08); }
 @media print { .exerciseActions, .exerciseFeedback { display: none !important; } .exerciseSentence input { border: 0; border-bottom: 1px solid #06152f; border-radius: 0; background: none; } }
 .promoRibbon {
   margin: 0 0 12px; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px 14px;

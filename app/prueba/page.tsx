@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import { headers } from "next/headers";
 import Link from "next/link";
-import { safeRelativeReturnPath } from "../access-policy";
+import { lessonAtPath, safeRelativeReturnPath } from "../access-policy";
 import { localeFromHeaders } from "../i18n/messages";
+import { lessons } from "../lesson-catalog";
 import { grammarClassCount } from "../marketing/demand";
 import PassShell from "../pase/PassShell";
 import { ANNUAL_CENTS, DAY_PASS_CENTS, DAY_PASS_HOURS, FREE_PLAN_CLASSES, MONTHLY_CENTS, SITE_CLASS_COUNT, dollars, usd } from "../site-facts";
@@ -11,6 +12,7 @@ import TrialSignup from "./TrialSignup";
 import TrialOpened from "./TrialOpened";
 import { trialOffer, type TrialOffer } from "./state";
 import { LIST_TRIAL_END_SECONDS, TRIAL_DAYS, listTrialRunning, trialEndLabel } from "./trial";
+import { previewLevel } from "../vista-previa/data";
 import "./prueba.css";
 
 export const dynamic = "force-dynamic";
@@ -48,13 +50,19 @@ export default async function TrialPage({ searchParams }: { searchParams: Promis
   // also where this browser or this account already used a trial (the window opens for that email all the same).
   const listForm = Boolean(params.lista) && listTrialRunning() && (state === "signup" || state === "ended");
   const listUntil = listForm ? trialEndLabel(LIST_TRIAL_END_SECONDS, locale, "Europe/Madrid") : "";
+  // «CTA que venda» (2026-12-22): the buttons of the landing pages and of each PRO class send here with the class a
+  // teacher chose. The page shows it (cover, name, level) above the form, so the email reads as the last step before
+  // it. With a class named and a form to fill in, the page is one step (title, class, form): the long description
+  // goes under the form on screen (CSS order, `prueba-hero-class`), so the email box is on the first screen.
+  const wanted = returnTo === "/" ? undefined : lessonAtPath(returnTo.split(/[?#]/)[0], lessons);
+  const classStep = Boolean(wanted) && (state === "signup" || state === "start" || listForm);
   const monthly = usd(MONTHLY_CENTS, locale);
   const annual = usd(ANNUAL_CENTS, locale);
   const perMonth = usd(Math.round(ANNUAL_CENTS / 12), locale);
   const pass = dollars(DAY_PASS_CENTS, locale);
 
   return <PassShell locale={locale}>
-    <section className="pase-hero prueba-hero" aria-labelledby="prueba-title" data-trial-page={state}>
+    <section className={classStep ? "pase-hero prueba-hero prueba-hero-class" : "pase-hero prueba-hero"} aria-labelledby="prueba-title" data-trial-page={state}>
       <h1 id="prueba-title">{es ? `${TRIAL_DAYS} días con todas las clases. Gratis. Sin tarjeta.` : `${TRIAL_DAYS} days with every lesson. Free. No card.`}</h1>
       <p>{es
         ? `Abre las ${SITE_CLASS_COUNT} clases de SpanishCue de A1 a C2 durante ${TRIAL_DAYS} días: gramática con práctica corregida, comprensión auditiva con audio y conversación, listas para proyectar. Solo pide tu email. No se renueva y no se cobra nada: al terminar vuelves al plan gratis.`
@@ -66,6 +74,10 @@ export default async function TrialPage({ searchParams }: { searchParams: Promis
         </div>}
         {state === "active" && endsAt && <TrialOpened trial={{ endsAt, state: "active", list: endsAt === LIST_TRIAL_END_SECONDS }} signedIn={offer.state === "active" && !offer.guest} locale={locale} returnTo={returnTo} placement="trial_page" lead={es ? "Tu prueba gratis está activa" : "Your free trial is running"} />}
         {state === "ended" && endsAt && !listForm && <TrialOpened trial={{ endsAt, state: "ended" }} locale={locale} placement="trial_page" />}
+        {wanted && classStep && <p className="trial-wanted" data-trial-class={wanted.id}>
+          <img src={wanted.image} alt="" width={160} height={100} />
+          <span><b>{wanted.title}</b> · {previewLevel(wanted)}<br />{es ? "Es la clase que vas a abrir: en cuanto empieza la prueba, entras directo a ella." : "This is the lesson you are opening: as soon as the trial starts, you go straight to it."}</span>
+        </p>}
         {state === "start" && <>
           <TrialActivate returnTo={returnTo} locale={locale} placement="trial_page" className="trial-form-submit" />
           <p className="trial-form-note">{es ? `Tu cuenta abre todo ${TRIAL_DAYS} días, una vez. Sin tarjeta: al terminar sigues con el plan gratis.` : `Your account opens everything for ${TRIAL_DAYS} days, once. No card: when it ends you keep the free plan.`}</p>

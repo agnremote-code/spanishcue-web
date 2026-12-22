@@ -1,4 +1,5 @@
 import InlineProOffer from "../../marketing/InlineProOffer";
+import { HeroWithClass } from "../../marketing/ClassOffer";
 import Link from "next/link";
 import { EleNewsletterInline } from "../PopularLinks";
 import { ListoParaClase, Respuesta } from "../ListoParaClase";
@@ -6,7 +7,7 @@ import { eleExtractable } from "../listo-para-clase";
 import { notFound } from "next/navigation";
 import { Breadcrumbs, Faq, GrowthFooter, JsonLd, Section } from "../../growth/components";
 import { courseSchema, faqPageSchema, webPageSchema } from "../../growth/schema";
-import { EleActivities, EleBuyBand, EleExerciseBlock, EleFeaturedLesson, EleLessonGrid, EleLevelNav, ElePageDates, ElePreviewVideo, EleQuestions, EleTopbar, EleTopicCards, PRICE_LABEL, PRICING_PATH, eleLessonCards, eleMetadata, elePreviewLesson, featuredLessonFor, pageImage } from "../components";
+import { EleActivities, EleBuyBand, EleExerciseBlock, EleFeaturedLesson, EleLessonGrid, EleLevelNav, ElePageDates, ElePreviewVideo, EleQuestions, EleTopbar, EleTopicCards, PRICE_LABEL, PRICING_PATH, eleLessonCards, eleMetadata, elePreviewLesson, heroClassFor, featuredLessonFor, pageImage } from "../components";
 import { pageDates } from "../indice";
 import { MATERIAL_ELE_PATH, elePageBySlug, elePages } from "../data";
 import { teachingGuidesForTopic } from "../guias";
@@ -66,6 +67,7 @@ export default async function ElePage({ params }: Props) {
   const lessons = eleLessonCards(page.lessonIds);
   const freeLesson = lessons.find((lesson) => lesson.free);
   const featured = featuredLessonFor(page.lessonIds, page.path);
+  const heroClass = heroClassFor(page.lessonIds, page.path);
   const dates = pageDates(page.path);
   const extract = eleExtractable(page);
   const preview = elePreviewLesson(page.lessonIds);
@@ -88,6 +90,7 @@ export default async function ElePage({ params }: Props) {
             <strong>Ficha de SpanishCue · {page.label}</strong><br />
             Más actividades y clases interactivas: spanishcue.com{page.path}
           </p>
+          <HeroWithClass lesson={heroClass}>
           <section className={styles.hero}>
             <p className={styles.eyebrow}>{page.kicker}</p>
             <h1 className={styles.title}>{fill(rewrite?.h1 ?? page.h1)}</h1>
@@ -101,7 +104,8 @@ export default async function ElePage({ params }: Props) {
             </div>
             <ElePageDates dates={dates} />
           </section>
-          <InlineProOffer path={page.path} topic={page.kind === "topic" ? page.label.toLowerCase() : undefined} />
+          </HeroWithClass>
+          <InlineProOffer path={page.path} topic={page.kind === "topic" ? page.label.toLowerCase() : undefined} trialReturnTo={heroClass?.lessonPath} />
           {page.kind === "level" ? <EleLevelNav current={page.slug} /> : null}
           {preview ? <div className={print.noPrint}><ElePreviewVideo lesson={preview} pathname={page.path} /></div> : null}
           {featured ? <EleFeaturedLesson lesson={featured} /> : null}
@@ -177,7 +181,7 @@ export default async function ElePage({ params }: Props) {
               ))}
               <EleTopicCards slugs={page.related} />
             </Section>
-            <EleBuyBand path={page.path} />
+            <EleBuyBand path={page.path} trialReturnTo={heroClass?.lessonPath} />
           </div>
           <p className={print.printOnly}>Ficha gratuita de SpanishCue. Clases interactivas de A1 a C2 para compartir en pantalla: spanishcue.com/material-ele</p>
         </div>
