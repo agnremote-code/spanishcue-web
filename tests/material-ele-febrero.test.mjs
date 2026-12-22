@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import {readFile} from 'node:fs/promises';
+import {readFile, readdir} from 'node:fs/promises';
+import {join} from 'node:path';
 import {build} from 'esbuild';
 // February seasonal guides (San Valentín and Carnaval, 2026-12-22): each guide is also a PDF built from its own
 // sections (scripts/descargas/build-captacion.mjs), so the page, the download card and the PDF must say the same.
@@ -107,4 +108,28 @@ test('the December guides and downloads lead to February, and the lists name the
  assert.ok(hub.includes('material de Navidad, Reyes, San Valentín y Carnaval.')&&hub.includes('material de Navidad, Reyes Magos, Año Nuevo, San Valentín y Carnaval.'));
  const pkg=JSON.parse(await readFile('package.json','utf8'));
  assert.ok(pkg.scripts['test:seo'].includes('tests/material-ele-febrero.test.mjs'));
+});
+
+// The build keeps guide prose out of the Worker bundle and proves it with one 60-character run of plain prose per
+// guide (plainRun in scripts/protect-client-assets.mjs). If that run also exists elsewhere in the code, for example
+// because a guide repeats the subtitle of a class from the catalog, the build fails although nothing leaked: that
+// stopped the first build of the Carnaval guide. Same probe here, so it fails in seconds and names the sentence.
+test('the sentence the build uses to prove each guide left the Worker bundle exists only in that guide',async()=>{
+ const plainRun=(value)=>{
+  if(typeof value==='string')return value.match(/[A-Za-zÁÉÍÓÚáéíóúÑñü,. ]{60}/)?.[0];
+  if(value&&typeof value==='object')for(const child of Object.values(value).reverse()){const hit=plainRun(child);if(hit)return hit;}
+  return undefined;
+ };
+ const protect=await readFile('scripts/protect-client-assets.mjs','utf8');
+ assert.ok(protect.includes('value.match(/[A-Za-zÁÉÍÓÚáéíóúÑñü,. ]{60}/)?.[0]')&&protect.includes('Object.values(value).reverse()'),'plainRun changed in the build script: copy it here');
+ const sources=[];
+ const walk=async(dir)=>{for(const entry of await readdir(dir,{withFileTypes:true})){const path=join(dir,entry.name);if(entry.isDirectory())await walk(path);else if(/\.(tsx?|mjs|json)$/.test(entry.name))sources.push([path,await readFile(path,'utf8')]);}};
+ for(const dir of ['app','worker','db'])await walk(dir);
+ assert.ok(sources.length>1500,`${sources.length} source files`);
+ for(const guide of m.guiaPages){
+  const probe=plainRun(guide.sections);
+  assert.ok(probe,`${guide.slug} has no 60-character run of plain prose`);
+  const files=sources.filter(([,text])=>text.includes(probe)).map(([path])=>path);
+  assert.equal(files.length,1,`${guide.slug}: «${probe}» is also in ${files.join(', ')}. Reword that sentence of the guide.`);
+ }
 });
