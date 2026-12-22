@@ -9,6 +9,7 @@ import { FRESCURA_DAY, guiaFrescura } from "./guia-frescura";
 import { FICHAS_PATH, fichaPages, fichasDescription, fichasPublished, fichasTitle } from "./fichas";
 import { FICHAS_GRATIS_LEVELS, FICHAS_GRATIS_PATH, fichasGratis, fichasGratisDescription, fichasGratisPublished, fichasGratisTitle, packPath } from "./fichas-gratis";
 import { PLANTILLAS_PATH, plantillas, plantillasDescription, plantillasPublished, plantillasTitle } from "./plantillas";
+import { LECTURA_PATH, lecturaHub, lecturaLevelPages, lecturasPublished } from "./lecturas";
 
 export const INDICE_PATH = `${MATERIAL_ELE_PATH}/indice`;
 export const FEED_PATH = `${MATERIAL_ELE_PATH}/feed.xml`;
@@ -52,6 +53,7 @@ const allIndiceSections: { id: string; title: string; entries: IndiceEntry[] }[]
   { id: "fichas-gratis", title: "Fichas completas y 100 % gratis", entries: [row(FICHAS_GRATIS_PATH, fichasGratisTitle, fichasGratisDescription, "Fichas gratis", fichasGratisPublished), ...fichasGratis.map((page) => row(page.freePath, page.freeTitle, page.freeDescription, "Fichas gratis", fichasGratisPublished)), ...FICHAS_GRATIS_LEVELS.map((level) => row(packPath(level), `Pack de fichas ELE ${level} completas y gratis (PDF)`, `Todas las fichas ELE ${level} completas y gratis en un solo PDF, con soluciones.`, "Fichas gratis", fichasGratisPublished))] },
   { id: "plantillas", title: "Plantillas para profesores en PDF", entries: [row(PLANTILLAS_PATH, plantillasTitle, plantillasDescription, "Plantillas", plantillasPublished, [], false), ...plantillas.map((page) => row(page.path, page.title, page.description, "Plantillas", plantillasPublished))] },
   { id: "preguntas", title: "Preguntas de conversación por nivel", entries: preguntasPages.map((page) => row(page.path, page.title, page.description, "Preguntas", published.banco)) },
+  { id: "lecturas", title: "Comprensión lectora por nivel", entries: [row(LECTURA_PATH, lecturaHub.title, lecturaHub.description, "Comprensión lectora", lecturasPublished), ...lecturaLevelPages.map((page) => row(page.path, page.title, page.description, "Comprensión lectora", lecturasPublished))] },
 ];
 
 /** Consolidated URLs (app/seo-prune.ts) redirect, so the index and its feed never list them. */
