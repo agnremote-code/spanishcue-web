@@ -201,13 +201,13 @@ export function buildNavidad(scene: THREE.Scene, opts: { low: boolean; shadows: 
   const wallTrim = std('#e8dcc4', 0.8), shutter = std('#2f5a4a', 0.7);
   const windowWarm = std('#ffcf80', 0.5, 0, { emissive: '#ffb050', emissiveIntensity: 1.1 }), windowDark = std('#1c2230', 0.4, 0.3);
   const stone = real ? surface('concrete_wall_008', '#c8bcaa') : std('#b0a898', 0.92);
-  const snow = std('#cfd8e6', 0.85, 0, { emissive: '#101830', emissiveIntensity: 0.2 });
+  const snow = real ? surface('plastered_wall_04', '#f2f6ff', { emissive: '#1a2440', emissiveIntensity: 0.45, roughness: 0.85, metalness: 0 }) : std('#cfd8e6', 0.85, 0, { emissive: '#101830', emissiveIntensity: 0.2 });
   const ice = std('#cfe2f0', 0.15, 0.1, { transparent: true, opacity: 0.85 });
   const metal = std('#3a3c40', 0.45, 0.7), dark = std('#141518', 0.7), white = std('#f2f0ea', 0.6);
   const paint = std('#f4f0ea', 0.7), roofTile = std('#8a3a2a', 0.8), roofSlate = std('#3a3a48', 0.8);
   const trunkMat = std('#4a3a2a', 0.95), pineMat = std('#1e3a2a', 0.9), palmTrunk = std('#7a6248', 0.95), palmLeaf = std('#2f5a2b', 0.9);
   const cloth = std('#f4ece0', 0.95), redCloth = std('#a8202a', 0.9), glass = std('#d8e8e0', 0.05, 0, { transparent: true, opacity: 0.45 });
-  const winGlow = glowMat('#ffcf80', 1.5), winCool = glowMat('#ffe8b8', 1.1), lampMat = glowMat('#fff0c8', 2.4), ember = glowMat('#ff6a20', 1.6);
+  const winGlow = glowMat('#ffb860', 1.5), winCool = glowMat('#ffd898', 1.15), lampMat = glowMat('#fff0c8', 3.2), ember = glowMat('#ff6a20', 1.6);
   const flower = std('#d8307a', 0.8), flowerOrange = std('#f08a2a', 0.8), leaf = std('#2a5a2a', 0.9);
   const water = std('#4a7ab8', 0.1, 0.2, { transparent: true, opacity: 0.8 });
 
@@ -231,8 +231,8 @@ export function buildNavidad(scene: THREE.Scene, opts: { low: boolean; shadows: 
   // Every house: a two-storey front with lit windows, a door with a wreath
   // (winter) or a string of flowers (summer), a pitched roof heavy with snow
   // on the west and a flat terracotta roof with a terrace on the east.
-  const facadeW = ['#e8d8c0', '#c8d8e0', '#e0c8b8', '#d8d0b8', '#c0c8d8', '#e8e0d0', '#d0b8a8', '#d8e0d0'];
-  const facadeE = ['#f0d090', '#f0b8a0', '#a8d8c8', '#f4e8d0', '#e8a888', '#c8e0a8', '#f0c8d8', '#f8e0a0'];
+  const facadeW = ['#d9b77e', '#b9674c', '#8fa79a', '#7d93b5', '#e2cfa8', '#9c5050', '#b8ad7c', '#c98f5f'];
+  const facadeE = ['#f2c14e', '#e8846a', '#5fb8a8', '#f4d8a0', '#e06a5a', '#8cc66a', '#e890b0', '#f8c850'];
   const bulbs: { x: number; y: number; z: number; color: string }[] = [];
   const BULB_COLORS = ['#ffd27a', '#ff4a4a', '#5aff7a', '#ffd27a', '#7ab8ff', '#ffd27a'];
   for (const h of HOUSES) {
@@ -242,10 +242,12 @@ export function buildNavidad(scene: THREE.Scene, opts: { low: boolean; shadows: 
     const out = h.east ? -1 : 1;
     const wall = std((h.east ? facadeE : facadeW)[i % 8], 0.9);
     const height = 6.6;
-    add(g, B(h.x1 - h.x0, height, h.z1 - h.z0), real ? plaster : wall, h.x, height / 2, h.z);
-    if (real) { /* tint the realistic plaster */ }
-    // A painted band of colour on the realistic plaster so houses differ.
-    add(g, B(0.04, height - 0.4, h.z1 - h.z0 - 0.2), wall, front + out * 0.02, height / 2, h.z).castShadow = false;
+    // Realistic plaster tinted in each house's own colour, so the street reads as painted fronts.
+    add(g, B(h.x1 - h.x0, height, h.z1 - h.z0), real ? surface('plastered_wall_04', (h.east ? facadeE : facadeW)[i % 8]) : wall, h.x, height / 2, h.z);
+    // A plinth and a cornice in stone frame every front.
+    add(g, B(0.12, 0.7, h.z1 - h.z0 + 0.1), stone, front + out * 0.04, 0.35, h.z).castShadow = false;
+    add(g, B(0.3, 0.22, h.z1 - h.z0 + 0.3), wallTrim, front + out * 0.12, height - 0.1, h.z).castShadow = false;
+    add(g, B(0.14, 0.12, h.z1 - h.z0 + 0.1), wallTrim, front + out * 0.06, 3.05, h.z).castShadow = false;
     // Door, wreath or flowers, the step.
     add(g, B(0.08, 2.2, 1.2), darkWood, front + out * 0.05, 1.1, h.z).castShadow = false;
     add(g, B(0.6, 0.12, 1.8), stone, front + out * 0.3, 0.06, h.z);
@@ -256,6 +258,12 @@ export function buildNavidad(scene: THREE.Scene, opts: { low: boolean; shadows: 
       for (const dz of zs) {
         add(g, B(0.06, 1.3, 1.1), (i + dz) % 3 ? winGlow : winCool, front + out * 0.04, y, h.z + dz).castShadow = false;
         add(g, B(0.1, 0.08, 1.3), paint, front + out * 0.07, y - 0.7, h.z + dz).castShadow = false;
+        // Frame, a cross bar and open shutters, like real windows.
+        add(g, B(0.1, 1.42, 0.08), paint, front + out * 0.07, y, h.z + dz - 0.59).castShadow = false;
+        add(g, B(0.1, 1.42, 0.08), paint, front + out * 0.07, y, h.z + dz + 0.59).castShadow = false;
+        add(g, B(0.1, 0.08, 1.2), paint, front + out * 0.07, y + 0.67, h.z + dz).castShadow = false;
+        add(g, B(0.08, 1.3, 0.05), paint, front + out * 0.07, y, h.z + dz).castShadow = false;
+        for (const sd of [-1, 1]) add(g, B(0.06, 1.34, 0.5), h.east ? std(['#2f7a8a', '#3a8a4a', '#c8602a', '#2a5a9a'][i % 4], 0.7) : shutter, front + out * 0.09, y, h.z + dz + sd * 0.88).castShadow = false;
         if (h.east && y > 3) { add(g, B(0.7, 0.06, 1.6), stone, front + out * 0.35, y - 0.75, h.z + dz); for (let k = 0; k < 5; k++) add(g, C(0.015, 0.015, 0.7, 4), metal, front + out * 0.66, y - 0.4, h.z + dz - 0.7 + k * 0.35).castShadow = false; }
       }
     }
@@ -290,6 +298,8 @@ export function buildNavidad(scene: THREE.Scene, opts: { low: boolean; shadows: 
   }
 
   // ------------------------------------------------------------ fences and walls
+  // The old plaza walls in warm ochre plaster, like the colonial fronts round a real plaza.
+  const oldWall = real ? surface('plastered_wall_04', '#d6b07e') : std('#c8a070', 0.9);
   for (const seg of WALLS as [number, number, number, number, string][]) {
     const [x0, z0, x1, z1, kind] = seg;
     const len = Math.hypot(x1 - x0, z1 - z0), mx = (x0 + x1) / 2, mz = (z0 + z1) / 2;
@@ -303,7 +313,7 @@ export function buildNavidad(scene: THREE.Scene, opts: { low: boolean; shadows: 
       if (winter) add(statics, B(0.14, 0.06, len), snow, mx, 0.93, mz, ang).castShadow = false;
       continue;
     }
-    add(statics, B(0.4, 3.4, len), stone, mx, 1.7, mz, ang);
+    add(statics, B(0.4, 3.4, len), oldWall, mx, 1.7, mz, ang);
     add(statics, B(0.56, 0.16, len), wallTrim, mx, 3.3, mz, ang).castShadow = false;
     if (mx < 0 || (x0 === x1 && x0 < 0)) add(statics, B(0.5, 0.1, len), snow, mx, 3.45, mz, ang).castShadow = false;
     // The old plaza walls: a row of shuttered windows facing the plaza, some lit for Nochebuena.
@@ -471,6 +481,23 @@ export function buildNavidad(scene: THREE.Scene, opts: { low: boolean; shadows: 
     }
   }
 
+  // ------------------------------------------------------------ a canopy of lights over the plaza
+  // From the top of the Estrella, strings of warm bulbs fan out to the plaza edges, like a fairground tent.
+  {
+    const cable = new THREE.LineBasicMaterial({ color: '#1a1a1a' });
+    const top = new THREE.Vector3(STAR.x, STAR.y - 1.2, STAR.z);
+    const ends: [number, number][] = [];
+    for (let k = 0; k <= 6; k++) ends.push([PLAZA.x0 + 1 + (k / 6) * (PLAZA.x1 - PLAZA.x0 - 2), PLAZA.z1 - 0.6]);
+    for (const zz of [-62, -57]) { ends.push([PLAZA.x0 + 1, zz]); ends.push([PLAZA.x1 - 1, zz]); }
+    ends.forEach(([ex, ez], j) => {
+      const end = new THREE.Vector3(ex, 4.4, ez);
+      const points: THREE.Vector3[] = [];
+      for (let k = 0; k <= 28; k++) { const t = k / 28; const p = top.clone().lerp(end, t); p.y -= Math.sin(t * Math.PI) * 1.1; points.push(p); }
+      const line = new THREE.Line(new THREE.BufferGeometry().setFromPoints(points), cable); world.add(line); keep.push(line);
+      points.forEach((p, k) => { if (k % 2 === 1) bulbs.push({ x: p.x, y: p.y - 0.06, z: p.z, color: (k + j) % 3 ? '#ffd27a' : '#fff2d0' }); });
+    });
+  }
+
   // ------------------------------------------------------------ garlands across the street
   // Between the lamps of the two pavements hang strings of bulbs, sagging,
   // in the colours of every country; a curtain of white lights frames the plaza.
@@ -500,7 +527,7 @@ export function buildNavidad(scene: THREE.Scene, opts: { low: boolean; shadows: 
     }
   }
   // All the bulbs of the street in one instanced mesh.
-  const bulbMesh = new THREE.InstancedMesh(new THREE.SphereGeometry(0.055, 6, 5), new THREE.MeshBasicMaterial({ color: '#ffffff', toneMapped: false }), bulbs.length);
+  const bulbMesh = new THREE.InstancedMesh(new THREE.SphereGeometry(0.075, 6, 5), new THREE.MeshBasicMaterial({ color: "#ffffff", toneMapped: false }), bulbs.length);
   {
     const m4 = new THREE.Matrix4(), col = new THREE.Color();
     bulbs.forEach((b, i) => { m4.makeTranslation(b.x, b.y, b.z); bulbMesh.setMatrixAt(i, m4); col.set(b.color).multiplyScalar(1.6); bulbMesh.setColorAt(i, col); });
@@ -533,7 +560,7 @@ export function buildNavidad(scene: THREE.Scene, opts: { low: boolean; shadows: 
   const lamps: THREE.PointLight[] = [];
   const maxLights = opts.low ? 0 : 10;
   for (let i = 0; i < Math.min(maxLights, lampLights.length); i++) {
-    const l = new THREE.PointLight('#ffcf8a', 7, 15, 1.6); world.add(l); lamps.push(l);
+    const l = new THREE.PointLight('#ffc27a', 7, 16, 1.7); world.add(l); lamps.push(l);
   }
   // A warm glow on the long table and a cold moonlight over the snow.
   const tableLight = opts.low ? null : new THREE.PointLight('#ffb870', 6, 16, 1.6);
