@@ -106,7 +106,7 @@ export default function LecturaHubPage() {
 
           <Section title="Todos los niveles"><LecturaLevelCards /></Section>
           <Section title="Preguntas frecuentes"><Faq items={lecturaHub.faq} /></Section>
-          <p>Más material para la clase: <Link href={`${MATERIAL_ELE_PATH}/actividades`}>banco de actividades ELE</Link>, <Link href={`${MATERIAL_ELE_PATH}/guia/ejercicios-ele-con-soluciones`}>ejercicios ELE con soluciones</Link> y <Link href="/descargas">descargas gratis en PDF</Link>.</p>
+          <p>Más material para la clase: <Link href={`${MATERIAL_ELE_PATH}/actividades`}>banco de actividades ELE</Link>, <Link href={`${MATERIAL_ELE_PATH}/guia/ejercicios-ele-con-soluciones`}>ejercicios ELE con soluciones</Link>, <Link href={`${MATERIAL_ELE_PATH}/prueba-de-nivel-de-espanol`}>prueba de nivel de español</Link> y <Link href="/descargas">descargas gratis en PDF</Link>.</p>
           <div className={print.noPrint}><EleBuyBand path={LECTURA_PATH} /></div>
         </div>
       </main>

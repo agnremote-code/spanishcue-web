@@ -70,7 +70,7 @@ const entries: Omit<Plantilla, "path">[] = [
       { question: "¿Puedo usarla en una clase de prueba?", answer: "Sí, está pensada para eso: cabe en veinte minutos de conversación y deja tiempo para una actividad corta que muestre cómo son tus clases." },
       { question: "¿En qué idioma hago las preguntas?", answer: "En español siempre que el alumno pueda seguirte. Con principiantes absolutos, usa la lengua común para esta parte y deja el español para la actividad." },
     ],
-    related: [{ href: ele("primera-clase-de-espanol"), label: "Primera clase de español: material y preguntas" }, { href: ele("preguntas-de-conversacion"), label: "Preguntas de conversación por nivel" }, { href: ele("a1"), label: "Material ELE de A1" }],
+    related: [{ href: ele("primera-clase-de-espanol"), label: "Primera clase de español: material y preguntas" }, { href: ele("prueba-de-nivel-de-espanol"), label: "Prueba de nivel de español: test A1–C1 con soluciones" }, { href: ele("preguntas-de-conversacion"), label: "Preguntas de conversación por nivel" }, { href: ele("a1"), label: "Material ELE de A1" }],
   },
   {
     slug: "informe-de-progreso-del-alumno",

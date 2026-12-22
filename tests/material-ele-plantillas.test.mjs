@@ -5,7 +5,7 @@ import {build} from 'esbuild';
 const r=await build({stdin:{contents:'export {default as sitemap} from "./app/sitemap.ts"; export {isEnglishDefaultPath,isEdgeCacheablePath,isSearchPrivatePath} from "./app/seo.ts"; export * from "./app/material-ele/plantillas.ts"; export {indiceEntries,pageDates,materialEleAtom} from "./app/material-ele/indice.ts"; export {elePages} from "./app/material-ele/data.ts"; export {guiaPages} from "./app/material-ele/guias.ts"; export {FICHAS_PATH} from "./app/material-ele/fichas.ts";',resolveDir:process.cwd()},bundle:true,write:false,platform:'node',format:'esm'});
 const m=await import('data:text/javascript;base64,'+Buffer.from(r.outputFiles[0].text).toString('base64'));
 const {designs}=await import('../scripts/plantillas/designs.mjs');
-const known=new Set([m.FICHAS_PATH,m.PLANTILLAS_PATH,...m.elePages.map(p=>p.path),...m.guiaPages.map(p=>p.path),...m.plantillas.map(p=>p.path)]);
+const known=new Set([m.FICHAS_PATH,m.PLANTILLAS_PATH,...m.elePages.map(p=>p.path),...m.guiaPages.map(p=>p.path),...m.plantillas.map(p=>p.path),...m.indiceEntries.filter(e=>e.section==='Prueba de nivel').map(e=>e.path)]);
 
 test('every template has bounded metadata, real guidance and links that resolve',()=>{
  assert.ok(m.plantillas.length>=12);

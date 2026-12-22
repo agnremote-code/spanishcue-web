@@ -57,7 +57,7 @@ export const longtailGuias: GuiaPage[] = [
             "**B1:** quiere fluidez y opinar. Trabaja conectores o el [subjuntivo](/material-ele/subjuntivo) en una situación real de su trabajo o su viaje.",
             "**B2 y C1:** busca matiz. Funciona una corrección fina de registro o un mini debate con [expresar opinión](/material-ele/funciones/expresar-opinion), con notas de vocabulario preciso.",
           ] },
-          { type: "p", text: "Si no sabes el nivel antes de empezar, la conversación de los primeros minutos te lo dice. Las páginas de nivel [A1](/material-ele/a1), [A2](/material-ele/a2) y [B1](/material-ele/b1) resumen qué esperar en cada uno." },
+          { type: "p", text: "Si no sabes el nivel antes de empezar, la conversación de los primeros minutos te lo dice. Las páginas de nivel [A1](/material-ele/a1), [A2](/material-ele/a2) y [B1](/material-ele/b1) resumen qué esperar en cada uno. Si prefieres llegar con el nivel ya medido, envía antes la [prueba de nivel de español](/material-ele/prueba-de-nivel-de-espanol): 50 preguntas de A1 a C1 con soluciones, en PDF o en pantalla." },
         ],
       },
       {

@@ -12,6 +12,7 @@ const popular = [
   { href: "/material-ele/comprension-lectora/a1", label: "Comprensión lectora A1: textos con preguntas" },
   { href: "/material-ele/comprension-lectora/a2", label: "Comprensión lectora A2: textos con preguntas" },
   { href: "/material-ele/comprension-lectora/b1", label: "Comprensión lectora B1: textos con preguntas" },
+  { href: "/material-ele/prueba-de-nivel-de-espanol", label: "Prueba de nivel de español: test A1–C1 con soluciones" },
   { href: "/material-ele/guia/materiales-para-ensenar-espanol", label: "Materiales para enseñar español: guía para profes" },
   { href: "/manuales", label: "Material por unidad de manual: Aula Internacional Plus 1" },
   { href: "/material-ele/preguntas-de-conversacion", label: "Preguntas de conversación en español por nivel" },
