@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { useI18n } from "../i18n/LocaleProvider";
 import { trackMarketingEvent } from "../marketing/analytics";
 import { SITE_CLASS_COUNT, annualCentsAt, usd } from "../site-facts";
-import { trialEndLabel } from "./trial";
+import { TRIAL_DAYS, trialEndLabel } from "./trial";
 import { TRIAL_EVENT, shownTrialEnd } from "./trial-client";
 
 /**
@@ -29,7 +29,8 @@ export default function TrialBar({ end }: { end?: number | null }) {
     return () => window.removeEventListener(TRIAL_EVENT, read);
   }, [end]);
   const annual = annualCentsAt();
-  const days = left ? Math.ceil(left.seconds / 86400) : null;
+  // Never more than the 7 of the offer: the window of the list from before the trial opens some hours before its first day.
+  const days = left ? Math.min(TRIAL_DAYS, Math.ceil(left.seconds / 86400)) : null;
   const until = left ? trialEndLabel(left.end, es ? "es" : "en") : "";
   const status = !left || days === null
     ? (es ? " · Todas las clases abiertas." : " · Every lesson is open.")

@@ -10,7 +10,8 @@
  *    account or, for accounts older than the launch, when the teacher activates it. It reuses the email's window when
  *    the email already had one (db/trial.ts).
  * Emails from before TRIAL_LAUNCH_SECONDS have no window of their own: their owner creates the free account (the
- * trial starts with it) or, with an older account, activates it once at /prueba.
+ * trial starts with it) or, with an older account, activates it once at /prueba. The mail that announces the trial to
+ * that list opens one fixed window for all of them (LIST_TRIAL_* below).
  *
  * What a trial opens: every class, its audio and private files, exactly like PRO. A browser without a session
  * (email only) uses the classes on screen; the PDF of a grammar topic is stamped with a verified email, so it asks
@@ -22,8 +23,12 @@ import { FREE_TRIAL_DAYS } from "../site-facts";
 
 export const TRIAL_DAYS = FREE_TRIAL_DAYS;
 export const TRIAL_SECONDS = TRIAL_DAYS * 24 * 3600;
-/** 2026-12-22 11:00 UTC: the deploy of the PDF door and the first contact of the mail series that counts the days. */
-export const TRIAL_LAUNCH_SECONDS = Date.UTC(2026, 11, 22, 11, 0, 0) / 1000;
+/**
+ * 2026-12-22 13:57 UTC: the minute the trial went live on the site (the production deploy ended at 13:56:42, and no
+ * email entered the list between 13:44 and 14:03 that day). An email first seen before it was never offered the 7
+ * days (its mails did not mention them), so it has no window of its own.
+ */
+export const TRIAL_LAUNCH_SECONDS = Date.UTC(2026, 11, 22, 13, 57, 0) / 1000;
 /** Signed proof of the trial window (HttpOnly). The readable twin below only drives what the page shows. */
 export const TRIAL_COOKIE = "__Host-sc-prueba";
 export const TRIAL_HINT_COOKIE = "sc_prueba";
@@ -49,6 +54,27 @@ const TOKEN = /^v1\.([a-f0-9]{48})\.(\d{10})\.([a-f0-9]{64})$/;
 export function trialEndFor(firstSeenSeconds: number): number | null {
   if (!Number.isFinite(firstSeenSeconds) || firstSeenSeconds < TRIAL_LAUNCH_SECONDS) return null;
   return Math.floor(firstSeenSeconds) + TRIAL_SECONDS;
+}
+
+/**
+ * The list from before the trial existed. The teachers who left their email before TRIAL_LAUNCH_SECONDS were never
+ * offered their 7 days, so the mail that announces the trial to them (planned for Thursday 2027-01-07, the week
+ * classes start again) opens one window for all of them: leaving that same email again while it runs opens
+ * everything until its end. The end is the same for every one of those emails, so this window cannot be restarted or
+ * chained, and it needs no table. It ends on Thursday 14 at 21:59 in Spain, which is still Thursday 14 from the
+ * Americas to Moscow, so the mail and every page can say «hasta el jueves 14 de enero». It opens a few hours before
+ * the mail goes out. Accounts are not touched by it: an account's 7 days still start with the account.
+ */
+export const LIST_TRIAL_START_SECONDS = Date.UTC(2027, 0, 7, 5, 0, 0) / 1000;
+export const LIST_TRIAL_END_SECONDS = Date.UTC(2027, 0, 14, 20, 59, 59) / 1000;
+
+/** True while the window of the list from before the trial runs. */
+export const listTrialRunning = (nowSeconds = Math.floor(Date.now() / 1000)) => nowSeconds >= LIST_TRIAL_START_SECONDS && nowSeconds < LIST_TRIAL_END_SECONDS;
+
+/** End of the list window for an email first seen at `firstSeenSeconds` (before the launch), only while that window runs. */
+export function listTrialEndFor(firstSeenSeconds: number, nowSeconds: number): number | null {
+  if (!Number.isFinite(firstSeenSeconds) || firstSeenSeconds >= TRIAL_LAUNCH_SECONDS) return null;
+  return listTrialRunning(nowSeconds) ? LIST_TRIAL_END_SECONDS : null;
 }
 
 /** Seconds of an ISO date stored by the newsletter table (`new Date().toISOString()`), or NaN. */
@@ -154,7 +180,10 @@ export function trialEndLabel(end: number, locale: "es" | "en" = "es", timeZone?
   return new Intl.DateTimeFormat(locale === "es" ? "es-ES" : "en-GB", { weekday: "long", day: "numeric", month: "long", ...(timeZone ? { timeZone } : {}) }).format(new Date(end * 1000));
 }
 
-/** Whole days left, rounded up: 6 days and 3 hours reads «7 días», the last day reads «1 día». */
+/**
+ * Whole days left, rounded up: 6 days and 3 hours reads «7 días», the last day reads «1 día». Never more than the
+ * 7 of the offer (the window of the list from before the trial opens some hours before its first day).
+ */
 export function trialDaysLeft(end: number, nowSeconds: number): number {
-  return Math.max(0, Math.ceil((end - nowSeconds) / 86400));
+  return Math.min(TRIAL_DAYS, Math.max(0, Math.ceil((end - nowSeconds) / 86400)));
 }

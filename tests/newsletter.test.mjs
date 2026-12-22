@@ -240,6 +240,88 @@ test('a PDF asked for with the email arrives by mail: as the welcome for a new c
   assert.equal(mod.requestedDownload(undefined), undefined);
 });
 
+test('the list from before the trial: its emails open the window of 7 to 14 January through any form, and only then', async (t) => {
+  const { sqlite, mod, calls } = await setup();
+  sqlite.exec(await readFile('drizzle/0022_funnel_events.sql', 'utf8'));
+  const START = Date.UTC(2027, 0, 7, 5, 0, 0) / 1000, END = Date.UTC(2027, 0, 14, 20, 59, 59) / 1000, DAY = 86400;
+  const mails = () => calls.filter(c => c.url === 'https://api.resend.com/emails');
+  const events = () => calls.filter(c => c.url === 'https://api.resend.com/events/send');
+  // Two emails that were on the list before the trial went live (22-dic 13:57 UTC): one Resend knows, one it never saw.
+  const seed = (name, id, created) => sqlite.prepare(`INSERT INTO newsletter_subscribers (id, email, normalized_email, source_path, status, unsubscribe_token, consent_at, created_at, updated_at)
+    VALUES (?, ?, ?, '/descargas/material-ele-de-navidad', 'active', ?, ?, ?, ?)`).run(id, `${name}@example.test`, `${name}@example.test`, id.split('').reverse().join('').replace(/^./, 'f'), created, created, created);
+  seed('veterana', 'a1'.repeat(24), '2026-12-10T09:00:00.000Z');
+  seed('olvidada', 'b2'.repeat(24), '2026-12-22T13:56:59.000Z');
+  globalThis.__resendKnown.add('veterana@example.test');
+  const post = (body, cookie) => mod.POST(new Request('https://spanishcue.test/api/newsletter', { method: 'POST', headers: { origin: 'https://spanishcue.test', 'content-type': 'application/json', ...(cookie ? { cookie } : {}) }, body: JSON.stringify({ consent: true, source: '/prueba', variant: 'prueba', ...body }) }));
+  const trialCookies = (response) => response.headers.getSetCookie().filter(c => /^(__Host-sc-prueba|sc_prueba)=/.test(c));
+  const listToken = await mod.trialToken(SECRET, 'a1'.repeat(24), END);
+
+  // The day before the mail: exactly as today. No window of its own, the form sends it to the free account.
+  t.mock.timers.enable({ apis: ['Date'], now: (START - DAY) * 1000 });
+  const before = await post({ email: 'veterana@example.test' });
+  assert.equal(before.status, 201);
+  assert.equal((await before.json()).trial, null);
+  assert.deepEqual(trialCookies(before), []);
+
+  // During the window: the same email opens everything in this browser until Thursday 14, with no mail.
+  t.mock.timers.setTime((START + 2 * DAY) * 1000);
+  const during = await post({ email: ' Veterana@Example.test ' });
+  assert.equal(during.status, 201);
+  assert.deepEqual((await during.json()).trial, { endsAt: END, state: 'active', list: true });
+  assert.deepEqual(trialCookies(during).map(c => c.split(';')[0]), [`__Host-sc-prueba=${listToken}`, `sc_prueba=${END}`]);
+  assert.match(trialCookies(during)[0], /; HttpOnly; Secure; SameSite=Lax; /);
+  // The first contact of that email is never rewritten, it is not counted as a new lead and gets no welcome again.
+  assert.equal(sqlite.prepare("SELECT created_at FROM newsletter_subscribers WHERE normalized_email='veterana@example.test'").get().created_at, '2026-12-10T09:00:00.000Z');
+  assert.equal(sqlite.prepare("SELECT count(*) n FROM funnel_events WHERE event='teacher_lead'").get().n, 0);
+  assert.equal(mails().length, 0);
+  assert.equal(events().length, 0);
+  // Another device, or a browser whose earlier trial ended: the same answer at once (every email of that list ends on
+  // the same day, so nothing is chained).
+  const ended = await mod.trialToken(SECRET, 'c3'.repeat(24), START - DAY);
+  const again = await post({ email: 'veterana@example.test' }, `__Host-sc-prueba=${ended}; sc_prueba=${START - DAY}`);
+  assert.deepEqual((await again.json()).trial, { endsAt: END, state: 'active', list: true });
+  assert.equal(trialCookies(again).length, 2);
+  // A PDF asked for meanwhile: its mail names the trial as it is (no «desde hoy», no 7 it may not have) and opens it elsewhere.
+  const pdf = await post({ email: 'veterana@example.test', source: '/descargas/cuaderno-de-ejercicios-ele', variant: undefined, download: 'cuaderno-de-ejercicios-ele' });
+  assert.deepEqual((await pdf.json()).trial, { endsAt: END, state: 'active', list: true });
+  assert.equal(mails().length, 1);
+  const delivery = JSON.parse(mails()[0].init.body);
+  for (const body of [delivery.text, delivery.html]) {
+    assert.match(body, /Además, tienes/);
+    assert.match(body, /abiertas hasta el jueves 14 de enero/);
+    assert.doesNotMatch(body, /desde hoy|7 días/);
+  }
+  assert.ok(delivery.text.includes(`https://spanishcue.test/api/prueba/abrir?c=${listToken}&utm_source=email`));
+  assert.equal(events().length, 0);
+
+  // An email of that list that Resend had never seen gets the plain welcome and the series without a personal link:
+  // those count «7 días desde hoy», which is only true for a new email.
+  calls.length = 0;
+  const forgotten = await post({ email: 'olvidada@example.test' });
+  assert.deepEqual((await forgotten.json()).trial, { endsAt: END, state: 'active', list: true });
+  assert.equal(mails().length, 1);
+  const welcome = JSON.parse(mails()[0].init.body);
+  assert.doesNotMatch(welcome.subject + welcome.text + welcome.html, /7 días de SpanishCue PRO gratis|Abrir mis 7 días gratis/);
+  assert.match(welcome.text, /clase de regalo|desbloqueada/);
+  assert.deepEqual(JSON.parse(events()[0].init.body).payload, { source: 'newsletter', trial_link: `https://spanishcue.test${mod.SERIES_TRIAL_LINK_FALLBACK}`, trial_until: mod.SERIES_TRIAL_UNTIL_FALLBACK });
+
+  // A new email in those days has its own 7 days, as on any other day.
+  calls.length = 0;
+  const fresh = await post({ email: 'nueva@example.test' });
+  const freshEnd = START + 2 * DAY + 7 * DAY;
+  assert.deepEqual((await fresh.json()).trial, { endsAt: freshEnd, state: 'active' });
+  assert.match(JSON.parse(mails()[0].init.body).subject, /^Tus 7 días de SpanishCue PRO gratis$/);
+
+  // After Thursday 14: closed again for the list, and the browser that had it reads «terminó».
+  t.mock.timers.setTime((END + 1) * 1000);
+  const after = await post({ email: 'veterana@example.test' });
+  assert.equal((await after.json()).trial, null);
+  assert.deepEqual(trialCookies(after), []);
+  const afterSame = await post({ email: 'veterana@example.test' }, `__Host-sc-prueba=${listToken}; sc_prueba=${END}`);
+  assert.deepEqual((await afterSame.json()).trial, { endsAt: END, state: 'ended' });
+  assert.deepEqual(trialCookies(afterSame), []);
+});
+
 test('signup refuses to store emails when the class cannot be unlocked', async () => {
   const { sqlite, mod } = await setup();
   globalThis.__NEWSLETTER_TEST_ENV.AUTOESTUDIO_SHARE_SECRET = '';
