@@ -1,0 +1,1550 @@
+{
+  "version": 1,
+  "authorization": "Owner approval (Ale), in his own messages: «te dejo OK ya de antemano apra textos en ingles» (cmsg_01Gr5R4j3t2Yet65UcmhcVhA9ysGcmGLWfTqy4snHtLJiH, 2026-12-03) and «basta con el OK del ingles APROBA SIEMPRE NO RPEUGNTES» (cmsg_01Gr5R4j3t2Yet65UcmhcVhALBTk5STdszKv3aM46dToPJ, 2026-12-04), recorded as the standing SpanishCue project rule of 2026-12-04 («todo texto en inglés … está APROBADO SIEMPRE … si el repo exige manifiesto de aprobación, registrar esta regla como la aprobación»). English under every Spanish line of A0–C2 (intro, topic titles, questions, sentence starters; shown with the EN switch) of the daily classic class Gente que deja huella (613), plus the English labels of its new game format «pasaporte» (passport).",
+  "additions": [
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Stamp the passport"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "People who leave a mark is only the starting point: important people, ice cream, the sun, your desk, the shower and greetings. Open a stamp and talk about your life."
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "Important people"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "Who teaches you to cook your first dish?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "Which older neighbour helped you when you were little?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "Which person gave you your first book?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "Who used to walk you to school holding your hand?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "Which person in your neighbourhood says hello to everyone?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "An important person is…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "I call…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "I remember…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "Ice cream"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "Who bought you ice cream in the summers when you were a child?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "Do you prefer ice cream in a cone or in a cup?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "Who do you have ice cream with in the park?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "Which colourful ice cream did you order as a child?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "Which strange ice cream flavour do you want to try?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "My favourite flavour is…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "I prefer…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "I want to try…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "The sun"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "What do you do on a very sunny day?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "Where do you sit in the sun on Sundays?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "Does your bedroom get sun in the morning or in the afternoon?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "Which street in your city gets sun all day?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "Do you prefer a sunny day or a cloudy day?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "When it is sunny, I…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "My bedroom gets sun…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "I prefer…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "Your desk"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "What things are on your desk now?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "Is your work table tidy or messy?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "Which photo or drawing do you have near your table?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "Where do you study best: in the kitchen, in bed or at a table?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "Which plant or mug do you have next to your computer?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "On my desk there is…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "I work at…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "Near my table I have…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "The shower"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "Do you think about your day while you shower?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "Who spends the most time in the bathroom at your home?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "A quick two-minute shower or a long twenty-minute one?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "Do you prefer very hot water or warm water?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "What good ideas do you have in the shower?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "I shower…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "In the shower I sing…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "I prefer the water…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "Greetings"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "Do you hug your friends when you see them in the street?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "How many kisses do people give to say hello in your country?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "What do you say when you walk into a shop?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "Which word do you use to say hello in a message?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "Which greeting from another country seems nice to you?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "I say hello with…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "In my country we give…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a0.mjs",
+      "text": "When I walk in I say…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "Six life topics: someone you admire, airports, tips, bars, rivers and lakes, and stories. Open a stamp and share your experience."
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "Someone you admire"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "Which aunt or uncle of yours is very funny?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "Which grandmother or grandfather cooks like nobody else?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "Which friend of yours is very brave?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "Which famous person seems like a good person to you?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "Which word of your grandmother's do you still use?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "I admire…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "I ask … for advice"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "I do the same as…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "Airports"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "What do you do at the airport while you wait for your flight?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "Can you sleep well on airport seats?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "Which airport do you know that is pretty or very ugly?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "Which goodbye at an airport do you remember well?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "What do you eat or buy before you get on the plane?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "At the airport…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "I always arrive…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "… waits for me"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "Tips"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "Do you tip the hairdresser or the taxi driver?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "Which jobs live off tips in your country?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "Who do you tip apart from waiters?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "What does a waiter do to get a good tip?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "What do you think about paying the tip by card?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "In my country the tip…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "I leave a tip when…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "I think it is…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "Bars"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "What is your favourite bar called and what do you order there?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "Which bar waiter knows you by your name?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "Do you prefer a quiet bar or a bar with loud music?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "What time do bars open and close in your country?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "What music do they play in your favourite bar?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "My favourite bar is…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "I go with…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "I always order…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "Rivers and lakes"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "Which river runs through your city or near it?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "Do you swim in a lake or do you prefer the pool?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "What do you do on a summer day next to a river?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "Which beautiful lake do you want to visit one day?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "Can you row or sail a boat?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "Near my city there is…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "Next to the river…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "I want to visit…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "Stories"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "Which story did people read to you when you were little?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "Which grandfather or grandmother made up stories for you?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "Which story character scared you?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "Which story ending would you change today?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "Which story do you want to tell a child today?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "My favourite story was…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "… told me stories"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a1.mjs",
+      "text": "In my country everyone knows…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "Six topics to tell your life: a friend who changed you, summer camps, second-hand clothes, podcasts, holidays without your parents and scars."
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "A friend who changed you"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "Which friend opened your eyes about something important?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "Which friendship from over ten years ago is still alive in your life?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "Which habit of yours started thanks to a friend?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "Which friend turned up at your door just when you needed them?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "Which music or food did you discover through a friend?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "Thanks to my friend…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "We met in…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "He helped me when…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "Summer camps"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "Which campfire or camp song do you still know by heart?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "Which camp or school-trip game did you love as a child?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "How did you feel sleeping in a tent?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "Which friendship began on a trip with your school?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "What would you do today at a camp for adults?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "My first camp was…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "As a child I loved…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "Today I would…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "Second hand"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "Which used piece of furniture or clothing has a special story for you?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "Which clothes or object did you inherit from a brother, sister or cousin?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "Where do you sell the things you no longer use?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "What would you never buy used, even if it were very cheap?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "How has your view of flea markets changed over the years?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "I bought second hand…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "I would never buy…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "I used to think that…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "Podcasts"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "Which podcast do you listen to while you cook, walk or drive?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "Which podcast topic hooks you for hours?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "Which podcast host feels almost like a friend to you?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "What did you really learn thanks to a podcast or a radio programme?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "What topic would you make your own podcast about, and with whom?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "I listen to… when…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "… hooks me"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "My podcast would be about…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "Holidays without your parents"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "Which new freedom did you try on a holiday without adults?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "Which beginner's mistake did you make on that trip?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "Who did you organise those first holidays with, and how did it all go?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "Which phone call home do you remember from that trip?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "What advice do you give a young person travelling alone for the first time?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "My first trip alone was to…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "I made a mistake when…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "My advice is…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "Scars"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "What story is behind a scar of yours or of someone you know?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "Which childhood fall do you still remember with a laugh?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "Who used to treat your knees when you fell?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "What do you think of people who hide their scars?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "Which hard experience left a mark on you inside, even if it doesn't show?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "This scar is from…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "It was one time when…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/a2.mjs",
+      "text": "Inside, I was left with…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "Six topics to give opinions and tell stories: mentors, your parents' jobs, fast food, travelling in a group, everyone's own schedule and leaving someone on read."
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "Mentors"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "Who gave you a chance when nobody else trusted you?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "Which phrase from a boss, a coach or a teacher do you still repeat?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "What does a mentor do to help you grow without their help being noticed?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "Who would you like to teach what you know before you retire?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "What have you learned from someone much younger than you?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "… gave me a chance"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "I still repeat that…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "A good mentor…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "Your parents' jobs"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "What did you know about your parents' jobs when you were a child?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "Which saying about work was always repeated in your home?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "How is your way of working similar to your mother's or your father's?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "Which profession did your parents want for you, and what happened in the end?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "How did the world of work change between their generation and yours?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "As a child I knew that…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "At home people used to say…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "It is similar in that…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "Fast food"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "When do you end up eating fast food even though you don't want to?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "Which teenage memory is linked to a burger joint or a pizzeria?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "Which fast food from your country seems better to you than the international chains?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "What do you think about ordering food delivery almost every day?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "How does fast food affect the way families eat together?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "I end up eating… when…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "When I was a teenager…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "I think … is better"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "Travelling in a group"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "Which group trip turned out much better or much worse than expected?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "Which role do you always have on a trip with friends?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "How do you decide what to do when everyone wants something different?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "What kind of travel companion puts you in a bad mood?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "What are the advantages of an organised tour over a free trip?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "On trips I am the one who…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "We usually decide…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "… puts me in a bad mood"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "Schedules"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "Do you see yourself as an early bird or a night owl? Since when?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "At what time of day do you think most clearly?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "Which timing habit in your country baffles tourists?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "How do you organise yourself when you live with someone who has a different schedule?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "What would you change about working hours or shop hours in your city?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "I am more of…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "I think best…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "I would change…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "Leaving someone on read"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "How do you feel when someone reads your message and doesn't reply?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "For what reasons do you leave a message unanswered?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "How long is it normal to take to reply to a friend?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "What do you think of disappearing without explanation after a few dates?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "How has instant messaging changed people's patience?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "I feel… when…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "I don't reply if…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b1.mjs",
+      "text": "The normal thing is…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "Six topics to debate with arguments: role models, gender roles, the sharing economy, activism, eating meat and only children."
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "Role models"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "Which public figure has influenced your decisions more than you would like to admit?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "What happens to your admiration when you discover the dark side of someone you admired?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "Which role models are teenagers in your country missing today?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "To what extent does an athlete or a singer have a duty to set an example?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "Who, without being famous, would deserve a public tribute in your city?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "It influenced me more than…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "When I found out…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "… would deserve a tribute"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "Gender roles"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "Which household chore was shared very unequally in your family when you were little?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "Which expectations about men and women changed faster than you expected?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "Which toys or colours were you denied, or given, for being a boy or a girl?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "Why are certain professions still associated with a single gender?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "What do men gain when the stereotypes of masculinity are broken?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "At home it was taken for granted that…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "… changed very fast"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "They are still associated because…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "The sharing economy"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "What good or bad experience have you had renting a stranger's home or car?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "Who wins and who loses when the flats in a neighbourhood are rented to tourists by the day?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "What do you think about the working conditions of app delivery riders?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "What would you share with your neighbours to spend less: tools, car, food?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "Why do we trust a stranger's rating more than a friend's opinion?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "Once I rented…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "… win and … lose"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "I would share…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "Activism"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "What cause would you take to the streets for, even if it were cold or raining?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "Which important change in your country began with a small group of people?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "What is signing an online petition worth compared with demonstrating?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "When does activism stop convincing people and start annoying them?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "What do you do, without banners, to change something you find unfair?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "I would take to the streets for…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "It all started with…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "Without banners, I…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "Eating meat"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "What place does meat have in the important meals of your culture?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "Which argument would make you eat less meat, or already did?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "What do you think about lab-grown meat?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "What is a family dinner like when someone stops eating meat?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "Why does food spark arguments as passionate as politics?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "In my culture meat…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "I would eat less if…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "In my family…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "Only children"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "What advantages and disadvantages do you see in growing up without siblings?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "Which clichés about only children seem false to you?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "Why do more and more couples in your country have one child or none?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "How does your place among your siblings influence your character?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "Which friend or cousin was like a chosen brother or sister to you?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "Growing up without siblings…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "It is false that…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/b2.mjs",
+      "text": "My place among siblings…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "Six topics to nuance and discuss: invisible influences, individualism, civil disobedience, home schooling, anonymity online and idealism."
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "Invisible influences"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "Which person you barely knew changed the course of your life without knowing it?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "Which seemingly small gesture of yours might have marked someone more than you imagine?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "How much of your way of talking, laughing or arguing is actually borrowed?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "What mark do the people who hurt us leave on us?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "Why do we tend to realise what someone gave us only when they are gone?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "Without knowing it, that person…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "I borrowed … from"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "We realise late because…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "Individualism"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "At what point does the pursuit of personal autonomy turn into isolation?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "What did we lose and what did we gain when we stopped living in large families and close communities?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "How do you explain that we talk so much about self-care and so little about caring for others?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "Which culture do you know where the group matters more than the individual, and what attracts or scares you about it?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "To what extent is personal success always built on the work of others?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "It turns into isolation when…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "We lost… but we gained…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "I'm drawn to the fact that…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "Civil disobedience"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "When is it justified to break a law you consider unjust?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "Which act of disobedience from the past do we celebrate today as progress?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "Who decides which cause is noble enough to break the rules?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "Which absurd rule at your work or in your community do you break without remorse?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "What is the difference between disobeying openly and doing it secretly?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "It is justified when…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "Today we celebrate that…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "I break without remorse…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "Home schooling"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "What would a child who never sets foot in a school lose, even if they learn a lot at home?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "Why do some families distrust the education system so much that they take their children out?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "What did you learn at home that no school could have taught you?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "How far should the State go in the education of other people's children?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "What would your ideal school be like if you could design it from scratch?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "Above all, they would lose…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "At home I learned…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "My ideal school…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "Anonymity online"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "What does what we write when nobody knows who we are say about us?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "Should it be mandatory to use your real name on social media?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "Who does anonymity protect and who does it put at risk?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "Which opinion do you hold in private but would never sign with your name?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "How does cruelty change when the victim is only a username?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "When nobody sees us…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "It protects… but…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "I would never sign…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "Idealism"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "Which ideal from your twenties do you keep intact, and which did you abandon along the way?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "Why do we tend to associate realism with maturity and idealism with naivety?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "Which idealist in history achieved what everyone believed impossible?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "How do you sustain hope in a world that seems to get worse in the news?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "Which small, everyday utopia do you try to live?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "I keep intact…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "I gave up… when…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c1.mjs",
+      "text": "My small utopia is…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "Six topics to think aloud about: legacy, the limits of empathy, collective responsibility, the work and its author, the gift and the mystery of the other."
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "Legacy"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "What would you want to stay alive of you in the people who knew you?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "What is worth more, a visible legacy like a work or a company, or an invisible one like a way of treating others?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "Which part of your ancestors' legacy would you rather not inherit?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "To what extent does the obsession with leaving a mark betray a fear of our own insignificance?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "What responsibility do we have towards generations we will never know?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "I would like … to remain"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "I would rather not inherit…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "That obsession betrays…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "The limits of empathy"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "Can empathy become unfair when we only feel it for those who resemble us?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "What distinguishes putting yourself in someone else's shoes from projecting our own emotions onto them?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "Why does an individual story move us more than a statistic of millions?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "What personal cost does feeling others' pain too much have in caring professions?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "How far is it wise to understand someone who has done terrible harm?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "It becomes unfair when…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "The difference lies in…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "It is wise to understand up to…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "Collective responsibility"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "Does it make sense to apologise on behalf of a country for something that happened centuries ago?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "What share of guilt falls on the individual when they take part in a system that causes harm?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "How is the responsibility for a crisis divided among governments, companies and citizens?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "What risk is there in diluting blame until nobody is responsible for anything?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "Which injustice of your time do you think your grandchildren will be ashamed of?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "It makes sense if…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "The individual is responsible for…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "My grandchildren will be ashamed of…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "The work and its author"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "Can you keep enjoying the work of an artist whose behaviour you find repugnant?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "Does the value of a book change when you discover who actually wrote it?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "Which genius admired today would be unacceptable by current moral standards?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "To what extent does an author's biography illuminate or impoverish the reading of their work?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "Which work marked you so much that you would refuse to learn about its author's life?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "I separate the work when…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "The biography illuminates…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "I would refuse to know…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "The gift"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "Does a truly selfless gift exist, or does all generosity expect something in return?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "Which debt of gratitude do you know you will never be able to repay?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "Why can receiving a huge gift make us feel indebted and uncomfortable?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "What is lost when every human exchange is measured in money?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "What did you receive from a stranger that still seems like a small miracle to you?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "All generosity…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "I will never be able to repay…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "Receiving is hard because…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "The mystery of the other"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "Can you ever truly know the person you have lived with for decades?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "What did you discover about someone close only after their death or a separation?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "Which part of you remains opaque even to those who love you most?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "Is a certain mystery needed for love or friendship to survive?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "To what extent do we judge others by the version of them we invent?"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "You never fully know someone because…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "I discovered that…"
+    },
+    {
+      "path": "app/gente-que-deja-huella/content/c2.mjs",
+      "text": "… remains opaque"
+    }
+  ]
+}

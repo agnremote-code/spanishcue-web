@@ -54,6 +54,7 @@ const NUEVOS = {
   pinata: async (p) => { for (let i = 0; i < 4; i++) { await click(p, '.fx-pinata-body'); await p.waitForTimeout(120); } await p.waitForTimeout(1400); },
   galleta: async (p) => { await click(p, '.fx-cookie', 2); await p.waitForTimeout(900); },
   globos: async (p) => { await click(p, '.fx-balloon', 2); await p.waitForTimeout(1200); },
+  pasaporte: async (p) => { await click(p, '.fx-pass-slot', 2); await p.waitForTimeout(1200); },
   ascensor: async (p) => { await click(p, '.fx-lift-btn', 2); await p.waitForTimeout(2600); },
   chicles: async (p) => { await click(p, '.fx-gum-handle', 0); await p.waitForTimeout(1400); },
   memoria: async (p) => { const faces = await p.locator('.fx-tile-face').allTextContents(); const a = 0; const b = faces.findIndex((f, i) => i > 0 && f === faces[0]); await click(p, '.fx-tile', a); await click(p, '.fx-tile', b); await click(p, '.fx-tile', b === 1 ? 2 : 1); },
