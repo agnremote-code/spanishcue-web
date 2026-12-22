@@ -29,7 +29,7 @@
 | Day | `/conjugacion/` c / i / pos | Rest of site c / i / pos | `/conjugacion/` share of impressions |
 |---|---|---|---|
 | 12-07 | 4 / 2,883 / 20.96 | 115 / 2,274 / 12.61 | 56% |
-| 12-08 | 1 / 3,359 / 17.57 | 115 / 2,565 / 11.95 | 57% |
+| 12-08 | 1 / 3,359 / 17.57 | 115 / 2,565 / 11.94 | 57% |
 | 12-09 | 5 / 4,133 / 16.29 | 151 / 3,177 / 13.54 | 57% |
 | 12-10 | 3 / 4,178 / 15.29 | 137 / 2,830 / 12.66 | 60% |
 | 12-11 | 4 / 3,461 / 17.11 | 88 / 2,152 / 12.43 | 62% |
@@ -40,30 +40,32 @@
 | 12-16 | 5 / 4,337 / 9.35 | 152 / 2,090 / 9.02 | 67% |
 | 12-17 | 1 / 3,226 / 11.36 | 125 / 2,054 / 10.46 | 61% |
 | 12-18 | 1 / 2,571 / 14.84 | 82 / 2,005 / 16.84 | 56% |
-| 12-19 | 2 / 1,608 / 16.62 | 43 / 1,770 / 22.56 | 48% |
+| 12-19 | 2 / 1,608 / 16.62 | 43 / 1,770 / 22.55 | 48% |
 | 12-20 | 1 / 1,514 / 15.40 | 86 / 1,867 / 17.06 | 45% |
 
-Reading (facilitator; Alejandro's reading is in STATUS):
+Reading (facilitator; Alejandro's lead reading is in STATUS 2026-12-22):
 - The 12-16 low (9.24) was **not** a `/conjugacion/` artefact alone: both parts improved together (`/conjugacion/` 15.70 → 9.35, the rest 11.75 → 9.02 over 12-14..12-16), and both reverted by 12-18..12-20. VERIFIED from the table.
-- `/conjugacion/` clicks stay at 1–5 a day whatever its position. Its impressions halved from 12-16 to 12-19 (4,337 → 1,608), so its weight in the site position is falling. Site-level position across late December will mix two moving parts and should not be read as one number (HYPOTHESIS).
+- `/conjugacion/` clicks stay at 1–5 a day whatever its position. Its impressions fell by more than half from 12-16 to 12-19 (4,337 → 1,608, −63%), so its weight in the site position is falling. Site-level position across late December will mix two moving parts and should not be read as one number (HYPOTHESIS).
 - The rest-of-site position worsened to 16.8–22.6 on 12-18..12-20 while its impressions held at about 1,800–2,000 a day. Cause unknown (HYPOTHESIS: holiday query mix). Not read as a release effect.
 
 ## 3. Sections, 28 days (page dimension, 11-23..12-20)
-| Section | URLs | Clicks | Impressions | Position | Share of clicks |
+Rows marked "hub +" include the section's hub URL without a trailing slash (for example `/conjugacion` 0 / 514 / 22.3). Share of clicks uses the page-level total (2,185) as denominator.
+
+| Section | URLs | Clicks | Impressions | Position | Share of clicks (of 2,185) |
 |---|---|---|---|---|---|
-| `/conjugacion/*` (non-board) | 1,077 | 65 | 79,231 | 17.06 | 3.0% |
-| `/descargas/*` | 4 | 543 | 2,386 | 6.21 | 24.9% |
+| hub + `/conjugacion/*` (non-board) | 1,077 | 65 | 79,231 | 17.06 | 3.0% |
+| hub + `/descargas/*` | 4 | 543 | 2,386 | 6.21 | 24.9% |
 | `/material-ele/guia/*` | 29 | 222 | 2,363 | 8.54 | 10.2% |
 | BD-007 level pages (below) | 71 | 215 | 1,954 | 8.63 | 9.8% |
 | `/material-ele/ejercicio/*` | 35 | 211 | 2,111 | 10.23 | 9.7% |
 | `/material-ele/actividad/*` | 171 | 141 | 1,252 | 7.60 | 6.5% |
-| `/material-ele/gramatica/*` (non-level) | 23 | 79 | 1,166 | 9.02 | 3.6% |
-| `/indicativo-o-subjuntivo/*` | 32 | 57 | 3,703 | 9.09 | 2.6% |
+| hub + `/material-ele/gramatica/*` (non-level) | 23 | 79 | 1,166 | 9.02 | 3.6% |
+| hub + `/indicativo-o-subjuntivo/*` | 32 | 57 | 3,703 | 9.09 | 2.6% |
 | `/material-ele/ficha/*` | 129 | 28 | 2,330 | 20.13 | 1.3% |
 | `/spanish-verbs/*` | 160 | 4 | 3,327 | 30.78 | 0.2% |
 
 - Site position without `/conjugacion/`: **14.35** over 41,805 impressions (page rows).
-- `/conjugacion/`: 65% of page-level impressions, 3.0% of clicks (12-18 pull: 66% / 3.2%).
+- `/conjugacion/`: 65% of page-level impressions, 3.0% of clicks (12-18 pull: 66% / 3.2%). Slash-only (as in the §2 filter): 1,076 URLs, 78,717 impressions, position 17.03. The 12-18 file's 1,076 URLs / 69,798 impressions match the slash-only count of URLs, so the hub was probably excluded there (HYPOTHESIS); about 514 of the impression change is then a definition difference, not growth.
 
 ## 4. Generated /material-ele topic-level pages (BOARD-DECISION-007 §2 table, same method)
 Pattern `/material-ele/{gramatica|vocabulario|funciones|cultura|formatos}/<topic>/<level>`.
@@ -79,7 +81,7 @@ Pattern `/material-ele/{gramatica|vocabulario|funciones|cultura|formatos}/<topic
 
 - Top level pages: `formatos/comprension-auditiva/a1` 34 / 365 / 9.5; `/a2` 27 / 266 / 9.1; `/b1` 24 / 220 / 9.4; `/b2` 17 / 90 / 8.7; `juegos-de-conversacion/c1` 17 / 120 / 7.3.
 - All `/material-ele/vocabulario/` URLs (#717 area): 23 URLs, 40 clicks / 562 impressions / 9.31 (12-18: 23 / 36 / 529). Still not split by date, so no #717 effect is read.
-- `/material-ele/formatos/mundos-3d` and its level pages: 4 URLs, 1 click / 11 impressions. The 3D world routes themselves: no rows (as on 12-18).
+- `/material-ele/formatos/mundos-3d` and its level pages: 4 URLs, 1 click / 11 impressions. 3D world routes: one row (`/el-mundo-en-blanco` 0 / 1 / 6). Their `/recursos` and `/resources` landing pages: about 22 impressions, 0 clicks (Alejandro's recount). The 12-18 file said "no rows"; that pull's raw data is not kept, so it cannot be re-checked.
 
 ## 5. Pages with the most clicks (28 days)
 `/descargas/material-ele-de-navidad` 522 / 2,253 / 6.1 (seasonal, non-board; 24% of site clicks); `/material-ele/guia/actividades-de-reyes-magos-en-clase-de-espanol` 86 / 546 / 5.3; `/material-ele/guia/propositos-de-ano-nuevo-actividades-ele` 60 / 461 / 5.8; `/material-ele/futuro` 36 / 646 / 8.5; `formatos/comprension-auditiva/a1` 34 / 365 / 9.5.
@@ -88,7 +90,7 @@ Pattern `/material-ele/{gramatica|vocabulario|funciones|cultura|formatos}/<topic
 - `/spanish-grammar-lessons`: 0 clicks / 1,844 impressions / 15.6 (12-18: 0 / 1,689). Its retitle #818 merged 12-14; the six post-merge days show no click.
 - `/guides/online-spanish-tutor-rates`: 0 / 934 / 9.6 (12-18: 0 / 937).
 - `/practicar-conjugacion?v=empezar`: 0 / 482 / 56.2, still a parameter URL in results (12-15: 393 / 56).
-- Zero-click pages with position under 9: `/material-ele/ficha/finales-para-que-a-fin-de` 277 impressions / 7.1; `/indicativo-o-subjuntivo/estoy-seguro-de-que` 265 / 8.2; `/material-ele/ficha/hipotesis-remotas-y-contrafactualidad-retorica` 225 / 7.2.
+- Zero-click pages with position under 9 (outside `/conjugacion/`, where `/conjugacion/mover` 440 / 8.9 and `/conjugacion/aterrizar` 361 / 8.7 lead): `/material-ele/ficha/finales-para-que-a-fin-de` 277 impressions / 7.1; `/indicativo-o-subjuntivo/estoy-seguro-de-que` 265 / 8.2; `/material-ele/ficha/hipotesis-remotas-y-contrafactualidad-retorica` 225 / 7.2.
 
 ## 7. Owed production smokes
 Retried at about 02:10Z: the sandbox proxy refuses spanishcue.com (`connect_rejected, HTTP 403`). Still owed.
