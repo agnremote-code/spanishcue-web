@@ -80,6 +80,8 @@ const curatedRoutes: { path: string; priority: number; changeFrequency: Frequenc
   { path: "/guides", priority: 0.8, changeFrequency: "weekly" },
   { path: "/pricing", priority: 0.8, changeFrequency: "monthly" },
   { path: "/pase", priority: 0.7, changeFrequency: "monthly" },
+  // «Prueba gratis de 7 días, sin tarjeta» (owner, 2026-12-22; app/prueba/trial.ts).
+  { path: "/prueba", priority: 0.8, changeFrequency: "monthly", lastModified: "2026-12-22" },
   { path: PACKS_PATH, priority: 0.7, changeFrequency: "monthly", lastModified: "2026-12-03" },
   ...PACK_LEVELS.map(level => ({ path: levelPackPath(level), priority: 0.6, changeFrequency: "monthly" as Frequency, lastModified: "2026-12-03" })),
   { path: "/spanish-grammar-lessons", priority: 0.9, changeFrequency: "weekly" },

@@ -1,5 +1,6 @@
 import { env } from "cloudflare:workers";
-import { accountIdFromHeaders, fullAccessFromHeaders, safeRelativeReturnPath } from "../../../access-policy";
+import { accountIdFromHeaders, safeRelativeReturnPath } from "../../../access-policy";
+import { paidAccessFromHeaders } from "../../../prueba/trial";
 import { billingConfig, billingReadiness, checkoutAllowed } from "../../../billing-config";
 import { createPaypalSubscription, ensurePaypalPromoPlan } from "../../../paypal-server";
 import { promoWeekActive } from "../../../promo-config";
@@ -25,7 +26,8 @@ function sameOrigin(request: Request) {
 export async function POST(request: Request) {
   if (!sameOrigin(request)) return Response.json({ error: "Origen no válido." }, { status: 403 });
   const userId = accountIdFromHeaders(request.headers);
-  if (userId && fullAccessFromHeaders(request.headers)) return Response.json({ error: "Tu cuenta ya tiene acceso PRO." }, { status: 409 });
+  // Paid or owner access only: an account in its free trial (app/prueba/trial.ts) can subscribe at any moment.
+  if (userId && paidAccessFromHeaders(request.headers)) return Response.json({ error: "Tu cuenta ya tiene acceso PRO." }, { status: 409 });
   const raw = await request.text();
   if (raw.length > 1000) return Response.json({ error: "Solicitud no válida." }, { status: 400 });
   let returnTo = "/";

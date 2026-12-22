@@ -9,6 +9,9 @@ import { GIFT_LESSON_LEVEL, GIFT_LESSON_PATH, GIFT_LESSON_TITLE } from "../newsl
 import styles from "../newsletter/newsletter.module.css";
 import { DAY_PASS_CENTS, DAY_PASS_HOURS, SITE_CLASS_COUNT, annualCentsAt, dollars, usd } from "../site-facts";
 import door from "./pdf-door.module.css";
+import { TRIAL_DAYS } from "../prueba/trial";
+import { applyTrialToPage } from "../prueba/trial-client";
+import TrialOpened, { type TrialAnswer } from "../prueba/TrialOpened";
 
 /**
  * Email → PDF. Same newsletter endpoint and consent as the gift class (the lead lands in the ELE segment); `slug`
@@ -18,10 +21,15 @@ import door from "./pdf-door.module.css";
  * who downloaded a PDF ever opened a class. Now it gives three steps in order: the PDF, the gift class (already
  * open in this browser, no account needed) and the US$1 pass in one click. The pass card reuses `inline-pro-offer`,
  * so visitors with PRO and a teacher's students never see it.
+ *
+ * Free trial (owner, 2026-12-22, app/prueba/trial.ts): the same email opens every class for 7 days in this browser.
+ * When the API answers that it did, the second step is the trial itself (the library and a class to start with)
+ * and the pass is not offered. An email whose trial ended, or from before the trial existed, keeps the steps above.
  */
 export default function DownloadSignup({ source, slug, file, label }: { source: string; slug: string; file: string; label: string }) {
   const [state, setState] = useState<"idle" | "sending" | "done">("idle");
   const [error, setError] = useState("");
+  const [trial, setTrial] = useState<TrialAnswer>(null);
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     const data = new FormData(event.currentTarget);
@@ -32,11 +40,15 @@ export default function DownloadSignup({ source, slug, file, label }: { source: 
         headers: { "content-type": "application/json" },
         body: JSON.stringify({ email: data.get("email"), consent: data.get("consent") === "on", website: data.get("website"), source, download: slug, origin: signupOrigin() }),
       });
-      const body = (await response.json().catch(() => ({}))) as { message?: string };
+      const body = (await response.json().catch(() => ({}))) as { message?: string; trial?: TrialAnswer };
       if (!response.ok) { setError(body.message || "No pudimos guardar tu email. Inténtalo de nuevo."); setState("idle"); return; }
       rememberGiftPopup("joined");
       trackMarketingEvent("cta_click", { placement: "pdf_door", cta_type: "lead_submitted", destination: slug });
+      if (body.trial?.state === "active") trackMarketingEvent("cta_click", { placement: "pdf_door", cta_type: "trial_start_email", destination: slug });
+      setTrial(body.trial ?? null);
       setState("done");
+      // The offers of this page leave and the trial bar shows at once (the cookies came with the answer).
+      if (body.trial?.state === "active") applyTrialToPage();
     } catch {
       setError("No hay conexión. Inténtalo de nuevo."); setState("idle");
     }
@@ -47,6 +59,8 @@ export default function DownloadSignup({ source, slug, file, label }: { source: 
       <div className={styles.done} role="status">
         <p className={styles.lesson}>¡Listo! Tu PDF está aquí y también te lo enviamos por email.</p>
         <a className={`${styles.open} ${door.download}`} href={file} download onClick={() => trackMarketingEvent("cta_click", { placement: "pdf_door", cta_type: "pdf_download", destination: slug })}>Descargar {label} (PDF)</a>
+        {trial?.state === "active" ? <TrialOpened trial={trial} placement="pdf_door" lead={`Además, tienes las ${SITE_CLASS_COUNT} clases abiertas ${TRIAL_DAYS} días`} /> : <>
+        {trial?.state === "mail" ? <TrialOpened trial={trial} placement="pdf_door" /> : null}
         <div className={door.next}>
           <p className={door.nextTitle}>Tu clase de regalo ya está abierta en este navegador</p>
           <p className={door.nextBody}>«{GIFT_LESSON_TITLE}» · {GIFT_LESSON_LEVEL}. Una clase completa para proyectar: explicación, audio, práctica con corrección y conversación.</p>
@@ -64,6 +78,9 @@ export default function DownloadSignup({ source, slug, file, label }: { source: 
             <small>Al pagar pides acceso inmediato y aceptas que, al empezar a usarlo, pierdes el derecho de desistimiento de 14 días.</small>
           </div>
         </section>
+        {/* An email from before the trial existed has no days of its own: the free account starts them. */}
+        {trial === null ? <p className={`${door.nextBody} trial-cta`}>¿Prefieres probar sin pagar? Con la cuenta gratis tienes {TRIAL_DAYS} días con todas las clases abiertas, sin tarjeta. <Link className={door.nextLink} href="/ingresar?modo=registro&returnTo=%2F" data-placement="post_download_trial_account">Crear mi cuenta gratis →</Link></p> : null}
+        </>}
       </div>
     );
   }

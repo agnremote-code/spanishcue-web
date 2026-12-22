@@ -60,6 +60,10 @@ body.has-free-bar .inline-pro-offer{display:flex;align-items:center;justify-cont
 .inline-pro-offer-actions .checkout-promo-button:disabled{opacity:.7;cursor:default}
 .inline-pro-offer-actions a{color:#0b4fae;font-size:14px;font-weight:750}
 .inline-pro-offer-actions small{color:#5d6b85;font-size:11px;line-height:1.4}
+/* The free trial leads the card (app/prueba/trial.ts); the pass stays under it. */
+.inline-pro-offer-actions a.inline-pro-offer-trial{display:flex;align-items:center;justify-content:center;min-height:52px;padding:8px 14px;border-radius:12px;background:#0f8f47;color:#fff;font-size:16px;font-weight:850;line-height:1.2;text-decoration:none;box-shadow:0 10px 24px -12px #0f8f47aa}
+.inline-pro-offer-actions a.inline-pro-offer-trial:hover,.inline-pro-offer-actions a.inline-pro-offer-trial:focus-visible{filter:brightness(1.08)}
+.inline-pro-offer-or{color:#5d6b85;font-size:12px;font-weight:700}
 @media(max-width:760px){body.has-free-bar .inline-pro-offer{flex-direction:column;align-items:stretch}.inline-pro-offer-actions{flex:auto;max-width:none}}
 @media print{.inline-pro-offer{display:none!important}}
 /* 2026-12-22: the same US$1 pass card on the screen that follows a PDF download (app/descargas/DownloadSignup.tsx). The column is narrow, so it is always stacked. */
@@ -98,5 +102,60 @@ html[lang="en"] body.has-free-bar .end-pro-offer-es,html:not([lang="en"]) body.h
 .inline-pro-offer-covers img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:10px;border:1px solid #e6d7ad}
 .inline-pro-offer-covers span{overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
 
+/* Free trial of 7 days (app/prueba/trial.ts). The trial bar takes the place of the free-version bar while the trial
+   runs: `is-on` where the server resolved it, html.sc-trial (boot script, readable cookie) on pages kept at the edge. */
+.trial-bar{position:sticky;top:0;z-index:79;display:none;align-items:center;justify-content:center;gap:14px;height:38px;padding:0 16px;box-sizing:border-box;box-shadow:0 6px 18px rgba(4,30,70,.18);background:#06244f;color:#dcecff;font-size:13px;line-height:1.3}
+.trial-bar.is-on,html.sc-trial .trial-bar{display:flex}
+.trial-bar p{margin:0;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.trial-bar b{padding:2px 8px;border-radius:999px;background:#54ceff;color:#03112d;font-weight:800;white-space:nowrap}
+.trial-bar a{flex:none;padding:5px 12px;border-radius:999px;background:#f5c43b;color:#1d1600;font-weight:800;text-decoration:none}.trial-bar a:hover,.trial-bar a:focus-visible{background:#ffd75e}
+.trial-bar a.trial-bar-catalog{margin-left:10px;padding:0;border-radius:0;background:none;color:#fff;font-weight:800;text-decoration:underline;text-underline-offset:3px}.trial-bar a.trial-bar-catalog:hover,.trial-bar a.trial-bar-catalog:focus-visible{background:none;color:#ffd75e}
+body.has-trial-bar .topbar{top:38px}
+@media(max-width:760px){body.has-trial-bar .topbar{top:auto}}@media(max-width:1180px){.trial-bar a.trial-bar-catalog{display:none}}
+.trial-bar .trial-bar-short{display:none}
+@media(max-width:560px){.trial-bar{gap:8px;padding:0 10px;font-size:12px}.trial-bar .trial-bar-long{display:none}.trial-bar .trial-bar-short{display:inline}}
+/* During the trial every paid offer steps aside (the trial bar keeps the way to PRO); `body.has-free-bar` is already
+   gone, which hides the inline and closing offers. The trial's own invitations hide too: it is already running. */
+html.sc-trial .mk-free-version,html.sc-trial .promo-sticky-bar,html.sc-trial .site-exit,html.sc-trial .ficha-pass-bar,html.sc-trial .ficha-exit,html.sc-trial .im-discovery,html.sc-trial .trial-cta{display:none!important}
+/* After the trial: it is never offered again; the walls say it ended and keep the paid ways. */
+.trial-ended-note{display:none}
+html.sc-trial-ended .trial-cta{display:none!important}
+html.sc-trial-ended .trial-ended-note{display:block}
+/* What takes the first place once the trial is over (for example the pass as the first button of a wall). */
+html:not(.sc-trial-ended) .trial-ended-only{display:none!important}
+/* The trial where a visitor is asked to pay (app/prueba/TrialOfferBlock.tsx): the paywall, prices, the account page. */
+.trial-offer{margin:0 0 18px;padding:18px 20px;border:1px solid #9fd8b4;border-radius:16px;background:#f0fbf4;color:#14223d;text-align:left}
+.trial-offer-kicker{margin:0 0 6px;color:#0c7a3e;font-size:12px;font-weight:900;letter-spacing:.8px;text-transform:uppercase}
+.trial-offer-title{margin:0;font-size:19px;font-weight:850;line-height:1.3}
+.trial-offer .trial-offer-button{display:flex;align-items:center;justify-content:center;width:100%;min-height:54px;margin-top:14px;padding:12px 16px;box-sizing:border-box;border:0;border-radius:12px;background:#0f8f47;color:#fff;font:inherit;font-size:18px;font-weight:900;text-align:center;text-decoration:none;cursor:pointer}
+.trial-offer .trial-offer-button:hover,.trial-offer .trial-offer-button:focus-visible{filter:brightness(1.08)}
+.trial-offer .trial-offer-button:disabled{opacity:.6;cursor:default}
+.trial-offer-note{margin:10px 0 0;color:#3b4a66;font-size:13.5px;line-height:1.5}
+.trial-offer[data-trial-offer="ended"],.trial-offer[data-trial-offer="active"]{border-color:#c9d6ee;background:#f3f6fc}
+.trial-activate-error{margin:8px 0 0;color:#b3261e;font-size:13.5px;font-weight:700}
+.trial-offer-or{display:flex;align-items:center;gap:12px;margin:18px 0;color:#5b6884;font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase}
+.trial-offer-or::before,.trial-offer-or::after{content:"";flex:1;height:1px;background:#d5ddec}
+/* On the dark paywall card (app/acceso) and the dark prices page (app/pricing). */
+.founder-card .trial-offer,.pricing-page .trial-offer{position:relative;margin:0;border-color:#6df0a866;background:#0c3d3a8c;color:#fff}
+.founder-card .trial-offer-kicker,.pricing-page .trial-offer-kicker{color:#7df5b3}
+.founder-card .trial-offer .trial-offer-button,.pricing-page .trial-offer .trial-offer-button{background:#6df0a8;color:#04173a;box-shadow:0 12px 30px -12px #6df0a8aa}
+.founder-card .trial-offer-note,.pricing-page .trial-offer-note{color:#c9cee0}
+.founder-card .trial-offer[data-trial-offer="ended"],.founder-card .trial-offer[data-trial-offer="active"],.pricing-page .trial-offer[data-trial-offer="ended"],.pricing-page .trial-offer[data-trial-offer="active"]{border-color:#ffffff2e;background:#ffffff0d}
+.founder-card .trial-offer[data-trial-offer="ended"],.founder-card .trial-offer[data-trial-offer="active"]{margin-bottom:22px}
+.founder-card .trial-activate-error,.pricing-page .trial-activate-error{color:#ffb4b4}
+.founder-card .trial-offer-or{position:relative;margin:20px 0 22px;color:#93a3bf}
+.founder-card .trial-offer-or::before,.founder-card .trial-offer-or::after{background:#ffffff26}
+/* Above the plans: the words on the left, the button on the right. */
+.pricing-trial{width:min(1050px,calc(100% - 40px));margin:0 auto 22px}
+.pricing-trial .trial-offer{padding:22px clamp(20px,3vw,34px)}
+@media(min-width:761px){.pricing-trial .trial-offer[data-trial-offer="signup"],.pricing-trial .trial-offer[data-trial-offer="activate"]{display:grid;grid-template-columns:1fr minmax(260px,320px);column-gap:30px;align-items:center}
+.pricing-trial .trial-offer>p{grid-column:1}.pricing-trial .trial-offer .trial-offer-button{grid-column:2;grid-row:1/span 3;margin-top:0}.pricing-trial .trial-offer>.trial-activate-error{grid-column:1/-1}}
+/* The block a form shows once the email opened the trial (app/prueba/TrialOpened.tsx), on light pages. */
+.trial-opened{margin:6px 0 0;padding:16px 18px;border:1px solid #9fd8b4;border-radius:16px;background:#f0fbf4;color:#14223d;text-align:left}
+.trial-opened-title{margin:0 0 6px;font-size:17px;font-weight:850;line-height:1.3}
+.trial-opened p{margin:0;font-size:14.5px;line-height:1.55}
+.trial-opened-links{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:10px!important}
+/* Two classes in front: the page modules set `.page a { color: inherit }`. */
+.trial-opened .trial-opened-links a{color:#0b56c4;font-weight:800;text-decoration:underline;text-underline-offset:3px}
+
 /* A teacher's student (app/marketing/student-view.ts): nothing that leads to a payment, anywhere (Ale, 2026-12-15). */
-html.sc-student .mk-free-version,html.sc-student .promo-sticky-bar,html.sc-student .site-exit,html.sc-student .ficha-pass-bar,html.sc-student .ficha-exit,html.sc-student .end-pro-offer,html.sc-student .inline-pro-offer,html.sc-student .im-discovery,html.sc-student .bauti,html.sc-student .mk-free-finish,html.sc-student .ae-upsell,html.sc-student .day-pass-banner,html.sc-student .checkout-plan-button,html.sc-student a[href^="/pricing"],html.sc-student a[href^="/acceso"],html.sc-student a[href="/pase"],html.sc-student a[href^="/pase?"],html.sc-student a[href^="/pase/"],html.sc-student a[href^="/packs"]{display:none!important}
+html.sc-student .mk-free-version,html.sc-student .promo-sticky-bar,html.sc-student .site-exit,html.sc-student .ficha-pass-bar,html.sc-student .ficha-exit,html.sc-student .end-pro-offer,html.sc-student .inline-pro-offer,html.sc-student .im-discovery,html.sc-student .bauti,html.sc-student .mk-free-finish,html.sc-student .ae-upsell,html.sc-student .day-pass-banner,html.sc-student .checkout-plan-button,html.sc-student a[href^="/pricing"],html.sc-student a[href^="/acceso"],html.sc-student a[href="/pase"],html.sc-student a[href^="/pase?"],html.sc-student a[href^="/pase/"],html.sc-student a[href^="/packs"],html.sc-student .trial-bar,html.sc-student .trial-cta,html.sc-student .trial-ended-note,html.sc-student .trial-ended-only,html.sc-student .trial-offer,html.sc-student .trial-offer-or,html.sc-student .trial-opened,html.sc-student a[href^="/prueba"]{display:none!important}

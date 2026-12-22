@@ -9,6 +9,7 @@ import {
   DAY_PASS_HOURS,
   FREE_PLAN_3D_WORLDS,
   FREE_PLAN_CLASSES,
+  FREE_TRIAL_DAYS,
   MONTHLY_CENTS,
   SITE_CLASS_COUNT,
   amount,
@@ -31,25 +32,29 @@ import styles from "../growth/growth.module.css";
  * break-even table is pure arithmetic on the price, not a claim about time
  * saved. No reviews, counts or ratings are invented and there is no rating
  * markup. Spanish uses the site's neutral «tú».
+ *
+ * 2026-12-22 (owner: «7 días gratis sin tarjeta», app/prueba/trial.ts): the way to try it without risk is now the
+ * free 7-day trial; the US$1 day pass stays as the paid single day and keeps its founder-price year.
  */
 export const WORTH_IT_ES_PATH = "/vale-la-pena-spanishcue";
 export const WORTH_IT_EN_PATH = "/is-spanishcue-worth-it";
-export const WORTH_IT_MODIFIED = "2026-12-21";
+export const WORTH_IT_MODIFIED = "2026-12-22";
 
 const FREE_CLASS_HREF = "/gramatica/indefinido-e-imperfecto";
 const PASS_HREF = "/pase";
+const TRIAL_HREF = "/prueba";
 const HOURLY_RATES = [10, 15, 20, 25, 30];
 
 type Locale = "es" | "en";
 
 export const worthItMeta = {
   es: {
-    title: "¿Vale la pena SpanishCue? Veredicto, cuentas y cómo probarlo por US$1",
-    description: `¿Vale la pena pagar SpanishCue? Para quién sí y para quién no, cuántas horas de preparación tiene que ahorrarte para pagarse, y cómo probar las ${SITE_CLASS_COUNT} clases un día entero por ${usd(DAY_PASS_CENTS, "es")}.`,
+    title: `¿Vale la pena SpanishCue? Veredicto, cuentas y prueba gratis de ${FREE_TRIAL_DAYS} días`,
+    description: `¿Vale la pena pagar SpanishCue? Para quién sí y para quién no, cuántas horas de preparación tiene que ahorrarte para pagarse, y cómo probar las ${SITE_CLASS_COUNT} clases ${FREE_TRIAL_DAYS} días gratis, sin tarjeta.`,
   },
   en: {
-    title: "Is SpanishCue worth it? Verdict, the maths and a US$1 way to test it",
-    description: `Is SpanishCue worth paying for? Who it suits and who it doesn't, how much prep time it has to save to pay for itself, and how to test all ${SITE_CLASS_COUNT} lessons for a whole day for ${usd(DAY_PASS_CENTS, "en")}.`,
+    title: `Is SpanishCue worth it? Verdict, the maths and a free ${FREE_TRIAL_DAYS}-day trial`,
+    description: `Is SpanishCue worth paying for? Who it suits and who it doesn't, how much prep time it has to save to pay for itself, and how to test all ${SITE_CLASS_COUNT} lessons free for ${FREE_TRIAL_DAYS} days, no card.`,
   },
 } as const;
 
@@ -80,19 +85,19 @@ function buildFaq(locale: Locale, p: ReturnType<typeof prices>) {
   if (locale === "es") {
     return [
       { question: "¿Vale la pena pagar SpanishCue?", answer: `Sí, si das clases de español a adultos con pantalla (online o con proyector) y preparar te lleva más de una hora por semana. El plan mensual cuesta ${p.monthly}: se paga solo si te ahorra entre 40 minutos y 2 horas de preparación al mes, según lo que cobres por hora. Si das clases a niños, sin pantalla, o buscas un curso para que el alumno estudie solo, no vale la pena.` },
-      { question: "¿Cómo lo pruebo antes de pagar una suscripción?", answer: `Primero gratis: la cuenta gratis, sin tarjeta, trae ${FREE_PLAN_CLASSES} clases completas y ${FREE_PLAN_3D_WORLDS} mundo 3D. Después, el pase de un día: ${p.pass}, ${DAY_PASS_HOURS} horas con las ${SITE_CLASS_COUNT} clases, pago único y sin renovación. Úsalo un día en que tengas varias clases con alumnos de distintos niveles.` },
+      { question: "¿Cómo lo pruebo antes de pagar una suscripción?", answer: `Gratis: la prueba de ${FREE_TRIAL_DAYS} días abre las ${SITE_CLASS_COUNT} clases, sin tarjeta y sin renovación; solo pide tu email. Úsala esa semana con alumnos de distintos niveles. Después sigue la cuenta gratis, también sin tarjeta, con ${FREE_PLAN_CLASSES} clases completas y ${FREE_PLAN_3D_WORLDS} mundo 3D. Y si más adelante necesitas un día suelto, el pase: ${p.pass}, ${DAY_PASS_HOURS} horas con todas las clases, pago único y sin renovación.` },
       { question: "¿Por qué después del pase el anual cuesta menos?", answer: `Porque quien compra el pase conserva el precio fundador (una vez, si nunca tuviste una suscripción): el primer año cuesta ${p.passYear} (te descontamos el dólar del pase) y luego ${p.passThen} al año, en lugar de los ${p.annual} del anual normal.` },
-      { question: "¿Qué pasa si pago y no me sirve?", answer: "La suscripción mensual o anual tiene garantía de 30 días sobre el primer pago: escribes a soporte desde el mail de tu cuenta y te devolvemos ese pago completo, sin pedir explicaciones. El pase de un dólar no entra en la garantía porque ya es la prueba." },
-      { question: "¿Cuánto cuesta SpanishCue?", answer: `Gratis con ${FREE_PLAN_CLASSES} clases y ${FREE_PLAN_3D_WORLDS} mundo 3D; pase de ${DAY_PASS_HOURS} horas por ${p.pass}; PRO a ${p.monthly} al mes o ${p.annual} al año (unos ${p.annualPerMonth} al mes). Precios en dólares, sin permanencia.` },
+      { question: "¿Qué pasa si pago y no me sirve?", answer: "La suscripción mensual o anual tiene garantía de 30 días sobre el primer pago: escribes a soporte desde el mail de tu cuenta y te devolvemos ese pago completo, sin pedir explicaciones. El pase de un dólar no entra en la garantía: es un pago único de un día." },
+      { question: "¿Cuánto cuesta SpanishCue?", answer: `Gratis con ${FREE_PLAN_CLASSES} clases y ${FREE_PLAN_3D_WORLDS} mundo 3D, y una prueba gratis de ${FREE_TRIAL_DAYS} días con todas las clases, sin tarjeta; pase de ${DAY_PASS_HOURS} horas por ${p.pass}; PRO a ${p.monthly} al mes o ${p.annual} al año (unos ${p.annualPerMonth} al mes). Precios en dólares, sin permanencia.` },
       { question: "¿Hay opiniones de profesores que usan SpanishCue?", answer: "Todavía no hay reseñas públicas de profesores en sitios de opiniones: SpanishCue es de 2026 y no publicamos testimonios que no podamos respaldar. Lo que hay son las reseñas de Preply de los alumnos particulares de Ale, que aprendieron con estas clases. Por eso recomendamos probarlo con tus propios alumnos antes de pagar el anual." },
     ];
   }
   return [
     { question: "Is SpanishCue worth paying for?", answer: `Yes, if you teach Spanish to adults on a screen (online or with a projector) and prepping takes you more than an hour a week. The monthly plan costs ${p.monthly}: it pays for itself if it saves you between 40 minutes and 2 hours of prep a month, depending on your hourly rate. If you teach children, teach without a screen, or want a self-study course for learners, it is not worth it.` },
-    { question: "How can I test it before paying for a subscription?", answer: `Free first: the free account, no card, has ${FREE_PLAN_CLASSES} complete lessons and ${FREE_PLAN_3D_WORLDS} 3D world. Then the day pass: ${p.pass}, ${DAY_PASS_HOURS} hours with all ${SITE_CLASS_COUNT} lessons, one payment, no renewal. Use it on a day when you teach several students at different levels.` },
+    { question: "How can I test it before paying for a subscription?", answer: `For free: the ${FREE_TRIAL_DAYS}-day trial opens all ${SITE_CLASS_COUNT} lessons, no card and no renewal; it only asks for your email. Use it that week with students at different levels. After it the free account stays, also with no card, with ${FREE_PLAN_CLASSES} complete lessons and ${FREE_PLAN_3D_WORLDS} 3D world. And if you later need a single day, the day pass: ${p.pass}, ${DAY_PASS_HOURS} hours with every lesson, one payment, no renewal.` },
     { question: "Why is the yearly plan cheaper after the day pass?", answer: `Day-pass buyers keep the founder price (once, if you never had a subscription): the first year costs ${p.passYear} (the pass dollar is discounted) and then ${p.passThen} a year, instead of the regular ${p.annual} yearly plan.` },
-    { question: "What if I pay and it isn't right for me?", answer: "Monthly and yearly subscriptions have a 30-day guarantee on the first payment: email support from your account email and we refund that payment in full, no questions asked. The one-dollar day pass is not covered, because it already is the trial." },
-    { question: "How much does SpanishCue cost?", answer: `Free with ${FREE_PLAN_CLASSES} lessons and ${FREE_PLAN_3D_WORLDS} 3D world; a ${DAY_PASS_HOURS}-hour pass for ${p.pass}; PRO at ${p.monthly} a month or ${p.annual} a year (about ${p.annualPerMonth} a month). Prices in US dollars, no minimum term.` },
+    { question: "What if I pay and it isn't right for me?", answer: "Monthly and yearly subscriptions have a 30-day guarantee on the first payment: email support from your account email and we refund that payment in full, no questions asked. The one-dollar day pass is not covered: it is a single one-day payment." },
+    { question: "How much does SpanishCue cost?", answer: `Free with ${FREE_PLAN_CLASSES} lessons and ${FREE_PLAN_3D_WORLDS} 3D world, plus a free ${FREE_TRIAL_DAYS}-day trial of every lesson, no card; a ${DAY_PASS_HOURS}-hour pass for ${p.pass}; PRO at ${p.monthly} a month or ${p.annual} a year (about ${p.annualPerMonth} a month). Prices in US dollars, no minimum term.` },
     { question: "Are there reviews from teachers who use SpanishCue?", answer: "Not yet on review sites: SpanishCue launched in 2026 and we do not publish testimonials we cannot back up. What exists are the Preply reviews from Ale's private students, who learned with these lessons. That is why we suggest testing it with your own students before paying for a year." },
   ];
 }
@@ -165,14 +170,14 @@ export function WorthItPage({ locale, nowMs }: { locale: Locale; nowMs: number }
 
           <section className={styles.hero}>
             <p className={styles.eyebrow}>{es ? "Respuesta corta" : "Short answer"}</p>
-            <h1 className={styles.title}>{es ? "¿Vale la pena SpanishCue? Sí, si enseñas a adultos con pantalla. Empieza por el pase de US$1." : "Is SpanishCue worth it? Yes, if you teach adults on a screen. Start with the US$1 day pass."}</h1>
+            <h1 className={styles.title}>{es ? `¿Vale la pena SpanishCue? Sí, si enseñas a adultos con pantalla. Empieza por los ${FREE_TRIAL_DAYS} días gratis.` : `Is SpanishCue worth it? Yes, if you teach adults on a screen. Start with the ${FREE_TRIAL_DAYS} free days.`}</h1>
             <p className={styles.lead}>
               {es
-                ? `SpanishCue es una biblioteca de ${SITE_CLASS_COUNT} clases de español interactivas, de A1 a C2, que el profesor abre y comparte en pantalla sin preparar nada. Vale la pena si preparar te lleva más de una hora por semana: el plan mensual (${p.monthly}) se paga con menos de dos horas de preparación ahorradas al mes. La forma de saberlo sin riesgo es usar el pase de un día (${p.pass}, sin renovación) con tus alumnos reales.`
-                : `SpanishCue is a library of ${SITE_CLASS_COUNT} interactive Spanish lessons, A1 to C2, that a teacher opens and screen-shares with no prep. It is worth it if prepping takes you more than an hour a week: the monthly plan (${p.monthly}) pays for itself with less than two hours of prep saved a month. The risk-free way to find out is the day pass (${p.pass}, no renewal) with your real students.`}
+                ? `SpanishCue es una biblioteca de ${SITE_CLASS_COUNT} clases de español interactivas, de A1 a C2, que el profesor abre y comparte en pantalla sin preparar nada. Vale la pena si preparar te lleva más de una hora por semana: el plan mensual (${p.monthly}) se paga con menos de dos horas de preparación ahorradas al mes. La forma de saberlo sin riesgo es la prueba gratis de ${FREE_TRIAL_DAYS} días (sin tarjeta, sin renovación) con tus alumnos reales.`
+                : `SpanishCue is a library of ${SITE_CLASS_COUNT} interactive Spanish lessons, A1 to C2, that a teacher opens and screen-shares with no prep. It is worth it if prepping takes you more than an hour a week: the monthly plan (${p.monthly}) pays for itself with less than two hours of prep saved a month. The risk-free way to find out is the free ${FREE_TRIAL_DAYS}-day trial (no card, no renewal) with your real students.`}
             </p>
             <div className={styles.heroActions}>
-              <Link className={styles.primaryButton} href={PASS_HREF}>{es ? `Probar todo un día por ${p.pass}` : `Try everything for a day for ${p.pass}`}</Link>
+              <Link className={styles.primaryButton} href={TRIAL_HREF}>{es ? `Probar ${FREE_TRIAL_DAYS} días gratis, sin tarjeta` : `Try ${FREE_TRIAL_DAYS} days free, no card`}</Link>
               <Link className={styles.secondaryButton} href={FREE_CLASS_HREF}>{es ? "Abrir una clase gratis" : "Open a free lesson"}</Link>
             </div>
           </section>
@@ -184,7 +189,7 @@ export function WorthItPage({ locale, nowMs }: { locale: Locale; nowMs: number }
                 <caption>{es ? "Si SpanishCue vale la pena según el tipo de profesor" : "Whether SpanishCue is worth it by type of teacher"}</caption>
                 <thead><tr><th>{es ? "Si tú…" : "If you…"}</th><th>{es ? "Veredicto" : "Verdict"}</th></tr></thead>
                 <tbody>
-                  <tr><th>{es ? "das clases online a adultos (Preply, italki, Zoom, academia)" : "teach adults online (Preply, italki, Zoom, a school)"}</th><td>{es ? "Vale la pena. Empieza por el pase de un día." : "Worth it. Start with the day pass."}</td></tr>
+                  <tr><th>{es ? "das clases online a adultos (Preply, italki, Zoom, academia)" : "teach adults online (Preply, italki, Zoom, a school)"}</th><td>{es ? `Vale la pena. Empieza por la prueba gratis de ${FREE_TRIAL_DAYS} días.` : `Worth it. Start with the free ${FREE_TRIAL_DAYS}-day trial.`}</td></tr>
                   <tr><th>{es ? "tienes alumnos de varios niveles la misma semana" : "have students at several levels in the same week"}</th><td>{es ? "Vale la pena: es donde más preparación ahorra." : "Worth it: this is where it saves the most prep."}</td></tr>
                   <tr><th>{es ? "das pocas clases al mes" : "teach only a few lessons a month"}</th><td>{es ? `Usa la cuenta gratis y el pase de ${p.pass} cuando lo necesites.` : `Use the free account and the ${p.pass} pass when you need it.`}</td></tr>
                   <tr><th>{es ? "das clases a niños o sin pantalla" : "teach children or without a screen"}</th><td>{es ? "No vale la pena: no está hecho para eso." : "Not worth it: it is not built for that."}</td></tr>
@@ -215,12 +220,13 @@ export function WorthItPage({ locale, nowMs }: { locale: Locale; nowMs: number }
             <h2 id="probar-title">{es ? "Cómo probarlo sin arriesgar dinero, en tres pasos" : "How to test it without risking money, in three steps"}</h2>
             <div className={styles.panel}>
               <ol>
-                <li><strong>{es ? "Gratis, sin tarjeta." : "Free, no card."}</strong> {es ? `La cuenta gratis trae ${FREE_PLAN_CLASSES} clases completas y ${FREE_PLAN_3D_WORLDS} mundo 3D, sin límite de tiempo. Una de ellas es la clase de indefinido e imperfecto.` : `The free account has ${FREE_PLAN_CLASSES} complete lessons and ${FREE_PLAN_3D_WORLDS} 3D world, with no time limit. One of them is the preterite vs imperfect lesson.`}</li>
-                <li><strong>{es ? `Un día completo por ${p.pass}.` : `A full day for ${p.pass}.`}</strong> {es ? `El pase abre las ${SITE_CLASS_COUNT} clases durante ${DAY_PASS_HOURS} horas. Es un pago único: no se renueva y no hay cobros después. Elige un día con varias clases y alumnos de distintos niveles.` : `The pass opens all ${SITE_CLASS_COUNT} lessons for ${DAY_PASS_HOURS} hours. It is a single payment: it does not renew and nothing is charged afterwards. Pick a day with several lessons and students at different levels.`}</li>
-                <li><strong>{es ? "Si te sirvió, el anual con precio fundador." : "If it worked, the yearly plan at the founder price."}</strong> {es ? `Después del pase, el primer año cuesta ${p.passYear} (te descontamos el dólar) y luego ${p.passThen} al año, en lugar de ${p.annual}. Y tienes 30 días de garantía sobre ese primer pago.` : `After the pass, the first year costs ${p.passYear} (the dollar is discounted) and then ${p.passThen} a year, instead of ${p.annual}. And that first payment has a 30-day guarantee.`}</li>
+                <li><strong>{es ? `${FREE_TRIAL_DAYS} días gratis, sin tarjeta.` : `${FREE_TRIAL_DAYS} days free, no card.`}</strong> {es ? `La prueba abre las ${SITE_CLASS_COUNT} clases durante ${FREE_TRIAL_DAYS} días con solo tu email. No se renueva y no se cobra nada. Úsala con alumnos reales de distintos niveles.` : `The trial opens all ${SITE_CLASS_COUNT} lessons for ${FREE_TRIAL_DAYS} days with just your email. Nothing renews and nothing is charged. Use it with real students at different levels.`}</li>
+                <li><strong>{es ? `Después, la cuenta gratis, o un día por ${p.pass}.` : `After it, the free account, or one day for ${p.pass}.`}</strong> {es ? `Al terminar sigue la cuenta gratis, con ${FREE_PLAN_CLASSES} clases completas y ${FREE_PLAN_3D_WORLDS} mundo 3D, sin límite de tiempo. Si un día concreto necesitas todo otra vez, el pase abre las ${SITE_CLASS_COUNT} clases durante ${DAY_PASS_HOURS} horas: pago único, no se renueva.` : `When it ends the free account stays, with ${FREE_PLAN_CLASSES} complete lessons and ${FREE_PLAN_3D_WORLDS} 3D world, with no time limit. If you need everything again on a given day, the pass opens all ${SITE_CLASS_COUNT} lessons for ${DAY_PASS_HOURS} hours: a single payment, no renewal.`}</li>
+                <li><strong>{es ? "Si te sirvió, el anual." : "If it worked, the yearly plan."}</strong> {es ? `PRO cuesta ${p.annual} al año (unos ${p.annualPerMonth} al mes) o ${p.monthly} al mes, con 30 días de garantía sobre el primer pago. Si antes compraste un pase, el primer año cuesta ${p.passYear} y luego ${p.passThen} al año.` : `PRO costs ${p.annual} a year (about ${p.annualPerMonth} a month) or ${p.monthly} a month, with a 30-day guarantee on the first payment. If you bought a pass first, the first year costs ${p.passYear} and then ${p.passThen} a year.`}</li>
               </ol>
               <div className={styles.heroActions}>
-                <Link className={styles.primaryButton} href={PASS_HREF}>{es ? `Empezar mis ${DAY_PASS_HOURS} horas` : `Start my ${DAY_PASS_HOURS} hours`}</Link>
+                <Link className={styles.primaryButton} href={TRIAL_HREF}>{es ? `Empezar mis ${FREE_TRIAL_DAYS} días gratis` : `Start my ${FREE_TRIAL_DAYS} free days`}</Link>
+                <Link className={styles.secondaryButton} href={PASS_HREF}>{es ? `Pase de ${DAY_PASS_HOURS} h por ${p.pass}` : `${DAY_PASS_HOURS} h pass for ${p.pass}`}</Link>
                 <Link className={styles.secondaryButton} href="/pricing">{es ? "Ver todos los precios" : "See all prices"}</Link>
               </div>
             </div>
@@ -244,7 +250,7 @@ export function WorthItPage({ locale, nowMs }: { locale: Locale; nowMs: number }
                   <li>{es ? "No hay reseñas públicas de profesores en sitios de opiniones. SpanishCue es de 2026 y no inventamos testimonios." : "There are no public teacher reviews on review sites yet. SpanishCue launched in 2026 and we do not invent testimonials."}</li>
                   <li>{es ? "No publicamos un estudio de horas ahorradas: por eso la tabla de arriba es aritmética y no una promesa." : "We have not published a study of hours saved: that is why the table above is arithmetic, not a promise."}</li>
                 </ul>
-                <p>{es ? "Por eso el consejo honesto es el pase de un día: es la prueba que vale más que cualquier reseña." : "So the honest advice is the day pass: it is a better test than any review."}</p>
+                <p>{es ? `Por eso el consejo honesto es la prueba gratis de ${FREE_TRIAL_DAYS} días: usarlo con tus alumnos vale más que cualquier reseña.` : `So the honest advice is the free ${FREE_TRIAL_DAYS}-day trial: using it with your own students is a better test than any review.`}</p>
               </div>
             </div>
             <p>

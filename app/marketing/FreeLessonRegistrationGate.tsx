@@ -16,6 +16,7 @@ import { firebaseAuth } from "../firebase-client";
 import { useI18n } from "../i18n/LocaleProvider";
 import { authMessageKeyFor, establishSession, sendVerificationAndSignOut, signOutAndClearSession } from "../ingresar/AuthForm";
 import { trackMarketingEvent } from "./analytics";
+import { TRIAL_DAYS } from "../prueba/trial";
 import { CONTINUE_CLASS_KEY, OPEN_REGISTRATION_EVENT, shouldPromptFreeLessonRegistration } from "./free-lesson-gate.mjs";
 
 const copy = {
@@ -23,7 +24,8 @@ const copy = {
     kicker: "TU PRUEBA GRATUITA",
     title: "Tu clase sigue aquí.",
     body: "Ya probaste una buena parte. Para seguir usando esta clase gratis, crea tu cuenta gratuita y continúa exactamente donde estabas.",
-    proof: "Gratis · Sin tarjeta · Más clases para probar",
+    // Since 2026-12-22 a new free account starts the 7-day trial by itself (app/prueba/trial.ts, app/api/auth/session).
+    proof: `Gratis · Sin tarjeta · Tu cuenta nueva abre todas las clases ${TRIAL_DAYS} días`,
     email: "Email",
     password: "Nueva contraseña",
     passwordHint: "Mínimo 6 caracteres",
@@ -52,7 +54,7 @@ const copy = {
     kicker: "YOUR FREE TRIAL",
     title: "Your lesson is still here.",
     body: "You have already tried a good part of it. Create your free account to keep using this lesson and continue exactly where you left off.",
-    proof: "Free · No card · More lessons to try",
+    proof: `Free · No card · Your new account opens every lesson for ${TRIAL_DAYS} days`,
     email: "Email",
     password: "New password",
     passwordHint: "At least 6 characters",

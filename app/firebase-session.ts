@@ -1,5 +1,6 @@
 import { firebaseConfig } from "./firebase-config";
 import type { AccountAccess } from "./account-types";
+import { TRIAL_GRANT_SOURCE, TRIAL_GUEST_HEADER, TRIAL_HEADER } from "./prueba/trial";
 
 export const FIREBASE_SESSION_COOKIE = "__session";
 export const OWNER_UID = "UUQZ496tSwP6PxgIb0xJ3tU63d03";
@@ -140,6 +141,9 @@ export function authenticatedRequestHeaders(
   headers.delete(VERIFIED_ROLE_HEADER);
   headers.delete(VERIFIED_ACCESS_HEADER);
   headers.delete(VERIFIED_DAY_PASS_HEADER);
+  // Free trial (app/prueba/trial.ts): never trusted from the browser, set again below or by applyTrialHeaders.
+  headers.delete(TRIAL_HEADER);
+  headers.delete(TRIAL_GUEST_HEADER);
   if (user?.emailVerified) {
     headers.set(VERIFIED_UID_HEADER, user.uid);
     headers.set(VERIFIED_EMAIL_HEADER, user.email);
@@ -150,6 +154,10 @@ export function authenticatedRequestHeaders(
       if (account.accessLevel === "full" && account.accessSource === "day_pass" && account.accessExpiresAt) {
         headers.set(VERIFIED_DAY_PASS_HEADER, String(account.accessExpiresAt));
       }
+      // The account's 7 free days, only when nothing else gives it full access (db/accounts.ts orders the grants).
+      if (account.accessLevel === "full" && account.accessSource === TRIAL_GRANT_SOURCE && account.accessExpiresAt) {
+        headers.set(TRIAL_HEADER, String(account.accessExpiresAt));
+      }
     }
     if (account?.role === "owner" || isOwnerUser(user, ownerIdentity)) {
       headers.set(VERIFIED_OWNER_HEADER, "1");
@@ -157,4 +165,15 @@ export function authenticatedRequestHeaders(
     }
   }
   return headers;
+}
+
+/**
+ * The free trial an email opened in this browser (app/prueba/trial.ts). Called by the Worker only, after it verified
+ * the signed cookie and found no other full access: the request then reads as full access until `end`, marked as a
+ * trial so pages show the days left and checkouts stay open. `guest`: no session, so there is no verified email.
+ */
+export function applyTrialHeaders(headers: Headers, end: number, guest: boolean): void {
+  headers.set(VERIFIED_ACCESS_HEADER, "full");
+  headers.set(TRIAL_HEADER, String(end));
+  if (guest) headers.set(TRIAL_GUEST_HEADER, "1");
 }

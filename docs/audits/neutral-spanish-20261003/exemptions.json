@@ -16485,7 +16485,7 @@
     },
     {
       "path": "app/spanishcue/page.tsx",
-      "text": "Sí. La cuenta gratis no pide tarjeta e incluye ${FREE_PLAN_CLASSES} clases completas y ${FREE_PLAN_3D_WORLDS} mundo 3D de conversación. Una es la clase de indefinido e imperfecto, así que la podés usar hoy con un alumno.",
+      "text": "Sí, de dos formas. La prueba gratis abre todas las clases durante ${FREE_TRIAL_DAYS} días, sin tarjeta y sin renovación: solo pide tu email. Y la cuenta gratis, que tampoco pide tarjeta y no vence, incluye ${FREE_PLAN_CLASSES} clases completas y ${FREE_PLAN_3D_WORLDS} mundo 3D de conversación. Una es la clase de indefinido e imperfecto, así que la podés usar hoy con un alumno.",
       "reason": "Owner request (Ale, 2026-12-08, SEO queue keyword 1): the /spanishcue brand page is written in rioplatense Spanish with vos on purpose. The rest of the site stays neutral.",
       "category": "regional-pedagogy"
     },

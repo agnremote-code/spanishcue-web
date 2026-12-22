@@ -1,5 +1,6 @@
 import { env } from "cloudflare:workers";
-import { accountIdFromHeaders, fullAccessFromHeaders, safeRelativeReturnPath } from "../../../../access-policy";
+import { accountIdFromHeaders, safeRelativeReturnPath } from "../../../../access-policy";
+import { paidAccessFromHeaders } from "../../../../prueba/trial";
 import { billingConfig, billingReadiness } from "../../../../billing-config";
 import { legalOperator } from "../../../../legal/operator";
 import { PADDLE_TRIAL_OFFERED, paddleAnnualReady, paddleConfig, paddleReady, type PaddleOffer } from "../../../../paddle-config";
@@ -20,7 +21,8 @@ export async function POST(request: Request) {
     return Response.json({ error: "Origen no válido." }, { status: 403 });
   }
   const userId = accountIdFromHeaders(request.headers);
-  if (userId && fullAccessFromHeaders(request.headers)) {
+  // Paid or owner access only: an account in its free trial (app/prueba/trial.ts) can subscribe at any moment.
+  if (userId && paidAccessFromHeaders(request.headers)) {
     return Response.json({ error: "Tu cuenta ya tiene acceso PRO." }, { status: 409 });
   }
 

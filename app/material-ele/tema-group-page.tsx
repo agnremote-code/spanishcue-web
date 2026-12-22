@@ -8,6 +8,7 @@ import { pageDates } from "./indice";
 import { MATERIAL_ELE_PATH } from "./data";
 import { TemaGroupCards, TemaIndex, TemaLevelLinks } from "./tema-components";
 import { temasByGroup, type TemaGroup } from "./temas";
+import { FREE_TRIAL_DAYS } from "../site-facts";
 import styles from "../growth/growth.module.css";
 
 /** /material-ele/<grupo>: the table of contents of one topic group. */
@@ -17,7 +18,7 @@ export function TemaGroupIndexPage({ group }: { group: TemaGroup }) {
   const faq = [
     { question: `¿Cómo está organizado el índice de ${group.label.toLowerCase()}?`, answer: `Por el orden en que un profesor de ELE lo busca: ${[...new Set(pages.map((page) => page.parent))].join(", ")}. Cada tema enlaza las clases interactivas que lo enseñan, con su nivel MCER y si es gratis o PRO.` },
     { question: "¿Qué incluye cada clase?", answer: group.method.join(" ") },
-    { question: "¿Puedo probar antes de suscribirme?", answer: free > 0 ? `Sí. En este índice hay ${free === 1 ? "una clase gratis" : `${free} clases gratis`} que se abren con una cuenta gratuita, sin tarjeta.` : "Sí: la Clase inicial, Indefinido e imperfecto y Latinoamérica al Oído son gratis con una cuenta gratuita, sin tarjeta, y también la demo del mundo 3D Noche abierta." },
+    { question: "¿Puedo probar antes de suscribirme?", answer: `Sí. La prueba gratis abre todas las clases durante ${FREE_TRIAL_DAYS} días, sin tarjeta: solo pide tu email y no se renueva. ${free > 0 ? `Además, en este índice hay ${free === 1 ? "una clase gratis" : `${free} clases gratis`} que se abren con una cuenta gratuita, sin tarjeta.` : "Además, la Clase inicial, Indefinido e imperfecto y Latinoamérica al Oído son gratis con una cuenta gratuita, sin tarjeta, y también la demo del mundo 3D Noche abierta."}` },
   ];
   return (
     <>

@@ -17,11 +17,13 @@ import { isPremiumBoardPath } from "../app/boards/access";
 import { isAutoestudioPath, isPremiumAutoestudioPath } from "../app/autoestudio/access";
 import { isHomeworkTopicAudio } from "../app/autoestudio/topics";
 import {
+  applyTrialHeaders,
   authenticatedRequestHeaders,
   firebaseTokenFromHeaders,
   getFirebaseUserFromHeaders,
   ownerIdentityFromEnvironment,
 } from "../app/firebase-session";
+import { TRIAL_HINT_CLEAR, activeTrialFromCookie, trialExpiresFromHeaders, trialHintCookie, trialHintEnd, trialLicensee } from "../app/prueba/trial";
 import { resolveFirebaseAccount } from "../db/accounts";
 import { saveLessonProgress } from "../db/progress";
 import {
@@ -385,7 +387,7 @@ const app = {
     const audioPrefix = pathname.match(/^\/audio\/([^/]+)\//)?.[1] || null;
     const premiumAudio = Boolean(audioPrefix && !freeAudioPrefixes.has(audioPrefix));
     const administrative=(pathname==='/admin'||pathname.startsWith('/admin/'))||pathname.startsWith('/api/settings')||pathname.startsWith('/api/admin/');
-    const identityAware=pathname==='/'||pathname==='/api/verb-trainer/access'||pathname==='/ingresar'||pathname==='/cuenta'||pathname==='/acceso'||pathname==='/pricing'||pathname==='/pro'||pathname.startsWith('/pro/')||pathname==='/packs'||pathname.startsWith('/packs/')||pathname.startsWith('/api/progress')||pathname==='/api/lesson-reports'||pathname==='/api/grammar/clase-completa'||pathname==='/api/grammar/pdf'||pathname==='/api/favorites'||pathname==='/api/referrals'||pathname==='/api/academy'||pathname==='/academias/panel'||pathname==='/academias/unirse'||pathname==='/api/live-class'||pathname==='/api/roster'||pathname==='/api/students'||pathname.startsWith('/api/students/')||pathname==='/api/class-records'||pathname.startsWith('/api/class-records/')||pathname.startsWith('/api/founder-access')||pathname.startsWith('/api/billing/')||pathname==='/api/phonetics/speech-attempt'||pathname==='/demo/noche-abierta'||pathname==='/demo/hospital-san-casi-vivo'||pathname==='/sistema-verbal'||pathname==='/choose-conversation'||pathname==='/lp'||pathname.startsWith('/lp/')||administrative||premiumAudio||premiumBoard||autoestudio||shareApi||Boolean(lesson)||pathname==='/jugar';
+    const identityAware=pathname==='/'||pathname==='/api/verb-trainer/access'||pathname==='/ingresar'||pathname==='/cuenta'||pathname==='/acceso'||pathname==='/pricing'||pathname==='/prueba'||pathname==='/api/prueba'||pathname==='/pro'||pathname.startsWith('/pro/')||pathname==='/packs'||pathname.startsWith('/packs/')||pathname.startsWith('/api/progress')||pathname==='/api/lesson-reports'||pathname==='/api/grammar/clase-completa'||pathname==='/api/grammar/pdf'||pathname==='/api/favorites'||pathname==='/api/referrals'||pathname==='/api/academy'||pathname==='/academias/panel'||pathname==='/academias/unirse'||pathname==='/api/live-class'||pathname==='/api/roster'||pathname==='/api/students'||pathname.startsWith('/api/students/')||pathname==='/api/class-records'||pathname.startsWith('/api/class-records/')||pathname.startsWith('/api/founder-access')||pathname.startsWith('/api/billing/')||pathname==='/api/phonetics/speech-attempt'||pathname==='/demo/noche-abierta'||pathname==='/demo/hospital-san-casi-vivo'||pathname==='/sistema-verbal'||pathname==='/choose-conversation'||pathname==='/lp'||pathname.startsWith('/lp/')||administrative||premiumAudio||premiumBoard||autoestudio||shareApi||Boolean(lesson)||pathname==='/jugar';
     // Pages only learn the visitor's session where it is resolved; elsewhere the
     // layout must not treat "no verified user" as "signed out" (AuthSessionSync).
     if(identityAware)routedHeaders.set("x-spanishcue-identity-checked","1");
@@ -397,6 +399,12 @@ const app = {
       ? await resolveFirebaseAccount(env.DB,verifiedUser).catch(()=>null)
       : null;
     const verifiedHeaders=authenticatedRequestHeaders(routedHeaders,verifiedUser,account,ownerIdentity);
+    // Free trial by email (app/prueba/trial.ts): an authentic, unexpired cookie reads as full access on the paths
+    // where a session would, marked as a trial. Never on top of real full access and never for a disabled account.
+    const cookieTrial=identityAware&&!fullAccessFromHeaders(verifiedHeaders)&&account?.status!=='disabled'
+      ? await activeTrialFromCookie(routedHeaders.get("cookie"),env.AUTOESTUDIO_SHARE_SECRET).catch(()=>null)
+      : null;
+    if(cookieTrial)applyTrialHeaders(verifiedHeaders,cookieTrial.end,!verifiedUser);
     // A Homework topic plays one class recording: a student pass opens that file and no other premium audio.
     const topicAudio=premiumAudio&&isHomeworkTopicAudio(pathname);
     const shareSession=(autoestudio || shareApi || topicAudio)
@@ -574,6 +582,16 @@ const app = {
         `${LOCALE_COOKIE}=${requestedLocale}; Max-Age=31536000; Path=/; SameSite=Lax`,
       );
     }
+    // The readable twin of the trial end (display only, app/prueba/trial.ts): pages kept at the edge are the same
+    // HTML for everyone, so the browser needs it to show the days left instead of offers. Kept in step with what
+    // the server just decided on this private page: set for a running trial, dropped once the account pays or the
+    // browser no longer carries a trial at all. An ended trial keeps its date, so the walls say it ended.
+    if (identityAware && request.method === 'GET' && !rscPayload && /^text\/html/i.test(safeResponse.headers.get('Content-Type') || '') && safeResponse.headers.get('Cache-Control') === 'private, no-store') {
+      const trialEnd = trialExpiresFromHeaders(verifiedHeaders);
+      const hinted = trialHintEnd(request.headers.get('cookie'));
+      if (trialEnd && hinted !== trialEnd) safeResponse.headers.append('Set-Cookie', trialHintCookie(trialEnd));
+      else if (!trialEnd && hinted && hinted > Date.now() / 1000 && (fullAccess || !firebaseTokenFromHeaders(routedHeaders))) safeResponse.headers.append('Set-Cookie', TRIAL_HINT_CLEAR);
+    }
     // PRO documents carry an invisible per-account, per-day licence mark (app/license-watermark.ts).
     const premiumDocument = (lesson && !isFreeLesson(lesson.id)) || premiumAutoestudio;
     const premiumOpen = Boolean(premiumDocument && accountId && fullAccess && request.method === 'GET' && !rscPayload);
@@ -587,8 +605,12 @@ const app = {
       ctx.waitUntil(deviceHash(deviceId).then((hash) => recordPremiumOpen(env.DB, accountId, hash, label, new Date())).catch(() => undefined));
     }
     let finalResponse = safeResponse;
-    if (premiumOpen && accountId && env.AUTOESTUDIO_SHARE_SECRET) {
-      const token = await watermarkToken(env.AUTOESTUDIO_SHARE_SECRET, accountId, watermarkDay(new Date())).catch(() => '');
+    // A trial opened with an email only has no account: its documents carry the mark of that email's list entry
+    // (trialLicensee, traced from /admin/seguridad like an account).
+    const licensee = premiumOpen && accountId ? accountId
+      : premiumDocument && !accountId && cookieTrial && request.method === 'GET' && !rscPayload ? trialLicensee(cookieTrial.subscriberId) : null;
+    if (licensee && env.AUTOESTUDIO_SHARE_SECRET) {
+      const token = await watermarkToken(env.AUTOESTUDIO_SHARE_SECRET, licensee, watermarkDay(new Date())).catch(() => '');
       const rewriter = (globalThis as unknown as { HTMLRewriter?: new () => Rewriter }).HTMLRewriter;
       finalResponse = withWatermark(safeResponse, token, rewriter ? () => new rewriter() : undefined);
     }

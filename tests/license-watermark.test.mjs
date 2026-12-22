@@ -48,5 +48,10 @@ test("the Worker marks PRO documents only, never RSC payloads or free samples", 
   const source = await readFile("worker/index.ts", "utf8");
   assert.match(source, /const premiumDocument = \(lesson && !isFreeLesson\(lesson\.id\)\) \|\| premiumAutoestudio;/);
   assert.match(source, /const premiumOpen = Boolean\(premiumDocument && accountId && fullAccess && request\.method === 'GET' && !rscPayload\);/);
-  assert.match(source, /premiumOpen && accountId && env\.AUTOESTUDIO_SHARE_SECRET/);
+  // The licensee is the account (PRO or in its free trial). A trial opened with an email only has no account, so its
+  // documents carry the mark of that email's list entry, under the same limits: PRO documents, GET, never RSC.
+  assert.match(source, /const licensee = premiumOpen && accountId \? accountId\s*: premiumDocument && !accountId && cookieTrial && request\.method === 'GET' && !rscPayload \? trialLicensee\(cookieTrial\.subscriberId\) : null;/);
+  assert.match(source, /if \(licensee && env\.AUTOESTUDIO_SHARE_SECRET\) \{\s*const token = await watermarkToken\(env\.AUTOESTUDIO_SHARE_SECRET, licensee, watermarkDay\(new Date\(\)\)\)/);
+  const admin = await readFile("app/admin/seguridad/page.tsx", "utf8");
+  assert.match(admin, /leads\.map\(\(row\) => trialLicensee\(row\.id\)\)/, "an email-only trial is traced like an account");
 });

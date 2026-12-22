@@ -1,0 +1,676 @@
+{
+  "version": 1,
+  "authorization": "Owner standing project rule of 2026-12-04 (project instructions: «todo texto en inglés (traducciones, botón EN, copy) está APROBADO SIEMPRE … si el repo exige manifiesto de aprobación, registrar esta regla como la aprobación») and Ale 2026-12-22 (thread «Convertir los clicks de SEO en ventas», decision card «Decidir si los profes prueban PRO gratis sin tarjeta antes de pagar», option chosen: «7 días gratis sin tarjeta»: «Quien deja su email o crea cuenta abre todo 7 días, una sola vez. Después paga o vuelve al plan gratis. El pase de US$1 queda como alternativa.»). These are the English strings of that free 7-day trial, each mirroring the Spanish one next to it: the /prueba page, the trial bar, the trial block on the paywall, prices and the account page, the forms that open it, the offers that now lead with it, the legal terms and the FAQ answers that used to say the day pass was the only way to try PRO.",
+  "changes": [
+    {
+      "path": "app/acceso/page.tsx",
+      "kind": "english-added",
+      "text": "Or buy just this lesson"
+    },
+    {
+      "path": "app/acceso/page.tsx",
+      "kind": "english-added",
+      "text": "Or subscribe now"
+    },
+    {
+      "path": "app/cuenta/page.tsx",
+      "kind": "english-added",
+      "text": "${TRIAL_DAYS}-day free trial"
+    },
+    {
+      "path": "app/cuenta/page.tsx",
+      "kind": "english-added",
+      "text": "Free trial"
+    },
+    {
+      "path": "app/cuenta/page.tsx",
+      "kind": "english-added",
+      "text": "Every lesson is open until ${dateLabel(locale, trial.endsAt)}. Nothing renews and nothing is charged: when it ends you keep the free account."
+    },
+    {
+      "path": "app/legal/LegalDocument.tsx",
+      "kind": "english-added",
+      "text": "Free ${FREE_TRIAL_DAYS}-day trial"
+    },
+    {
+      "path": "app/legal/LegalDocument.tsx",
+      "kind": "english-added",
+      "text": "The free trial opens every lesson for ${FREE_TRIAL_DAYS} days. It needs no card, does not renew and charges nothing: when it ends, you continue with the free account or choose a plan. It is offered once per teacher: it starts when you leave your email or create your account and cannot be restarted. With a trial opened with an email only, lessons are used on screen; the topic PDF is downloaded with the free account. SPANISHCUE may change or withdraw this offer for those who have not started it yet."
+    },
+    {
+      "path": "app/marketing/FreeLessonRegistrationGate.tsx",
+      "kind": "english-changed-or-deleted",
+      "text": "Free · No card · More lessons to try"
+    },
+    {
+      "path": "app/marketing/FreeLessonRegistrationGate.tsx",
+      "kind": "english-added",
+      "text": "Free · No card · Your new account opens every lesson for ${TRIAL_DAYS} days"
+    },
+    {
+      "path": "app/marketing/MarketingSections.tsx",
+      "kind": "english-added",
+      "text": "For free, with the ${FREE_TRIAL_DAYS}-day trial: the whole library open, no card and no renewal; it only asks for your email. There is also the day pass: ${usd(DAY_PASS_CENTS, \"en\")}, 24 hours with the whole library, one payment, no renewal. With the pass, you keep the yearly plan at ${usd(ANNUAL_PASS_THEN_CENTS, \"en\")} (instead of ${usd(ANNUAL_CENTS, \"en\")}) and we discount the pass dollar."
+    },
+    {
+      "path": "app/marketing/MarketingSections.tsx",
+      "kind": "english-added",
+      "text": "Yes. Monthly and yearly subscriptions renew until cancelled. The day pass does not renew: it simply ends after 24 hours. Neither does the free trial: it ends by itself after ${FREE_TRIAL_DAYS} days, with no charge."
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "kind": "english-added",
+      "text": "Free trial"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "kind": "english-added",
+      "text": "No. The free ${FREE_TRIAL_DAYS}-day trial opens every lesson with no card: it only asks for your email and ends by itself, with no charge. The free account and its three included lessons need no card either."
+    },
+    {
+      "path": "app/marketing-landing/paid-copy.ts",
+      "kind": "english-added",
+      "text": "Yes. The free trial opens every lesson for ${FREE_TRIAL_DAYS} days with no card: it only asks for your email and does not renew."
+    },
+    {
+      "path": "app/marketing/FreeVersionBar.tsx",
+      "kind": "english-added",
+      "text": " · Open every lesson free for ${TRIAL_DAYS} days, no card."
+    },
+    {
+      "path": "app/marketing/FreeVersionBar.tsx",
+      "kind": "english-added",
+      "text": "Try ${TRIAL_DAYS} days free →"
+    },
+    {
+      "path": "app/marketing/InlineProOffer.tsx",
+      "kind": "english-added",
+      "text": "${SITE_CLASS_COUNT} interactive Spanish lessons ready to screen-share: grammar, audio, self-correcting practice and conversation, A1 to C2."
+    },
+    {
+      "path": "app/marketing/InlineProOffer.tsx",
+      "kind": "english-added",
+      "text": "Open them all free for ${TRIAL_DAYS} days, no card: it only asks for your email and nothing renews."
+    },
+    {
+      "path": "app/marketing/InlineProOffer.tsx",
+      "kind": "english-added",
+      "text": "Try ${TRIAL_DAYS} days free, no card"
+    },
+    {
+      "path": "app/marketing/InlineProOffer.tsx",
+      "kind": "english-added",
+      "text": "or without leaving your email"
+    },
+    {
+      "path": "app/marketing/PromoStickyBar.tsx",
+      "kind": "english-added",
+      "text": "SpanishCue PRO free trial"
+    },
+    {
+      "path": "app/marketing/PromoStickyBar.tsx",
+      "kind": "english-added",
+      "text": "Every complete lesson, free for ${TRIAL_DAYS} days"
+    },
+    {
+      "path": "app/marketing/PromoStickyBar.tsx",
+      "kind": "english-added",
+      "text": "No card and no renewal: it only asks for your email. Grammar, listening and conversation, A1 to C2."
+    },
+    {
+      "path": "app/marketing/PromoStickyBar.tsx",
+      "kind": "english-added",
+      "text": "Try ${TRIAL_DAYS} days free →"
+    },
+    {
+      "path": "app/marketing/SiteExitOffer.tsx",
+      "kind": "english-added",
+      "text": "Before you go: every lesson free for"
+    },
+    {
+      "path": "app/marketing/SiteExitOffer.tsx",
+      "kind": "english-added",
+      "text": "days"
+    },
+    {
+      "path": "app/marketing/SiteExitOffer.tsx",
+      "kind": "english-added",
+      "text": "complete Spanish lessons from A1 to C2 to screen-share in class: grammar, listening and conversation. No card: it only asks for your email and nothing renews."
+    },
+    {
+      "path": "app/marketing/SiteExitOffer.tsx",
+      "kind": "english-added",
+      "text": "trial"
+    },
+    {
+      "path": "app/marketing/SiteExitOffer.tsx",
+      "kind": "english-added",
+      "text": "Try"
+    },
+    {
+      "path": "app/marketing/SiteExitOffer.tsx",
+      "kind": "english-added",
+      "text": "days free"
+    },
+    {
+      "path": "app/newsletter/GiftSignup.tsx",
+      "kind": "english-added",
+      "text": "That email was already on our list"
+    },
+    {
+      "path": "app/newsletter/GiftSignup.tsx",
+      "kind": "english-added",
+      "text": "To open your ${TRIAL_DAYS} free days, create your free account with that email: no card, and the trial starts by itself when you sign in."
+    },
+    {
+      "path": "app/newsletter/GiftSignup.tsx",
+      "kind": "english-added",
+      "text": "Create my free account →"
+    },
+    {
+      "path": "app/newsletter/GiftSignup.tsx",
+      "kind": "english-added",
+      "text": "Open everything free for ${TRIAL_DAYS} days"
+    },
+    {
+      "path": "app/newsletter/GiftSignup.tsx",
+      "kind": "english-added",
+      "text": "For Spanish teachers"
+    },
+    {
+      "path": "app/newsletter/GiftSignup.tsx",
+      "kind": "english-added",
+      "text": "Open all"
+    },
+    {
+      "path": "app/newsletter/GiftSignup.tsx",
+      "kind": "english-added",
+      "text": "lessons free for"
+    },
+    {
+      "path": "app/newsletter/GiftSignup.tsx",
+      "kind": "english-added",
+      "text": "days, no card"
+    },
+    {
+      "path": "app/newsletter/GiftSignup.tsx",
+      "kind": "english-added",
+      "text": "Complete lessons to teach live, A1 to C2: grammar with self-correcting practice, listening with audio and conversation. Leave your email and they open right away in this browser. Nothing is charged when it ends."
+    },
+    {
+      "path": "app/pase/PassShell.tsx",
+      "kind": "english-added",
+      "text": "Main navigation"
+    },
+    {
+      "path": "app/pase/PassShell.tsx",
+      "kind": "english-added",
+      "text": "← Library"
+    },
+    {
+      "path": "app/pase/PassShell.tsx",
+      "kind": "english-added",
+      "text": "Plans"
+    },
+    {
+      "path": "app/pase/PassShell.tsx",
+      "kind": "english-added",
+      "text": "Privacy"
+    },
+    {
+      "path": "app/pase/PassShell.tsx",
+      "kind": "english-added",
+      "text": "Terms"
+    },
+    {
+      "path": "app/pase/PassShell.tsx",
+      "kind": "english-added",
+      "text": "Refunds"
+    },
+    {
+      "path": "app/pase/PassShell.tsx",
+      "kind": "english-added",
+      "text": "Contact"
+    },
+    {
+      "path": "app/prueba/TrialActivate.tsx",
+      "kind": "english-added",
+      "text": "We could not start your trial. Please try again."
+    },
+    {
+      "path": "app/prueba/TrialActivate.tsx",
+      "kind": "english-added",
+      "text": "No connection. Please try again."
+    },
+    {
+      "path": "app/prueba/TrialActivate.tsx",
+      "kind": "english-added",
+      "text": "Starting…"
+    },
+    {
+      "path": "app/prueba/TrialActivate.tsx",
+      "kind": "english-added",
+      "text": "Start my ${TRIAL_DAYS} free days"
+    },
+    {
+      "path": "app/prueba/TrialBar.tsx",
+      "kind": "english-added",
+      "text": " · Every lesson is open."
+    },
+    {
+      "path": "app/prueba/TrialBar.tsx",
+      "kind": "english-added",
+      "text": " · It has ended."
+    },
+    {
+      "path": "app/prueba/TrialBar.tsx",
+      "kind": "english-added",
+      "text": " · Ends in less than 24 hours (${until})."
+    },
+    {
+      "path": "app/prueba/TrialBar.tsx",
+      "kind": "english-added",
+      "text": " · ${days} days left with every lesson open (until ${until})."
+    },
+    {
+      "path": "app/prueba/TrialBar.tsx",
+      "kind": "english-added",
+      "text": " · ended"
+    },
+    {
+      "path": "app/prueba/TrialBar.tsx",
+      "kind": "english-added",
+      "text": " · last day"
+    },
+    {
+      "path": "app/prueba/TrialBar.tsx",
+      "kind": "english-added",
+      "text": " · ${days} days left"
+    },
+    {
+      "path": "app/prueba/TrialBar.tsx",
+      "kind": "english-added",
+      "text": "SpanishCue PRO free trial"
+    },
+    {
+      "path": "app/prueba/TrialBar.tsx",
+      "kind": "english-added",
+      "text": "Free trial"
+    },
+    {
+      "path": "app/prueba/TrialBar.tsx",
+      "kind": "english-added",
+      "text": "See all ${SITE_CLASS_COUNT} lessons"
+    },
+    {
+      "path": "app/prueba/TrialBar.tsx",
+      "kind": "english-added",
+      "text": "Keep PRO"
+    },
+    {
+      "path": "app/prueba/TrialBar.tsx",
+      "kind": "english-added",
+      "text": ": ${usd(annual, \"en\")}/year (${usd(Math.round(annual / 12), \"en\")}/mo)"
+    },
+    {
+      "path": "app/prueba/TrialOfferBlock.tsx",
+      "kind": "english-added",
+      "text": "Your free trial is running: ${days} days left"
+    },
+    {
+      "path": "app/prueba/TrialOfferBlock.tsx",
+      "kind": "english-added",
+      "text": "Your free trial ends in less than 24 hours"
+    },
+    {
+      "path": "app/prueba/TrialOfferBlock.tsx",
+      "kind": "english-added",
+      "text": "Subscribe now and every lesson stays open when the trial ends."
+    },
+    {
+      "path": "app/prueba/TrialOfferBlock.tsx",
+      "kind": "english-added",
+      "text": "Your ${TRIAL_DAYS}-day free trial has ended"
+    },
+    {
+      "path": "app/prueba/TrialOfferBlock.tsx",
+      "kind": "english-added",
+      "text": "To keep all ${SITE_CLASS_COUNT} lessons, choose a plan. The free plan stays open."
+    },
+    {
+      "path": "app/prueba/TrialOfferBlock.tsx",
+      "kind": "english-added",
+      "text": "Open «${lessonTitle}» and every other lesson, free for ${TRIAL_DAYS} days"
+    },
+    {
+      "path": "app/prueba/TrialOfferBlock.tsx",
+      "kind": "english-added",
+      "text": "Open all ${SITE_CLASS_COUNT} lessons free for ${TRIAL_DAYS} days"
+    },
+    {
+      "path": "app/prueba/TrialOfferBlock.tsx",
+      "kind": "english-added",
+      "text": "Free trial · ${TRIAL_DAYS} days · no card"
+    },
+    {
+      "path": "app/prueba/TrialOfferBlock.tsx",
+      "kind": "english-added",
+      "text": "Try it free for ${TRIAL_DAYS} days"
+    },
+    {
+      "path": "app/prueba/TrialOfferBlock.tsx",
+      "kind": "english-added",
+      "text": "One click opens everything. No card: nothing renews and nothing is charged, and when it ends you keep the free plan."
+    },
+    {
+      "path": "app/prueba/TrialOfferBlock.tsx",
+      "kind": "english-added",
+      "text": "It only asks for your email. No card: nothing renews and nothing is charged, and when it ends you go back to the free plan."
+    },
+    {
+      "path": "app/prueba/TrialOpened.tsx",
+      "kind": "english-added",
+      "text": "We emailed you the link to your ${TRIAL_DAYS} free days"
+    },
+    {
+      "path": "app/prueba/TrialOpened.tsx",
+      "kind": "english-added",
+      "text": "Open it from that email and every lesson opens in this browser, no card needed."
+    },
+    {
+      "path": "app/prueba/TrialOpened.tsx",
+      "kind": "english-added",
+      "text": "Your free trial ended${until ? ` on ${until}` : \"\"}"
+    },
+    {
+      "path": "app/prueba/TrialOpened.tsx",
+      "kind": "english-added",
+      "text": " on ${until}"
+    },
+    {
+      "path": "app/prueba/TrialOpened.tsx",
+      "kind": "english-added",
+      "text": "To keep all ${SITE_CLASS_COUNT} lessons: PRO for ${usd(annual, \"en\")} a year (${usd(Math.round(annual / 12), \"en\")}/mo)."
+    },
+    {
+      "path": "app/prueba/TrialOpened.tsx",
+      "kind": "english-added",
+      "text": "See plans →"
+    },
+    {
+      "path": "app/prueba/TrialOpened.tsx",
+      "kind": "english-added",
+      "text": "Done! All ${SITE_CLASS_COUNT} lessons are open for ${TRIAL_DAYS} days"
+    },
+    {
+      "path": "app/prueba/TrialOpened.tsx",
+      "kind": "english-added",
+      "text": "Free, no card${until ? `, until ${until}` : \"\"}. Complete lessons to screen-share: explanation, audio, self-correcting practice and conversation. They are open in this browser, and the email we sent opens them on another device. When it ends you go back to the free plan."
+    },
+    {
+      "path": "app/prueba/TrialOpened.tsx",
+      "kind": "english-added",
+      "text": ", until ${until}"
+    },
+    {
+      "path": "app/prueba/TrialOpened.tsx",
+      "kind": "english-added",
+      "text": "Open the lesson you wanted →"
+    },
+    {
+      "path": "app/prueba/TrialOpened.tsx",
+      "kind": "english-added",
+      "text": "See all ${SITE_CLASS_COUNT} lessons →"
+    },
+    {
+      "path": "app/prueba/TrialOpened.tsx",
+      "kind": "english-added",
+      "text": "Start with «${GIFT_LESSON_TITLE}» (${GIFT_LESSON_LEVEL}) →"
+    },
+    {
+      "path": "app/prueba/TrialSignup.tsx",
+      "kind": "english-added",
+      "text": "We could not save your email. Please try again."
+    },
+    {
+      "path": "app/prueba/TrialSignup.tsx",
+      "kind": "english-added",
+      "text": "No connection. Please try again."
+    },
+    {
+      "path": "app/prueba/TrialSignup.tsx",
+      "kind": "english-added",
+      "text": "That email was already on our list"
+    },
+    {
+      "path": "app/prueba/TrialSignup.tsx",
+      "kind": "english-added",
+      "text": "To open your ${TRIAL_DAYS} free days, create your free account with that email: no card, and the trial starts by itself when you sign in."
+    },
+    {
+      "path": "app/prueba/TrialSignup.tsx",
+      "kind": "english-added",
+      "text": "Create my free account →"
+    },
+    {
+      "path": "app/prueba/TrialSignup.tsx",
+      "kind": "english-added",
+      "text": "Website"
+    },
+    {
+      "path": "app/prueba/TrialSignup.tsx",
+      "kind": "english-added",
+      "text": "you@email.com"
+    },
+    {
+      "path": "app/prueba/TrialSignup.tsx",
+      "kind": "english-added",
+      "text": "Your email"
+    },
+    {
+      "path": "app/prueba/TrialSignup.tsx",
+      "kind": "english-added",
+      "text": "I want the SpanishCue newsletter with ideas for my Spanish lessons. I can unsubscribe at any time."
+    },
+    {
+      "path": "app/prueba/TrialSignup.tsx",
+      "kind": "english-added",
+      "text": "Opening…"
+    },
+    {
+      "path": "app/prueba/TrialSignup.tsx",
+      "kind": "english-added",
+      "text": "Open everything free for ${TRIAL_DAYS} days"
+    },
+    {
+      "path": "app/prueba/TrialSignup.tsx",
+      "kind": "english-added",
+      "text": "No card. Nothing renews and nothing is charged: when it ends you go back to the free plan."
+    },
+    {
+      "path": "app/prueba/page.tsx",
+      "kind": "english-added",
+      "text": "${TRIAL_DAYS} days with every lesson. Free. No card."
+    },
+    {
+      "path": "app/prueba/page.tsx",
+      "kind": "english-added",
+      "text": "Open all ${SITE_CLASS_COUNT} SpanishCue lessons from A1 to C2 for ${TRIAL_DAYS} days: grammar with self-correcting practice, listening with audio and conversation, ready to screen-share. It only asks for your email. Nothing renews and nothing is charged: when it ends you go back to the free plan."
+    },
+    {
+      "path": "app/prueba/page.tsx",
+      "kind": "english-added",
+      "text": "Your account already has PRO"
+    },
+    {
+      "path": "app/prueba/page.tsx",
+      "kind": "english-added",
+      "text": "Open my library →"
+    },
+    {
+      "path": "app/prueba/page.tsx",
+      "kind": "english-added",
+      "text": "Your free trial is running"
+    },
+    {
+      "path": "app/prueba/page.tsx",
+      "kind": "english-added",
+      "text": "Your account opens everything for ${TRIAL_DAYS} days, once. No card: when it ends you keep the free plan."
+    },
+    {
+      "path": "app/prueba/page.tsx",
+      "kind": "english-added",
+      "text": "That link is not valid or arrived incomplete. Leave your email and the trial opens here."
+    },
+    {
+      "path": "app/prueba/page.tsx",
+      "kind": "english-added",
+      "text": "Already have an account? "
+    },
+    {
+      "path": "app/prueba/page.tsx",
+      "kind": "english-added",
+      "text": "Sign in and start it"
+    },
+    {
+      "path": "app/prueba/page.tsx",
+      "kind": "english-added",
+      "text": "What opens for these ${TRIAL_DAYS} days"
+    },
+    {
+      "path": "app/prueba/page.tsx",
+      "kind": "english-added",
+      "text": "All ${SITE_CLASS_COUNT} complete lessons, A1 to C2: not a cut-down demo."
+    },
+    {
+      "path": "app/prueba/page.tsx",
+      "kind": "english-added",
+      "text": "Grammar: ${grammarClassCount} topics with explanation, self-correcting practice and audio."
+    },
+    {
+      "path": "app/prueba/page.tsx",
+      "kind": "english-added",
+      "text": "Listening: audio with voices from different countries and questions with hidden answers."
+    },
+    {
+      "path": "app/prueba/page.tsx",
+      "kind": "english-added",
+      "text": "Conversation: questions by level, role-plays, debates and 3D worlds."
+    },
+    {
+      "path": "app/prueba/page.tsx",
+      "kind": "english-added",
+      "text": "With the free account, also: the full PDF of every grammar topic and student tracking."
+    },
+    {
+      "path": "app/prueba/page.tsx",
+      "kind": "english-added",
+      "text": "What this is not"
+    },
+    {
+      "path": "app/prueba/page.tsx",
+      "kind": "english-added",
+      "text": "Not a subscription: no card, and no charge when it ends."
+    },
+    {
+      "path": "app/prueba/page.tsx",
+      "kind": "english-added",
+      "text": "Not a commitment: if it is not for you, do nothing and keep the free plan."
+    },
+    {
+      "path": "app/prueba/page.tsx",
+      "kind": "english-added",
+      "text": "Once per teacher: the ${TRIAL_DAYS} days run from the moment you leave your email or create your account."
+    },
+    {
+      "path": "app/prueba/page.tsx",
+      "kind": "english-added",
+      "text": "And after? If it worked for you, PRO is ${annual} a year (${perMonth}/mo) or ${monthly} a month, with a 30-day guarantee on the first payment. If not, the free plan stays, with ${FREE_PLAN_CLASSES} complete lessons."
+    },
+    {
+      "path": "app/prueba/page.tsx",
+      "kind": "english-added",
+      "text": "See plans"
+    },
+    {
+      "path": "app/prueba/page.tsx",
+      "kind": "english-added",
+      "text": "Free trial: full access for ${TRIAL_DAYS} days from the moment you leave your email or create your account, once per person, with no payment details. It never turns into a subscription."
+    },
+    {
+      "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+      "kind": "english-added",
+      "text": "Is SpanishCue worth it? Verdict, the maths and a free ${FREE_TRIAL_DAYS}-day trial"
+    },
+    {
+      "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+      "kind": "english-added",
+      "text": "Is SpanishCue worth paying for? Who it suits and who it doesn't, how much prep time it has to save to pay for itself, and how to test all ${SITE_CLASS_COUNT} lessons free for ${FREE_TRIAL_DAYS} days, no card."
+    },
+    {
+      "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+      "kind": "english-added",
+      "text": "Is SpanishCue worth it? Yes, if you teach adults on a screen. Start with the ${FREE_TRIAL_DAYS} free days."
+    },
+    {
+      "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+      "kind": "english-added",
+      "text": "SpanishCue is a library of ${SITE_CLASS_COUNT} interactive Spanish lessons, A1 to C2, that a teacher opens and screen-shares with no prep. It is worth it if prepping takes you more than an hour a week: the monthly plan (${p.monthly}) pays for itself with less than two hours of prep saved a month. The risk-free way to find out is the free ${FREE_TRIAL_DAYS}-day trial (no card, no renewal) with your real students."
+    },
+    {
+      "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+      "kind": "english-added",
+      "text": "Try ${FREE_TRIAL_DAYS} days free, no card"
+    },
+    {
+      "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+      "kind": "english-added",
+      "text": "Worth it. Start with the free ${FREE_TRIAL_DAYS}-day trial."
+    },
+    {
+      "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+      "kind": "english-added",
+      "text": "${FREE_TRIAL_DAYS} days free, no card."
+    },
+    {
+      "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+      "kind": "english-added",
+      "text": "The trial opens all ${SITE_CLASS_COUNT} lessons for ${FREE_TRIAL_DAYS} days with just your email. Nothing renews and nothing is charged. Use it with real students at different levels."
+    },
+    {
+      "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+      "kind": "english-added",
+      "text": "After it, the free account, or one day for ${p.pass}."
+    },
+    {
+      "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+      "kind": "english-added",
+      "text": "When it ends the free account stays, with ${FREE_PLAN_CLASSES} complete lessons and ${FREE_PLAN_3D_WORLDS} 3D world, with no time limit. If you need everything again on a given day, the pass opens all ${SITE_CLASS_COUNT} lessons for ${DAY_PASS_HOURS} hours: a single payment, no renewal."
+    },
+    {
+      "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+      "kind": "english-added",
+      "text": "If it worked, the yearly plan."
+    },
+    {
+      "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+      "kind": "english-added",
+      "text": "PRO costs ${p.annual} a year (about ${p.annualPerMonth} a month) or ${p.monthly} a month, with a 30-day guarantee on the first payment. If you bought a pass first, the first year costs ${p.passYear} and then ${p.passThen} a year."
+    },
+    {
+      "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+      "kind": "english-added",
+      "text": "Start my ${FREE_TRIAL_DAYS} free days"
+    },
+    {
+      "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+      "kind": "english-added",
+      "text": "${DAY_PASS_HOURS} h pass for ${p.pass}"
+    },
+    {
+      "path": "app/vale-la-pena-spanishcue/WorthIt.tsx",
+      "kind": "english-added",
+      "text": "So the honest advice is the free ${FREE_TRIAL_DAYS}-day trial: using it with your own students is a better test than any review."
+    }
+  ]
+}

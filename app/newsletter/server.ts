@@ -3,6 +3,7 @@ import { descargaBySlug, descargaLabel, type Descarga } from "../descargas/data"
 import { DISCOUNT_10_OFFERED, DISCOUNT_10_CENTS, DISCOUNT_10_PERCENT, DISCOUNT_10_THEN_CENTS, PROMO_WEEK_CENTS, PROMO_WEEK_DAYS, PROMO_WEEK_THEN_CENTS, PROMO_WEEK_UNTIL, promoWeekActive } from '../promo-config';
 import { withOrigin } from '../marketing/signup-origin';
 import { GIFT_AUDIO_PATH, GIFT_LESSON_ID, GIFT_LESSON_LEVEL, GIFT_LESSON_PATH, GIFT_LESSON_PITCH, GIFT_LESSON_TITLE } from './gift';
+import { TRIAL_DAYS, secondsFromIso, trialEndFor, trialEndLabel, trialSetCookies, trialToken } from '../prueba/trial';
 
 // Imported only by route handlers and the Worker. Never import from a client component.
 export type NewsletterEnvironment = { DB: D1Database; AUTOESTUDIO_SHARE_SECRET?: string; RESEND_API_KEY?: string };
@@ -12,12 +13,15 @@ export const GIFT_COOKIE = '__Host-sc-regalo';
 export const NEWSLETTER_SEGMENT_ID = '0cc01e46-2405-4064-b35b-999ed0c27026';
 export const NEWSLETTER_FROM = 'Ale de SpanishCue <novedades@spanishcue.com>';
 /**
- * Starts the Resend automation «SpanishCue · Serie PDF (4 emails en 10 días) · v2» (emails on days 2, 4, 7 and 10; the
- * welcome is day 0). The `.v2` name is on purpose (2026-12-22): Resend does not let the steps of an enabled automation
- * change, and stopping one cancels the runs in progress. So a new series = a new automation on a new event name; the
- * contacts who entered with `spanishcue.newsletter.subscribed` finish the old one by themselves. Details: docs/newsletter.md.
+ * Starts the Resend automation «SpanishCue · Serie prueba gratis (4 emails en 8 días) · v3»: the welcome is day 0 and
+ * the series counts the days of the free trial (day 2 «te quedan 5 días», day 4 «te quedan 3», day 6 «termina
+ * mañana», day 8 «terminó»). The payload carries the contact's own trial link (seriesPayload below).
+ * The `.vN` name is on purpose: Resend does not let the steps of an enabled automation change, and stopping one
+ * cancels the runs in progress. So a new series = a new automation on a new event name; the contacts who entered
+ * with an older name (`spanishcue.newsletter.subscribed`, `.v2`) finish their series by themselves.
+ * Details: docs/newsletter.md.
  */
-export const NURTURE_EVENT = 'spanishcue.newsletter.subscribed.v2';
+export const NURTURE_EVENT = 'spanishcue.newsletter.subscribed.v3';
 export const ACCOUNT_SOURCE_PATH = '/cuenta';
 export const ACCOUNT_FREE_CLASS_PATH = '/gramatica/indefinido-e-imperfecto';
 export const ACCOUNT_FREE_CLASS_TITLE = 'Indefinido e imperfecto';
@@ -73,7 +77,7 @@ export function giftCoversPath(pathname: string, lessonId: number | null) {
   return lessonId === GIFT_LESSON_ID || pathname === GIFT_AUDIO_PATH;
 }
 
-type Row = { id: string; status: string; unsubscribe_token: string };
+type Row = { id: string; status: string; unsubscribe_token: string; created_at: string };
 
 export async function subscribe(db: D1Database, value: Record<string, unknown>) {
   const email = typeof value.email === 'string' ? value.email.trim() : '';
@@ -82,18 +86,19 @@ export async function subscribe(db: D1Database, value: Record<string, unknown>) 
   if (value.consent !== true) throw new NewsletterError('Acepta recibir la newsletter para desbloquear la clase.');
   const source = withOrigin(safePath(value.source), value.origin);
   const now = new Date().toISOString();
-  const existing = await db.prepare('SELECT id,status,unsubscribe_token FROM newsletter_subscribers WHERE normalized_email=?').bind(normalized).first<Row>();
+  const existing = await db.prepare('SELECT id,status,unsubscribe_token,created_at FROM newsletter_subscribers WHERE normalized_email=?').bind(normalized).first<Row>();
   if (existing) {
     // A returning email re-opts in: the form has an explicit consent box.
     await db.prepare("UPDATE newsletter_subscribers SET status='active', consent_at=?, updated_at=?, unsubscribed_at=NULL WHERE id=?").bind(now, now, existing.id).run();
-    return { id: existing.id, email: normalized, unsubscribeToken: existing.unsubscribe_token, created: false };
+    // created_at never changes: it anchors the free trial (app/prueba/trial.ts), so the same email cannot restart it.
+    return { id: existing.id, email: normalized, unsubscribeToken: existing.unsubscribe_token, created: false, createdAt: existing.created_at };
   }
   const id = randomToken(), token = randomToken();
   await db.prepare(`INSERT INTO newsletter_subscribers (id,email,normalized_email,source_path,status,unsubscribe_token,consent_at,created_at,updated_at)
     VALUES (?,?,?,?,'active',?,?,?,?) ON CONFLICT(normalized_email) DO NOTHING`).bind(id, email, normalized, source, token, now, now, now).run();
-  const row = await db.prepare('SELECT id,unsubscribe_token FROM newsletter_subscribers WHERE normalized_email=?').bind(normalized).first<Row>();
+  const row = await db.prepare('SELECT id,unsubscribe_token,created_at FROM newsletter_subscribers WHERE normalized_email=?').bind(normalized).first<Row>();
   if (!row) throw new NewsletterError('No pudimos guardar tu email. Inténtalo de nuevo.', 503);
-  return { id: row.id, email: normalized, unsubscribeToken: row.unsubscribe_token, created: row.id === id };
+  return { id: row.id, email: normalized, unsubscribeToken: row.unsubscribe_token, created: row.id === id, createdAt: row.created_at };
 }
 
 /**
@@ -111,7 +116,7 @@ export async function enrollAccount(db: D1Database, account: { email: string; ro
     VALUES (?,?,?,?,'active',?,?,?,?) ON CONFLICT(normalized_email) DO NOTHING`).bind(id, email, normalized, withOrigin(ACCOUNT_SOURCE_PATH, origin), token, now, now, now).run();
   const row = await db.prepare('SELECT id,unsubscribe_token FROM newsletter_subscribers WHERE normalized_email=?').bind(normalized).first<Row>();
   if (!row || row.id !== id) return null;
-  return { id, email: normalized, unsubscribeToken: token, created: true };
+  return { id, email: normalized, unsubscribeToken: token, created: true, createdAt: now };
 }
 
 export async function unsubscribe(db: D1Database, token: string) {
@@ -124,6 +129,111 @@ export async function unsubscribe(db: D1Database, token: string) {
 }
 
 const escapeHtml = (value: string) => value.replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]!));
+
+/** A running free trial as the mails and the signup answer need it: its end and the signed token of the cookie and the mail link. */
+export type MailTrial = { end: number; token: string };
+
+/** When the trial of this email ends or ended (7 days from its first contact, never restarted), or null for an email from before the launch. */
+export const subscriberTrialEnd = (subscriber: { createdAt?: string }) => trialEndFor(secondsFromIso(subscriber.createdAt));
+
+/** The trial of a subscriber while it runs (app/prueba/trial.ts), with the signed token of its cookie and mail link. */
+export async function subscriberTrial(env: NewsletterEnvironment, subscriber: { id: string; createdAt?: string }, nowSeconds = Math.floor(Date.now() / 1000)): Promise<MailTrial | null> {
+  const end = subscriberTrialEnd(subscriber);
+  if (end === null || end <= nowSeconds) return null;
+  const token = await trialToken(env.AUTOESTUDIO_SHARE_SECRET, subscriber.id, end);
+  return token ? { end, token } : null;
+}
+
+/** What the signup answer says about the trial (`trial` in the JSON of /api/newsletter). */
+export type TrialAnswer = { endsAt: number; state: 'active' | 'mail' | 'ended' } | null;
+
+/**
+ * The trial this signup opens, and the cookies that open it in this browser.
+ *  - «active»: the 7 days of this email run and this browser has them (it had them already, or gets the cookies now).
+ *  - «mail»: this browser already used a trial that ended, so a new email does not open another one here at once;
+ *    its own 7 days open from the link in the mail, which only a real inbox receives.
+ *  - «ended»: the 7 days of this email, or of this browser, are over.
+ *  - null: an email from before the launch has no window of its own (its owner starts the trial with the free account).
+ * `carried` is the authentic trial cookie the browser sent, if any (trialFromCookie).
+ */
+export async function signupTrial(env: NewsletterEnvironment, subscriber: { id: string; createdAt?: string }, carried: { end: number } | null, nowSeconds = Math.floor(Date.now() / 1000)): Promise<{ answer: TrialAnswer; cookies: string[] }> {
+  if (carried && carried.end > nowSeconds) return { answer: { endsAt: carried.end, state: 'active' }, cookies: [] };
+  const own = await subscriberTrial(env, subscriber, nowSeconds);
+  if (carried) return { answer: own ? { endsAt: own.end, state: 'mail' } : { endsAt: carried.end, state: 'ended' }, cookies: [] };
+  if (own) return { answer: { endsAt: own.end, state: 'active' }, cookies: trialSetCookies(own.token, own.end) };
+  const end = subscriberTrialEnd(subscriber);
+  return { answer: end === null ? null : { endsAt: end, state: 'ended' }, cookies: [] };
+}
+
+/**
+ * What the series (Resend automation on NURTURE_EVENT) needs to count the days of the trial: `trial_link` opens it in
+ * one click on any device (each template adds `&returnTo=<class>&utm_…`), `trial_until` is its last day in words.
+ * Both are always sent, so a template never renders an empty link: without a running trial they fall back to the
+ * page that asks for the email and to a date-free wording. The templates carry the same values as fallbacks.
+ */
+export const SERIES_TRIAL_LINK_FALLBACK = '/prueba?ref=mail';
+export const SERIES_TRIAL_UNTIL_FALLBACK = `el final de tus ${TRIAL_DAYS} días`;
+export function seriesPayload(origin: string, source: 'newsletter' | 'account', trial: MailTrial | null) {
+  return {
+    source,
+    trial_link: trial ? `${origin}/api/prueba/abrir?c=${trial.token}` : `${origin}${SERIES_TRIAL_LINK_FALLBACK}`,
+    trial_until: trial ? trialUntil(trial.end) : SERIES_TRIAL_UNTIL_FALLBACK,
+  };
+}
+
+/** «el lunes 29 de diciembre» (UTC: a mail has no reader time zone). */
+export const trialUntil = (end: number) => `el ${trialEndLabel(end, 'es', 'UTC').replace(',', '')}`;
+const trialOpenLink = (origin: string, trial: MailTrial, campaign: string) => `${origin}/api/prueba/abrir?c=${trial.token}&utm_source=email&utm_medium=email&utm_campaign=${campaign}`;
+const TRIAL_MAIL_TITLE = `${TRIAL_DAYS} días de SpanishCue PRO gratis, sin tarjeta`;
+const TRIAL_MAIL_CTA = `Abrir mis ${TRIAL_DAYS} días gratis`;
+const TRIAL_MAIL_NOTE = 'El botón abre tu prueba en el dispositivo que uses, también en el ordenador de clase. No hay que crear cuenta ni poner tarjeta. Al terminar no se cobra nada: vuelves al plan gratis.';
+const trialMailBody = (trial: MailTrial) => `las ${SITE_CLASS_COUNT} clases completas están abiertas hasta ${trialUntil(trial.end)}. Son clases listas para proyectar: explicación, audio, práctica con corrección y conversación.`;
+const trialMailPlans = () => `Si después quieres quedarte, PRO cuesta ${usdLabel(ANNUAL_CENTS)} al año o ${usdLabel(MONTHLY_CENTS, "es")} al mes`;
+
+/** The welcome of a plain newsletter signup while the email's free trial runs: the 7 days first, the gift class as the place to start. */
+export function trialWelcomeEmail(origin: string, unsubscribeToken: string, trial: MailTrial) {
+  const open = trialOpenLink(origin, trial, 'prueba_d0');
+  const pricing = `${origin}/pricing?utm_source=email&utm_medium=email&utm_campaign=prueba_d0`;
+  const leave = `${origin}/api/newsletter/baja?t=${unsubscribeToken}`;
+  const subject = `Tus ${TRIAL_DAYS} días de SpanishCue PRO gratis`;
+  const text = [
+    '¡Hola!',
+    '',
+    `Gracias por sumarte a SpanishCue. Desde hoy tienes ${TRIAL_MAIL_TITLE}: ${trialMailBody(trial)}`,
+    `${TRIAL_MAIL_CTA}: ${open}`,
+    TRIAL_MAIL_NOTE,
+    '',
+    `Para empezar: «${GIFT_LESSON_TITLE}» (${GIFT_LESSON_LEVEL}). ${GIFT_LESSON_PITCH}`,
+    `${origin}${GIFT_LESSON_PATH}`,
+    '',
+    `${trialMailPlans()}: ${pricing}`,
+    '',
+    'De vez en cuando te voy a escribir con ideas para tus clases de ELE y las clases nuevas de SpanishCue.',
+    '',
+    'Ale',
+    'SpanishCue',
+    '',
+    `Darte de baja: ${leave}`,
+  ].join('\n');
+  const html = `<!doctype html><html lang="es"><body style="margin:0;background:#f5f7fb;font-family:Arial,Helvetica,sans-serif;color:#17233b">
+<div style="max-width:560px;margin:0 auto;padding:28px 20px">
+<p style="font-size:13px;color:#2457c5;font-weight:bold;letter-spacing:.04em;margin:0 0 18px">SPANISHCUE</p>
+<div style="background:#fff;border-radius:14px;padding:28px 26px;border:1px solid #e3e8f2">
+<p style="font-size:17px;margin:0 0 14px">¡Hola!</p>
+<p style="font-size:15px;line-height:1.6;margin:0 0 8px">Gracias por sumarte a SpanishCue. Desde hoy tienes:</p>
+<p style="font-size:18px;line-height:1.4;margin:0 0 6px;font-weight:bold">${escapeHtml(TRIAL_MAIL_TITLE)}</p>
+<p style="font-size:15px;line-height:1.6;margin:0 0 18px;color:#4a5875">${escapeHtml(trialMailBody(trial).replace(/^l/, 'L'))}</p>
+<p style="margin:0 0 12px"><a href="${escapeHtml(open)}" style="display:inline-block;background:#2457c5;color:#fff;text-decoration:none;padding:13px 22px;border-radius:10px;font-size:15px;font-weight:bold">${escapeHtml(TRIAL_MAIL_CTA)}</a></p>
+<p style="font-size:13px;line-height:1.6;margin:0 0 22px;color:#4a5875">${escapeHtml(TRIAL_MAIL_NOTE)}</p>
+<p style="font-size:15px;line-height:1.6;margin:0 0 22px">Para empezar: <a href="${escapeHtml(`${origin}${GIFT_LESSON_PATH}`)}" style="color:#2457c5;font-weight:bold">${escapeHtml(GIFT_LESSON_TITLE)} (${GIFT_LESSON_LEVEL})</a>. ${escapeHtml(GIFT_LESSON_PITCH)}</p>
+<p style="font-size:14px;line-height:1.6;margin:0;color:#4a5875">${escapeHtml(trialMailPlans())}: <a href="${escapeHtml(pricing)}" style="color:#2457c5">ver los planes</a>.</p>
+<p style="font-size:15px;line-height:1.6;margin:22px 0 0">De vez en cuando te voy a escribir con ideas para tus clases de ELE y las clases nuevas de SpanishCue.</p>
+<p style="font-size:15px;line-height:1.6;margin:18px 0 0">Ale<br>SpanishCue</p>
+</div>
+<p style="font-size:12px;color:#7a869e;margin:18px 0 0;text-align:center"><a href="${escapeHtml(leave)}" style="color:#7a869e">Darme de baja</a></p>
+</div></body></html>`;
+  return { subject, text, html, leave };
+}
 
 export function welcomeEmail(origin: string, unsubscribeToken: string) {
   const lesson = `${origin}${GIFT_LESSON_PATH}`;
@@ -178,9 +288,10 @@ export function requestedDownload(value: unknown): Descarga | undefined {
  * gift welcome for a new contact and is the only mail a known contact gets. Three steps in the order the screen
  * shows them: the PDF, the gift class and the US$1 pass (one payment), with the plans one link away.
  */
-export function downloadEmail(origin: string, unsubscribeToken: string, download: Descarga) {
+export function downloadEmail(origin: string, unsubscribeToken: string, download: Descarga, trial?: MailTrial | null) {
   const label = descargaLabel(download);
-  const utm = `utm_source=email&utm_medium=email&utm_campaign=descarga_${download.key.replace(/-/g, '_')}`;
+  const campaign = `descarga_${download.key.replace(/-/g, '_')}`;
+  const utm = `utm_source=email&utm_medium=email&utm_campaign=${campaign}`;
   const pdf = `${origin}${download.file}`;
   const lesson = `${origin}${GIFT_LESSON_PATH}`;
   const pass = `${origin}/pase?${utm}`;
@@ -196,13 +307,21 @@ export function downloadEmail(origin: string, unsubscribeToken: string, download
     `Aquí tienes el PDF que pediste: «${label}» (${pages}, para imprimir).`,
     `Descargar el PDF: ${pdf}`,
     '',
-    `Además tienes una clase de regalo abierta en el navegador donde dejaste tu email: «${GIFT_LESSON_TITLE}» (${GIFT_LESSON_LEVEL}). Es una clase completa para proyectar: explicación, audio, práctica con corrección y conversación.`,
-    `Abrir la clase de regalo: ${lesson}`,
-    'Si la abres desde otro dispositivo, vuelve a dejar tu email en la página de la clase y se abre ahí también.',
-    '',
-    `Y si quieres ver todo lo demás antes de decidir, el pase de ${DAY_PASS_HOURS} horas abre las ${SITE_CLASS_COUNT} clases, con el PDF completo de cada tema de gramática.`,
-    `${passCta}: ${pass}`,
-    `Pago único: no es una suscripción y no se renueva. Si después quieres quedarte, ${plans}: ${pricing}`,
+    ...(trial ? [
+      `Además, desde hoy tienes ${TRIAL_MAIL_TITLE}: ${trialMailBody(trial)}`,
+      `${TRIAL_MAIL_CTA}: ${trialOpenLink(origin, trial, campaign)}`,
+      TRIAL_MAIL_NOTE,
+      '',
+      `${trialMailPlans()}: ${pricing}`,
+    ] : [
+      `Además tienes una clase de regalo abierta en el navegador donde dejaste tu email: «${GIFT_LESSON_TITLE}» (${GIFT_LESSON_LEVEL}). Es una clase completa para proyectar: explicación, audio, práctica con corrección y conversación.`,
+      `Abrir la clase de regalo: ${lesson}`,
+      'Si la abres desde otro dispositivo, vuelve a dejar tu email en la página de la clase y se abre ahí también.',
+      '',
+      `Y si quieres ver todo lo demás antes de decidir, el pase de ${DAY_PASS_HOURS} horas abre las ${SITE_CLASS_COUNT} clases, con el PDF completo de cada tema de gramática.`,
+      `${passCta}: ${pass}`,
+      `Pago único: no es una suscripción y no se renueva. Si después quieres quedarte, ${plans}: ${pricing}`,
+    ]),
     '',
     'De vez en cuando te voy a escribir con ideas para tus clases de ELE y las clases nuevas de SpanishCue.',
     '',
@@ -220,13 +339,19 @@ export function downloadEmail(origin: string, unsubscribeToken: string, download
 <p style="font-size:18px;line-height:1.4;margin:0 0 6px;font-weight:bold">${escapeHtml(label)}</p>
 <p style="font-size:15px;line-height:1.6;margin:0 0 18px;color:#4a5875">${pages}, para imprimir.</p>
 <p style="margin:0 0 26px"><a href="${escapeHtml(pdf)}" style="display:inline-block;background:#2457c5;color:#fff;text-decoration:none;padding:13px 22px;border-radius:10px;font-size:15px;font-weight:bold">Descargar el PDF</a></p>
-<p style="font-size:15px;line-height:1.6;margin:0 0 10px">Además tienes <strong>una clase de regalo</strong> abierta en el navegador donde dejaste tu email: «${escapeHtml(GIFT_LESSON_TITLE)}» (${GIFT_LESSON_LEVEL}). Es una clase completa para proyectar: explicación, audio, práctica con corrección y conversación.</p>
+${trial ? `<p style="font-size:15px;line-height:1.6;margin:0 0 6px">Además, desde hoy tienes:</p>
+<p style="font-size:18px;line-height:1.4;margin:0 0 6px;font-weight:bold">${escapeHtml(TRIAL_MAIL_TITLE)}</p>
+<p style="font-size:15px;line-height:1.6;margin:0 0 16px;color:#4a5875">${escapeHtml(trialMailBody(trial).replace(/^l/, 'L'))}</p>
+<p style="margin:0 0 12px"><a href="${escapeHtml(trialOpenLink(origin, trial, campaign))}" style="display:inline-block;background:#f6c343;color:#06152f;text-decoration:none;padding:13px 22px;border-radius:10px;font-size:15px;font-weight:bold">${escapeHtml(TRIAL_MAIL_CTA)}</a></p>
+<p style="font-size:13px;line-height:1.6;margin:0 0 14px;color:#4a5875">${escapeHtml(TRIAL_MAIL_NOTE)}</p>
+<p style="font-size:14px;line-height:1.6;margin:0;color:#4a5875">${escapeHtml(trialMailPlans())}: <a href="${escapeHtml(pricing)}" style="color:#2457c5">ver los planes</a>.</p>
+` : `<p style="font-size:15px;line-height:1.6;margin:0 0 10px">Además tienes <strong>una clase de regalo</strong> abierta en el navegador donde dejaste tu email: «${escapeHtml(GIFT_LESSON_TITLE)}» (${GIFT_LESSON_LEVEL}). Es una clase completa para proyectar: explicación, audio, práctica con corrección y conversación.</p>
 <p style="font-size:15px;line-height:1.6;margin:0 0 10px"><a href="${escapeHtml(lesson)}" style="color:#2457c5;font-weight:bold">Abrir la clase de regalo</a></p>
 <p style="font-size:14px;line-height:1.6;margin:0 0 22px;color:#4a5875">Si la abres desde otro dispositivo, vuelve a dejar tu email en la página de la clase y se abre ahí también.</p>
 <p style="font-size:15px;line-height:1.6;margin:0">Y si quieres ver todo lo demás antes de decidir, el pase de ${DAY_PASS_HOURS} horas abre las ${SITE_CLASS_COUNT} clases, con el PDF completo de cada tema de gramática.</p>
 <p style="margin:18px 0 0"><a href="${escapeHtml(pass)}" style="display:inline-block;background:#f6c343;color:#06152f;text-decoration:none;padding:13px 22px;border-radius:10px;font-size:15px;font-weight:bold">${escapeHtml(passCta)}</a></p>
 <p style="font-size:13px;line-height:1.6;margin:8px 0 0;color:#4a5875">Pago único: no es una suscripción y no se renueva. Si después quieres quedarte, ${escapeHtml(plans)}: <a href="${escapeHtml(pricing)}" style="color:#2457c5">ver los planes</a>.</p>
-<p style="font-size:15px;line-height:1.6;margin:22px 0 0">De vez en cuando te voy a escribir con ideas para tus clases de ELE y las clases nuevas de SpanishCue.</p>
+`}<p style="font-size:15px;line-height:1.6;margin:22px 0 0">De vez en cuando te voy a escribir con ideas para tus clases de ELE y las clases nuevas de SpanishCue.</p>
 <p style="font-size:15px;line-height:1.6;margin:18px 0 0">Ale<br>SpanishCue</p>
 </div>
 <p style="font-size:12px;color:#7a869e;margin:18px 0 0;text-align:center"><a href="${escapeHtml(leave)}" style="color:#7a869e">Darme de baja</a></p>
@@ -252,7 +377,7 @@ function usd(amountCents: number) {
   return (amountCents / 100).toFixed(2).split('.').join(',');
 }
 
-export function accountWelcomeEmail(origin: string, unsubscribeToken: string, nowSeconds = Math.floor(Date.now() / 1000)) {
+export function accountWelcomeEmail(origin: string, unsubscribeToken: string, nowSeconds = Math.floor(Date.now() / 1000), trialEnd?: number | null) {
   const offer = accountOffer(nowSeconds);
   const free = `${origin}${ACCOUNT_FREE_CLASS_PATH}?utm_source=email&utm_medium=email&utm_campaign=cuenta_d0`;
   const library = `${origin}/?utm_source=email&utm_medium=email&utm_campaign=cuenta_d0`;
@@ -264,6 +389,7 @@ export function accountWelcomeEmail(origin: string, unsubscribeToken: string, no
     '¡Hola!',
     '',
     'Gracias por crear tu cuenta gratis en SpanishCue, la biblioteca de clases de español listas para dar.',
+    ...(trialEnd ? [`Tu cuenta nueva incluye ${TRIAL_MAIL_TITLE}: las ${SITE_CLASS_COUNT} clases completas están abiertas hasta ${trialUntil(trialEnd)}. Al terminar no se cobra nada: sigues con el plan gratis.`, `Abrir la biblioteca: ${library}`, ''] : []),
     'El primer paso que más rinde: crea tu primer alumno y mándale sus deberes de esta semana. Tu alumno los hace desde el móvil, sin crear cuenta, y tú ves cómo avanza. Gratis para 2 alumnos.',
     '',
     `Crear mi primer alumno: ${panel}`,
@@ -287,7 +413,8 @@ export function accountWelcomeEmail(origin: string, unsubscribeToken: string, no
 <div style="background:#fff;border-radius:14px;padding:28px 26px;border:1px solid #e3e8f2">
 <p style="font-size:17px;margin:0 0 14px">¡Hola!</p>
 <p style="font-size:15px;line-height:1.6;margin:0 0 14px">Gracias por crear tu cuenta gratis en SpanishCue, la biblioteca de clases de español listas para dar.</p>
-<p style="font-size:15px;line-height:1.6;margin:0 0 22px;color:#4a5875">El primer paso que más rinde: <strong>crea tu primer alumno y mándale sus deberes de esta semana</strong>. Tu alumno los hace desde el móvil, sin crear cuenta, y tú ves cómo avanza. Gratis para 2 alumnos.</p>
+${trialEnd ? `<p style="font-size:15px;line-height:1.6;margin:0 0 14px">Tu cuenta nueva incluye <strong>${escapeHtml(TRIAL_MAIL_TITLE)}</strong>: las ${SITE_CLASS_COUNT} clases completas están abiertas hasta ${escapeHtml(trialUntil(trialEnd))}. Al terminar no se cobra nada: sigues con el plan gratis. <a href="${escapeHtml(library)}" style="color:#2457c5;font-weight:bold">Abrir la biblioteca</a></p>
+` : ''}<p style="font-size:15px;line-height:1.6;margin:0 0 22px;color:#4a5875">El primer paso que más rinde: <strong>crea tu primer alumno y mándale sus deberes de esta semana</strong>. Tu alumno los hace desde el móvil, sin crear cuenta, y tú ves cómo avanza. Gratis para 2 alumnos.</p>
 <p style="margin:0 0 22px"><a href="${escapeHtml(panel)}" style="display:inline-block;background:#2457c5;color:#fff;text-decoration:none;padding:13px 22px;border-radius:10px;font-size:15px;font-weight:bold">Crear mi primer alumno</a></p>
 <p style="font-size:15px;line-height:1.6;margin:0 0 14px">Para tu próxima clase en vivo: <a href="${escapeHtml(free)}" style="color:#2457c5">${escapeHtml(ACCOUNT_FREE_CLASS_TITLE)}</a> (gratis) · <a href="${escapeHtml(library)}" style="color:#2457c5">ver la biblioteca</a></p>
 <p style="font-size:15px;line-height:1.6;margin:0">En los próximos días te voy a escribir algunas veces con otras clases gratis e ideas para tus clases de ELE.</p>
@@ -316,7 +443,7 @@ function errorName(error: unknown) {
  * With `download` (a PDF asked for with the email) the PDF goes in the mail: instead of the gift welcome for a new
  * contact, and as a single delivery mail, outside the sequence, for a contact who was already in the list.
  */
-export async function deliverWelcome(env: NewsletterEnvironment, fetcher: Fetcher, origin: string, subscriber: { id: string; email: string; unsubscribeToken: string; created: boolean }, variant: 'newsletter' | 'account' = 'newsletter', download?: Descarga) {
+export async function deliverWelcome(env: NewsletterEnvironment, fetcher: Fetcher, origin: string, subscriber: { id: string; email: string; unsubscribeToken: string; created: boolean; createdAt?: string }, variant: 'newsletter' | 'account' = 'newsletter', download?: Descarga, accountTrialEnd?: number | null) {
   if (!env.RESEND_API_KEY?.trim()) { console.warn('newsletter_delivery', { reason: 'no_resend_key' }); return { sent: false, synced: false }; }
   let synced = false, sent = false, newContact = subscriber.created;
   // Sanitized diagnostics: Resend HTTP statuses and error class names only, never keys or addresses.
@@ -337,8 +464,14 @@ export async function deliverWelcome(env: NewsletterEnvironment, fetcher: Fetche
     }
   } catch (error) { synced = false; trace.contact = errorName(error); }
   if (!newContact && !download) return { sent, synced };
+  // While the email's free trial runs (app/prueba/trial.ts) every one of these mails says so and carries its link.
+  const trial = await subscriberTrial(env, subscriber).catch(() => null);
   try {
-    const mail = variant === 'account' ? accountWelcomeEmail(origin, subscriber.unsubscribeToken) : download ? downloadEmail(origin, subscriber.unsubscribeToken, download) : welcomeEmail(origin, subscriber.unsubscribeToken);
+    // The account mail speaks of the trial only for an account that has it (`accountTrialEnd`, app/api/auth/session):
+    // an older account that enters the list from the admin backfill gets its link in the series instead.
+    const mail = variant === 'account' ? accountWelcomeEmail(origin, subscriber.unsubscribeToken, undefined, accountTrialEnd)
+      : download ? downloadEmail(origin, subscriber.unsubscribeToken, download, trial)
+      : trial ? trialWelcomeEmail(origin, subscriber.unsubscribeToken, trial) : welcomeEmail(origin, subscriber.unsubscribeToken);
     const response = await resend(env, fetcher, '/emails', {
       method: 'POST',
       // A known contact gets each PDF once a day at most (Resend keeps idempotency keys for 24 hours).
@@ -355,7 +488,7 @@ export async function deliverWelcome(env: NewsletterEnvironment, fetcher: Fetche
   // Only after the welcome went out: the automation sends the rest of the sequence to this contact (never twice).
   if (sent && newContact) {
     try {
-      const started = await resend(env, fetcher, '/events/send', { method: 'POST', idempotencyKey: `newsletter-nurture/${subscriber.id}`, body: { event: NURTURE_EVENT, email: subscriber.email, payload: { source: variant } } });
+      const started = await resend(env, fetcher, '/events/send', { method: 'POST', idempotencyKey: `newsletter-nurture/${subscriber.id}`, body: { event: NURTURE_EVENT, email: subscriber.email, payload: seriesPayload(origin, variant, trial) } });
       if (!started.ok) console.warn('newsletter_nurture', { status: started.status });
     } catch { console.warn('newsletter_nurture', { status: 0 }); }
   }

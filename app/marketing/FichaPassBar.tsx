@@ -1,6 +1,7 @@
 "use client";
 
 import { isStudentView } from "./student-view";
+import { isTrialView } from "../prueba/trial-client";
 import { useEffect, useState } from "react";
 import { trackMarketingEvent } from "./analytics";
 
@@ -16,6 +17,7 @@ export default function FichaPassBar() {
 
   useEffect(() => {
     if (isStudentView()) return;
+    if (isTrialView()) return;
     document.body.classList.add("has-ficha-pass-bar");
     const desktop = window.matchMedia?.("(min-width: 1024px) and (pointer: fine)").matches;
     let shown = false;

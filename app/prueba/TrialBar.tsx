@@ -1,0 +1,53 @@
+"use client";
+import Link from "next/link";
+import { useEffect, useState } from "react";
+import { useI18n } from "../i18n/LocaleProvider";
+import { trackMarketingEvent } from "../marketing/analytics";
+import { SITE_CLASS_COUNT, annualCentsAt, usd } from "../site-facts";
+import { trialEndLabel } from "./trial";
+import { TRIAL_EVENT, shownTrialEnd } from "./trial-client";
+
+/**
+ * The bar of a running free trial (app/prueba/trial.ts), in the place of the free-version bar: how long is left and
+ * the way to keep PRO. The root layout renders it on every browsing page for visitors without paid access:
+ *  - `end` (private pages, where the Worker resolved the trial): shown at once.
+ *  - without `end` (pages kept at the edge, the same HTML for everyone): hidden by CSS until the boot script marks
+ *    <html class="sc-trial"> from the readable cookie; the time left is filled in here after mount.
+ * A teacher's student never sees it (html.sc-student).
+ */
+export default function TrialBar({ end }: { end?: number | null }) {
+  const { locale } = useI18n();
+  const es = locale === "es";
+  const [left, setLeft] = useState<{ end: number; seconds: number } | null>(null);
+  useEffect(() => {
+    const read = () => {
+      const shown = end ?? shownTrialEnd();
+      setLeft(shown ? { end: shown, seconds: shown - Date.now() / 1000 } : null);
+    };
+    read();
+    window.addEventListener(TRIAL_EVENT, read);
+    return () => window.removeEventListener(TRIAL_EVENT, read);
+  }, [end]);
+  const annual = annualCentsAt();
+  const days = left ? Math.ceil(left.seconds / 86400) : null;
+  const until = left ? trialEndLabel(left.end, es ? "es" : "en") : "";
+  const status = !left || days === null
+    ? (es ? " · Todas las clases abiertas." : " · Every lesson is open.")
+    : left.seconds <= 0
+      ? (es ? " · Terminó." : " · It has ended.")
+      : days <= 1
+        ? (es ? ` · Termina en menos de 24 horas (${until}).` : ` · Ends in less than 24 hours (${until}).`)
+        : (es ? ` · Te quedan ${days} días con todas las clases abiertas (hasta el ${until}).` : ` · ${days} days left with every lesson open (until ${until}).`);
+  // A phone has room for the label, the days left and a short way to PRO (marketing.css swaps the two wordings).
+  const short = !left || days === null
+    ? ""
+    : left.seconds <= 0
+      ? (es ? " · terminó" : " · ended")
+      : days <= 1
+        ? (es ? " · último día" : " · last day")
+        : (es ? ` · quedan ${days} días` : ` · ${days} days left`);
+  return <aside className={`trial-bar${end ? " is-on" : ""}`} aria-label={es ? "Prueba gratis de SpanishCue PRO" : "SpanishCue PRO free trial"}>
+    <p><b>{es ? "Prueba gratis" : "Free trial"}</b><span className="trial-bar-long">{status}</span><span className="trial-bar-short">{short}</span><Link className="trial-bar-catalog" href="/" onClick={() => trackMarketingEvent("cta_click", { cta_type: "view", placement: "trial_bar_catalog", destination: "/" })}>{es ? `Ver las ${SITE_CLASS_COUNT} clases` : `See all ${SITE_CLASS_COUNT} lessons`}</Link></p>
+    <Link href="/pricing" onClick={() => trackMarketingEvent("cta_click", { cta_type: "buy", placement: "trial_bar", destination: "/pricing" })}>{es ? "Seguir con PRO" : "Keep PRO"}<span className="trial-bar-long">{es ? `: ${usd(annual, "es")}/año (${usd(Math.round(annual / 12), "es")}/mes)` : `: ${usd(annual, "en")}/year (${usd(Math.round(annual / 12), "en")}/mo)`}</span>{" →"}</Link>
+  </aside>;
+}

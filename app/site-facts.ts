@@ -8,7 +8,10 @@
  * Reglas del dueño (2026-12-01):
  * - El plan destacado es el ANUAL; el mensual va como alternativa secundaria.
  * - El anual nunca baja de US$79 (ANNUAL_FLOOR_CENTS).
- * - Nada de mes de prueba gratis mientras exista el pase de US$1.
+ * - Prueba gratis (Ale, 2026-12-22, reemplaza «nada de mes de prueba gratis mientras exista el pase de US$1»):
+ *   «7 días gratis sin tarjeta. Quien deja su email o crea cuenta abre todo 7 días, una sola vez. Después paga o
+ *   vuelve al plan gratis. El pase de US$1 queda como alternativa.» Reglas y código en app/prueba/trial.ts. Sigue sin
+ *   existir una prueba gratis CON tarjeta: ninguna suscripción empieza con un primer período de US$0.
  * - El mensual de US$12,90 es un TEST de un mes: al terminar vuelve al precio mensual habitual
  *   (REGULAR_MONTHLY_CENTS). Las suscripciones ya creadas conservan el precio con el que se crearon.
  */
@@ -55,6 +58,8 @@ export const CENTRO_STUDENTS: number = 300;
 
 /** Plan gratuito: sin tarjeta. */
 export const FREE_PLAN_CLASSES: number = 3;
+/** Prueba gratis sin tarjeta: días con todas las clases abiertas, una vez por email (Ale, 2026-12-22; app/prueba/trial.ts). */
+export const FREE_TRIAL_DAYS: number = 7;
 export const FREE_PLAN_3D_WORLDS: number = 1;
 
 /** Precio fundador: hasta 1.000 plazas por entorno (las restantes las calcula el servidor con

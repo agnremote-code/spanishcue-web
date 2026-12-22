@@ -3,10 +3,14 @@ import { useEffect, useState } from 'react';
 import { GIFT_POPUP_STORAGE_KEY } from './gift';
 import { GiftPitch, GiftSignupForm, rememberGiftPopup } from './GiftSignup';
 import styles from './newsletter.module.css';
+import { trialHintEnd } from '../prueba/trial';
+import { isTrialView } from '../prueba/trial-client';
 
 const SNOOZE_DAYS = 14;
 
 function shouldAsk() {
+  // During the free trial there is nothing to ask for: everything is already open (app/prueba/trial.ts).
+  if (isTrialView()) return false;
   // The fichas have their own exit modal (day pass, owner 2026-12-01).
   if (/^\/material-ele\/(fichas-gratis|fichas-para-profes|ficha|fichas)(\/|$)/.test(window.location.pathname)) return false;
   try {
@@ -66,13 +70,15 @@ export default function EmailGiftPopup() {
   }
   if (!open) return null;
   const locale = pageLocale();
+  // Owner 2026-12-22: the popup offers the 7 free days. A browser whose trial already ended keeps the gift class.
+  const offer = trialHintEnd(document.cookie) ? 'gift' : 'trial';
   return (
     <div className={styles.backdrop} onClick={event => { if (event.target === event.currentTarget) close(); }}>
       <div className={styles.dialog} role="dialog" aria-modal="true" aria-labelledby="sc-gift-title">
         <button type="button" className={styles.close} onClick={close} aria-label={locale === 'es' ? 'Cerrar' : 'Close'}>×</button>
-        <div id="sc-gift-title"><GiftPitch locale={locale} /></div>
+        <div id="sc-gift-title"><GiftPitch locale={locale} offer={offer} /></div>
         <img className={styles.mascot} src="/brand/mascot/pointing.webp" alt="" width={120} height={160} loading="lazy" />
-        <GiftSignupForm locale={locale} source={typeof window === 'undefined' ? '/' : window.location.pathname} />
+        <GiftSignupForm locale={locale} offer={offer} source={typeof window === 'undefined' ? '/' : window.location.pathname} />
       </div>
     </div>
   );

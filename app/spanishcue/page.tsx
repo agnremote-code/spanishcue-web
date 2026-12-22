@@ -15,6 +15,7 @@ import {
   FOUNDER_LIMIT,
   FREE_PLAN_3D_WORLDS,
   FREE_PLAN_CLASSES,
+  FREE_TRIAL_DAYS,
   MONTHLY_CENTS,
   FOUNDER_ANNUAL_CENTS,
   POST_FOUNDER_ANNUAL_CENTS,
@@ -104,7 +105,7 @@ function buildFaq(annual: string) {
   return [
     {
       question: "¿Puedo probar SpanishCue sin pagar?",
-      answer: `Sí. La cuenta gratis no pide tarjeta e incluye ${FREE_PLAN_CLASSES} clases completas y ${FREE_PLAN_3D_WORLDS} mundo 3D de conversación. Una es la clase de indefinido e imperfecto, así que la podés usar hoy con un alumno.`,
+      answer: `Sí, de dos formas. La prueba gratis abre todas las clases durante ${FREE_TRIAL_DAYS} días, sin tarjeta y sin renovación: solo pide tu email. Y la cuenta gratis, que tampoco pide tarjeta y no vence, incluye ${FREE_PLAN_CLASSES} clases completas y ${FREE_PLAN_3D_WORLDS} mundo 3D de conversación. Una es la clase de indefinido e imperfecto, así que la podés usar hoy con un alumno.`,
     },
     {
       question: "¿Funciona con Zoom, Meet o Teams?",

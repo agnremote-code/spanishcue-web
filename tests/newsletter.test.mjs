@@ -30,7 +30,7 @@ async function setup() {
   globalThis.__resendKnown = known;
   // The bundled module is cached across tests: update the env object it captured.
   globalThis.__NEWSLETTER_TEST_ENV = Object.assign(globalThis.__NEWSLETTER_TEST_ENV ?? {}, { DB: db, AUTOESTUDIO_SHARE_SECRET: SECRET, RESEND_API_KEY: 're_test\n' });
-  const bundle = await build({ stdin: { contents: `export { POST } from './app/api/newsletter/route'; export { GET as leave, POST as oneClick } from './app/api/newsletter/baja/route'; export { GET as admin } from './app/api/admin/newsletter/route'; export * from './app/newsletter/server'; export * from './app/newsletter/gift'; export * from './app/newsletter/account-backfill'; export { GET as backfillStatus, POST as backfillRun } from './app/api/admin/newsletter/cuentas/route';`, resolveDir: process.cwd() }, bundle: true, write: false, format: 'esm', platform: 'node', plugins: [{ name: 'env', setup(b) {
+  const bundle = await build({ stdin: { contents: `export { POST } from './app/api/newsletter/route'; export { GET as leave, POST as oneClick } from './app/api/newsletter/baja/route'; export { GET as admin } from './app/api/admin/newsletter/route'; export * from './app/newsletter/server'; export * from './app/newsletter/gift'; export { trialToken } from './app/prueba/trial'; export * from './app/newsletter/account-backfill'; export { GET as backfillStatus, POST as backfillRun } from './app/api/admin/newsletter/cuentas/route';`, resolveDir: process.cwd() }, bundle: true, write: false, format: 'esm', platform: 'node', plugins: [{ name: 'env', setup(b) {
     b.onResolve({ filter: /^cloudflare:workers$/ }, () => ({ path: 'env', namespace: 'test-env' }));
     b.onLoad({ filter: /.*/, namespace: 'test-env' }, () => ({ contents: 'export const env = globalThis.__NEWSLETTER_TEST_ENV;' }));
   } }] });
@@ -54,10 +54,20 @@ test('newsletter signup stores consented emails, unlocks only the gift class and
 
   const ok = await mod.POST(request(valid));
   assert.equal(ok.status, 201);
-  assert.equal((await ok.json()).href, mod.GIFT_LESSON_PATH);
-  const cookie = ok.headers.get('set-cookie');
+  const answer = await ok.json();
+  assert.equal(answer.href, mod.GIFT_LESSON_PATH);
+  const setCookies = ok.headers.getSetCookie();
+  const cookie = setCookies.find(c => c.startsWith('__Host-sc-regalo='));
   assert.match(cookie, /^__Host-sc-regalo=v1\.[a-f0-9]{48}\.[a-f0-9]{64}; Path=\/; HttpOnly; Secure; SameSite=Lax; Max-Age=31536000$/);
   const row = sqlite.prepare('SELECT * FROM newsletter_subscribers').get();
+  // Free trial (owner, 2026-12-22): a new email opens every class for 7 days in this browser, counted from its first contact.
+  const trialEnd = Math.floor(Date.parse(row.created_at) / 1000) + 7 * 86400;
+  assert.deepEqual(answer.trial, { endsAt: trialEnd, state: 'active' });
+  const trialCookie = setCookies.find(c => c.startsWith('__Host-sc-prueba='));
+  assert.match(trialCookie, new RegExp(`^__Host-sc-prueba=v1\\.${row.id}\\.${trialEnd}\\.[a-f0-9]{64}; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=7776000$`));
+  assert.ok(setCookies.includes(`sc_prueba=${trialEnd}; Path=/; Secure; SameSite=Lax; Max-Age=7776000`));
+  assert.equal(setCookies.length, 3);
+  const trialToken = trialCookie.split(';')[0].split('=')[1];
   assert.equal(row.normalized_email, 'ana@example.test');
   assert.equal(row.source_path, '/material-ele/subjuntivo');
   assert.equal(row.status, 'active');
@@ -72,11 +82,22 @@ test('newsletter signup stores consented emails, unlocks only the gift class and
   assert.deepEqual(sent.to, ['ana@example.test']);
   assert.match(sent.html, new RegExp(mod.GIFT_LESSON_PATH));
   assert.match(sent.headers['List-Unsubscribe'], new RegExp(`/api/newsletter/baja\\?t=${row.unsubscribe_token}`));
-  assert.match(sent.html, /pricing\?utm_source=email&amp;utm_medium=email&amp;utm_campaign=nurture_d0/);
+  // The welcome of a new email is the trial's: one click opens the same 7 days on any device.
+  assert.equal(sent.subject, 'Tus 7 días de SpanishCue PRO gratis');
+  assert.ok(sent.html.includes(`https://spanishcue.test/api/prueba/abrir?c=${trialToken}&amp;utm_source=email&amp;utm_medium=email&amp;utm_campaign=prueba_d0`));
+  assert.ok(sent.text.includes(`https://spanishcue.test/api/prueba/abrir?c=${trialToken}&utm_source=email&utm_medium=email&utm_campaign=prueba_d0`));
+  for (const body of [sent.html, sent.text]) {
+    assert.ok(body.includes(`abiertas hasta ${mod.trialUntil(trialEnd)}`));
+    assert.match(body, /No hay que crear cuenta ni poner tarjeta\. Al terminar no se cobra nada: vuelves al plan gratis\./);
+  }
+  assert.match(sent.html, /pricing\?utm_source=email&amp;utm_medium=email&amp;utm_campaign=prueba_d0/);
   // The welcome starts the Resend nurture automation exactly once.
   const nurture = calls.filter(c => c.url === 'https://api.resend.com/events/send');
   assert.equal(nurture.length, 1);
-  assert.deepEqual(JSON.parse(nurture[0].init.body), { event: mod.NURTURE_EVENT, email: 'ana@example.test', payload: { source: 'newsletter' } });
+  // The series counts the days of the trial: its event carries the contact's own link and the last day in words.
+  assert.equal(mod.NURTURE_EVENT, 'spanishcue.newsletter.subscribed.v3');
+  assert.deepEqual(JSON.parse(nurture[0].init.body), { event: mod.NURTURE_EVENT, email: 'ana@example.test', payload: { source: 'newsletter', trial_link: `https://spanishcue.test/api/prueba/abrir?c=${trialToken}`, trial_until: mod.trialUntil(trialEnd) } });
+  assert.match(mod.trialUntil(trialEnd), /^el (lunes|martes|miércoles|jueves|viernes|sábado|domingo) \d{1,2} de [a-z]+$/);
 
   // Same email again: no duplicate row, no second welcome email.
   assert.equal((await mod.POST(request({ ...valid, email: 'ana@example.test' }))).status, 201);
@@ -129,8 +150,10 @@ test('a PDF asked for with the email arrives by mail: as the welcome for a new c
   const events = () => calls.filter(c => c.url === 'https://api.resend.com/events/send');
   const first = await mod.POST(request({ email: 'reyes@example.test', consent: true, source: '/material-ele/guia/actividades-de-reyes-magos-en-clase-de-espanol', download: 'material-ele-de-reyes-magos' }));
   assert.equal(first.status, 201);
-  // The gift class opens in this browser exactly as before.
-  assert.match(first.headers.get('set-cookie'), /^__Host-sc-regalo=v1\./);
+  // The gift class opens in this browser exactly as before, and with it the free trial of a new email.
+  const firstCookies = first.headers.getSetCookie();
+  assert.match(firstCookies[0], /^__Host-sc-regalo=v1\./);
+  const trialToken = firstCookies.find(c => c.startsWith('__Host-sc-prueba=')).split(';')[0].split('=')[1];
   const row = sqlite.prepare("SELECT * FROM newsletter_subscribers WHERE normalized_email='reyes@example.test'").get();
   // The lead keeps the page it came from; the PDF is the funnel variant.
   assert.equal(row.source_path, '/material-ele/guia/actividades-de-reyes-magos-en-clase-de-espanol');
@@ -142,21 +165,23 @@ test('a PDF asked for with the email arrives by mail: as the welcome for a new c
   assert.equal(mails()[0].init.headers['idempotency-key'], `newsletter-welcome/${row.id}`);
   assert.deepEqual(sent.tags, [{ name: 'category', value: 'newsletter_download' }]);
   assert.equal(sent.headers['List-Unsubscribe'], `<https://spanishcue.test/api/newsletter/baja?t=${row.unsubscribe_token}>`);
-  // Three steps in order: the PDF, the gift class, the US$1 pass.
+  // A new email: the PDF first, then its 7 free days with the one-click link. The free trial takes the place of the pass.
+  const trialEnd = Math.floor(Date.parse(row.created_at) / 1000) + 7 * 86400;
   const pdf = sent.html.indexOf('https://spanishcue.test/descargas/material-ele-reyes-magos-a1-b2-spanishcue.pdf');
-  const gift = sent.html.indexOf(`https://spanishcue.test${mod.GIFT_LESSON_PATH}`);
-  const pass = sent.html.indexOf('https://spanishcue.test/pase?utm_source=email&amp;utm_medium=email&amp;utm_campaign=descarga_reyes');
-  assert.ok(pdf > 0 && gift > pdf && pass > gift, `${pdf}/${gift}/${pass}`);
+  const trial = sent.html.indexOf(`https://spanishcue.test/api/prueba/abrir?c=${trialToken}&amp;utm_source=email&amp;utm_medium=email&amp;utm_campaign=descarga_reyes`);
+  assert.ok(pdf > 0 && trial > pdf, `${pdf}/${trial}`);
   for (const body of [sent.html, sent.text]) {
-    assert.match(body, /Abrir todo 24 horas por US\$1/);
-    assert.match(body, /Pago único: no es una suscripción y no se renueva/);
+    assert.match(body, /7 días de SpanishCue PRO gratis, sin tarjeta/);
+    assert.match(body, /Abrir mis 7 días gratis/);
+    assert.ok(body.includes(`abiertas hasta ${mod.trialUntil(trialEnd)}`));
+    assert.match(body, /Al terminar no se cobra nada: vuelves al plan gratis/);
     assert.match(body, /PRO cuesta US\$99 al año o US\$19,90 al mes/);
-    assert.doesNotMatch(body, /10 %|sin cuenta|sin registr|mes gratis/i);
+    assert.doesNotMatch(body, /10 %|sin cuenta|sin registr|mes gratis|24 horas|US\$1\b/i);
   }
   assert.match(sent.html, /Darme de baja/);
-  // A new contact enters the sequence once.
+  // A new contact enters the sequence once, with its own trial link.
   assert.equal(events().length, 1);
-  assert.deepEqual(JSON.parse(events()[0].init.body), { event: mod.NURTURE_EVENT, email: 'reyes@example.test', payload: { source: 'newsletter' } });
+  assert.deepEqual(JSON.parse(events()[0].init.body), { event: mod.NURTURE_EVENT, email: 'reyes@example.test', payload: { source: 'newsletter', trial_link: `https://spanishcue.test/api/prueba/abrir?c=${trialToken}`, trial_until: mod.trialUntil(trialEnd) } });
 
   // The same teacher asks for another PDF: one delivery mail with its own key, and the sequence does not start again.
   assert.equal((await mod.POST(request({ email: 'Reyes@example.test', consent: true, source: '/material-ele/ejercicio/ser-y-estar', download: 'cuaderno-de-ejercicios-ele' }))).status, 201);
@@ -171,11 +196,46 @@ test('a PDF asked for with the email arrives by mail: as the welcome for a new c
   assert.equal((await mod.POST(request({ email: 'reyes@example.test', consent: true, source: '/clase-gratis' }))).status, 201);
   assert.equal(mails().length, 2);
 
-  // An unknown or malformed slug is a plain signup: the gift welcome.
+  // An unknown or malformed slug is a plain signup: the welcome of a new email (its free trial, with the gift class).
   for (const [email, download] of [['otra@example.test', 'no-existe'], ['mas@example.test', { slug: 'material-ele-de-navidad' }], ['larga@example.test', 'x'.repeat(200)]]) {
     assert.equal((await mod.POST(request({ email, consent: true, source: '/descargas', download }))).status, 201);
-    assert.equal(JSON.parse(mails().at(-1).init.body).subject, `Tu clase de regalo: ${mod.GIFT_LESSON_TITLE}`);
+    assert.equal(JSON.parse(mails().at(-1).init.body).subject, 'Tus 7 días de SpanishCue PRO gratis');
   }
+
+  // An email from before the trial launch has no window of its own (its owner starts the trial with the free account):
+  // its PDF mail keeps the three steps in order, the PDF, the gift class and the US$1 pass, and nothing else opens.
+  const before = '2026-12-01T10:00:00.000Z';
+  sqlite.prepare("INSERT INTO newsletter_subscribers (id,email,normalized_email,source_path,status,unsubscribe_token,consent_at,created_at,updated_at) VALUES (?,?,?,?,'active',?,?,?,?)")
+    .run('a'.repeat(48), 'vieja@example.test', 'vieja@example.test', '/clase-gratis', 'b'.repeat(48), before, before, before);
+  globalThis.__resendKnown.add('vieja@example.test');
+  const sentBefore = mails().length, eventsBefore = events().length;
+  const old = await mod.POST(request({ email: 'vieja@example.test', consent: true, source: '/descargas/material-ele-de-reyes-magos', download: 'material-ele-de-reyes-magos' }));
+  assert.equal(old.status, 201);
+  assert.equal((await old.json()).trial, null);
+  assert.deepEqual(old.headers.getSetCookie().map(c => c.split('=')[0]), ['__Host-sc-regalo']);
+  assert.equal(mails().length, sentBefore + 1);
+  assert.equal(events().length, eventsBefore);
+  const legacy = JSON.parse(mails().at(-1).init.body);
+  assert.equal(mails().at(-1).init.headers['idempotency-key'], `newsletter-download/${'a'.repeat(48)}/reyes`);
+  const legacyPdf = legacy.html.indexOf('https://spanishcue.test/descargas/material-ele-reyes-magos-a1-b2-spanishcue.pdf');
+  const gift = legacy.html.indexOf(`https://spanishcue.test${mod.GIFT_LESSON_PATH}`);
+  const pass = legacy.html.indexOf('https://spanishcue.test/pase?utm_source=email&amp;utm_medium=email&amp;utm_campaign=descarga_reyes');
+  assert.ok(legacyPdf > 0 && gift > legacyPdf && pass > gift, `${legacyPdf}/${gift}/${pass}`);
+  for (const body of [legacy.html, legacy.text]) {
+    assert.match(body, /Abrir todo 24 horas por US\$1/);
+    assert.match(body, /Pago único: no es una suscripción y no se renueva/);
+    assert.match(body, /PRO cuesta US\$99 al año o US\$19,90 al mes/);
+    assert.doesNotMatch(body, /10 %|sin cuenta|sin registr|mes gratis|prueba gratis|api\/prueba/i);
+  }
+  // A plain signup of such an email that Resend never knew gets the gift welcome, and its series event carries the
+  // page that asks for the email instead of a personal link.
+  sqlite.prepare("INSERT INTO newsletter_subscribers (id,email,normalized_email,source_path,status,unsubscribe_token,consent_at,created_at,updated_at) VALUES (?,?,?,?,'active',?,?,?,?)")
+    .run('c'.repeat(48), 'antes@example.test', 'antes@example.test', '/clase-gratis', 'd'.repeat(48), before, before, before);
+  assert.equal((await mod.POST(request({ email: 'antes@example.test', consent: true, source: '/clase-gratis' }))).status, 201);
+  const giftWelcome = JSON.parse(mails().at(-1).init.body);
+  assert.equal(giftWelcome.subject, `Tu clase de regalo: ${mod.GIFT_LESSON_TITLE}`);
+  assert.match(giftWelcome.html, /pricing\?utm_source=email&amp;utm_medium=email&amp;utm_campaign=nurture_d0/);
+  assert.deepEqual(JSON.parse(events().at(-1).init.body).payload, { source: 'newsletter', trial_link: 'https://spanishcue.test/prueba?ref=mail', trial_until: 'el final de tus 7 días' });
   assert.equal(mod.requestedDownload('material-ele-de-navidad').key, 'navidad');
   assert.equal(mod.requestedDownload(undefined), undefined);
 });
@@ -231,7 +291,17 @@ test('a new free account joins the profes sequence once, respecting past unsubsc
   // The account mail does not claim a browser-unlocked gift class.
   assert.doesNotMatch(sent.text, /desbloqueada en este navegador/);
   const event = calls.find(c => c.url === 'https://api.resend.com/events/send');
-  assert.deepEqual(JSON.parse(event.init.body), { event: mod.NURTURE_EVENT, email: 'profe@example.test', payload: { source: 'account' } });
+  const trialEnd = Math.floor(Date.parse(row.created_at) / 1000) + 7 * 86400;
+  assert.deepEqual(JSON.parse(event.init.body), { event: mod.NURTURE_EVENT, email: 'profe@example.test', payload: { source: 'account', trial_link: `https://spanishcue.test/api/prueba/abrir?c=${await mod.trialToken(SECRET, subscriber.id, trialEnd)}`, trial_until: mod.trialUntil(trialEnd) } });
+  // The account mail speaks of the free trial only for an account that has it (the session route passes its end):
+  // an older account entering the list from the admin backfill gets its link in the series instead.
+  assert.doesNotMatch(sent.text + sent.html, /7 días de SpanishCue PRO gratis/);
+  const withTrial = mod.accountWelcomeEmail('https://spanishcue.test', row.unsubscribe_token, undefined, trialEnd);
+  for (const body of [withTrial.text, withTrial.html]) {
+    assert.match(body, /7 días de SpanishCue PRO gratis, sin tarjeta/);
+    assert.ok(body.includes(`abiertas hasta ${mod.trialUntil(trialEnd)}`));
+    assert.match(body, /Al terminar no se cobra nada: sigues con el plan gratis/);
+  }
 
   // Same email again (or one that unsubscribed earlier): untouched, no second enrollment.
   sqlite.prepare("UPDATE newsletter_subscribers SET status='unsubscribed'").run();
@@ -246,7 +316,12 @@ test('account sign-in wiring: only brand-new accounts are enrolled, after purcha
   const enroll = route.indexOf('enrollAccount(env.DB, account, origin)');
   assert.ok(binding > 0 && enroll > binding);
   assert.match(route, /if \(accountCreated\) \{/);
-  assert.match(route, /subscriber, "account"\)/);
+  assert.match(route, /subscriber, "account", undefined, trialEndsAt\)/);
+  // The free trial of a new account starts after the list entry (same window as the email) and never blocks sign-in.
+  const trial = route.indexOf('startAccountTrial(env.DB, { userId: account.userId, email: user.email })');
+  assert.ok(trial > enroll);
+  assert.match(route, /const freeTeacher = account\.role !== "owner" && account\.accessLevel === "free";/);
+  assert.match(route, /catch \{ console\.warn\("account_trial", \{ started: false \}\); \}/);
 });
 
 test('backfill: accounts since 5-nov get the first mail once; owner, paying and listed emails are skipped', async () => {
@@ -254,7 +329,7 @@ test('backfill: accounts since 5-nov get the first mail once; owner, paying and 
   const env = globalThis.__NEWSLETTER_TEST_ENV;
   env.CHESPANISH_OWNER_EMAIL = 'Dueno@Example.test';
   sqlite.exec(`CREATE TABLE IF NOT EXISTS users (id TEXT PRIMARY KEY, email TEXT, normalized_email TEXT, role TEXT, status TEXT, created_at INTEGER);
-    CREATE TABLE IF NOT EXISTS access_grants (user_id TEXT); CREATE TABLE IF NOT EXISTS billing_purchase_claims (normalized_email TEXT);`);
+    CREATE TABLE IF NOT EXISTS access_grants (user_id TEXT, source TEXT); CREATE TABLE IF NOT EXISTS billing_purchase_claims (normalized_email TEXT);`);
   const since = mod.ACCOUNT_BACKFILL_SINCE;
   const add = (id, email, created, role = 'teacher') => sqlite.prepare('INSERT INTO users VALUES (?,?,?,?,?,?)').run(id, email, email.toLowerCase(), role, 'active', created);
   add('old', 'old@example.test', since - 10);
@@ -262,7 +337,9 @@ test('backfill: accounts since 5-nov get the first mail once; owner, paying and 
   add('b', 'dos@example.test', since + 20);
   add('owner', 'dueno@example.test', since + 30);
   add('owner2', 'otra@example.test', since + 31, 'owner');
-  add('pro', 'pro@example.test', since + 40); sqlite.prepare('INSERT INTO access_grants VALUES (?)').run('pro');
+  add('pro', 'pro@example.test', since + 40); sqlite.prepare("INSERT INTO access_grants VALUES (?, 'billing')").run('pro');
+  // The free 7-day trial is not a purchase: an account that only has it still gets the first mail.
+  sqlite.prepare("INSERT INTO access_grants VALUES (?, 'free_trial')").run('b');
   add('payer', 'paga@example.test', since + 50); sqlite.prepare('INSERT INTO billing_purchase_claims VALUES (?)').run('paga@example.test');
   add('ale', 'agnremote+test@example.test', since + 60);
   add('listed', 'ya@example.test', since + 70);
@@ -290,7 +367,7 @@ test('backfill: emails enrollAccount rejects never fill a batch or keep remainin
   const env = globalThis.__NEWSLETTER_TEST_ENV;
   env.CHESPANISH_OWNER_EMAIL = 'Dueno@Example.test';
   sqlite.exec(`CREATE TABLE IF NOT EXISTS users (id TEXT PRIMARY KEY, email TEXT, normalized_email TEXT, role TEXT, status TEXT, created_at INTEGER);
-    CREATE TABLE IF NOT EXISTS access_grants (user_id TEXT); CREATE TABLE IF NOT EXISTS billing_purchase_claims (normalized_email TEXT);
+    CREATE TABLE IF NOT EXISTS access_grants (user_id TEXT, source TEXT); CREATE TABLE IF NOT EXISTS billing_purchase_claims (normalized_email TEXT);
     DELETE FROM users; DELETE FROM newsletter_subscribers;`);
   const since = mod.ACCOUNT_BACKFILL_SINCE;
   const add = (id, email, created) => sqlite.prepare('INSERT INTO users VALUES (?,?,?,?,?,?)').run(id, email, email.toLowerCase(), 'teacher', 'active', created);
