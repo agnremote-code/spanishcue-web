@@ -13,6 +13,7 @@ import { FICHAS_GRATIS_PATH, fichasGratis } from "./material-ele/fichas-gratis";
 import { guiaPages } from "./material-ele/guias";
 import { INDICE_PATH, FEED_PATH } from "./material-ele/indice";
 import { LECTURA_PATH, lecturas } from "./material-ele/lecturas";
+import { NIVEL_PATH, nivelItemCount } from "./material-ele/prueba-nivel";
 import { SITE_ORIGIN } from "./seo";
 import { DESCARGAS_PATH, descargas } from "./descargas/data";
 import { INFOGRAFIAS_PATH, infografias } from "./infografias/data";
@@ -122,7 +123,7 @@ export function llmsTxt(): string {
     ...metodoPages.map((page) => link(page.h1, metodoPath(page), page.description)),
     link("Pack de gramática o suscripción", PACK_VS_SUB_PATH, `pack de gramática de un nivel (${usd(LEVEL_PACK_CENTS)}, pago único) frente a PRO mensual o anual: qué incluye cada uno y cuándo conviene`),
     link("Verbos irregulares por tiempo", "/conjugacion/irregulares", "lista de verbos irregulares en cada tiempo verbal, con los patrones explicados y ejercicio"),
-    link("Entrenador de verbos", "/practicar-conjugacion", "práctica de conjugación con corrección al instante y repetición espaciada: el alumno elige tiempos y verbos y escribe cada forma"),
+    link("Entrenador de verbos", "/practicar-conjugacion", "práctica de conjugación con corrección al instante y repetición espaciada"),
     link("Conjugación de verbos en español", "/conjugacion", "más de 1.200 verbos conjugados en todos los tiempos, con las irregularidades explicadas y un ejercicio por verbo"),
     link("Dudas frecuentes del español", "/dudas-del-espanol", "16 dudas (muy o mucho, saber o conocer, hay o está, haber o a ver, hecho o echo, porque o por qué…) con su regla y un ejercicio"),
     link("Ejercicios del imperativo", "/ejercicios-de-imperativo", "tú afirmativo y negativo, los ocho irregulares, usted y ustedes, pronombres y reflexivos, con corrección al instante"),
@@ -146,11 +147,12 @@ export function llmsTxt(): string {
     link("Banco de actividades ELE", ACTIVIDADES_PATH, "fichas, ejercicios con soluciones y preguntas de conversación"),
     link("Actividades de 10 minutos para clase de ELE", CORTAS_PATH, "de A1 a B2, para calentar, cerrar o rellenar una clase"),
     link("Presente de subjuntivo B1: ficha y secuencia de clase", "/material-ele/gramatica/presente-de-subjuntivo/b1", "ficha gratis, secuencia en cuatro pasos y errores frecuentes"),
-    link("Descargas gratis para profesores de ELE", DESCARGAS_PATH, `${descargas.length} PDF gratis con licencia CC BY: cuaderno de 51 ejercicios, 20 textos de comprensión lectora, 12 audios de comprensión auditiva, actividades y preguntas de conversación, checklist y material de Navidad, Reyes y Año Nuevo`),
+    link("Descargas gratis para profesores de ELE", DESCARGAS_PATH, `${descargas.length} PDF gratis CC BY: cuaderno de 51 ejercicios, prueba de nivel, 20 lecturas, 12 audios, actividades y preguntas de conversación, checklist y material de Navidad, Reyes y Año Nuevo`),
     link("Infografías ELE gratis", INFOGRAFIAS_PATH, `${infografias.length} infografías CC BY para imprimir o insertar en una web: mapa del sistema verbal y clase ELE en 10 pasos`),
-    ...["A1", "A2", "B1"].filter((level) => freeAudioClips.some((clip) => clip.level === level)).map((level) => link(`Comprensión auditiva ${level}`, `/material-ele/formatos/comprension-auditiva/${level.toLowerCase()}`, `${freeAudioClips.filter((clip) => clip.level === level).length} audios gratis sin registro, con preguntas, respuestas y transcripción, y clases de escucha`)),
+    ...["A1", "A2", "B1"].filter((level) => freeAudioClips.some((clip) => clip.level === level)).map((level) => link(`Comprensión auditiva ${level}`, `/material-ele/formatos/comprension-auditiva/${level.toLowerCase()}`, `${freeAudioClips.filter((clip) => clip.level === level).length} audios gratis con preguntas y transcripción, y clases de escucha`)),
     // The limit of the file is 24,000 characters (tests/ai-search): the notes of this list stay short on purpose.
-    link("Comprensión lectora por nivel", LECTURA_PATH, `${lecturas.length} textos originales de A1 a C1 con preguntas y soluciones`),
+    link("Comprensión lectora por nivel", LECTURA_PATH, `${lecturas.length} textos de A1 a C1 con preguntas y soluciones`),
+    link("Prueba de nivel de español A1–C1", NIVEL_PATH, `${nivelItemCount} preguntas, entrevista oral y tarea escrita, con PDF`),
     link("Índice completo de Material ELE", INDICE_PATH, "todas las páginas abiertas en una lista"),
     link("Feed Atom de Material ELE", FEED_PATH),
     "",

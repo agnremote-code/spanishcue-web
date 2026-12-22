@@ -16,14 +16,15 @@ const copy = {
   en: { label: "Choose the right answer", right: "Correct. ", wrong: (option: string) => `Not quite: «${option}» does not fit here. `, solution: "Show the answer", score: (right: number, answered: number) => `${right} of ${answered} correct`, left: (n: number) => ` · ${n} to go`, start: (n: number) => `${n} questions: tap the option that fills the gap.`, reset: "Start again" },
 };
 
-export default function ChoiceQuiz({ items, label, lang = "es" }: { items: QuizItem[]; label?: string; lang?: "es" | "en" }) {
+/** `start` shows the number of each sentence, counting from it: for a test whose answer key goes by number. */
+export default function ChoiceQuiz({ items, label, lang = "es", start }: { items: QuizItem[]; label?: string; lang?: "es" | "en"; start?: number }) {
   const t = copy[lang];
   const [picked, setPicked] = useState<Record<number, number>>({});
   const answered = Object.keys(picked).length;
   const right = items.filter((item, i) => picked[i] === item.answer).length;
   return (
     <div className={q.chooser}>
-      <ol>
+      <ol start={start} className={start ? q.numbered : undefined}>
         {items.map((item, i) => {
           const choice = picked[i];
           const done = choice !== undefined;

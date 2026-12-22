@@ -10,6 +10,7 @@ import { FICHAS_PATH, fichaPages, fichasDescription, fichasPublished, fichasTitl
 import { FICHAS_GRATIS_LEVELS, FICHAS_GRATIS_PATH, fichasGratis, fichasGratisDescription, fichasGratisPublished, fichasGratisTitle, packPath } from "./fichas-gratis";
 import { PLANTILLAS_PATH, plantillas, plantillasDescription, plantillasPublished, plantillasTitle } from "./plantillas";
 import { LECTURA_PATH, lecturaHub, lecturaLevelPages, lecturasPublished } from "./lecturas";
+import { NIVEL_PATH, nivelPage, nivelPublished } from "./prueba-nivel";
 
 export const INDICE_PATH = `${MATERIAL_ELE_PATH}/indice`;
 export const FEED_PATH = `${MATERIAL_ELE_PATH}/feed.xml`;
@@ -54,6 +55,7 @@ const allIndiceSections: { id: string; title: string; entries: IndiceEntry[] }[]
   { id: "plantillas", title: "Plantillas para profesores en PDF", entries: [row(PLANTILLAS_PATH, plantillasTitle, plantillasDescription, "Plantillas", plantillasPublished, [], false), ...plantillas.map((page) => row(page.path, page.title, page.description, "Plantillas", plantillasPublished))] },
   { id: "preguntas", title: "Preguntas de conversación por nivel", entries: preguntasPages.map((page) => row(page.path, page.title, page.description, "Preguntas", published.banco)) },
   { id: "lecturas", title: "Comprensión lectora por nivel", entries: [row(LECTURA_PATH, lecturaHub.title, lecturaHub.description, "Comprensión lectora", lecturasPublished), ...lecturaLevelPages.map((page) => row(page.path, page.title, page.description, "Comprensión lectora", lecturasPublished))] },
+  { id: "prueba-de-nivel", title: "Prueba de nivel", entries: [row(NIVEL_PATH, nivelPage.title, nivelPage.description, "Prueba de nivel", nivelPublished)] },
 ];
 
 /** Consolidated URLs (app/seo-prune.ts) redirect, so the index and its feed never list them. */

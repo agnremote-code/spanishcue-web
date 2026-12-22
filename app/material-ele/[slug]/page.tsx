@@ -19,6 +19,7 @@ import { temaGroupById, temaLevelsForTopic, temasByGroup, type TemaGroupId } fro
 import { EleFichaLinks } from "../ficha-links";
 import { fillCount, pageRewrites } from "../seo-rewrites";
 import { LECTURA_PATH, lecturaLevelBySlug, lecturas } from "../lecturas";
+import { NIVEL_PATH, nivelItemCount } from "../prueba-nivel";
 import { RewriteSections } from "../rewrite-components";
 import styles from "../../growth/growth.module.css";
 import PrintButton from "../PrintButton";
@@ -182,6 +183,7 @@ export default async function ElePage({ params }: Props) {
                 <p key={guide.path}>Guía para profesores: <Link className={styles.textLink} href={guide.path}>{guide.h1} →</Link></p>
               ))}
               {lectura ? <p>Para leer en clase: <Link className={styles.textLink} href={lectura.path}>Comprensión lectora {lectura.level}: {lectura.texts.length} textos con preguntas y soluciones →</Link></p> : null}
+              {page.kind === "level" ? <p>Para colocar a un alumno nuevo: <Link className={styles.textLink} href={NIVEL_PATH}>Prueba de nivel de español: {nivelItemCount} preguntas de A1 a C1 con soluciones y PDF →</Link></p> : null}
               {page.slug === "comprension-auditiva" ? <p>La otra destreza de comprensión: <Link className={styles.textLink} href={LECTURA_PATH}>Comprensión lectora por nivel: {lecturas.length} textos con preguntas y soluciones →</Link></p> : null}
               <EleTopicCards slugs={page.related} />
             </Section>
