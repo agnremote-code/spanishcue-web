@@ -99,6 +99,14 @@ const publicRoots = new Set([
   // Fixed offer bar at the bottom of the public SEO pages: copy and a /pricing link only.
   "app/marketing/PromoStickyBar.tsx",
   "app/marketing/SiteExitOffer.tsx",
+  // Fixed pass bar of the worksheet pages (/material-ele/ficha, fichas, fichas-gratis and fichas-para-profes): the root
+  // layout renders it for every visitor without PRO. Copy and links only. Missing here = its chunk answers 403 and
+  // React unmounts the whole document: the four families were blank for visitors without an account (found 2026-12-22).
+  "app/marketing/FichaPassBar.tsx",
+  // «Pide la mención» copy block of the public /material-ele/conjugador-para-tu-web page (same failure: error screen).
+  "app/material-ele/MentionSnippet.tsx",
+  // Invitation link and commission totals on /cuenta: free teachers invite too, so the panel is not PRO-only.
+  "app/cuenta/ReferralPanel.tsx",
   // «Prueba gratis de 7 días» (app/prueba/trial.ts): the trial bar of every browsing page, the email form and
   // account button of /prueba, the block a form shows once the trial is open, and the links to /prueba on public
   // walls and offers. Copy, links and the date of the trial only: no lesson content.

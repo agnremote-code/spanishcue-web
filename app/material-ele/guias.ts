@@ -7,6 +7,7 @@ import { longtailGuias } from "./guias-longtail";
 import { longtailGuias2 } from "./guias-longtail-ensenar";
 import { longtailGuias3 } from "./guias-longtail-ensenar-b";
 import { growthGuias } from "./guias-growth-2026-12-09";
+import { febreroGuias } from "./guias-febrero";
 
 /**
  * Long-form guides of Material ELE: one page per pillar query a teacher types
@@ -2864,6 +2865,7 @@ export const guiaPages: GuiaPage[] = [
           { type: "p", text: "Si prefieres el cuadernillo ya maquetado, descarga el [material ELE de Navidad en PDF](/descargas/material-ele-de-navidad): dos páginas con las ocho actividades y los datos de la Navidad hispana, con licencia CC BY." },
           { type: "p", text: "El botón de imprimir de esta página genera un PDF con las ocho actividades. Cada actividad enlazada tiene su propia ficha con pasos, frases modelo y corrección. Para corregir sin cortar la conversación, apunta los errores mientras hablan y dedica los tres últimos minutos a los tres más repetidos." },
           { type: "p", text: "Si quieres ejercicios con soluciones para el mismo repaso, usa los de [pronombres de objeto](/material-ele/ejercicio/pronombres-de-objeto) y [subjuntivo](/material-ele/ejercicio/subjuntivo)." },
+          { type: "p", text: "Después de las fiestas, el mismo formato sigue en febrero con las [actividades de San Valentín](/material-ele/guia/actividades-de-san-valentin-para-clase-de-espanol) y las [actividades de Carnaval](/material-ele/guia/actividades-de-carnaval-para-clase-de-espanol)." },
         ],
       },
     ],
@@ -2962,6 +2964,7 @@ export const guiaPages: GuiaPage[] = [
         blocks: [
           { type: "p", text: "El botón de imprimir de esta página genera el PDF con las ocho actividades. Para el resto de la semana de vuelta, las [preguntas de conversación por nivel](/material-ele/preguntas-de-conversacion) y los [juegos para clase de español](/material-ele/juegos-para-clase-de-espanol) dan para varias sesiones sin preparar nada." },
           { type: "p", text: "Si los alumnos llegan con propósitos para el año, enlaza con las [actividades de propósitos de año nuevo](/material-ele/guia/propositos-de-ano-nuevo-actividades-ele)." },
+          { type: "p", text: "Y para febrero, las [actividades de San Valentín](/material-ele/guia/actividades-de-san-valentin-para-clase-de-espanol) y las [actividades de Carnaval](/material-ele/guia/actividades-de-carnaval-para-clase-de-espanol) siguen el mismo formato." },
           { type: "p", text: "Si quieres una clase entera en pantalla, el mundo 3D [Nochebuena en la Calle de la Estrella](/recursos/actividad-de-conversacion-a0-c2-nochebuena-en-la-calle-de-la-estrella) tiene una escena de Reyes Magos contra Papá Noel y casas que celebran como en España, México, Puerto Rico y otros países. Sirve para todos los niveles, de principiante a C2, para comparar quién trae los regalos en cada casa. Es una clase PRO; las actividades de esta página son gratis." },
         ],
       },
@@ -3075,6 +3078,7 @@ export const guiaPages: GuiaPage[] = [
         blocks: [
           { type: "p", text: "El botón de imprimir de esta página genera el PDF con las ocho actividades. Guarda los propósitos que escriban los alumnos: en marzo se pueden recuperar para una actividad de pretérito perfecto («¿Has cumplido tu propósito?»)." },
           { type: "p", text: "Para practicar la diferencia entre futuro e ir a con más frases, usa el [ejercicio de futuro](/material-ele/ejercicio/futuro), y para la primera clase con un alumno nuevo en enero, el guion de la [primera clase de español](/material-ele/primera-clase-de-espanol)." },
+          { type: "p", text: "En febrero, el trimestre sigue con las [actividades de San Valentín](/material-ele/guia/actividades-de-san-valentin-para-clase-de-espanol) y las [actividades de Carnaval](/material-ele/guia/actividades-de-carnaval-para-clase-de-espanol), con el mismo formato." },
         ],
       },
     ],
@@ -3090,6 +3094,7 @@ export const guiaPages: GuiaPage[] = [
   ...longtailGuias2,
   ...longtailGuias3,
   ...growthGuias,
+  ...febreroGuias,
 ];
 
 /** «Cómo enseñar…» guides that belong to a grammar topic page: the topic is

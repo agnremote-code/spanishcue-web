@@ -55,13 +55,15 @@ test("PDF doors: each download has a key, a preview and an offer line, and pages
   assert.equal(door("/material-ele/guia/actividades-de-reyes-magos-en-clase-de-espanol"), "material-ele-de-reyes-magos");
   assert.equal(door("/material-ele/guia/propositos-de-ano-nuevo-actividades-ele"), "material-ele-de-ano-nuevo");
   assert.equal(door("/material-ele/guia/actividades-de-navidad-para-clase-de-espanol"), "material-ele-de-navidad");
+  assert.equal(door("/material-ele/guia/actividades-de-san-valentin-para-clase-de-espanol"), "material-ele-de-san-valentin");
+  assert.equal(door("/material-ele/guia/actividades-de-carnaval-para-clase-de-espanol"), "material-ele-de-carnaval");
   for (const path of ["/material-ele/formatos/comprension-auditiva/a1", "/material-ele/comprension-auditiva", "/material-ele/ejercicio/comprension-auditiva"]) assert.equal(door(path), "comprension-auditiva-audios-con-preguntas", path);
   for (const path of ["/material-ele/preguntas/b1", "/material-ele/preguntas-de-conversacion"]) assert.equal(door(path), "banco-de-200-preguntas-de-conversacion", path);
   for (const path of ["/material-ele/actividad/el-regalo-perfecto", "/material-ele/formatos/roleplays/b1"]) assert.equal(door(path), "35-actividades-de-conversacion-por-nivel", path);
   for (const path of ["/material-ele/ejercicio/ser-y-estar", "/material-ele/subjuntivo", "/ser-o-estar", "/conjugacion/tener?x=1", "/material-ele/a1"]) assert.equal(door(path), D.DEFAULT_DOOR_SLUG, path);
   assert.ok(D.descargaBySlug.has(D.DEFAULT_DOOR_SLUG));
   // Only the seasonal PDFs take the slot under the hero of their guide.
-  assert.deepEqual(D.descargas.filter((item) => item.top).map((item) => item.key), ["navidad", "reyes", "ano-nuevo"]);
+  assert.deepEqual(D.descargas.filter((item) => item.top).map((item) => item.key), ["navidad", "reyes", "ano-nuevo", "san-valentin", "carnaval"]);
 
   // The numbers the new pages state come from the data the PDFs are built from (scripts/descargas/build-captacion.mjs).
   const exercises = mod.ejercicioPages.filter((page) => page.slug !== "comprension-auditiva");
