@@ -142,7 +142,7 @@ export const temasAvanzado: PageInput[] = [
         steps: [
           "Plantea seis situaciones posibles de esta semana: llueve el sábado, te llama un amigo, sale un vuelo barato.",
           "El alumno dice qué hace o qué hará en cada caso.",
-          "Encadenad condiciones: la consecuencia de una frase es la condición de la siguiente.",
+          "Encadena condiciones con el alumno: la consecuencia de una frase es la condición de la siguiente.",
         ],
         prompts: ["Si llueve el sábado, me quedo en casa.", "Si me quedo en casa, veré una serie entera."],
         model: "Si salgo pronto del trabajo, iré al gimnasio. Si voy al gimnasio, llegaré tarde a casa. Si llego tarde, no cocino.",
@@ -281,7 +281,7 @@ export const temasAvanzado: PageInput[] = [
         prompts: ["Quisiera cambiar la cita del jueves.", "Le agradecería que me enviara el certificado por correo."],
         model: "Buenos días, quisiera hacer una consulta. Me gustaría que revisaran esta factura, porque el importe no coincide. Le agradecería que me llamara cuando esté resuelto.",
         correction: "«Me gustaría que me envía el certificado» → «me gustaría que me enviara el certificado». Tras un condicional de deseo va el imperfecto de subjuntivo.",
-        online: "Simulad una videollamada de atención al cliente con nombre de empresa y número de expediente inventados.",
+        online: "Simula con el alumno una videollamada de atención al cliente, con nombre de empresa y número de expediente inventados.",
       },
     ],
     exercise: {

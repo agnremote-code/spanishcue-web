@@ -69,7 +69,7 @@ export const temasInicial: PageInput[] = [
         prompts: ["La habitación es muy pequeña y hay mucho ruido.", "El otro hotel es mucho más tranquilo."],
         model: "Perdone, la cama es muy dura y por la noche hay mucho ruido en la calle. Además, el desayuno es mucho más caro que en la web.",
         correction: "«Es muy más caro» → «es mucho más caro». Delante de «más» y «menos» siempre va «mucho».",
-        online: "Envía la lista de problemas por el chat y cambiad los papeles en la segunda ronda.",
+        online: "Envía la lista de problemas por el chat; en la segunda ronda cambian los papeles.",
       },
     ],
     exercise: {
@@ -175,7 +175,7 @@ export const temasInicial: PageInput[] = [
         prompts: ["Este mes voy a caminar media hora cada día.", "No voy a mirar el móvil en la cama."],
         model: "Voy a apuntarme a un curso de cocina y me voy a acostar antes de las doce. No voy a comprar más ropa este mes.",
         correction: "«Voy a me levantar temprano» → «voy a levantarme temprano» o «me voy a levantar temprano». El pronombre no puede quedar en medio.",
-        online: "El alumno escribe sus propósitos en un documento compartido y los revisáis juntos a final de mes.",
+        online: "El alumno escribe sus propósitos en un documento compartido y los revisan juntos a final de mes.",
       },
     ],
     exercise: {
@@ -368,7 +368,7 @@ export const temasInicial: PageInput[] = [
         steps: [
           "Piensa en una ciudad famosa y da tres pistas: una con hay, una con ser y una con estar.",
           "El alumno propone una ciudad; si falla, das tres pistas más.",
-          "Cambiad los papeles: ahora el alumno elige la ciudad y prepara sus pistas.",
+          "Después cambian los papeles: ahora el alumno elige la ciudad y prepara sus pistas.",
         ],
         prompts: ["Hay una torre muy famosa.", "Es la capital de Francia y está en el norte del país."],
         model: "Hay muchos canales y muchas bicicletas. Es una ciudad pequeña y muy turística. Está en los Países Bajos.",
@@ -460,7 +460,7 @@ export const temasInicial: PageInput[] = [
         steps: [
           "Muestra un reloj de agujas y marca una hora en punto; el alumno la dice.",
           "Mueve la aguja larga a y cuarto, y media y menos cuarto; el alumno dice cada hora sin pensar demasiado.",
-          "Cambiad los papeles: el alumno marca la hora y tú la dices, a veces mal, para que te corrija.",
+          "Después cambian los papeles: el alumno marca la hora y tú la dices, a veces mal, para que te corrija.",
         ],
         prompts: ["Son las cuatro y cuarto.", "Es la una menos diez."],
         model: "Son las siete en punto. Ahora son las siete y media. Ahora son las ocho menos cuarto.",

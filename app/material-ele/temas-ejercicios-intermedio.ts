@@ -354,7 +354,7 @@ export const temasIntermedio: PageInput[] = [
         steps: [
           "Di diez frases cortas sobre ti, cinco afirmativas y cinco negativas, a ritmo rápido.",
           "El alumno reacciona a cada una con la respuesta mínima que sea verdad para él.",
-          "Cambiad los papeles: el alumno dice las frases y tú reaccionas, a veces mal, para que te corrija.",
+          "Después cambian los papeles: el alumno dice las frases y tú reaccionas, a veces mal, para que te corrija.",
         ],
         prompts: ["—Desayuno siempre en casa. —Yo también.", "—No bebo café por la tarde. —Yo sí."],
         model: "—Trabajo los sábados. —Yo no. —No tengo coche. —Yo tampoco. —Hablo dos idiomas. —Yo también.",
@@ -368,7 +368,7 @@ export const temasIntermedio: PageInput[] = [
         steps: [
           "Prepara doce tarjetas con comidas, actividades y tipos de música.",
           "Tú dices si te gusta o no cada cosa y el alumno reacciona con «a mí».",
-          "Al final resume en qué coincidís y en qué no, con «a los dos» y «a ninguno de los dos».",
+          "Al final el alumno resume en qué coinciden y en qué no, con «a los dos» y «a ninguno de los dos».",
         ],
         prompts: ["—Me encanta el picante. —A mí también.", "—No me gusta madrugar. —A mí tampoco."],
         model: "—Me gusta mucho bailar. —A mí no. —No me interesa el fútbol. —A mí tampoco. —Me encantan los gatos. —A mí también.",
@@ -382,7 +382,7 @@ export const temasIntermedio: PageInput[] = [
         steps: [
           "El alumno busca compañero de piso y tú eres un candidato: cada uno describe sus costumbres en casa.",
           "Tras cada frase, el otro responde con una frase completa: «yo también cocino», «yo tampoco fumo».",
-          "Al final el alumno decide si sois compatibles y lo explica con tres coincidencias y dos diferencias.",
+          "Al final el alumno decide si son compatibles y lo explica con tres coincidencias y dos diferencias.",
         ],
         prompts: ["Yo tampoco pongo música por la noche.", "A mí también me molesta el desorden."],
         model: "Tú te levantas temprano y yo también. No tienes mascotas y yo tampoco. A ti no te gusta limpiar y a mí tampoco, así que hay un problema.",
@@ -473,13 +473,13 @@ export const temasIntermedio: PageInput[] = [
         goal: "Usar llevar y traer en una invitación por teléfono (A2).",
         steps: [
           "Tú organizas una fiesta en tu casa y llamas al alumno para invitarlo.",
-          "Negociáis qué aporta cada invitado: tú pides con «traer» y el alumno responde con «llevar».",
-          "Cambiad los papeles: ahora la fiesta es en casa del alumno.",
+          "Negocian qué aporta cada invitado: tú pides con «traer» y el alumno responde con «llevar».",
+          "Después cambian los papeles: ahora la fiesta es en casa del alumno.",
         ],
-        prompts: ["Si vienes, trae algo de beber, por favor.", "Claro, llevo dos botellas de zumo y un postre."],
+        prompts: ["Si vienes, trae algo de beber, por favor.", "Claro, llevo dos botellas de agua y un postre."],
         model: "—El sábado hay fiesta en mi casa. Ven a las ocho y trae una ensalada. —Perfecto, voy a las ocho y llevo la ensalada y pan.",
         correction: "«Voy a tu fiesta y traigo vino» → «voy a tu fiesta y llevo vino». El invitado todavía no está en la fiesta: lleva las cosas hasta allí.",
-        online: "Simulad la llamada con la cámara apagada para que parezca una conversación telefónica real.",
+        online: "Haz la llamada con la cámara apagada para que parezca una conversación telefónica real.",
       },
       {
         name: "Mudanza en el plano",
