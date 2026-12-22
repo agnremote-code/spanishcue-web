@@ -13,7 +13,7 @@ export type TiempoPage = TiempoBase & Kind & { path: string };
 
 const pages: (TiempoBase & Kind)[] = [
   {
-    slug: "presente", tense: "presente", label: "Presente de indicativo", guide: "presente-de-indicativo",
+    slug: "presente", tense: "presente", label: "Presente de indicativo", guide: "presente-irregular",
     h1: "Verbos irregulares en presente de indicativo",
     title: "Verbos irregulares en presente: lista completa con formas | SpanishCue",
     description: "Lista de verbos irregulares en presente de indicativo: diptongo e → ie y o → ue, cambio e → i, yo en -go y -zco, con todas las formas marcadas y ejercicio.",
@@ -35,7 +35,7 @@ const pages: (TiempoBase & Kind)[] = [
     ],
   },
   {
-    slug: "indefinido", tense: "indefinido", label: "Pretérito indefinido", guide: "indefinido-e-imperfecto",
+    slug: "indefinido", tense: "indefinido", label: "Pretérito indefinido", guide: "preterito-indefinido",
     h1: "Verbos irregulares en pretérito indefinido",
     title: "Verbos irregulares en pretérito indefinido: lista completa | SpanishCue",
     description: "Verbos irregulares en pretérito indefinido: raíces fuertes (tuve, hice, dije), cambio e → i y o → u en -ir y los que comparten ser e ir, con ejercicio.",
@@ -57,7 +57,7 @@ const pages: (TiempoBase & Kind)[] = [
     ],
   },
   {
-    slug: "imperfecto", tense: "imperfecto", label: "Pretérito imperfecto", guide: "indefinido-e-imperfecto",
+    slug: "imperfecto", tense: "imperfecto", label: "Pretérito imperfecto", guide: "preterito-imperfecto",
     h1: "Verbos irregulares en pretérito imperfecto",
     // SEO run 2026-12-04: «pretérito imperfecto irregulares» ranks 4–7 with 0 clicks; the title now names the query and the answer.
     title: "Pretérito imperfecto irregular: solo ser, ir y ver | SpanishCue",
@@ -118,7 +118,7 @@ const pages: (TiempoBase & Kind)[] = [
     ],
   },
   {
-    slug: "subjuntivo-presente", tense: "subjPresente", label: "Presente de subjuntivo", guide: "subjuntivo",
+    slug: "subjuntivo-presente", tense: "subjPresente", label: "Presente de subjuntivo", guide: "presente-de-subjuntivo",
     h1: "Verbos irregulares en presente de subjuntivo",
     title: "Verbos irregulares en presente de subjuntivo: lista completa | SpanishCue",
     description: "Verbos irregulares en presente de subjuntivo: los que salen del yo del presente (tenga, haga, conozca), los diptongos y los seis de forma propia (sea, vaya, haya).",
@@ -139,7 +139,7 @@ const pages: (TiempoBase & Kind)[] = [
     ],
   },
   {
-    slug: "subjuntivo-imperfecto", tense: "subjImperfecto", label: "Imperfecto de subjuntivo", guide: "subjuntivo",
+    slug: "subjuntivo-imperfecto", tense: "subjImperfecto", label: "Imperfecto de subjuntivo", guide: "imperfecto-de-subjuntivo",
     h1: "Verbos irregulares en imperfecto de subjuntivo",
     title: "Verbos irregulares en imperfecto de subjuntivo: tuviera | SpanishCue",
     description: "Verbos irregulares en imperfecto de subjuntivo: se forman desde la tercera persona plural del indefinido (tuvieron → tuviera). Lista, formas -ra y -se, ejercicio.",

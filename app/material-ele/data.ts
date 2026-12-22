@@ -1,4 +1,7 @@
 import { ANNUAL_CENTS, MONTHLY_CENTS, usd } from "../site-facts";
+import { temasAvanzado } from "./temas-ejercicios-avanzado";
+import { temasInicial } from "./temas-ejercicios-inicial";
+import { temasIntermedio } from "./temas-ejercicios-intermedio";
 /**
  * Spanish-language organic cluster for ELE teachers (/material-ele).
  * Every page carries usable classroom material (activities, exercises with
@@ -48,9 +51,12 @@ export type ElePage = {
   lessonIds: number[];
   faq: { question: string; answer: string }[];
   related: string[];
+  /** Day the page went live (production deploy, UTC), for a topic added after the first batch. Its exercise and
+   * activity pages inherit it, so the sitemap, the feed and the page show the real day (app/material-ele/indice.ts). */
+  published?: string;
 };
 
-type PageInput = Omit<ElePage, "path">;
+export type PageInput = Omit<ElePage, "path">;
 
 const levelInputs: PageInput[] = [
   {
@@ -142,7 +148,7 @@ const levelInputs: PageInput[] = [
       { question: "¿Este material sirve para clases online?", answer: "Sí. Todas las actividades tienen una versión para clase individual por videollamada y las clases interactivas se comparten en pantalla." },
       { question: "¿El material A1 es gratis?", answer: `Las actividades y ejercicios de esta página son gratis. En la biblioteca, las clases marcadas GRATIS se abren sin pagar; el resto es PRO por ${usd(MONTHLY_CENTS, "es")} al mes.` },
     ],
-    related: ["primera-clase-de-espanol", "ser-y-estar", "preguntas-de-conversacion"],
+    related: ["primera-clase-de-espanol", "ser-y-estar", "preguntas-de-conversacion", "muy-y-mucho", "presente-irregular", "ser-estar-y-hay"],
   },
   {
     slug: "a2",
@@ -233,7 +239,7 @@ const levelInputs: PageInput[] = [
       { question: "¿Hay una clase de A2 gratis?", answer: "Sí: «Indefinido e imperfecto: evento y contexto» es gratis: la teoría y la práctica inicial se abren sin pagar." },
       { question: "¿Sirve para grupos?", answer: "Sí. Cada actividad indica cómo adaptarla a parejas o a grupos pequeños." },
     ],
-    related: ["indefinido-e-imperfecto", "por-y-para", "juegos-para-clase-de-espanol"],
+    related: ["indefinido-e-imperfecto", "por-y-para", "juegos-para-clase-de-espanol", "preterito-indefinido", "preterito-imperfecto", "saber-y-conocer"],
   },
   {
     slug: "b1",
@@ -324,7 +330,7 @@ const levelInputs: PageInput[] = [
       { question: "¿Qué hago si el alumno de B1 se bloquea al hablar?", answer: "Propón una decisión que tomar, no un tema. Las clases de conversación 3D, como Noche abierta, dan razones para hablar en cada escena." },
       { question: "¿Cuánto cuesta el acceso completo?", answer: `SpanishCue PRO cuesta ${usd(MONTHLY_CENTS, "es")} al mes e incluye todas las clases de gramática, conversación y comprensión auditiva.` },
     ],
-    related: ["subjuntivo", "por-y-para", "indefinido-e-imperfecto"],
+    related: ["subjuntivo", "por-y-para", "indefinido-e-imperfecto", "presente-de-subjuntivo", "oraciones-condicionales"],
   },
   {
     slug: "b2",
@@ -415,7 +421,7 @@ const levelInputs: PageInput[] = [
       { question: "¿Puedo probar una clase de B2?", answer: "Sí: cada clase de B2, como «Temporales con subjuntivo para futuro incierto», tiene vista previa sin registro. La clase completa está en PRO." },
       { question: "¿Las clases traen audio?", answer: "Sí. Las clases de gramática incluyen lectura, audio, conversación y escritura, y hay mundos de comprensión auditiva por nivel." },
     ],
-    related: ["subjuntivo", "preguntas-de-conversacion", "juegos-para-clase-de-espanol"],
+    related: ["subjuntivo", "preguntas-de-conversacion", "juegos-para-clase-de-espanol", "imperfecto-de-subjuntivo", "oraciones-condicionales"],
   },
   {
     slug: "c1",
@@ -673,7 +679,7 @@ const topicInputs: PageInput[] = [
       { question: "¿En qué nivel se enseña ser y estar?", answer: "Desde A1 con identidad, lugar y estado; en A2 con descripciones que cambian; en B1 con adjetivos que cambian de significado y con participios." },
       { question: "¿Hay una clase interactiva de ser y estar?", answer: "Sí. SpanishCue tiene clases de ser, estar y hay en A1, de descripciones cambiantes en A2 y de adjetivos con cambio de significado en B1." },
     ],
-    related: ["a1", "indefinido-e-imperfecto", "juegos-para-clase-de-espanol"],
+    related: ["a1", "indefinido-e-imperfecto", "juegos-para-clase-de-espanol", "ser-estar-y-hay"],
   },
   {
     slug: "indefinido-e-imperfecto",
@@ -774,7 +780,7 @@ const topicInputs: PageInput[] = [
       { question: "¿Hay una clase gratis de indefinido e imperfecto?", answer: "Sí. «Indefinido e imperfecto: evento y contexto» (A2) es gratis en SpanishCue: la teoría y la práctica inicial se abren sin pagar." },
       { question: "¿En qué nivel se enseña?", answer: "Se introduce en A2 y se consolida en B1 junto con el pluscuamperfecto." },
     ],
-    related: ["a2", "b1", "juegos-para-clase-de-espanol"],
+    related: ["a2", "b1", "juegos-para-clase-de-espanol", "preterito-indefinido", "preterito-imperfecto"],
   },
   {
     slug: "subjuntivo",
@@ -878,7 +884,7 @@ const topicInputs: PageInput[] = [
       { question: "¿Qué hago si el alumno evita el subjuntivo?", answer: "Diseña tareas que lo necesiten: recomendar a alguien, reaccionar a noticias, negociar condiciones. Si la tarea lo exige, aparece." },
       { question: "¿Hay clases de subjuntivo gratis?", answer: "El ejercicio y las actividades de esta página son gratis. Las clases, como «Deseos» (B1), «Temporales con subjuntivo para futuro incierto» (B2) y «Alternancia de indicativo y subjuntivo según postura» (C1), están en PRO y tienen vista previa." },
     ],
-    related: ["b1", "b2", "c1"],
+    related: ["b1", "b2", "c1", "presente-de-subjuntivo", "imperfecto-de-subjuntivo"],
   },
   {
     slug: "por-y-para",
@@ -1345,7 +1351,7 @@ const topicInputs: PageInput[] = [
       { question: "¿En qué nivel se enseña gustar?", answer: "En A1 con me gusta / me gustan y en A2 con los demás verbos del mismo tipo: interesar, doler, molestar, faltar." },
       { question: "¿Hay clases interactivas de gustar?", answer: "Sí. Una clase A1 de gustar y encantar y una clase A2 con interesar, doler y faltar." },
     ],
-    related: ["a1", "pronombres-de-objeto", "preguntas-de-conversacion"],
+    related: ["a1", "pronombres-de-objeto", "preguntas-de-conversacion", "tambien-y-tampoco"],
   },
   {
     slug: "imperativo",
@@ -2160,7 +2166,7 @@ const topicInputs: PageInput[] = [
       { question: "¿Cuál es la diferencia entre «voy a comer» y «comeré»?", answer: "«Voy a comer» es un plan o una intención; «comeré» es una predicción, una promesa o una decisión que se toma en el momento. En la conversación diaria «voy a» es mucho más frecuente." },
       { question: "¿Hay clases interactivas del futuro?", answer: "Sí. SpanishCue tiene clases de ir a + infinitivo, futuro simple, ir a frente a futuro simple y futuro de probabilidad, con lectura, audio, conversación y escritura." },
     ],
-    related: ["a2", "b1", "condicional"],
+    related: ["a2", "b1", "condicional", "ir-a-infinitivo"],
   },
   {
     slug: "preterito-perfecto",
@@ -2291,7 +2297,7 @@ const topicInputs: PageInput[] = [
       { question: "¿Pretérito perfecto o indefinido con «hoy»?", answer: "En el español de España se prefiere «hoy he comido»; en la mayor parte de Hispanoamérica y en Canarias, «hoy comí». Las dos formas son correctas: el alumno elige según con quién habla." },
       { question: "¿Hay una clase interactiva de pretérito perfecto?", answer: "Sí. SpanishCue tiene una clase A2 para contar experiencias y novedades, otra de participios irregulares y otra sobre la variación perfecto / indefinido." },
     ],
-    related: ["indefinido-e-imperfecto", "a2", "a1"],
+    related: ["indefinido-e-imperfecto", "a2", "a1", "preterito-perfecto-e-indefinido"],
   },
   {
     slug: "condicional",
@@ -2422,7 +2428,7 @@ const topicInputs: PageInput[] = [
       { question: "¿Qué diferencia hay entre «si tengo tiempo» y «si tuviera tiempo»?", answer: "«Si tengo tiempo, voy» habla de una condición posible; «si tuviera tiempo, iría» la presenta como poco probable o imaginaria. La primera es de B1 y la segunda de B2." },
       { question: "¿Hay clases interactivas del condicional?", answer: "Sí. SpanishCue tiene clases de condicional simple, condiciones reales con si, si + imperfecto de subjuntivo, condicionales del pasado y condicional compuesto." },
     ],
-    related: ["futuro", "subjuntivo", "b2"],
+    related: ["futuro", "subjuntivo", "b2", "oraciones-condicionales"],
   },
   {
     slug: "perifrasis-verbales",
@@ -2976,7 +2982,7 @@ const topicInputs: PageInput[] = [
       { question: "¿Cuántas palabras nuevas por clase?", answer: "Unas diez unidades por sesión, presentadas en frases y repasadas tres veces dentro de la misma clase. Más de quince se olvidan antes de la clase siguiente." },
       { question: "¿Hay clases interactivas de vocabulario?", answer: "Sí. SpanishCue tiene una clase gratis de palabras para resolver el día, un banco de palabras con sesenta unidades y cuatro modos de práctica, y mundos de conversación A1–A2 con vocabulario bilingüe." },
     ],
-    related: ["primera-clase-de-espanol", "preguntas-de-conversacion", "a1"],
+    related: ["primera-clase-de-espanol", "preguntas-de-conversacion", "a1", "numeros"],
   },
   {
     slug: "preposiciones",
@@ -3109,7 +3115,7 @@ const topicInputs: PageInput[] = [
       { question: "¿Cómo practicar las preposiciones de lugar en una clase online?", answer: "Con objetos reales: el alumno describe su mesa o su habitación y el profesor dibuja lo que oye. También funciona describir un plano o una foto compartida en pantalla." },
       { question: "¿Hay clases interactivas de preposiciones?", answer: "Sí. SpanishCue tiene clases de preposiciones básicas, contracciones al y del, movimiento y ubicación, verbos con preposición y relativos con preposición. La clase de por y para de A2 se abre gratis." },
     ],
-    related: ["por-y-para", "a1", "a2", "pronombres-de-objeto"],
+    related: ["por-y-para", "a1", "a2", "pronombres-de-objeto", "ir-venir-llevar-traer"],
   },
   {
     slug: "comparativos-y-superlativos",
@@ -3375,7 +3381,7 @@ const topicInputs: PageInput[] = [
       { question: "¿Cuáles son los verbos irregulares más importantes en presente?", answer: "Ser, estar, ir, tener, hacer, poner, salir, venir, decir, saber, conocer, querer, poder y pedir. Con esos catorce el alumno cubre casi todas las conversaciones de A1." },
       { question: "¿Hay clases interactivas del presente de indicativo?", answer: "Sí. SpanishCue tiene clases del presente regular, de los irregulares frecuentes, del cambio vocálico y de los verbos reflexivos, con lectura, audio, conversación y escritura." },
     ],
-    related: ["verbos-reflexivos", "ser-y-estar", "a1", "a2"],
+    related: ["verbos-reflexivos", "ser-y-estar", "a1", "a2", "presente-irregular"],
   },
   {
     slug: "oraciones-de-relativo",
@@ -4040,7 +4046,7 @@ const topicInputs: PageInput[] = [
       { question: "¿Cuándo no se pone «no» con nunca, nadie o nada?", answer: "Cuando la palabra negativa va delante del verbo: «nunca salgo», «nadie llamó», «nada funciona». Con ella delante, «no» desaparece." },
       { question: "¿Hay clases interactivas sobre la negación?", answer: "Sí. SpanishCue tiene una clase de oraciones negativas y posición de «no» en A1 y otra de doble negación con nadie, nada y nunca en A2, con lectura, audio, conversación y escritura." },
     ],
-    related: ["interrogativos", "gustar", "a1", "a2"],
+    related: ["interrogativos", "gustar", "a1", "a2", "tambien-y-tampoco"],
   },
   {
     slug: "articulos",
@@ -4439,7 +4445,7 @@ const topicInputs: PageInput[] = [
       { question: "¿Cuándo se usa «algún» y cuándo «alguno»?", answer: "«Algún» va delante de un nombre masculino singular: algún día, algún problema. «Alguno» se usa solo, como pronombre: «¿tienes sellos? —Sí, me queda alguno». Lo mismo pasa con ningún y ninguno." },
       { question: "¿Hay clases interactivas de cuantificadores?", answer: "Sí. SpanishCue tiene clases de cantidades para organizar una compra, de algo, nada, alguien y nadie, de alguno, ninguno, mucho, poco y demasiado, y de contables y no contables." },
     ],
-    related: ["negacion", "genero-y-numero", "a1", "a2"],
+    related: ["negacion", "genero-y-numero", "a1", "a2", "muy-y-mucho"],
   },
   {
     slug: "demostrativos-y-posesivos",
@@ -4691,7 +4697,7 @@ const topicInputs: PageInput[] = [
       { question: "¿Por qué no se dice «hay el libro»?", answer: "Porque «hay» presenta información nueva y el artículo «el» señala algo ya conocido. Con el, la, mi o un nombre propio se usa «estar»: el libro está en la mesa." },
       { question: "¿Hay clases interactivas sobre hay y estar?", answer: "Sí. SpanishCue tiene una clase de ser, estar y hay para describir personas y lugares, una de tener con edad y sensaciones y otra del presente irregular de ser, estar, ir y tener, con lectura, audio, conversación y escritura." },
     ],
-    related: ["ser-y-estar", "presente-de-indicativo", "articulos", "a1"],
+    related: ["ser-y-estar", "presente-de-indicativo", "articulos", "a1", "ser-estar-y-hay"],
   },
   {
     slug: "estar-gerundio",
@@ -6119,7 +6125,7 @@ const topicInputs: PageInput[] = [
       { question: "¿Qué expresiones de opinión llevan subjuntivo?", answer: "Las que niegan una opinión o una certeza (no creo que, no es verdad que), las de posibilidad y duda (es posible que, dudo que) y las de valoración (es importante que, me parece bien que)." },
       { question: "¿Hay clases interactivas sobre indicativo y subjuntivo?", answer: "Sí. SpanishCue tiene una clase de opinión afirmativa frente a opinión negada, otra de alternancia de indicativo y subjuntivo según postura y otra de concesivas iniciales con aunque + indicativo, con lectura, audio, conversación y escritura." },
     ],
-    related: ["subjuntivo", "oraciones-concesivas", "conectores", "b1"],
+    related: ["subjuntivo", "oraciones-concesivas", "conectores", "b1", "presente-de-subjuntivo"],
   },
   {
     slug: "expresiones-de-tiempo",
@@ -6238,7 +6244,7 @@ const topicInputs: PageInput[] = [
       { question: "¿Cómo se usa llevar + gerundio?", answer: "Expresa cuánto tiempo dura una situación que continúa: llevo dos años estudiando español. Equivale a «estudio español desde hace dos años»." },
       { question: "¿Hay clases interactivas sobre las expresiones de tiempo?", answer: "Sí. SpanishCue tiene una clase de desde y hace para contar cuánto tiempo llevas así, otra de la hora, el día y la fecha y otra para expresar duración y frecuencia en pasado, con lectura, audio, conversación y escritura." },
     ],
-    related: ["adverbios-de-frecuencia", "preterito-perfecto", "estar-gerundio", "a2"],
+    related: ["adverbios-de-frecuencia", "preterito-perfecto", "estar-gerundio", "a2", "la-hora"],
   },
   {
     slug: "oraciones-consecutivas",
@@ -6595,7 +6601,7 @@ const topicInputs: PageInput[] = [
       { question: "¿Se dice «si hubiera sabido, habría venido» o «hubiera venido»?", answer: "Las dos son correctas. «Habría venido» es la forma más clásica en la consecuencia; «hubiera venido» es muy frecuente en la lengua oral. Lo que nunca es correcto es «si habría sabido»." },
       { question: "¿Hay clases interactivas sobre el pluscuamperfecto de subjuntivo?", answer: "Sí. SpanishCue tiene una clase de pluscuamperfecto de subjuntivo para valorar un pasado alternativo, otra de condicional compuesto para explicar lo que habría ocurrido, una de condicionales mixtas y otra de como si + imperfecto y pluscuamperfecto de subjuntivo, con lectura, audio, conversación y escritura." },
     ],
-    related: ["subjuntivo", "condicional", "preterito-pluscuamperfecto", "b2"],
+    related: ["subjuntivo", "condicional", "preterito-pluscuamperfecto", "b2", "oraciones-condicionales"],
   },
   {
     slug: "puntuacion",
@@ -6716,6 +6722,10 @@ const topicInputs: PageInput[] = [
     ],
     related: ["acentuacion", "conectores", "oraciones-de-relativo", "c1"],
   },
+  // Exercise topics added on 2026-12-22, one file per level band.
+  ...temasInicial,
+  ...temasIntermedio,
+  ...temasAvanzado,
 ];
 
 export const eleLevels: ElePage[] = levelInputs.map((page) => ({ ...page, path: `${MATERIAL_ELE_PATH}/${page.slug}` }));
