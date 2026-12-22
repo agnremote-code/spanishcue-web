@@ -15,7 +15,7 @@ import './formatos.css';
 
 export type FormatoNuevo =
   | 'metro' | 'polaroid' | 'puertas' | 'tragamonedas' | 'chat' | 'jenga' | 'linterna' | 'playlist' | 'bingo'
-  | 'stories' | 'rasca' | 'buzon' | 'noticias' | 'estrellas' | 'swipe' | 'pinata' | 'memoria' | 'galleta' | 'chicles' | 'globos' | 'ascensor';
+  | 'stories' | 'rasca' | 'buzon' | 'noticias' | 'estrellas' | 'swipe' | 'pinata' | 'memoria' | 'galleta' | 'chicles' | 'globos' | 'ascensor' | 'pasaporte';
 
 export const FORMATOS_NUEVOS: Record<FormatoNuevo, { label: string; cta: string; ctaEn: string }> = {
   metro: { label: '🚇 Línea de metro', cta: 'Subir al metro', ctaEn: 'Get on the metro' },
@@ -39,6 +39,7 @@ export const FORMATOS_NUEVOS: Record<FormatoNuevo, { label: string; cta: string;
   chicles: { label: '🍬 Máquina de chicles', cta: 'Girar la manija', ctaEn: 'Turn the handle' },
   globos: { label: '🎈 Globos', cta: 'Reventar un globo', ctaEn: 'Pop a balloon' },
   ascensor: { label: '🛗 Ascensor', cta: 'Llamar al ascensor', ctaEn: 'Call the lift' },
+  pasaporte: { label: '🛂 Pasaporte', cta: 'Sellar el pasaporte', ctaEn: 'Stamp the passport' },
 };
 
 type P = { cats: Categoria[]; deck: Deck; level: LevelId };
@@ -923,10 +924,58 @@ function Ascensor({ cats, deck }: P) {
   </div>;
 }
 
+/* 🛂 Pasaporte: an open passport. The left page holds six empty visa boxes, one per topic; press one and a rubber stamp
+   comes down, leaving a slanted ink stamp in that topic's colour. The facing page is the visa itself: the question is
+   printed on it like an entry permit. Same visa again → another question; every stamp stays on the page. */
+const ROT = [-8, 6, -4, 9, -10, 5];
+function Pasaporte({ cats, deck }: P) {
+  const [stamped, setStamped] = useState<number[]>([]);
+  const [open, setOpen] = useState<number | null>(null);
+  const [pressing, setPressing] = useState<number | null>(null);
+  const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  useEffect(() => () => { if (timer.current) clearTimeout(timer.current); }, []);
+  const stamp = (c: number) => {
+    if (pressing !== null) return;
+    if (open === c) { deck.next(c); return; }
+    if (open !== null) deck.next(open);
+    setPressing(c);
+    timer.current = setTimeout(() => { setStamped((s) => (s.includes(c) ? s : [...s, c])); setOpen(c); setPressing(null); }, wait(520));
+  };
+  return <div className="es-game fx-pasaporte">
+    <div className="fx-pass-book">
+      <div className="fx-pass-page is-left">
+        <p className="fx-pass-head" aria-hidden="true"><span>PASAPORTE</span><span>PASSPORT</span></p>
+        <ol className="fx-pass-grid">
+          {cats.map((cat, i) => <li key={i}>
+            <button type="button" className={`fx-pass-slot${stamped.includes(i) ? ' is-stamped' : ''}${open === i ? ' is-open' : ''}${pressing === i ? ' is-pressing' : ''}`} onClick={() => stamp(i)} disabled={pressing !== null}
+              style={{ '--ink': colour(i), '--rot': `${ROT[i % ROT.length]}deg` } as CSSProperties} aria-label={`Visado ${i + 1}`}>
+              <span className="fx-pass-ink" aria-hidden="true"><b>{cat.icon}</b><Text value={cat.title} as="em" /><i>{two(i + 1)} · ES</i></span>
+              <span className="fx-pass-empty"><span aria-hidden="true">{cat.icon}</span><Text value={cat.title} /></span>
+              {pressing === i && <span className="fx-pass-rubber" aria-hidden="true" />}
+            </button>
+          </li>)}
+        </ol>
+      </div>
+      <div className="fx-pass-page is-right" aria-live="polite">
+        {open === null
+          ? <Hint icon="🛂" />
+          : <div className="fx-pass-visa" key={es(deck.question(open))} style={{ '--ink': colour(open) } as CSSProperties}>
+            <p className="fx-pass-visa-head"><span>VISADO · VISA</span><b>{two(open + 1)}</b></p>
+            <p className="fx-tag">{cats[open].icon} <Text value={cats[open].title} /></p>
+            <Text value={deck.question(open)} as="h2" />
+            <Starters items={cats[open].starters} />
+            <div className="fx-actions"><button type="button" className="es-btn" onClick={() => deck.next(open)}><L es="Otra pregunta con este sello" en="Another question with this stamp" /></button></div>
+            <span className="fx-pass-mrz" aria-hidden="true">{'P<ESP<<SPANISHCUE<<<<<<<<<<<<<<<<<<<<<<<<<<<'}</span>
+          </div>}
+      </div>
+    </div>
+  </div>;
+}
+
 const GAMES: Record<FormatoNuevo, (p: P) => React.ReactNode> = {
   metro: Metro, polaroid: Polaroid, puertas: Puertas, tragamonedas: Tragamonedas, chat: Chat, jenga: Jenga, linterna: Linterna,
   playlist: Playlist, bingo: Bingo, stories: Stories, rasca: Rasca, buzon: Buzon, noticias: Noticias, estrellas: Estrellas,
-  swipe: Swipe, pinata: Pinata, memoria: Memoria, galleta: Galleta, chicles: Chicles, globos: Globos, ascensor: Ascensor,
+  swipe: Swipe, pinata: Pinata, memoria: Memoria, galleta: Galleta, chicles: Chicles, globos: Globos, ascensor: Ascensor, pasaporte: Pasaporte,
 };
 
 export function NuevoFormato({ formato, ...p }: P & { formato: FormatoNuevo }) {
