@@ -117,7 +117,6 @@ export default async function AdminBalance({ searchParams }: { searchParams: Pro
             <div className="ab-sections">{plan.sections.map(section => <section key={section.title}><h3>{section.icon} {section.title}</h3><ul>{section.items.map((item, index) => <Line key={index} item={item} />)}</ul></section>)}</div>
             {rated.length > 0 && <details className="ab-raw"><summary>Todos sus temas de gramática ({rated.length})</summary><ul>{rated.map(row => <li key={row.topic.code}>
               <a href={row.topic.path} target="_blank" rel="noopener">{row.topic.level} · {row.topic.title}</a><Bar value={row.score} color={row.score < 50 ? '#ef4444' : row.score < 70 ? '#f59e0b' : '#10b981'} /><b>{row.score} %</b></li>)}</ul></details>}
-            {review.email && <p className="ab-muted">Email: <a href={`mailto:${encodeURIComponent(review.email)}`}>{review.email}</a></p>}
           </div>
         </details>;
       })}</div>
