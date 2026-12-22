@@ -23,6 +23,7 @@ Decisión de Ale (2026-12-22): «Quien deja su email o crea cuenta abre todo 7 d
 - `GET /api/prueba/abrir?c=<token>&returnTo=<clase>`: el enlace de los mails. Abre la prueba en ese navegador y va directo a la clase; un enlace falso o vencido no abre nada.
 - Páginas guardadas en el edge (iguales para todos): `TRIAL_BOOT` marca `html.sc-trial` o `html.sc-trial-ended` desde la cookie legible, y el CSS cambia las ofertas por la barra de prueba.
 - Mails: bienvenida con el botón «Abrir mis 7 días gratis» y la serie que cuenta los días (`docs/newsletter.md`).
+- Dónde se ofrece junto a cada clase (2026-12-22, «CTA que venda»): la tarjeta de la clase al lado del título de las páginas de aterrizaje, la clase destacada, la grabación y la página pública de cada clase PRO llevan a `/prueba?returnTo=<clase>`, que muestra esa clase arriba del formulario. Detalle y estados en `docs/cta-que-venda.md`.
 
 ## Límites aceptados
 

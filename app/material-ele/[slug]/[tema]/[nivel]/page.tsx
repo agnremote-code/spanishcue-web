@@ -1,4 +1,5 @@
 import InlineProOffer from "../../../../marketing/InlineProOffer";
+import { HeroWithClass } from "../../../../marketing/ClassOffer";
 import Link from "next/link";
 import { EleNewsletterInline } from "../../../PopularLinks";
 import { ListoParaClase, Respuesta } from "../../../ListoParaClase";
@@ -6,7 +7,7 @@ import { temaLevelExtractable } from "../../../listo-para-clase";
 import { notFound, permanentRedirect } from "next/navigation";
 import { Breadcrumbs, Faq, GrowthFooter, JsonLd, Section } from "../../../../growth/components";
 import { courseSchema, faqPageSchema, webPageSchema } from "../../../../growth/schema";
-import { EleBuyBand, EleFeaturedLesson, EleLessonGrid, ElePageDates, ElePreviewVideo, EleTopbar, eleLessonCards, eleMetadata, elePreviewLesson, featuredLessonFor, pageImage } from "../../../components";
+import { EleBuyBand, EleFeaturedLesson, EleLessonGrid, ElePageDates, ElePreviewVideo, EleTopbar, eleLessonCards, eleMetadata, elePreviewLesson, featuredLessonFor, heroClassFor, pageImage } from "../../../components";
 import { pageDates } from "../../../indice";
 import { MATERIAL_ELE_PATH, eleLevels, elePageBySlug } from "../../../data";
 import ShareSnippet from "../../../ShareSnippet";
@@ -55,6 +56,7 @@ export default async function TemaLevelRoute({ params }: Props) {
   const dates = pageDates(page.path);
   const extract = temaLevelExtractable(page);
   const preview = elePreviewLesson(page.lessonIds);
+  const heroClass = heroClassFor(page.lessonIds, page.path);
   return (
     <>
       <main className={styles.page} lang="es">
@@ -65,6 +67,7 @@ export default async function TemaLevelRoute({ params }: Props) {
           {rewrite?.artifact ? <JsonLd data={{ "@context": "https://schema.org", "@type": "LearningResource", name: rewrite.artifact.label, url: `https://spanishcue.com${rewrite.artifact.href}`, learningResourceType: rewrite.artifact.resourceType, educationalLevel: page.level, inLanguage: "es", isAccessibleForFree: rewrite.artifact.free, dateModified: dates.dateModified, isPartOf: { "@type": "WebPage", url: `https://spanishcue.com${page.path}` } }} /> : null}
           <EleTopbar current={MATERIAL_ELE_PATH} />
           <Breadcrumbs items={[{ name: "SpanishCue", href: "/" }, { name: "Material ELE", href: MATERIAL_ELE_PATH }, { name: group.label, href: group.path }, { name: page.name, href: page.tema.path }, { name: page.level, href: page.path }]} />
+          <HeroWithClass lesson={heroClass}>
           <section className={styles.hero}>
             <p className={styles.eyebrow}>{group.label} · {page.parent} · {page.level}</p>
             <h1 className={styles.title}>{fill(rewrite?.h1 ?? page.h1)}</h1>
@@ -79,7 +82,8 @@ export default async function TemaLevelRoute({ params }: Props) {
             </div>
             <ElePageDates dates={dates} />
           </section>
-          <InlineProOffer path={page.path} />
+          </HeroWithClass>
+          <InlineProOffer path={page.path} trialReturnTo={heroClass?.lessonPath} />
           {preview ? <ElePreviewVideo lesson={preview} pathname={page.path} /> : null}
           {audios.length ? <EleFreeAudios audios={audios} pathname={page.path} title={audios.length > 1 ? `${audios.length} audios gratis de comprensión auditiva ${page.level}` : `Audio gratis de comprensión auditiva ${page.level}`} intro="Para escuchar ahora, sin registro: el audio, las preguntas con sus respuestas, preguntas para conversar y la transcripción." /> : null}
           {/* 2026-12-22: after listening, the teacher wants the sheet on paper: the PDF door goes right under the audios. */}
@@ -120,7 +124,7 @@ export default async function TemaLevelRoute({ params }: Props) {
             <TemaCards pages={temaLevelPages.filter((other) => other.level === page.level && other.slug !== page.slug).slice(0, 8).map((other) => other.tema)} />
             <TemaGroupCards current={page.group} />
           </Section>
-          <EleBuyBand path={page.path} />
+          <EleBuyBand path={page.path} trialReturnTo={heroClass?.lessonPath} />
         </div>
       </main>
       <GrowthFooter />

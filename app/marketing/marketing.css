@@ -66,6 +66,42 @@ body.has-free-bar .inline-pro-offer{display:flex;align-items:center;justify-cont
 .inline-pro-offer-or{color:#5d6b85;font-size:12px;font-weight:700}
 @media(max-width:760px){body.has-free-bar .inline-pro-offer{flex-direction:column;align-items:stretch}.inline-pro-offer-actions{flex:auto;max-width:none}}
 @media print{.inline-pro-offer{display:none!important}}
+/* 2026-12-22 «CTA que venda» (app/marketing/ClassOffer.tsx): the finished class of the page's own topic, with its cover,
+   beside the title on a desktop and under it on a phone. The page is the same HTML for everyone, so its states are CSS. */
+.class-offer{display:grid;grid-template-columns:112px minmax(0,1fr);gap:10px 14px;align-items:center;margin:0 0 22px;padding:12px;border:1px solid #cfe0f5;border-radius:18px;background:#fff;box-shadow:0 18px 40px -24px rgba(6,21,47,.45);color:#14223d}
+.class-offer-cover{display:block;border-radius:12px;overflow:hidden;line-height:0}
+.class-offer-cover img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+.class-offer-body{display:grid;gap:4px;min-width:0}
+.class-offer-kicker{margin:0;color:#0c7a3e;font-size:11.5px;font-weight:900;letter-spacing:.7px;text-transform:uppercase}
+.class-offer-title{margin:0;font-size:17px;font-weight:850;line-height:1.25;letter-spacing:-.2px}
+.class-offer-lead{margin:0;color:#4a5875;font-size:13.5px;line-height:1.45}
+.class-offer-actions{grid-column:1/-1;display:grid;gap:6px;text-align:center}
+.class-offer a.class-offer-go{display:flex;align-items:center;justify-content:center;min-height:50px;padding:8px 14px;border-radius:12px;background:#0f8f47;color:#fff;font-size:16px;font-weight:850;line-height:1.2;text-decoration:none;box-shadow:0 12px 26px -14px #0f8f47}
+.class-offer a.class-offer-go:hover,.class-offer a.class-offer-go:focus-visible{filter:brightness(1.08)}
+.class-offer-note{margin:0;color:#4a5875;font-size:12.5px;line-height:1.4}
+.class-offer a.class-offer-alt{color:#0b4fae;font-size:13px;font-weight:750}
+/* Every block that sells ONE class on a browsing page is a `class-cta` (this card, the featured class, the caption under
+   its recording). With PRO or a running trial (the free bar is gone) the trial and the pass make no sense there: the
+   button that shows is the one that opens the class itself (`class-cta-open`). Never for a teacher's students. */
+.class-cta .class-cta-open{display:none!important}
+html:not(.sc-student) body:not(.has-free-bar) .class-cta .class-cta-open,html.sc-trial:not(.sc-student) .class-cta .class-cta-open{display:flex!important}
+body:not(.has-free-bar) .class-cta .trial-cta,body:not(.has-free-bar) .class-cta .trial-ended-only{display:none!important}
+@media(min-width:1040px){.hero-with-class{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:30px;align-items:start}.hero-with-class .class-offer{grid-template-columns:minmax(0,1fr);gap:10px;margin:28px 0 0;padding:12px 12px 14px}.hero-with-class .class-offer-body{padding:0 2px}}
+/* Below that width the card goes right after the title and its short answer (the first three children of the hero),
+   before the long description and the hero buttons, so its button is on the first screen of a phone. The hero keeps its
+   place in the HTML (display:contents + order), and the general card that follows would say the offer twice. */
+@media(max-width:1039px){.hero-with-class{display:flex;flex-direction:column;gap:14px;padding:28px 0 24px}.hero-with-class>section{display:contents}.hero-with-class>section>*{order:3}.hero-with-class>section>:nth-child(-n+3){order:1}.hero-with-class>.class-offer{order:2;margin:2px 0}.hero-with-class+.inline-pro-offer{display:none!important}}
+@media(max-width:560px){.hero-with-class .class-offer{grid-template-columns:96px minmax(0,1fr);gap:8px 12px;padding:10px}.hero-with-class .class-offer-lead{display:none}.hero-with-class .class-offer-title{font-size:16px}}
+@media print{.class-offer{display:none!important}}
+/* «CTA que venda» on the public page of a PRO class (app/vista-previa): the way in and the class on screen come on the
+   first screen, before the description. */
+.class-wall-media{margin:0 0 8px;padding:10px;border:1px solid #d8e3f2;border-radius:18px;background:#fff;box-shadow:0 18px 40px -24px rgba(6,21,47,.45)}
+.class-wall-media video,.class-wall-media img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:12px;background:#06152f}
+.class-wall-media figcaption{margin:8px 2px 0;color:#4a5875;font-size:13px;text-align:center}
+a.class-wall-go{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 22px;border-radius:12px;background:#0f8f47;color:#fff!important;font-size:16px;font-weight:850;line-height:1.2;text-decoration:none;box-shadow:0 12px 26px -14px #0f8f47}
+a.class-wall-go:hover,a.class-wall-go:focus-visible{filter:brightness(1.08)}
+.class-wall-note{margin:0;color:#4a5875;font-size:14px;line-height:1.5}
+@media(min-width:1040px){.class-wall-hero{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:32px;align-items:center}.class-wall-media{margin:28px 0 0}}
 /* 2026-12-22: the same US$1 pass card on the screen that follows a PDF download (app/descargas/DownloadSignup.tsx). The column is narrow, so it is always stacked. */
 body.has-free-bar .inline-pro-offer.pdf-next-offer{flex-direction:column;align-items:stretch;gap:12px;margin:6px 0 0;padding:16px 18px}
 .pdf-next-offer h3{margin:0 0 6px;font-size:17px;line-height:1.25}
@@ -120,6 +156,9 @@ html.sc-trial .mk-free-version,html.sc-trial .promo-sticky-bar,html.sc-trial .si
 .trial-ended-note{display:none}
 html.sc-trial-ended .trial-cta{display:none!important}
 html.sc-trial-ended .trial-ended-note{display:block}
+/* The bar's link after the trial («Todo por … al año») is longer: on a narrow phone it keeps the line to itself, so the page
+   is never wider than the screen. */
+@media(max-width:430px){html.sc-trial-ended .mk-free-version b{display:none}}
 /* What takes the first place once the trial is over (for example the pass as the first button of a wall). */
 html:not(.sc-trial-ended) .trial-ended-only{display:none!important}
 /* The trial where a visitor is asked to pay (app/prueba/TrialOfferBlock.tsx): the paywall, prices, the account page. */
@@ -158,4 +197,4 @@ html:not(.sc-trial-ended) .trial-ended-only{display:none!important}
 .trial-opened .trial-opened-links a{color:#0b56c4;font-weight:800;text-decoration:underline;text-underline-offset:3px}
 
 /* A teacher's student (app/marketing/student-view.ts): nothing that leads to a payment, anywhere (Ale, 2026-12-15). */
-html.sc-student .mk-free-version,html.sc-student .promo-sticky-bar,html.sc-student .site-exit,html.sc-student .ficha-pass-bar,html.sc-student .ficha-exit,html.sc-student .end-pro-offer,html.sc-student .inline-pro-offer,html.sc-student .im-discovery,html.sc-student .bauti,html.sc-student .mk-free-finish,html.sc-student .ae-upsell,html.sc-student .day-pass-banner,html.sc-student .checkout-plan-button,html.sc-student a[href^="/pricing"],html.sc-student a[href^="/acceso"],html.sc-student a[href="/pase"],html.sc-student a[href^="/pase?"],html.sc-student a[href^="/pase/"],html.sc-student a[href^="/packs"],html.sc-student .trial-bar,html.sc-student .trial-cta,html.sc-student .trial-ended-note,html.sc-student .trial-ended-only,html.sc-student .trial-offer,html.sc-student .trial-offer-or,html.sc-student .trial-opened,html.sc-student a[href^="/prueba"]{display:none!important}
+html.sc-student .mk-free-version,html.sc-student .promo-sticky-bar,html.sc-student .site-exit,html.sc-student .ficha-pass-bar,html.sc-student .ficha-exit,html.sc-student .end-pro-offer,html.sc-student .inline-pro-offer,html.sc-student .class-offer,html.sc-student .im-discovery,html.sc-student .bauti,html.sc-student .mk-free-finish,html.sc-student .ae-upsell,html.sc-student .day-pass-banner,html.sc-student .checkout-plan-button,html.sc-student a[href^="/pricing"],html.sc-student a[href^="/acceso"],html.sc-student a[href="/pase"],html.sc-student a[href^="/pase?"],html.sc-student a[href^="/pase/"],html.sc-student a[href^="/packs"],html.sc-student .trial-bar,html.sc-student .trial-cta,html.sc-student .trial-ended-note,html.sc-student .trial-ended-only,html.sc-student .class-cta-open,html.sc-student .trial-offer,html.sc-student .trial-offer-or,html.sc-student .trial-opened,html.sc-student a[href^="/prueba"]{display:none!important}

@@ -1,4 +1,5 @@
 import InlineProOffer from "../../../marketing/InlineProOffer";
+import ClassOffer from "../../../marketing/ClassOffer";
 import Link from "next/link";
 import { EleNewsletterInline } from "../../PopularLinks";
 import PdfDoor from "../../../descargas/PdfDoor";
@@ -52,6 +53,9 @@ export default async function GuiaPage({ params }: Props) {
   const page = await guiaWithBody(card);
   const lessons = eleLessonCards(page.lessonIds);
   const freeLesson = lessons.find((lesson) => lesson.free);
+  // «CTA que venda» (2026-12-22): beside the title on a desktop, the first PRO class the guide cites (its author put
+  // the closest one first); its button starts the free trial inside that class.
+  const heroClass = lessons.find((lesson) => !lesson.free);
   const dates = pageDates(page.path);
   const preview = elePreviewLesson(page.lessonIds);
   const respuesta = guiaRespuestas[page.slug];
@@ -80,7 +84,7 @@ export default async function GuiaPage({ params }: Props) {
             <strong>Guía de SpanishCue · {page.h1}</strong><br />
             Más actividades y clases interactivas: spanishcue.com{page.path}
           </p>
-          <section className={gd.hero}>
+          <section className={heroClass ? `${gd.hero} ${gd.heroSplit}` : gd.hero}>
             <div className={gd.heroInner}>
             <p className={gd.kicker}>{page.kicker}</p>
             <h1 className={styles.title}>{page.h1}</h1>
@@ -100,6 +104,7 @@ export default async function GuiaPage({ params }: Props) {
             <ElePageDates dates={dates} byline />
             <CatalogFact className={gd.lead} />
             </div>
+            {heroClass ? <ClassOffer lesson={heroClass} placement="guide_hero_class" /> : null}
           </section>
           {/* 2026-12-22: where the PDF is this guide on paper (Navidad, Reyes, año nuevo) the email form takes the slot under
               the hero and the US$1 pass comes after the email; the other guides keep the pass card here and the PDF at the end. */}
@@ -192,7 +197,7 @@ export default async function GuiaPage({ params }: Props) {
               <h2>Sigue con</h2>
               <EleTopicCards slugs={page.related} />
             </article>
-            <EleBuyBand path={page.path} />
+            <EleBuyBand path={page.path} trialReturnTo={heroClass?.lessonPath} />
           </div>
           </div>
           </div>

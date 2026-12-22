@@ -1,10 +1,11 @@
 import InlineProOffer from "../marketing/InlineProOffer";
+import { HeroWithClass } from "../marketing/ClassOffer";
 import { ListoParaClase, Respuesta } from "./ListoParaClase";
 import type { Extractable } from "./listo-para-clase";
 import Link from "next/link";
 import { Breadcrumbs, Faq, GrowthFooter, JsonLd, Section } from "../growth/components";
 import { faqPageSchema, learningResourceSchema, webPageSchema } from "../growth/schema";
-import { EleBuyBand, EleFeaturedLesson, EleLessonGrid, ElePageDates, EleTopbar, eleLessonCards, featuredLessonFor } from "./components";
+import { EleBuyBand, EleFeaturedLesson, EleLessonGrid, ElePageDates, EleTopbar, eleLessonCards, featuredLessonFor, heroClassFor } from "./components";
 import { pageDates } from "./indice";
 import { ACTIVIDADES_PATH, MATERIAL_ELE_PATH } from "./actividades";
 import type { ElePage } from "./data";
@@ -26,6 +27,7 @@ export function BancoFrame({ path, title, description, h1, level, kicker, parent
   const lessons = eleLessonCards(parent.lessonIds);
   const featured = featuredLessonFor(parent.lessonIds, path);
   const freeLesson = lessons.find((lesson) => lesson.free);
+  const heroClass = heroClassFor(parent.lessonIds, path);
   return (
     <>
       <main className={styles.page} lang="es">
@@ -39,6 +41,7 @@ export function BancoFrame({ path, title, description, h1, level, kicker, parent
             <strong>Ficha de SpanishCue · {kicker}</strong><br />
             Más material: spanishcue.com{path}
           </p>
+          <HeroWithClass lesson={heroClass}>
           <section className={styles.hero}>
             <p className={styles.eyebrow}>{kicker} · {level}</p>
             <h1 className={styles.title}>{h1}</h1>
@@ -51,7 +54,8 @@ export function BancoFrame({ path, title, description, h1, level, kicker, parent
               {freeLesson ? <Link className={styles.secondaryButton} href={freeLesson.href}>Clase gratis: {freeLesson.title}</Link> : null}
             </div>
           </section>
-          <InlineProOffer path={path} />
+          </HeroWithClass>
+          <InlineProOffer path={path} trialReturnTo={heroClass?.lessonPath} />
           {children}
           {featured ? <div className={print.noPrint}><EleFeaturedLesson lesson={featured} /></div> : null}
           {lessons.length ? (
@@ -63,7 +67,7 @@ export function BancoFrame({ path, title, description, h1, level, kicker, parent
           {extract ? <ListoParaClase lines={extract.listo} path={path} /> : null}
           <div className={print.noPrint}><Section title="Compartir"><ShareSnippet path={path} title={h1} description={description} /></Section></div>
           <Section title="Preguntas frecuentes"><Faq items={faq} /></Section>
-          <div className={print.noPrint}><EleBuyBand path={path} /></div>
+          <div className={print.noPrint}><EleBuyBand path={path} trialReturnTo={heroClass?.lessonPath} /></div>
         </div>
       </main>
       <GrowthFooter />

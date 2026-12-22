@@ -20,3 +20,13 @@
 .pase-page .trial-opened-links{display:grid;gap:8px;margin-top:14px!important}
 .pase-page .trial-opened-links a{color:#67dcff;font-weight:850;text-decoration:none}
 .pase-page .trial-opened-links a:first-child{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;border-radius:999px;background:#f5c43b;color:#1d1600}
+/* «CTA que venda» (2026-12-22): the class a teacher chose on the page that sent them here, above the form. With it the
+   page is one step (title, class, form): the long description moves under the form, so the email box is on the first
+   screen of a laptop and of a phone. Only the order on screen changes, not the HTML. */
+.trial-wanted{display:flex;align-items:center;gap:14px;margin:0 0 12px;padding:10px 12px;border:1px solid rgba(255,255,255,.3);border-radius:14px;background:rgba(255,255,255,.1);color:#fff;font-size:15px;line-height:1.45;text-align:left}
+.trial-wanted img{flex:none;width:112px;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:10px}
+.pase-page .prueba-hero-class{display:flex;flex-direction:column;padding-top:clamp(26px,4vw,52px)}
+.pase-page .prueba-hero-class h1{order:1;margin-bottom:0;font-size:clamp(30px,4.4vw,54px);letter-spacing:-2px}
+.pase-page .prueba-hero-class .prueba-cta{order:2;margin:22px auto 0}
+.pase-page .prueba-hero-class>p{order:3;margin-top:26px;font-size:16px}
+@media(max-width:560px){.trial-wanted{gap:10px;padding:8px 10px;font-size:14px;line-height:1.4}.trial-wanted img{width:84px}}

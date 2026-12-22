@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { freeFichaAnchor, sampleFichaAnchor } from "../../material-ele/anchors";
 import { notFound } from "next/navigation";
@@ -12,7 +13,8 @@ import { Respuesta } from "../../material-ele/ListoParaClase";
 import { recursoPathForLesson } from "../../resource-seo";
 import { packIdForLesson, packLevelFromId, packPath, packPriceLabel } from "../../lesson-packs";
 import { monthlyLabel, passLabel, previewAnswer, previewCourseSchema, previewDescription, previewExamples, previewLesson, previewLessons, previewLevel } from "../data";
-import TrialLink from "../../prueba/TrialLink";
+import TrialLink, { CtaLink } from "../../prueba/TrialLink";
+import { previewVideo } from "../../conversation-preview-videos";
 import { TRIAL_DAYS } from "../../prueba/trial";
 import styles from "../../growth/growth.module.css";
 
@@ -41,6 +43,9 @@ export default async function VistaPreviaPage({ params }: Props) {
   // «El pack de su nivel» (Ale, 2026-12-03): a PRO grammar class also opens with its level pack.
   const packLevel = packLevelFromId(packIdForLesson(lesson.id));
   const crumbs = [{ name: "SpanishCue", href: "/" }, { name: "Clases", href: "/recursos" }, { name: lesson.title, href: path }];
+  const trialHref = `/prueba?returnTo=${encodeURIComponent(path)}`;
+  const video = previewVideo(lesson.id);
+  const onScreen = `La clase «${lesson.title}» (${level}) en pantalla`;
   return (
     <>
       <main className={styles.page} lang="es">
@@ -50,11 +55,28 @@ export default async function VistaPreviaPage({ params }: Props) {
           <EleTopbar />
           <Breadcrumbs items={crumbs} />
           <div data-vista-publica>
-            <section className={styles.hero}>
-              <p className={styles.eyebrow}>{lesson.category} · {level} · {lesson.duration}</p>
-              <h1 className={styles.title}>{lesson.title}</h1>
-              <Respuesta text={previewAnswer(lesson)} />
-            </section>
+            {/* «CTA que venda» (Ale, 2026-12-22): this is the page where a teacher decides, and the only buttons were under
+                the description. The way in (free trial inside THIS class, pass second) and the class on screen (its
+                recording or its cover) are now on the first screen; the wall below keeps every option. */}
+            <div className="class-wall-hero">
+              <section className={styles.hero}>
+                <p className={styles.eyebrow}>{lesson.category} · {level} · {lesson.duration}</p>
+                <h1 className={styles.title}>{lesson.title}</h1>
+                <Respuesta text={previewAnswer(lesson)} />
+                <div className={styles.heroActions}>
+                  <TrialLink className="class-wall-go trial-cta" href={trialHref} placement="preview_hero_trial">Abrir la clase entera gratis →</TrialLink>
+                  <CtaLink className={`${styles.secondaryButton} trial-cta`} href="/pase" placement="preview_hero_pass" ctaType="day_pass">Abrirla ya con el pase de 24 h ({passLabel})</CtaLink>
+                  <CtaLink className="class-wall-go trial-ended-only" href="/pase" placement="preview_hero_pass" ctaType="day_pass">Abrir la clase con el pase de 24 h ({passLabel}) →</CtaLink>
+                </div>
+                <p className="class-wall-note trial-cta">{TRIAL_DAYS} días gratis con esta clase y todas las demás. Sin tarjeta: solo pide tu email, no se renueva y no se cobra nada.</p>
+              </section>
+              <figure className="class-wall-media">
+                {video
+                  ? <video src={video} poster={lesson.image} controls muted playsInline preload="none" width={720} height={450} aria-label={onScreen} />
+                  : <Image src={lesson.image} alt={onScreen} width={720} height={450} sizes="(max-width: 1039px) 92vw, 400px" priority />}
+                <figcaption>{video ? "Grabación de la clase, tal como se ve en pantalla." : "Así se ve la clase en pantalla."}</figcaption>
+              </figure>
+            </div>
             <Section id="clase" title="La clase">
               <dl>
                 <dt><strong>Enunciado</strong></dt><dd>{lesson.subtitle}</dd>
@@ -85,7 +107,7 @@ export default async function VistaPreviaPage({ params }: Props) {
             <p className={`${styles.sectionIntro} trial-ended-note`}>Tu prueba gratis de {TRIAL_DAYS} días ya terminó.</p>
             <p className={styles.sectionIntro}>La clase completa, con toda la teoría, la práctica con corrección, el audio y la conversación, se abre con una cuenta PRO ({monthlyLabel}) o con el pase de 24 horas ({passLabel}).</p>
             <div className={styles.heroActions}>
-              <TrialLink className={`${styles.primaryButton} trial-cta`} href={`/prueba?returnTo=${encodeURIComponent(path)}`} placement="preview_wall_trial">Probar {TRIAL_DAYS} días gratis, sin tarjeta</TrialLink>
+              <TrialLink className={`${styles.primaryButton} trial-cta`} href={trialHref} placement="preview_wall_trial">Probar {TRIAL_DAYS} días gratis, sin tarjeta</TrialLink>
               <Link className={`${styles.secondaryButton} trial-cta`} href="/pase">Abrir con el pase de 24 h ({passLabel})</Link>
               <Link className={`${styles.primaryButton} trial-ended-only`} href="/pase">Abrir con el pase de 24 h ({passLabel})</Link>
               {packLevel ? <Link className={styles.secondaryButton} href={packPath(packLevel)} data-pack-offer={packLevel}>{`Pack de gramática ${packLevel}: todas las clases del nivel (${packPriceLabel()})`}</Link> : null}

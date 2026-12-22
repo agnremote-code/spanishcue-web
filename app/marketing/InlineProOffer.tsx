@@ -5,6 +5,7 @@ import { lessonCards } from "../growth/lessons";
 import { DAY_PASS_CENTS, DAY_PASS_HOURS, SITE_CLASS_COUNT, annualCentsAt, dollars, usd } from "../site-facts";
 import { demandForPath, demandLessons, grammarClassCount, wantsTopicPdf, type Demand } from "./demand";
 import TrialLink from "../prueba/TrialLink";
+import { classTrialHref } from "./ClassOffer";
 import { TRIAL_DAYS } from "../prueba/trial";
 
 /**
@@ -24,8 +25,11 @@ import { TRIAL_DAYS } from "../prueba/trial";
  * 2026-12-22 («7 días gratis sin tarjeta», app/prueba/trial.ts): the free trial is the first button and the pass
  * stays under it. The page is the same HTML for everyone, so the trial parts carry `trial-cta` (hidden once this
  * browser has or had a trial) and the pass sentence returns with `trial-ended-only`. Placement <placement>_trial.
+ *
+ * 2026-12-22 («CTA que venda»): `trialReturnTo` is the class of the page's own topic (the one in the card beside the
+ * title, ./ClassOffer.tsx), so the email of the trial ends inside that class instead of on the home page.
  */
-export default function InlineProOffer({ topic, locale = "es", path }: { topic?: string; locale?: "es" | "en"; path?: string }) {
+export default function InlineProOffer({ topic, locale = "es", path, trialReturnTo }: { topic?: string; locale?: "es" | "en"; path?: string; trialReturnTo?: string | null }) {
   const annual = annualCentsAt();
   const es = locale === "es";
   const demand = path ? demandForPath(path) : undefined;
@@ -52,7 +56,7 @@ export default function InlineProOffer({ topic, locale = "es", path }: { topic?:
       </ul> : null}
     </div>
     <div className="inline-pro-offer-actions">
-      <TrialLink className="inline-pro-offer-trial trial-cta" href="/prueba" placement={`${placement}_trial`}>{es ? `Probar ${TRIAL_DAYS} días gratis, sin tarjeta` : `Try ${TRIAL_DAYS} days free, no card`}</TrialLink>
+      <TrialLink className="inline-pro-offer-trial trial-cta" href={classTrialHref(trialReturnTo)} placement={`${placement}_trial`}>{es ? `Probar ${TRIAL_DAYS} días gratis, sin tarjeta` : `Try ${TRIAL_DAYS} days free, no card`}</TrialLink>
       <span className="inline-pro-offer-or trial-cta">{es ? "o sin dejar tu email" : "or without leaving your email"}</span>
       {/* No request headers: these pages are prerendered. After paying, /pro/claim binds the pass to the account (or creates it). */}
       <CheckoutButton signedIn={false} returnTo="/pase/gracias" only="daypass" inlineConsent placement={placement} label={copy ? copy.button : es ? `Abrir todo ${DAY_PASS_HOURS} h · ${dollars(DAY_PASS_CENTS)} · sin suscripción` : `Open everything ${DAY_PASS_HOURS} h · ${dollars(DAY_PASS_CENTS, "en")} · no subscription`} />

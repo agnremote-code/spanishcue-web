@@ -1,4 +1,4 @@
-import { ANNUAL_CENTS, MONTHLY_CENTS, annualCentsAt, usd } from "../site-facts";
+import { ANNUAL_CENTS, DAY_PASS_CENTS, DAY_PASS_HOURS, MONTHLY_CENTS, annualCentsAt, usd } from "../site-facts";
 import type { Metadata } from "next";
 import Image from "next/image";
 import { preload } from "react-dom";
@@ -17,6 +17,9 @@ import { MATERIAL_ELE_PATH, eleLevels, eleTopics, elePageBySlug, type EleActivit
 import { actividadPathByName } from "./actividades";
 import { promoWeekActive } from "../promo-config";
 import { demandForPath, demandLessons, type Demand } from "../marketing/demand";
+import { classTrialHref } from "../marketing/ClassOffer";
+import TrialLink, { CtaLink } from "../prueba/TrialLink";
+import { TRIAL_DAYS } from "../prueba/trial";
 import styles from "../growth/growth.module.css";
 import grammar from "../growth/grammar.module.css";
 import ele from "./material-ele.module.css";
@@ -62,11 +65,15 @@ export function ElePreviewVideo({ lesson, pathname }: { lesson: NonNullable<Retu
   // The poster is usually the page's LCP: let the browser fetch it from the <head> with high priority.
   preload(lesson.image, { as: "image", fetchPriority: "high" });
   return (
-    <figure className={ele.preview}>
+    <figure className={`${ele.preview} class-cta`}>
       <JsonLd data={videoObjectSchema({ name, description, thumbnail: lesson.image, contentPath: lesson.video, uploadDate: lesson.addedAt, pathname })} />
       <video src={lesson.video} poster={lesson.image} controls muted playsInline preload="none" width={720} height={450} aria-label={name} />
       <figcaption>
         <strong>{name}</strong> · {lesson.level} · {lesson.free ? "GRATIS" : "PRO"}. <Link href={lesson.href}>{lesson.free ? "Abrir la clase" : "Ver qué incluye"}</Link>
+        {/* «CTA que venda» (2026-12-22): the recording is the moment a teacher wants the class, so the way in is right under it. */}
+        {lesson.free ? null : <TrialLink className={`${ele.previewGo} trial-cta`} href={classTrialHref(lesson.lessonPath)} placement="preview_video_trial">Abrir esta clase gratis →</TrialLink>}
+        {lesson.free ? null : <CtaLink className={`${ele.previewGo} trial-ended-only`} href="/pase" placement="preview_video_pass" ctaType="day_pass">{`Abrir esta clase con el pase de ${DAY_PASS_HOURS} h · ${usd(DAY_PASS_CENTS, "es")} →`}</CtaLink>}
+        {lesson.free || !lesson.lessonPath ? null : <CtaLink className={`${ele.previewGo} class-cta-open`} href={lesson.lessonPath} placement="preview_video_open" ctaType="view_lesson">Abrir la clase →</CtaLink>}
       </figcaption>
     </figure>
   );
@@ -234,12 +241,34 @@ export function featuredLessonFor(ids: readonly number[], path: string): LessonC
   return eleLessonCards(pool).find((card) => !card.free) ?? eleLessonCards(pool)[0];
 }
 
+/** 3D worlds are an extra, never the first thing a landing page sells (owner, 2026-12-21: teachers open grammar and listening). */
+const worldIds = new Set(catalogLessons.filter((lesson) => lesson.conversationMode === "play" || /(^|[^A-Za-z0-9])3D([^A-Za-z0-9]|$)/.test(lesson.tag ?? "")).map((lesson) => lesson.id));
+const oneLevel = (card: LessonCardData) => !/[–-]/.test(card.level);
+
+/**
+ * «CTA que venda» (2026-12-22): the class a landing page shows beside its title (app/marketing/ClassOffer.tsx). It is
+ * what the teacher searched for: a listening class on a listening page, a conversation class on a conversation page,
+ * a grammar class everywhere else; of the page's own classes, a PRO one (its button starts the free trial inside that
+ * class), a classic one before a 3D world, and one made for a single level before one that covers them all. A page
+ * without such a class falls back to its featured class, and only a page without PRO classes shows a free one.
+ */
+export function heroClassFor(ids: readonly number[], path: string): LessonCardData | undefined {
+  const cards = eleLessonCards(ids);
+  const featured = featuredLessonFor(ids, path);
+  const pro = cards.filter((card) => !card.free);
+  const classic = pro.filter((card) => !worldIds.has(card.id));
+  const demand = demandForPath(path);
+  const kind = demand === "escucha" ? "Escucha" : demand === "conversacion" ? "Conversación" : demand ? undefined : "Gramática";
+  const ofKind = classic.filter((card) => card.category === kind);
+  return ofKind.find(oneLevel) ?? ofKind[0] ?? classic[0] ?? (featured && !featured.free ? featured : undefined) ?? pro[0] ?? featured ?? cards[0];
+}
+
 const CONVERSATION_CLASS_STEPS = ["Situación", "Elegir qué decir", "Escuchar", "Conversar", "Cerrar"];
 
 export function EleFeaturedLesson({ lesson }: { lesson: LessonCardData }) {
   const grammarClass = categoryLabel.get(lesson.id) === "Gramática";
   return (
-    <section className={ele.featured} aria-label="Clase completa lista para dar">
+    <section className={`${ele.featured} class-cta`} aria-label="Clase completa lista para dar">
       <Link href={lesson.href}>
         <Image src={lesson.image} alt={`Pantalla de la clase de español «${lesson.title}» (${lesson.level}) lista para compartir en videollamada`} width={720} height={450} sizes="(max-width: 760px) 92vw, 45vw" />
       </Link>
@@ -253,13 +282,23 @@ export function EleFeaturedLesson({ lesson }: { lesson: LessonCardData }) {
           {lesson.free ? (
             <Link className={styles.primaryButton} href={lesson.href}>Abrir la clase gratis</Link>
           ) : (
-            <>
-              <Link className={ele.buyButton} href={PRICING_PATH}>{promoWeekActive() ? `${PROMO_LABEL} →` : `Desbloquear · ${PRICE_LABEL}`}</Link>
+            promoWeekActive() ? <>
+              <Link className={ele.buyButton} href={PRICING_PATH}>{`${PROMO_LABEL} →`}</Link>
               <Link className={styles.secondaryButton} href={lesson.href}>Ver qué incluye</Link>
+            </> : <>
+              {/* «CTA que venda» (2026-12-22): the button opens THIS class with the free trial (the email is the only
+                  step); once the trial is over the US$1 pass takes its place, and with PRO or a running trial the
+                  class just opens (`class-cta`, app/marketing/marketing.css). */}
+              <TrialLink className={`${ele.buyButton} trial-cta`} href={classTrialHref(lesson.lessonPath)} placement="featured_class_trial">Abrir esta clase gratis →</TrialLink>
+              <CtaLink className={`${ele.buyButton} trial-ended-only`} href="/pase" placement="featured_class_pass" ctaType="day_pass">{`Abrir con el pase de ${DAY_PASS_HOURS} h · ${usd(DAY_PASS_CENTS, "es")} →`}</CtaLink>
+              {lesson.lessonPath ? <CtaLink className={`${ele.buyButton} class-cta-open`} href={lesson.lessonPath} placement="featured_class_open" ctaType="view_lesson">Abrir la clase →</CtaLink> : null}
+              <Link className={styles.secondaryButton} href={lesson.href}>Ver qué incluye</Link>
+              <CtaLink className={styles.secondaryButton} href={PRICING_PATH} placement="featured_class_plans" ctaType="buy">{`Suscribirme · ${PRICE_LABEL}`}</CtaLink>
             </>
           )}
         </div>
         {!lesson.free && promoWeekActive() ? <p className={ele.promoNote}>{PROMO_NOTE}</p> : null}
+        {!lesson.free && !promoWeekActive() ? <p className={`${ele.promoNote} trial-cta`}>{TRIAL_DAYS} días gratis con esta clase y todas las demás. Sin tarjeta: solo pide tu email y no se renueva.</p> : null}
       </div>
     </section>
   );
@@ -271,25 +310,32 @@ const BUY_BAND_LEAD: Record<Demand, string> = {
   fiestas: "Navidad y Nochevieja en 3D, conversación para todo el año, comprensión auditiva y gramática de A1 a C2.",
 };
 
-/** `path` (2026-12-15) leads the band with what the visitor searched for; without it the band stays as before. */
-export function EleBuyBand({ path }: { path?: string } = {}) {
+/**
+ * `path` (2026-12-15) leads the band with what the visitor searched for; without it the band stays as before.
+ * «CTA que venda» (2026-12-22): the band asked a cold visitor for the annual plan and offered «una clase gratis» when
+ * the free trial already opens every class with an email. Its main button is now the trial (inside the class of the
+ * page where `trialReturnTo` is given); the annual plan stays next to it and becomes the main button again while a
+ * trial runs and after it ends (`bandPay`), and the one-click annual checkout is right below (EndProOffer).
+ */
+export function EleBuyBand({ path, trialReturnTo }: { path?: string; trialReturnTo?: string | null } = {}) {
   const promo = promoWeekActive();
   const demand = path ? demandForPath(path) : undefined;
   return (
-    <section className={styles.ctaBand} aria-label="Suscribirse a SpanishCue PRO">
+    <section className={`${styles.ctaBand} class-cta`} aria-label="Suscribirse a SpanishCue PRO">
       <h2>{promo ? "Todas las clases, todos los niveles: tus primeros 10 días por US$0,99." : `Todas las clases, todos los niveles, ${PRICE_LABEL}.`}</h2>
-      <p>{demand ? BUY_BAND_LEAD[demand] : "Gramática de A1 a C2, mundos 3D de conversación, comprensión auditiva y seguimiento de cada alumno."} {promo ? `${PROMO_NOTE}.` : "Pruebas gratis las clases marcadas GRATIS y te suscribes cuando quieras. Puedes cancelar cuando quieras."}</p>
+      <p>{demand ? BUY_BAND_LEAD[demand] : "Gramática de A1 a C2, mundos 3D de conversación, comprensión auditiva y seguimiento de cada alumno."} {promo ? `${PROMO_NOTE}.` : <><span className="trial-cta">{`Pruébalas ${TRIAL_DAYS} días gratis, sin tarjeta: solo pide tu email. `}</span>Te suscribes cuando quieras y puedes cancelar cuando quieras.</>}</p>
       <div className={styles.heroActions}>
         {promo ? (
           <Link className={ele.buyButton} href={PRICING_PATH}>{`${PROMO_LABEL} →`}</Link>
         ) : (
           <>
-            {/* Fórmula 60 d paso 9: the main button goes to the annual plan (featured plan); monthly stays one click away. */}
-            <Link className={ele.buyButton} href={`${PRICING_PATH}#anual`}>{`Plan anual · ${usd(annualCentsAt(), "es")} (${usd(Math.round(annualCentsAt() / 12), "es")}/mes)`}</Link>
-            <Link className={styles.secondaryButton} href={PRICING_PATH}>{`Mensual · ${PRICE_LABEL}`}</Link>
+            <TrialLink className={`${ele.buyButton} trial-cta`} href={classTrialHref(trialReturnTo)} placement="buy_band_trial">{`Probar todas las clases ${TRIAL_DAYS} días gratis →`}</TrialLink>
+            {/* Fórmula 60 d paso 9: the annual plan is the featured plan; monthly stays one click away. */}
+            <CtaLink className={`${styles.secondaryButton} ${ele.bandPay}`} href={`${PRICING_PATH}#anual`} placement="buy_band_annual" ctaType="buy">{`Plan anual · ${usd(annualCentsAt(), "es")} (${usd(Math.round(annualCentsAt() / 12), "es")}/mes)`}</CtaLink>
+            <CtaLink className={styles.secondaryButton} href={PRICING_PATH} placement="buy_band_monthly" ctaType="buy">{`Mensual · ${PRICE_LABEL}`}</CtaLink>
           </>
         )}
-        <Link className={styles.secondaryButton} href={FREE_CLASS_PATH}>Probar una clase gratis</Link>
+        {promo ? <Link className={styles.secondaryButton} href={FREE_CLASS_PATH}>Probar una clase gratis</Link> : null}
       </div>
     </section>
   );
