@@ -370,6 +370,26 @@
     {
       "path": "app/prueba/TrialOpened.tsx",
       "kind": "english-added",
+      "text": "1 day"
+    },
+    {
+      "path": "app/prueba/TrialOpened.tsx",
+      "kind": "english-added",
+      "text": "${days} days"
+    },
+    {
+      "path": "app/prueba/TrialOpened.tsx",
+      "kind": "english-added",
+      "text": "They are open in this browser; on another device, leave this same email and they open there too. "
+    },
+    {
+      "path": "app/prueba/TrialOpened.tsx",
+      "kind": "english-added",
+      "text": "They are open in this browser, and the email we sent opens them on another device. "
+    },
+    {
+      "path": "app/prueba/TrialOpened.tsx",
+      "kind": "english-added",
       "text": "We emailed you the link to your ${TRIAL_DAYS} free days"
     },
     {
@@ -400,12 +420,22 @@
     {
       "path": "app/prueba/TrialOpened.tsx",
       "kind": "english-added",
-      "text": "Done! All ${SITE_CLASS_COUNT} lessons are open for ${TRIAL_DAYS} days"
+      "text": "${also ? \"You also have\" : \"Done! You have\"} all ${SITE_CLASS_COUNT} lessons open for ${span}"
     },
     {
       "path": "app/prueba/TrialOpened.tsx",
       "kind": "english-added",
-      "text": "Free, no card${until ? `, until ${until}` : \"\"}. Complete lessons to screen-share: explanation, audio, self-correcting practice and conversation. They are open in this browser, and the email we sent opens them on another device. When it ends you go back to the free plan."
+      "text": "You also have"
+    },
+    {
+      "path": "app/prueba/TrialOpened.tsx",
+      "kind": "english-added",
+      "text": "Done! You have"
+    },
+    {
+      "path": "app/prueba/TrialOpened.tsx",
+      "kind": "english-added",
+      "text": "Free, no card${until ? `, until ${until}` : \"\"}. Complete lessons to screen-share: explanation, audio, self-correcting practice and conversation. ${where}When it ends you go back to the free plan."
     },
     {
       "path": "app/prueba/TrialOpened.tsx",
@@ -455,6 +485,11 @@
     {
       "path": "app/prueba/TrialSignup.tsx",
       "kind": "english-added",
+      "text": "Already getting our emails? Leave that same email and everything is open until ${listUntil}."
+    },
+    {
+      "path": "app/prueba/TrialSignup.tsx",
+      "kind": "english-added",
       "text": "Website"
     },
     {
@@ -476,6 +511,11 @@
       "path": "app/prueba/TrialSignup.tsx",
       "kind": "english-added",
       "text": "Opening…"
+    },
+    {
+      "path": "app/prueba/TrialSignup.tsx",
+      "kind": "english-added",
+      "text": "Open every lesson for free"
     },
     {
       "path": "app/prueba/TrialSignup.tsx",

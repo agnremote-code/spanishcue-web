@@ -10,9 +10,10 @@ import TrialOpened, { type TrialAnswer } from "./TrialOpened";
 /**
  * /prueba for a visitor without a session: the email opens the 7 days at once in this browser (same endpoint and
  * consent as the PDF door and the gift class; the API sets the signed cookie). With `returnTo` (the PRO class whose
- * wall sent the visitor here) the class opens right after.
+ * wall sent the visitor here) the class opens right after. `listUntil` (the link of the mail to the list from before
+ * the trial, while its window runs: ./trial.ts) says until when that same email opens everything.
  */
-export default function TrialSignup({ returnTo, locale = "es", source = "/prueba" }: { returnTo?: string; locale?: "es" | "en"; source?: string }) {
+export default function TrialSignup({ returnTo, locale = "es", source = "/prueba", listUntil = "" }: { returnTo?: string; locale?: "es" | "en"; source?: string; listUntil?: string }) {
   const es = locale === "es";
   const [state, setState] = useState<"idle" | "sending" | "done">("idle");
   const [answer, setAnswer] = useState<TrialAnswer>(null);
@@ -56,11 +57,12 @@ export default function TrialSignup({ returnTo, locale = "es", source = "/prueba
   }
   return (
     <form className="trial-form" onSubmit={submit}>
+      {listUntil && <p className="trial-form-note" data-trial-list>{es ? `¿Ya recibías nuestros emails? Deja ese mismo email y tienes todo abierto hasta el ${listUntil}.` : `Already getting our emails? Leave that same email and everything is open until ${listUntil}.`}</p>}
       <label className="trial-form-honeypot" aria-hidden="true">{es ? "Sitio web" : "Website"}<input name="website" tabIndex={-1} autoComplete="off" /></label>
       <input className="trial-form-input" type="email" name="email" required maxLength={254} autoComplete="email" placeholder={es ? "tu@email.com" : "you@email.com"} aria-label={es ? "Tu email" : "Your email"} />
       <label className="trial-form-consent"><input type="checkbox" name="consent" required />{es ? "Quiero recibir la newsletter de SpanishCue con ideas para mis clases de ELE. Puedo darme de baja cuando quiera." : "I want the SpanishCue newsletter with ideas for my Spanish lessons. I can unsubscribe at any time."}</label>
       {error && <p className="trial-form-error" role="alert">{error}</p>}
-      <button className="trial-form-submit" type="submit" disabled={state === "sending"}>{state === "sending" ? (es ? "Abriendo…" : "Opening…") : (es ? `Abrir todo ${TRIAL_DAYS} días gratis` : `Open everything free for ${TRIAL_DAYS} days`)}</button>
+      <button className="trial-form-submit" type="submit" disabled={state === "sending"}>{state === "sending" ? (es ? "Abriendo…" : "Opening…") : listUntil ? (es ? "Abrir todas las clases gratis" : "Open every lesson for free") : (es ? `Abrir todo ${TRIAL_DAYS} días gratis` : `Open everything free for ${TRIAL_DAYS} days`)}</button>
       <p className="trial-form-note">{es ? "Sin tarjeta. No se renueva ni se cobra nada: al terminar vuelves al plan gratis." : "No card. Nothing renews and nothing is charged: when it ends you go back to the free plan."}</p>
     </form>
   );

@@ -10,7 +10,7 @@ import TrialActivate from "./TrialActivate";
 import TrialSignup from "./TrialSignup";
 import TrialOpened from "./TrialOpened";
 import { trialOffer, type TrialOffer } from "./state";
-import { TRIAL_DAYS } from "./trial";
+import { LIST_TRIAL_END_SECONDS, TRIAL_DAYS, listTrialRunning, trialEndLabel } from "./trial";
 import "./prueba.css";
 
 export const dynamic = "force-dynamic";
@@ -34,7 +34,7 @@ type State = TrialOffer["state"];
  * shows its end; an ended one says so and shows the ways to continue. `returnTo` is the PRO class whose wall sent
  * the visitor here: it opens as soon as the trial does.
  */
-export default async function TrialPage({ searchParams }: { searchParams: Promise<{ returnTo?: string; estado?: string }> }) {
+export default async function TrialPage({ searchParams }: { searchParams: Promise<{ returnTo?: string; estado?: string; lista?: string }> }) {
   const [requestHeaders, params] = await Promise.all([headers(), searchParams]);
   const locale = localeFromHeaders(requestHeaders) === "en" ? "en" : "es";
   const es = locale === "es";
@@ -43,6 +43,11 @@ export default async function TrialPage({ searchParams }: { searchParams: Promis
   const state: State = offer.state;
   const endsAt = offer.state === "active" || offer.state === "ended" ? offer.endsAt : null;
   const brokenLink = params.estado === "enlace" && state === "signup";
+  // The mail that announces the trial to the list from before it existed links here with `?lista=1`: while that
+  // window runs (./trial.ts), the page says until when their same email opens everything, and the form is there
+  // also where this browser or this account already used a trial (the window opens for that email all the same).
+  const listForm = Boolean(params.lista) && listTrialRunning() && (state === "signup" || state === "ended");
+  const listUntil = listForm ? trialEndLabel(LIST_TRIAL_END_SECONDS, locale, "Europe/Madrid") : "";
   const monthly = usd(MONTHLY_CENTS, locale);
   const annual = usd(ANNUAL_CENTS, locale);
   const perMonth = usd(Math.round(ANNUAL_CENTS / 12), locale);
@@ -59,16 +64,16 @@ export default async function TrialPage({ searchParams }: { searchParams: Promis
           <p className="trial-opened-title">{es ? "Tu cuenta ya tiene PRO" : "Your account already has PRO"}</p>
           <p className="trial-opened-links"><Link href="/">{es ? "Abrir mi biblioteca →" : "Open my library →"}</Link></p>
         </div>}
-        {state === "active" && endsAt && <TrialOpened trial={{ endsAt, state: "active" }} locale={locale} returnTo={returnTo} placement="trial_page" lead={es ? "Tu prueba gratis está activa" : "Your free trial is running"} />}
-        {state === "ended" && endsAt && <TrialOpened trial={{ endsAt, state: "ended" }} locale={locale} placement="trial_page" />}
+        {state === "active" && endsAt && <TrialOpened trial={{ endsAt, state: "active", list: endsAt === LIST_TRIAL_END_SECONDS }} signedIn={offer.state === "active" && !offer.guest} locale={locale} returnTo={returnTo} placement="trial_page" lead={es ? "Tu prueba gratis está activa" : "Your free trial is running"} />}
+        {state === "ended" && endsAt && !listForm && <TrialOpened trial={{ endsAt, state: "ended" }} locale={locale} placement="trial_page" />}
         {state === "start" && <>
           <TrialActivate returnTo={returnTo} locale={locale} placement="trial_page" className="trial-form-submit" />
           <p className="trial-form-note">{es ? `Tu cuenta abre todo ${TRIAL_DAYS} días, una vez. Sin tarjeta: al terminar sigues con el plan gratis.` : `Your account opens everything for ${TRIAL_DAYS} days, once. No card: when it ends you keep the free plan.`}</p>
         </>}
-        {state === "signup" && <>
+        {(state === "signup" || listForm) && <>
           {brokenLink && <p className="trial-form-error" role="alert">{es ? "Ese enlace no es válido o llegó incompleto. Deja tu email y la prueba se abre aquí." : "That link is not valid or arrived incomplete. Leave your email and the trial opens here."}</p>}
-          <TrialSignup returnTo={returnTo} locale={locale} />
-          <p className="pase-micro">{es ? "¿Ya tienes cuenta? " : "Already have an account? "}<Link href={`/ingresar?modo=entrar&returnTo=${encodeURIComponent(`/prueba${returnTo !== "/" ? `?returnTo=${encodeURIComponent(returnTo)}` : ""}`)}`}>{es ? "Entra y actívala" : "Sign in and start it"}</Link></p>
+          <TrialSignup returnTo={returnTo} locale={locale} listUntil={listUntil} />
+          {state === "signup" && <p className="pase-micro">{es ? "¿Ya tienes cuenta? " : "Already have an account? "}<Link href={`/ingresar?modo=entrar&returnTo=${encodeURIComponent(`/prueba${returnTo !== "/" ? `?returnTo=${encodeURIComponent(returnTo)}` : ""}`)}`}>{es ? "Entra y actívala" : "Sign in and start it"}</Link></p>}
         </>}
       </div>
     </section>

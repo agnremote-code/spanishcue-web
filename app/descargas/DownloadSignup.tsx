@@ -59,7 +59,7 @@ export default function DownloadSignup({ source, slug, file, label }: { source: 
       <div className={styles.done} role="status">
         <p className={styles.lesson}>¡Listo! Tu PDF está aquí y también te lo enviamos por email.</p>
         <a className={`${styles.open} ${door.download}`} href={file} download onClick={() => trackMarketingEvent("cta_click", { placement: "pdf_door", cta_type: "pdf_download", destination: slug })}>Descargar {label} (PDF)</a>
-        {trial?.state === "active" ? <TrialOpened trial={trial} placement="pdf_door" lead={`Además, tienes las ${SITE_CLASS_COUNT} clases abiertas ${TRIAL_DAYS} días`} /> : <>
+        {trial?.state === "active" ? <TrialOpened trial={trial} placement="pdf_door" also /> : <>
         {trial?.state === "mail" ? <TrialOpened trial={trial} placement="pdf_door" /> : null}
         <div className={door.next}>
           <p className={door.nextTitle}>Tu clase de regalo ya está abierta en este navegador</p>

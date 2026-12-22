@@ -3,7 +3,7 @@ import { descargaBySlug, descargaLabel, type Descarga } from "../descargas/data"
 import { DISCOUNT_10_OFFERED, DISCOUNT_10_CENTS, DISCOUNT_10_PERCENT, DISCOUNT_10_THEN_CENTS, PROMO_WEEK_CENTS, PROMO_WEEK_DAYS, PROMO_WEEK_THEN_CENTS, PROMO_WEEK_UNTIL, promoWeekActive } from '../promo-config';
 import { withOrigin } from '../marketing/signup-origin';
 import { GIFT_AUDIO_PATH, GIFT_LESSON_ID, GIFT_LESSON_LEVEL, GIFT_LESSON_PATH, GIFT_LESSON_PITCH, GIFT_LESSON_TITLE } from './gift';
-import { TRIAL_DAYS, secondsFromIso, trialEndFor, trialEndLabel, trialSetCookies, trialToken } from '../prueba/trial';
+import { TRIAL_DAYS, TRIAL_SECONDS, listTrialEndFor, secondsFromIso, trialEndFor, trialEndLabel, trialSetCookies, trialToken } from '../prueba/trial';
 
 // Imported only by route handlers and the Worker. Never import from a client component.
 export type NewsletterEnvironment = { DB: D1Database; AUTOESTUDIO_SHARE_SECRET?: string; RESEND_API_KEY?: string };
@@ -130,22 +130,32 @@ export async function unsubscribe(db: D1Database, token: string) {
 
 const escapeHtml = (value: string) => value.replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]!));
 
-/** A running free trial as the mails and the signup answer need it: its end and the signed token of the cookie and the mail link. */
-export type MailTrial = { end: number; token: string };
+/**
+ * A running free trial as the mails and the signup answer need it: its end and the signed token of the cookie and the
+ * mail link. `list` marks the window of the list from before the trial (LIST_TRIAL_* in app/prueba/trial.ts).
+ */
+export type MailTrial = { end: number; token: string; list?: true };
 
 /** When the trial of this email ends or ended (7 days from its first contact, never restarted), or null for an email from before the launch. */
 export const subscriberTrialEnd = (subscriber: { createdAt?: string }) => trialEndFor(secondsFromIso(subscriber.createdAt));
 
-/** The trial of a subscriber while it runs (app/prueba/trial.ts), with the signed token of its cookie and mail link. */
+/**
+ * The trial of a subscriber while it runs (app/prueba/trial.ts), with the signed token of its cookie and mail link:
+ * the 7 days of its own email or, for an email from before the trial existed, the window of that list while it runs.
+ */
 export async function subscriberTrial(env: NewsletterEnvironment, subscriber: { id: string; createdAt?: string }, nowSeconds = Math.floor(Date.now() / 1000)): Promise<MailTrial | null> {
-  const end = subscriberTrialEnd(subscriber);
+  const firstSeen = secondsFromIso(subscriber.createdAt);
+  const own = trialEndFor(firstSeen);
+  const list = own === null ? listTrialEndFor(firstSeen, nowSeconds) : null;
+  const end = own ?? list;
   if (end === null || end <= nowSeconds) return null;
   const token = await trialToken(env.AUTOESTUDIO_SHARE_SECRET, subscriber.id, end);
-  return token ? { end, token } : null;
+  if (!token) return null;
+  return list === null ? { end, token } : { end, token, list: true };
 }
 
-/** What the signup answer says about the trial (`trial` in the JSON of /api/newsletter). */
-export type TrialAnswer = { endsAt: number; state: 'active' | 'mail' | 'ended' } | null;
+/** What the signup answer says about the trial (`trial` in the JSON of /api/newsletter). `list`: the window of the list from before the trial. */
+export type TrialAnswer = { endsAt: number; state: 'active' | 'mail' | 'ended'; list?: true } | null;
 
 /**
  * The trial this signup opens, and the cookies that open it in this browser.
@@ -154,13 +164,15 @@ export type TrialAnswer = { endsAt: number; state: 'active' | 'mail' | 'ended' }
  *    its own 7 days open from the link in the mail, which only a real inbox receives.
  *  - «ended»: the 7 days of this email, or of this browser, are over.
  *  - null: an email from before the launch has no window of its own (its owner starts the trial with the free account).
+ * The window of the list from before the trial opens at once even where a trial already ended: it is the same for
+ * every one of those emails, so nothing can be chained with it, and no mail carries a link to it.
  * `carried` is the authentic trial cookie the browser sent, if any (trialFromCookie).
  */
 export async function signupTrial(env: NewsletterEnvironment, subscriber: { id: string; createdAt?: string }, carried: { end: number } | null, nowSeconds = Math.floor(Date.now() / 1000)): Promise<{ answer: TrialAnswer; cookies: string[] }> {
   if (carried && carried.end > nowSeconds) return { answer: { endsAt: carried.end, state: 'active' }, cookies: [] };
   const own = await subscriberTrial(env, subscriber, nowSeconds);
-  if (carried) return { answer: own ? { endsAt: own.end, state: 'mail' } : { endsAt: carried.end, state: 'ended' }, cookies: [] };
-  if (own) return { answer: { endsAt: own.end, state: 'active' }, cookies: trialSetCookies(own.token, own.end) };
+  if (carried && !own?.list) return { answer: own ? { endsAt: own.end, state: 'mail' } : { endsAt: carried.end, state: 'ended' }, cookies: [] };
+  if (own) return { answer: own.list ? { endsAt: own.end, state: 'active', list: true } : { endsAt: own.end, state: 'active' }, cookies: trialSetCookies(own.token, own.end) };
   const end = subscriberTrialEnd(subscriber);
   return { answer: end === null ? null : { endsAt: end, state: 'ended' }, cookies: [] };
 }
@@ -188,6 +200,14 @@ const TRIAL_MAIL_TITLE = `${TRIAL_DAYS} días de SpanishCue PRO gratis, sin tarj
 const TRIAL_MAIL_CTA = `Abrir mis ${TRIAL_DAYS} días gratis`;
 const TRIAL_MAIL_NOTE = 'El botón abre tu prueba en el dispositivo que uses, también en el ordenador de clase. No hay que crear cuenta ni poner tarjeta. Al terminar no se cobra nada: vuelves al plan gratis.';
 const trialMailBody = (trial: MailTrial) => `las ${SITE_CLASS_COUNT} clases completas están abiertas hasta ${trialUntil(trial.end)}. Son clases listas para proyectar: explicación, audio, práctica con corrección y conversación.`;
+/**
+ * A trial that starts with the mail reads «7 días…». One that was already running (the same email asks for another
+ * PDF on day 5, or the window of the list from before the trial) is named without a count it no longer has.
+ */
+const freshTrial = (trial: MailTrial, nowSeconds = Math.floor(Date.now() / 1000)) => !trial.list && trial.end - nowSeconds > TRIAL_SECONDS - 3600;
+const trialMailLead = (trial: MailTrial) => freshTrial(trial) ? 'Además, desde hoy tienes' : 'Además, tienes';
+const trialMailTitle = (trial: MailTrial) => freshTrial(trial) ? TRIAL_MAIL_TITLE : 'SpanishCue PRO gratis, sin tarjeta';
+const trialMailCta = (trial: MailTrial) => freshTrial(trial) ? TRIAL_MAIL_CTA : 'Abrir todas las clases';
 const trialMailPlans = () => `Si después quieres quedarte, PRO cuesta ${usdLabel(ANNUAL_CENTS)} al año o ${usdLabel(MONTHLY_CENTS, "es")} al mes`;
 
 /** The welcome of a plain newsletter signup while the email's free trial runs: the 7 days first, the gift class as the place to start. */
@@ -308,8 +328,8 @@ export function downloadEmail(origin: string, unsubscribeToken: string, download
     `Descargar el PDF: ${pdf}`,
     '',
     ...(trial ? [
-      `Además, desde hoy tienes ${TRIAL_MAIL_TITLE}: ${trialMailBody(trial)}`,
-      `${TRIAL_MAIL_CTA}: ${trialOpenLink(origin, trial, campaign)}`,
+      `${trialMailLead(trial)} ${trialMailTitle(trial)}: ${trialMailBody(trial)}`,
+      `${trialMailCta(trial)}: ${trialOpenLink(origin, trial, campaign)}`,
       TRIAL_MAIL_NOTE,
       '',
       `${trialMailPlans()}: ${pricing}`,
@@ -339,10 +359,10 @@ export function downloadEmail(origin: string, unsubscribeToken: string, download
 <p style="font-size:18px;line-height:1.4;margin:0 0 6px;font-weight:bold">${escapeHtml(label)}</p>
 <p style="font-size:15px;line-height:1.6;margin:0 0 18px;color:#4a5875">${pages}, para imprimir.</p>
 <p style="margin:0 0 26px"><a href="${escapeHtml(pdf)}" style="display:inline-block;background:#2457c5;color:#fff;text-decoration:none;padding:13px 22px;border-radius:10px;font-size:15px;font-weight:bold">Descargar el PDF</a></p>
-${trial ? `<p style="font-size:15px;line-height:1.6;margin:0 0 6px">Además, desde hoy tienes:</p>
-<p style="font-size:18px;line-height:1.4;margin:0 0 6px;font-weight:bold">${escapeHtml(TRIAL_MAIL_TITLE)}</p>
+${trial ? `<p style="font-size:15px;line-height:1.6;margin:0 0 6px">${escapeHtml(trialMailLead(trial))}:</p>
+<p style="font-size:18px;line-height:1.4;margin:0 0 6px;font-weight:bold">${escapeHtml(trialMailTitle(trial))}</p>
 <p style="font-size:15px;line-height:1.6;margin:0 0 16px;color:#4a5875">${escapeHtml(trialMailBody(trial).replace(/^l/, 'L'))}</p>
-<p style="margin:0 0 12px"><a href="${escapeHtml(trialOpenLink(origin, trial, campaign))}" style="display:inline-block;background:#f6c343;color:#06152f;text-decoration:none;padding:13px 22px;border-radius:10px;font-size:15px;font-weight:bold">${escapeHtml(TRIAL_MAIL_CTA)}</a></p>
+<p style="margin:0 0 12px"><a href="${escapeHtml(trialOpenLink(origin, trial, campaign))}" style="display:inline-block;background:#f6c343;color:#06152f;text-decoration:none;padding:13px 22px;border-radius:10px;font-size:15px;font-weight:bold">${escapeHtml(trialMailCta(trial))}</a></p>
 <p style="font-size:13px;line-height:1.6;margin:0 0 14px;color:#4a5875">${escapeHtml(TRIAL_MAIL_NOTE)}</p>
 <p style="font-size:14px;line-height:1.6;margin:0;color:#4a5875">${escapeHtml(trialMailPlans())}: <a href="${escapeHtml(pricing)}" style="color:#2457c5">ver los planes</a>.</p>
 ` : `<p style="font-size:15px;line-height:1.6;margin:0 0 10px">Además tienes <strong>una clase de regalo</strong> abierta en el navegador donde dejaste tu email: «${escapeHtml(GIFT_LESSON_TITLE)}» (${GIFT_LESSON_LEVEL}). Es una clase completa para proyectar: explicación, audio, práctica con corrección y conversación.</p>
@@ -466,12 +486,15 @@ export async function deliverWelcome(env: NewsletterEnvironment, fetcher: Fetche
   if (!newContact && !download) return { sent, synced };
   // While the email's free trial runs (app/prueba/trial.ts) every one of these mails says so and carries its link.
   const trial = await subscriberTrial(env, subscriber).catch(() => null);
+  // The welcome and the series count «7 días desde hoy»: only for the 7 days of a new email, never for the window of
+  // the list from before the trial (an email of that list that Resend had never seen), which the PDF mail names as it is.
+  const own = trial && !trial.list ? trial : null;
   try {
     // The account mail speaks of the trial only for an account that has it (`accountTrialEnd`, app/api/auth/session):
     // an older account that enters the list from the admin backfill gets its link in the series instead.
     const mail = variant === 'account' ? accountWelcomeEmail(origin, subscriber.unsubscribeToken, undefined, accountTrialEnd)
       : download ? downloadEmail(origin, subscriber.unsubscribeToken, download, trial)
-      : trial ? trialWelcomeEmail(origin, subscriber.unsubscribeToken, trial) : welcomeEmail(origin, subscriber.unsubscribeToken);
+      : own ? trialWelcomeEmail(origin, subscriber.unsubscribeToken, own) : welcomeEmail(origin, subscriber.unsubscribeToken);
     const response = await resend(env, fetcher, '/emails', {
       method: 'POST',
       // A known contact gets each PDF once a day at most (Resend keeps idempotency keys for 24 hours).
@@ -488,7 +511,7 @@ export async function deliverWelcome(env: NewsletterEnvironment, fetcher: Fetche
   // Only after the welcome went out: the automation sends the rest of the sequence to this contact (never twice).
   if (sent && newContact) {
     try {
-      const started = await resend(env, fetcher, '/events/send', { method: 'POST', idempotencyKey: `newsletter-nurture/${subscriber.id}`, body: { event: NURTURE_EVENT, email: subscriber.email, payload: seriesPayload(origin, variant, trial) } });
+      const started = await resend(env, fetcher, '/events/send', { method: 'POST', idempotencyKey: `newsletter-nurture/${subscriber.id}`, body: { event: NURTURE_EVENT, email: subscriber.email, payload: seriesPayload(origin, variant, own) } });
       if (!started.ok) console.warn('newsletter_nurture', { status: started.status });
     } catch { console.warn('newsletter_nurture', { status: 0 }); }
   }

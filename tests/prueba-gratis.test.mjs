@@ -105,7 +105,7 @@ test('the offer is 7 days, the one figure every page and mail reads', () => {
   assert.equal(m.facts.FREE_TRIAL_DAYS, 7);
   assert.equal(trial.TRIAL_DAYS, 7);
   assert.equal(WEEK, 7 * DAY);
-  assert.equal(iso(LAUNCH), '2026-12-22T11:00:00.000Z');
+  assert.equal(iso(LAUNCH), '2026-12-22T13:57:00.000Z');
 });
 
 test('a trial window is 7 days from the first contact and exists only from the launch on', () => {
@@ -557,6 +557,132 @@ test('an email opens its trial in the browser once: a second email there waits f
   assert.match(route, /const signed = await trialFromCookie\(cookies, environment\.AUTOESTUDIO_SHARE_SECRET\)\.catch\(\(\) => null\);/);
   // The readable cookie can only hold a second instant trial back (an ended one), never stand for a running one.
   assert.match(route, /const carried = signed \?\? \(hinted && hinted <= Math\.floor\(Date\.now\(\) \/ 1000\) \? \{ end: hinted \} : null\);/);
+});
+
+test('the list from before the trial gets one fixed window, the same for every email, and accounts keep their own 7 days', async (t) => {
+  const START = trial.LIST_TRIAL_START_SECONDS, END = trial.LIST_TRIAL_END_SECONDS;
+  // Thursday 7 to Thursday 14 January 2027, for the emails that were never offered the trial.
+  assert.equal(iso(START), '2027-01-07T05:00:00.000Z');
+  assert.equal(iso(END), '2027-01-14T20:59:59.000Z');
+  // «hasta el jueves 14 de enero» wherever the teacher reads it, from the Americas to Moscow, and in the mails (UTC).
+  for (const zone of ['America/Los_Angeles', 'America/Mexico_City', 'America/Argentina/Buenos_Aires', 'UTC', 'Europe/Madrid', 'Europe/Athens', 'Europe/Moscow']) {
+    assert.equal(trial.trialEndLabel(END, 'es', zone), 'jueves, 14 de enero', zone);
+  }
+  assert.equal(m.newsletter.trialUntil(END), 'el jueves 14 de enero');
+  const old = LAUNCH - 30 * DAY, mid = START + 3 * DAY;
+  assert.equal(trial.listTrialEndFor(old, START - 1), null, 'not before the window');
+  assert.equal(trial.listTrialEndFor(old, START), END);
+  assert.equal(trial.listTrialEndFor(LAUNCH - 1, END - 1), END);
+  assert.equal(trial.listTrialEndFor(old, END), null, 'not after it');
+  assert.equal(trial.listTrialEndFor(LAUNCH, mid), null, 'an email that came with the trial live has its own 7 days only');
+  for (const value of [NaN, Infinity, undefined]) assert.equal(trial.listTrialEndFor(value, mid), null);
+  // The 7 of the offer is never exceeded on screen, even in the hours before the first full day.
+  assert.ok(END - START > WEEK);
+  assert.equal(trial.trialDaysLeft(END, START), 7);
+  assert.equal(trial.trialDaysLeft(END, END - 2 * DAY - 60), 3);
+
+  const veteran = { id: ID, createdAt: iso(old) };
+  const signup = (who, carried, now) => m.newsletter.signupTrial(env, who, carried, now);
+  // Before the window an old email has nothing of its own (the free account starts its trial), exactly as before.
+  assert.deepEqual(await signup(veteran, null, START - 1), { answer: null, cookies: [] });
+  assert.equal(await m.newsletter.subscriberTrial(env, veteran, START - 1), null);
+  // During it the same email opens everything until the end of the window, on any day and on any device.
+  const opened = await signup(veteran, null, mid);
+  assert.deepEqual(opened.answer, { endsAt: END, state: 'active', list: true });
+  assert.deepEqual(opened.cookies, trial.trialSetCookies(await sign(END), END));
+  assert.deepEqual((await signup(veteran, null, END - 60)).answer, { endsAt: END, state: 'active', list: true });
+  assert.deepEqual(await m.newsletter.subscriberTrial(env, veteran, mid), { end: END, token: await sign(END), list: true });
+  // Its token is an ordinary trial token: the Worker opens with it until the end and not one second later.
+  assert.deepEqual(await trial.activeTrialFromCookie(`${trial.TRIAL_COOKIE}=${await sign(END)}`, SECRET, END - 1), { subscriberId: ID, end: END });
+  assert.equal(await trial.activeTrialFromCookie(`${trial.TRIAL_COOKIE}=${await sign(END)}`, SECRET, END), null);
+  // A browser whose earlier trial ended gets it at once all the same: every old email has the same end, so nothing
+  // can be chained with it, and no mail carries a personal link to it.
+  assert.deepEqual((await signup(veteran, { end: START - DAY }, mid)).answer, { endsAt: END, state: 'active', list: true });
+  // A browser with a running trial keeps the one it has.
+  assert.deepEqual(await signup(veteran, { end: mid + DAY }, mid), { answer: { endsAt: mid + DAY, state: 'active' }, cookies: [] });
+  // After the window: nothing of its own again, or «terminó» where the browser remembers it.
+  assert.deepEqual(await signup(veteran, null, END), { answer: null, cookies: [] });
+  assert.deepEqual(await signup(veteran, { end: END }, END + DAY), { answer: { endsAt: END, state: 'ended' }, cookies: [] });
+  // An email that came with the trial live: only its own 7 days, never the window of the old list.
+  assert.deepEqual(await signup({ id: ID, createdAt: iso(LAUNCH + DAY) }, null, mid), { answer: { endsAt: LAUNCH + DAY + WEEK, state: 'ended' }, cookies: [] });
+  assert.deepEqual((await signup({ id: ID, createdAt: iso(mid - DAY) }, null, mid)).answer, { endsAt: mid - DAY + WEEK, state: 'active' });
+  // Without the signing secret nothing opens.
+  assert.deepEqual(await m.newsletter.signupTrial({ ...env, AUTOESTUDIO_SHARE_SECRET: 'short' }, veteran, null, mid), { answer: null, cookies: [] });
+
+  // Accounts are untouched: an old email that creates its account during the window, or after it, gets its own 7
+  // days from that moment, and the window never counts as a trial the account already had.
+  t.mock.timers.enable({ apis: ['Date'], now: mid * 1000 });
+  const sqlite = await database();
+  seedUser(sqlite, 'durante');
+  seedSubscriber(sqlite, 'durante', old, 'b'.repeat(48));
+  assert.deepEqual(await m.store.startAccountTrial(env.DB, { userId: 'durante', email: 'durante@example.test' }), { startsAt: mid, expiresAt: mid + WEEK, started: true });
+  t.mock.timers.setTime((END + 20 * DAY) * 1000);
+  seedUser(sqlite, 'despues');
+  seedSubscriber(sqlite, 'despues', old, 'c'.repeat(48));
+  assert.deepEqual(await m.store.startAccountTrial(env.DB, { userId: 'despues', email: 'despues@example.test' }), { startsAt: END + 20 * DAY, expiresAt: END + 20 * DAY + WEEK, started: true });
+  assert.equal((await resolve('despues')).accessLevel, 'full');
+
+  // What the teacher reads: the days really left, the way to another device without a personal mail, and on /prueba
+  // (the link of the announcement) until when that same email opens everything.
+  const opened_ = await readFile('app/prueba/TrialOpened.tsx', 'utf8');
+  assert.match(opened_, /const left = useTrialDaysLeft\(trial\.endsAt\);/);
+  assert.match(opened_, /clases abiertas \$\{span\}/);
+  assert.match(opened_, /\? \(es \? "Ya están abiertas en este navegador; en otro dispositivo, deja este mismo email y se abren ahí también\. "/);
+  assert.doesNotMatch(await readFile('app/descargas/DownloadSignup.tsx', 'utf8'), /clases abiertas \$\{TRIAL_DAYS\} días/);
+  const page = await readFile('app/prueba/page.tsx', 'utf8');
+  assert.match(page, /const listForm = Boolean\(params\.lista\) && listTrialRunning\(\) && \(state === "signup" \|\| state === "ended"\);/);
+  assert.match(page, /const listUntil = listForm \? trialEndLabel\(LIST_TRIAL_END_SECONDS, locale, "Europe\/Madrid"\) : "";/);
+  // A browser or an account that already used a trial still gets the form there: the window is for the email.
+  assert.match(page, /\{state === "ended" && endsAt && !listForm && <TrialOpened/);
+  assert.match(page, /\{\(state === "signup" \|\| listForm\) && <>/);
+  // The bar never counts more than the 7 days of the offer.
+  assert.match(await readFile('app/prueba/TrialBar.tsx', 'utf8'), /const days = left \? Math\.min\(TRIAL_DAYS, Math\.ceil\(left\.seconds \/ 86400\)\) : null;/);
+  assert.equal(trial.listTrialRunning(START - 1), false);
+  assert.equal(trial.listTrialRunning(START), true);
+  assert.equal(trial.listTrialRunning(END - 1), true);
+  assert.equal(trial.listTrialRunning(END), false);
+  assert.match(page, /<TrialSignup returnTo=\{returnTo\} locale=\{locale\} listUntil=\{listUntil\} \/>/);
+  // The form says it, and stops saying it once the email is in; its button promises no 7 days that may not be left.
+  const form = await readFile('app/prueba/TrialSignup.tsx', 'utf8');
+  assert.match(form, /\{listUntil && <p className="trial-form-note" data-trial-list>\{es \? `¿Ya recibías nuestros emails\? Deja ese mismo email y tienes todo abierto hasta el \$\{listUntil\}\.`/);
+  assert.match(form, /listUntil \? \(es \? "Abrir todas las clases gratis" : "Open every lesson for free"\)/);
+  // /prueba with the trial running: the window of the list is named as such, and a signed-in teacher reads nothing about a mail.
+  assert.match(page, /trial=\{\{ endsAt, state: "active", list: endsAt === LIST_TRIAL_END_SECONDS \}\} signedIn=\{offer\.state === "active" && !offer\.guest\}/);
+  assert.match(opened_, /const where = signedIn \? "" : trial\.list/);
+});
+
+test('a PDF mail names the 7 days only for a trial that starts with it', async (t) => {
+  const START = trial.LIST_TRIAL_START_SECONDS, END = trial.LIST_TRIAL_END_SECONDS;
+  const download = m.newsletter.requestedDownload('cuaderno-de-ejercicios-ele');
+  assert.ok(download);
+  const mail = (running) => m.newsletter.downloadEmail(ORIGIN, 'f'.repeat(48), download, running);
+  const both = (sent) => [sent.text, sent.html];
+  // A new email: its 7 days start today.
+  t.mock.timers.enable({ apis: ['Date'], now: (LAUNCH + DAY) * 1000 });
+  for (const body of both(mail({ end: LAUNCH + DAY + WEEK, token: await sign(LAUNCH + DAY + WEEK) }))) {
+    assert.match(body, /Además, desde hoy tienes/);
+    assert.match(body, /7 días de SpanishCue PRO gratis, sin tarjeta/);
+    assert.match(body, /Abrir mis 7 días gratis/);
+  }
+  // The same email asks for another PDF on day 5: its trial is named without «desde hoy» and without a 7 it no longer has.
+  for (const body of both(mail({ end: LAUNCH + 3 * DAY, token: await sign(LAUNCH + 3 * DAY) }))) {
+    assert.match(body, /Además, tienes/);
+    assert.match(body, /SpanishCue PRO gratis, sin tarjeta/);
+    assert.match(body, /Abrir todas las clases/);
+    assert.match(body, /abiertas hasta el viernes 25 de diciembre/);
+    assert.doesNotMatch(body, /desde hoy|7 días/);
+  }
+  // An email from before the trial, during the window of its list: the same wording, with the end of the window.
+  t.mock.timers.setTime((START + 4 * DAY) * 1000);
+  const list = mail({ end: END, token: await sign(END), list: true });
+  for (const body of both(list)) {
+    assert.match(body, /Además, tienes/);
+    assert.match(body, /abiertas hasta el jueves 14 de enero/);
+    assert.doesNotMatch(body, /desde hoy|7 días/);
+  }
+  assert.ok(list.html.includes(`${ORIGIN}/api/prueba/abrir?c=${await sign(END)}&amp;utm_source=email`));
+  // Without a running trial the mail keeps the gift class and the pass, as before.
+  for (const body of both(mail(null))) assert.match(body, /clase de regalo/);
 });
 
 test('the series of mails gets a personal link while the trial runs and a harmless one otherwise', async () => {

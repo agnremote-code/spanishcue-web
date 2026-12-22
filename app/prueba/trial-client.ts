@@ -1,5 +1,5 @@
 import { useSyncExternalStore } from "react";
-import { trialEndLabel, trialHintCookie, trialHintEnd } from "./trial";
+import { trialDaysLeft, trialEndLabel, trialHintCookie, trialHintEnd } from "./trial";
 
 /** Fired on `window` when a trial starts in this page, so the bar fills in without a reload. */
 export const TRIAL_EVENT = "spanishcue:trial";
@@ -63,4 +63,9 @@ export function useTrialAvailable(): boolean {
 /** «lunes, 29 de diciembre» in the reader's own time zone: empty on the server, which has another one. */
 export function useTrialDate(endsAt: number | null | undefined, locale: "es" | "en"): string {
   return useSyncExternalStore(never, () => (endsAt ? trialEndLabel(endsAt, locale) : ""), () => "");
+}
+
+/** Whole days left of a trial, rounded up, by the reader's clock: null on the server and while the page hydrates. */
+export function useTrialDaysLeft(endsAt: number | null | undefined): number | null {
+  return useSyncExternalStore(never, () => (endsAt ? trialDaysLeft(endsAt, Date.now() / 1000) : null), () => null);
 }

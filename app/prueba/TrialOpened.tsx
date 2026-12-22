@@ -5,19 +5,30 @@ import { trackMarketingEvent } from "../marketing/analytics";
 import { GIFT_LESSON_LEVEL, GIFT_LESSON_PATH, GIFT_LESSON_TITLE } from "../newsletter/gift";
 import { DAY_PASS_CENTS, DAY_PASS_HOURS, SITE_CLASS_COUNT, annualCentsAt, dollars, usd } from "../site-facts";
 import { TRIAL_DAYS } from "./trial";
-import { rememberTrialEnd, useTrialDate } from "./trial-client";
+import { rememberTrialEnd, useTrialDate, useTrialDaysLeft } from "./trial-client";
 
 /** `trial` in the JSON of /api/newsletter and /api/prueba (signupTrial in app/newsletter/server.ts). */
-export type TrialAnswer = { endsAt: number; state: "active" | "mail" | "ended" } | null;
+export type TrialAnswer = { endsAt: number; state: "active" | "mail" | "ended"; list?: boolean } | null;
 
 /**
  * What a form shows once the email is in: the trial that just opened, the mail that opens it, or that it is over.
  * Shared by the PDF door, the email popup and /prueba. `placement` names the form in GA4 (cta_click).
+ * The title counts the days that are really left: an email that comes back on day 5, or one from the list before the
+ * trial that joins its window late, reads «2 días», never a 7 it does not have. `also` is the PDF door, where the
+ * trial comes on top of the PDF («Además, tienes…»); `lead` replaces the title altogether.
  */
-export default function TrialOpened({ trial, locale = "es", returnTo, placement, lead }: { trial: Exclude<TrialAnswer, null>; locale?: "es" | "en"; returnTo?: string; placement: string; lead?: string }) {
+export default function TrialOpened({ trial, locale = "es", returnTo, placement, lead, also = false, signedIn = false }: { trial: Exclude<TrialAnswer, null>; locale?: "es" | "en"; returnTo?: string; placement: string; lead?: string; also?: boolean; signedIn?: boolean }) {
   const es = locale === "es";
   const until = useTrialDate(trial.endsAt, locale);
+  const left = useTrialDaysLeft(trial.endsAt);
+  const days = Math.max(1, left ?? TRIAL_DAYS);
+  const span = es ? (days === 1 ? "1 día" : `${days} días`) : (days === 1 ? "1 day" : `${days} days`);
   const annual = annualCentsAt();
+  // Where it is open and how it opens elsewhere: the mail of its own 7 days, the same email again for the window of
+  // the list (no mail carries a link to that one), and nothing to add for someone signed in (`signedIn`, on /prueba).
+  const where = signedIn ? "" : trial.list
+    ? (es ? "Ya están abiertas en este navegador; en otro dispositivo, deja este mismo email y se abren ahí también. " : "They are open in this browser; on another device, leave this same email and they open there too. ")
+    : (es ? "Ya están abiertas en este navegador, y el email que te enviamos las abre en otro dispositivo. " : "They are open in this browser, and the email we sent opens them on another device. ");
   const track = (cta_type: string, destination: string) => () => trackMarketingEvent("cta_click", { placement, cta_type, destination });
   // An ended trial the server just reported: the browser remembers it, so the walls stop offering it.
   useEffect(() => { if (trial.state === "ended") rememberTrialEnd(trial.endsAt); }, [trial.state, trial.endsAt]);
@@ -39,10 +50,10 @@ export default function TrialOpened({ trial, locale = "es", returnTo, placement,
   );
   return (
     <div className="trial-opened" data-trial-state="active">
-      <p className="trial-opened-title">{lead ?? (es ? `¡Listo! Tienes las ${SITE_CLASS_COUNT} clases abiertas ${TRIAL_DAYS} días` : `Done! All ${SITE_CLASS_COUNT} lessons are open for ${TRIAL_DAYS} days`)}</p>
+      <p className="trial-opened-title">{lead ?? (es ? `${also ? "Además, tienes" : "¡Listo! Tienes"} las ${SITE_CLASS_COUNT} clases abiertas ${span}` : `${also ? "You also have" : "Done! You have"} all ${SITE_CLASS_COUNT} lessons open for ${span}`)}</p>
       <p>{es
-        ? `Gratis y sin tarjeta${until ? `, hasta el ${until}` : ""}. Son clases completas para proyectar: explicación, audio, práctica con corrección y conversación. Ya están abiertas en este navegador, y el email que te enviamos las abre en otro dispositivo. Al terminar vuelves al plan gratis.`
-        : `Free, no card${until ? `, until ${until}` : ""}. Complete lessons to screen-share: explanation, audio, self-correcting practice and conversation. They are open in this browser, and the email we sent opens them on another device. When it ends you go back to the free plan.`}</p>
+        ? `Gratis y sin tarjeta${until ? `, hasta el ${until}` : ""}. Son clases completas para proyectar: explicación, audio, práctica con corrección y conversación. ${where}Al terminar vuelves al plan gratis.`
+        : `Free, no card${until ? `, until ${until}` : ""}. Complete lessons to screen-share: explanation, audio, self-correcting practice and conversation. ${where}When it ends you go back to the free plan.`}</p>
       <p className="trial-opened-links">
         {returnTo && returnTo !== "/" ? <a href={returnTo} onClick={track("trial_class", returnTo)}>{es ? "Abrir la clase que querías →" : "Open the lesson you wanted →"}</a> : null}
         {/* eslint-disable-next-line @next/next/no-html-link-for-pages -- a full load on purpose: the library is rendered again, layout included, with the trial that just opened */}
