@@ -109,16 +109,16 @@ export default function World3D(props: WorldProps) {
     const pmrem = new THREE.PMREMGenerator(renderer);
     const envTarget = pmrem.fromScene(new RoomEnvironment(), 0.04);
     scene.environment = envTarget.texture;
-    scene.environmentIntensity = 0.3;
+    scene.environmentIntensity = 0.12;
     let disposeEnv = () => {};
     let disposed = false;
-    if (real) void loadEnvironment(renderer, scene, 'canary_wharf_512.hdr', 0.45).then(d => { if (disposed) d(); else disposeEnv = d; });
+    if (real) void loadEnvironment(renderer, scene, 'canary_wharf_512.hdr', 0.14).then(d => { if (disposed) d(); else disposeEnv = d; });
     // Night: a blue moonlit sky above and the warm glow of the street lights below.
-    const hemiBase = real ? 0.55 : 0.8;
+    const hemiBase = real ? 0.26 : 0.62;
     const hemi = new THREE.HemisphereLight('#8a9ccc', '#5a3f2c', hemiBase);
     scene.add(hemi);
     // The moon follows the mascot so he and the people near him cast soft shadows.
-    const sunBase = real ? 0.9 : 0.75;
+    const sunBase = real ? 0.42 : 0.6;
     const key = new THREE.DirectionalLight('#c8d6ff', sunBase);
     key.castShadow = !low;
     key.shadow.mapSize.set(real ? 2048 : 1024, real ? 2048 : 1024);
@@ -127,6 +127,10 @@ export default function World3D(props: WorldProps) {
     key.shadow.normalBias = 0.03;
     if (real) { key.shadow.radius = 4; key.shadow.blurSamples = 10; }
     scene.add(key, key.target);
+    // A soft warm fill that walks with the mascot, like the glow of the windows around him, so he never turns into a black shape at night.
+    // Phones only: computers already have the real street-lamp lights around him.
+    const fill = new THREE.PointLight('#ffd6a8', 4, 7, 1.6);
+    if (low) scene.add(fill);
 
     let composer: EffectComposer | null = null;
     if (!low) {
@@ -135,7 +139,7 @@ export default function World3D(props: WorldProps) {
         composer = new EffectComposer(renderer);
         composer.addPass(new RenderPass(scene, camera));
         // A soft glow on the bulbs, the windows and the Star: only the brightest pixels bloom.
-        composer.addPass(new UnrealBloomPass(new THREE.Vector2(host.clientWidth || 1, host.clientHeight || 1), 0.45, 0.45, 0.9));
+        composer.addPass(new UnrealBloomPass(new THREE.Vector2(host.clientWidth || 1, host.clientHeight || 1), 0.4, 0.45, 0.98));
         composer.addPass(new OutputPass());
       }
     }
@@ -172,6 +176,7 @@ export default function World3D(props: WorldProps) {
       hero.root.rotation.y = player.heading;
       key.position.set(player.x + 9, 13, player.z + 7);
       key.target.position.set(player.x, 0, player.z);
+      fill.position.set(player.x - Math.sin(yaw) * 2.2, 2.4, player.z - Math.cos(yaw) * 2.2);
     }
     place();
 
