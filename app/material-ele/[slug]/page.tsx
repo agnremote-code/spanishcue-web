@@ -36,6 +36,16 @@ const MINI_APPS: Record<string, { href: string; label: string; detail: string }>
   gustar: { href: "/ejercicios-de-gustar", label: "Ejercicios de gustar y verbos como gustar", detail: "8 ejercicios: gusta o gustan, pronombres, encantar, doler…" },
   "pronombres-de-objeto": { href: "/ejercicios-de-pronombres", label: "Ejercicios de objeto directo e indirecto", detail: "4 ejercicios: lo/la, le/les, se lo y posición" },
   preposiciones: { href: "/verbos-con-preposicion", label: "Verbos con preposición: ejercicios", detail: "48 verbos con su preposición" },
+  "muy-y-mucho": { href: "/dudas-del-espanol/muy-o-mucho", label: "¿Muy o mucho? Ejercicio para elegir", detail: "8 frases para elegir entre muy y mucho" },
+  "ser-estar-y-hay": { href: "/dudas-del-espanol/hay-o-esta", label: "¿Hay o está? Ejercicio para elegir", detail: "8 frases para elegir entre hay y está" },
+  "saber-y-conocer": { href: "/dudas-del-espanol/saber-o-conocer", label: "¿Saber o conocer? Ejercicio para elegir", detail: "8 frases para elegir entre saber y conocer" },
+  "tambien-y-tampoco": { href: "/dudas-del-espanol/tambien-o-tampoco", label: "¿También o tampoco? Ejercicio para elegir", detail: "8 frases para elegir entre también y tampoco" },
+  "ir-venir-llevar-traer": { href: "/dudas-del-espanol/ir-o-venir", label: "¿Ir o venir? Ejercicio para elegir", detail: "8 frases para elegir entre ir y venir" },
+  "presente-irregular": { href: "/conjugacion/irregulares/presente", label: "Lista de verbos irregulares en presente", detail: "Todos los irregulares agrupados por modelo y un ejercicio de formas" },
+  "preterito-indefinido": { href: "/conjugacion/irregulares/indefinido", label: "Lista de verbos irregulares en pretérito indefinido", detail: "Todos los irregulares agrupados por modelo y un ejercicio de formas" },
+  "preterito-imperfecto": { href: "/conjugacion/irregulares/imperfecto", label: "Los irregulares del pretérito imperfecto: ser, ir y ver", detail: "Las formas de los tres irregulares y un ejercicio" },
+  "presente-de-subjuntivo": { href: "/conjugacion/irregulares/subjuntivo-presente", label: "Lista de verbos irregulares en presente de subjuntivo", detail: "Todos los irregulares agrupados por modelo y un ejercicio de formas" },
+  "imperfecto-de-subjuntivo": { href: "/conjugacion/irregulares/subjuntivo-imperfecto", label: "Lista de verbos irregulares en imperfecto de subjuntivo", detail: "Todos los irregulares agrupados por modelo y un ejercicio de formas" },
 };
 
 type Props = { params: Promise<{ slug: string }> };

@@ -147,7 +147,7 @@ export function llmsTxt(): string {
     link("Banco de actividades ELE", ACTIVIDADES_PATH, "fichas, ejercicios con soluciones y preguntas de conversación"),
     link("Actividades de 10 minutos para clase de ELE", CORTAS_PATH, "de A1 a B2, para calentar o cerrar una clase"),
     link("Presente de subjuntivo B1: ficha y secuencia de clase", "/material-ele/gramatica/presente-de-subjuntivo/b1", "ficha gratis, secuencia en cuatro pasos y errores frecuentes"),
-    link("Descargas gratis para profesores de ELE", DESCARGAS_PATH, `${descargas.length} PDF gratis CC BY: cuaderno de 51 ejercicios, prueba de nivel, 20 lecturas, 12 audios, conversación, checklist y fiestas (Navidad, Reyes, Año Nuevo, San Valentín, Carnaval)`),
+    link("Descargas gratis para profesores de ELE", DESCARGAS_PATH, `${descargas.length} PDF gratis CC BY: cuaderno de 66 ejercicios, prueba de nivel, 20 lecturas, 12 audios, conversación, checklist y fiestas (Navidad, Reyes, Año Nuevo, San Valentín, Carnaval)`),
     link("Infografías ELE gratis", INFOGRAFIAS_PATH, `${infografias.length} infografías CC BY: mapa del sistema verbal y clase ELE en 10 pasos`),
     ...["A1", "A2", "B1"].filter((level) => freeAudioClips.some((clip) => clip.level === level)).map((level) => link(`Comprensión auditiva ${level}`, `/material-ele/formatos/comprension-auditiva/${level.toLowerCase()}`, `${freeAudioClips.filter((clip) => clip.level === level).length} audios gratis con preguntas y transcripción, y clases de escucha`)),
     // The limit of the file is 24,000 characters (tests/ai-search): the notes of this list stay short on purpose.

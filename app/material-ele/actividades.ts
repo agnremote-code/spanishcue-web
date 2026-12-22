@@ -74,6 +74,9 @@ function activityPage(page: ElePage, activity: EleActivity): ActividadPage {
 const exerciseTopicNames: Record<string, string> = {
   "pronombres-de-objeto": "objeto directo e indirecto",
   "gustar": "gustar y verbos como gustar",
+  "preterito-indefinido": "indefinido regular e irregular",
+  "la-hora": "la hora en español",
+  "numeros": "los números en español",
 };
 
 function exercisePage(page: ElePage, exercise: EleExercise): EjercicioPage {

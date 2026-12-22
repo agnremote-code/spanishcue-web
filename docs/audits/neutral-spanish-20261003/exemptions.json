@@ -17736,6 +17736,12 @@
       "text": "En general, este año me sentí…",
       "reason": "First-person preterite: the student describes how they felt this year; changing the accent would change the tense.",
       "category": "neutral-context"
+    },
+    {
+      "path": "app/material-ele/temas-ejercicios-intermedio.ts",
+      "text": "Regulares en -er e -ir: comí, comiste, comió, comimos, comisteis, comieron",
+      "reason": "First-person preterite inside the full paradigm of the tense, in a grammar key point for teachers; not a voseo command.",
+      "category": "neutral-context"
     }
   ]
 }
