@@ -2,7 +2,7 @@
 
 - Date: 2026-12-22 (Tuesday run, W52 plan item 6, [assessments/2026-W51.md](../assessments/2026-W51.md):162)
 - Proposed by: Martin (CLRQO). Voters: Alejandro, Sofia.
-- Status: **DRAFT, proposed by Martin, 2026-12-22.** Not adopted until both votes below are recorded.
+- Status: **ADOPTED 2026-12-22 (option A), 3–0** (Martin proposing; Alejandro and Sofia APPROVE WITH CHANGES, both changes applied in §5 by the facilitator). One objection round per CONSTITUTION §2; now LOCKED.
 - Labels: every claim is VERIFIED (V, with path:line or the command that produced it) or HYPOTHESIS (H). Read-only run at main `2d5a657e` + the run-start marker `0ae83b2b`. This decision edits no content and no code.
 
 ## 1. The question
@@ -50,7 +50,7 @@ The A1 lint Phase 1 (`scripts/a1-lint.mjs`, `scripts/a1-past.mjs`, `tests/fixtur
 **Lint (Phase 2; to be implemented in its own gated slot, not by this decision):**
 - Add a `country` shape to scripts/a1-lint.mjs. P = `decide.options[].say`, `questions[].q/help/follow`. R = `scene`, `opener`, `decide.ask`, `then`, `twist`, `words`. Unknown keys warn.
 - Baseline all 46 files in tests/fixtures/a1-lint-baseline.json, one sorted key per line: 40 → 86 entries, as the scope report foresaw (:94). The P/R values are whatever the Phase 2 run records at its own HEAD. My recount (P 512, R 304) is a cross-check, not the baseline.
-- The ratchet is unchanged: P may only go down, and `--update-baseline` refuses increases. A new country file with P > 0 is an error. R above baseline warns.
+- The ratchet is unchanged: P may only go down, and `--update-baseline` refuses increases. A new country file with P > 0 is an error. R above baseline warns. The Phase 2 PR must state this rule where country authors read it (the content-file header convention or `docs/conversation-family-authoring.md`), and each repair slot re-runs the rule-3 check at its own HEAD (`git log origin/main --since=<7 days> -- app/<country>/mundo` plus open PRs) before Martin edits strings. (Added on Alejandro's vote.)
 - The same Phase 2 PR inverts the "country worlds stay out" assertion (tests/a1-lint.test.mjs:26) and the scope comment (scripts/a1-lint.mjs:29–31). `country` is its own role function: the `level` shape tags `q` as R, so it cannot be reused. (Added on Sofia's vote.)
 - The -aba/-ía gap stays as in Phase 1. The country numbers are a floor (2.2).
 
@@ -65,7 +65,7 @@ The A1 lint Phase 1 (`scripts/a1-lint.mjs`, `scripts/a1-past.mjs`, `tests/fixtur
 ## Vote
 | Voter | Vote (APPROVE / APPROVE WITH CHANGES / REJECT) | Date | Notes |
 |---|---|---|---|
-| Alejandro | | | |
-| Sofia | | | |
+| Alejandro | APPROVE WITH CHANGES | 2026-12-22 | Approve A. Recount reproduced (P 512 / R 304; 304 of 920 questions past) and cited lines check out. A1 is the curriculum's definition. Change: line 53 must tell non-board country authors about the new error tier; ownership re-checked per repair. |
+| Sofia | APPROVE WITH CHANGES | 2026-12-22 | A is right. Recount matches: P 512, R 304, 46/46 files, 920/304/126/38. A country shape with a baseline at HEAD keeps CI green, and the role map is correct. Phase 2 must also invert tests/a1-lint.test.mjs:26, or CI goes red. |
 
-Result: _pending_.
+Result: **option A adopted.** Both required changes are in §5. Votes were given independently by fresh agents in the executive roles; the executives did not message each other.
