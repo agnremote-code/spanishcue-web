@@ -700,7 +700,7 @@ export const lecturas: Lectura[] = [
       ["tedio", "aburrimiento profundo"],
       ["conformarse con algo", "aceptarlo aunque no sea todo lo que se desea"],
     ],
-    talk: ["¿Cuándo fue la última vez que te aburriste de verdad? ¿Qué hiciste?", "¿Compartes la idea de que en nuestra sociedad hasta el descanso ha de ser productivo?", "¿Dónde y cuándo se te ocurren las mejores ideas?"],
+    talk: ["¿Te resulta fácil quedarte un rato sin hacer nada, o enseguida buscas una distracción?", "¿Compartes la idea de que en nuestra sociedad hasta el descanso ha de ser productivo?", "¿Dónde y cuándo se te ocurren las mejores ideas?"],
     write: "Escribe una columna de 220–250 palabras titulada «Elogio de…» (la lentitud, el silencio, la siesta, perderse…). Defiende con ironía algo que normalmente se considera una pérdida de tiempo.",
   },
   {
@@ -737,7 +737,7 @@ export const lecturas: Lectura[] = [
       ["acuñar", "crear una palabra o una expresión nueva"],
       ["rendija", "abertura larga y estrecha"],
     ],
-    talk: ["¿Qué palabra de tu lengua echas de menos cuando hablas español? ¿Cómo la explicarías?", "¿Cuál es tu palabra favorita del español y por qué?", "¿Crees que la lengua que hablamos influye en nuestra manera de ver el mundo?"],
+    talk: ["¿Qué palabra de tu lengua echas de menos cuando hablas español? ¿Cómo la explicarías?", "¿Hay alguna palabra del español que te guste solo por cómo suena?", "¿Crees que la lengua que hablamos influye en nuestra manera de ver el mundo?"],
     write: "Elige una palabra de tu lengua que no tenga equivalente exacto en español y escribe un texto divulgativo de 220–250 palabras: qué significa, cuándo se usa y qué revela de tu cultura.",
   },
   {
