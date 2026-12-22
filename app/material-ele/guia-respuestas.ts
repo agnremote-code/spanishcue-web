@@ -217,6 +217,24 @@ export const guiaRespuestas: Record<string, { answer: string; steps: string[] }>
       "Guarda lo que escriban para recuperarlo en marzo con el pretérito perfecto.",
     ],
   },
+  "actividades-de-san-valentin-para-clase-de-espanol": {
+    answer:
+      "Para San Valentín en clase de español funcionan las actividades que tratan el día como Día del Amor y la Amistad: gustos, amigo secreto, historias de parejas, consejos y un debate, de A1 a C1. Cada una recicla un contenido del programa: gustar en A1, indefinido y verbos recíprocos en A2, condicional y subjuntivo en B1 y concesivas en B2 y C1.",
+    steps: [
+      "Empieza con «Corazones con gustos» para que todos hablen sin exponerse.",
+      "Elige una actividad larga del nivel del grupo: la historia, los consejos o el debate.",
+      "Cierra con el vocabulario: «te quiero», «te amo» y «me caes bien» no significan lo mismo.",
+    ],
+  },
+  "actividades-de-carnaval-para-clase-de-espanol": {
+    answer:
+      "Para Carnaval en clase de español funcionan las actividades de describir y comparar: adivinar disfraces, contar un desfile en directo, explicar los carnavales de Cádiz, Barranquilla, Oruro y Montevideo y escribir una chirigota, de A1 a C1. Cada una recicla un contenido del programa: ropa y colores en A1, estar + gerundio e imperfecto en A2, «se» impersonal en B1 e hipótesis en B2.",
+    steps: [
+      "Empieza con «¿De qué vas disfrazado?» para activar la ropa y los colores.",
+      "Reparte un carnaval por grupo y pide que cada uno lo explique con «se».",
+      "Cierra con las normas del carnaval de la clase o con una chirigota de cuatro versos.",
+    ],
+  },
   "clase-de-prueba-de-espanol-online": {
     answer:
       "Una buena clase de prueba de español dura unos 30 minutos y hace tres cosas: diagnostica con preguntas abiertas, enseña una sola cosa que el alumno note al momento y cierra con un plan de cuatro semanas dicho en voz alta. Hablar poco y corregir solo dos o tres errores es lo que más convierte.",

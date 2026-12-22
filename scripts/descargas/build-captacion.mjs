@@ -5,6 +5,7 @@
  * contacts). Everything comes from the site's own data, so each PDF and its page never disagree:
  *   reyes.html       Reyes Magos guide            (app/material-ele/guias.ts)
  *   ano-nuevo.html   New Year's resolutions guide (app/material-ele/guias.ts)
+ *   san-valentin.html and carnaval.html   the two February guides (app/material-ele/guias-febrero.ts), added the same day
  *   escucha.html     the 12 free listening clips  (app/material-ele/audios-gratis.json)
  *   ejercicios.html  the exercise bank            (app/material-ele/actividades.ts → ejercicioPages)
  * node scripts/descargas/build-captacion.mjs <outDir>   then print each one with headless Chrome (--print-to-pdf): the
@@ -91,6 +92,32 @@ const anoNuevo = seasonal({
   ],
 });
 
+// February (2026-12-22): the two guides of app/material-ele/guias-febrero.ts, same sheet.
+const sanValentin = seasonal({
+  slug: "actividades-de-san-valentin-para-clase-de-espanol", file: "san-valentin", campaign: "san_valentin", title: "Material ELE de San Valentín", range: "A1–C1", accent: "#B4235A", soft: "#f9e3ec",
+  download: "/descargas/material-ele-de-san-valentin",
+  intro: "Ocho actividades de San Valentín para la clase de español de febrero, con nivel, minutos, objetivo y la frase para arrancar. Ninguna obliga a hablar de la vida sentimental propia. Al final tienes el vocabulario por nivel y una sesión de 45 minutos ya ordenada.",
+  parts: [
+    { id: "ocho-actividades", type: "ol", heading: "Ocho actividades de San Valentín", cards: true },
+    { id: "por-nivel", type: "ul", heading: "Qué cambia de un nivel a otro" },
+    { id: "vocabulario", type: "ul", heading: "Vocabulario de San Valentín por nivel" },
+    { id: "variedades", type: "ul", heading: "España y América: lo que conviene explicar" },
+    { id: "errores", type: "ul", heading: "Errores típicos al hablar de amor" },
+    { id: "sesion-45", type: "ol", heading: "Una sesión de 45 minutos (A2–B1)" },
+  ],
+});
+const carnaval = seasonal({
+  slug: "actividades-de-carnaval-para-clase-de-espanol", file: "carnaval", campaign: "carnaval", title: "Material ELE de Carnaval", range: "A1–C1", accent: "#C2410C", soft: "#fde8d8",
+  download: "/descargas/material-ele-de-carnaval",
+  intro: "Ocho actividades de Carnaval para la clase de español, con nivel, minutos y objetivo. Al final tienes el vocabulario por nivel, cinco carnavales del mundo hispano y una sesión de 45 minutos.",
+  parts: [
+    { id: "ocho-actividades", type: "ol", heading: "Ocho actividades de Carnaval", cards: true },
+    { id: "vocabulario", type: "ul", heading: "Vocabulario de Carnaval por nivel" },
+    { id: "carnavales", type: "ul", heading: "Cinco carnavales del mundo hispano" },
+    { id: "sesion-45", type: "ol", heading: "Una sesión de 45 minutos (A2–B1)" },
+  ],
+});
+
 /* ---------- Listening booklet ---------- */
 const clips = m.clips;
 const letters = ["a", "b", "c", "d"];
@@ -122,6 +149,6 @@ const solutions = (p, n) => `<p class="solrow"><b>${n}. ${esc(name(p))}:</b> ${p
 const ejerciciosBody = `${brand("Material para el profesor de ELE")}<h1>Cuaderno de ejercicios ELE <span>${order[0]}–${top}</span></h1><p class="intro">${all.length} ejercicios de gramática, vocabulario y ortografía: ${sentences} frases para completar, con todas las soluciones al final. Los ${shorts.length} primeros son repasos cortos de ${shorts[0].exercise.items.length} frases, uno por nivel de ${shorts[0].level} a ${shorts.at(-1).level}. Los otros ${topics.length} van por temas, con ${Math.min(...sizes)} a ${Math.max(...sizes)} frases cada uno, ordenados por el nivel en el que empiezan.</p><p class="intro">Ningún ejercicio queda partido entre dos páginas, así que puedes fotocopiar solo el que necesites.</p><h2>Índice</h2>${numbered(all.map((p) => `${esc(name(p))} <span class="lv">${esc(p.level)}</span>`), "toc")}<h2 class="break">Ejercicios</h2>${all.map((p, i) => exercise(p, i + 1)).join("")}<h2 class="break">Soluciones</h2>${all.map((p, i) => solutions(p, i + 1)).join("")}${more("ejercicios", "La clase completa de cada tema, con explicación, práctica con corrección y el PDF del tema entero:")}${lic("/descargas/cuaderno-de-ejercicios-ele", "ejercicios")}`;
 writeFileSync(`${out}/ejercicios.html`, page("Cuaderno de ejercicios ELE con soluciones", "#B5530A", "#fbeadb", `ol.toc,ol.items{list-style:none;margin:0;padding:0}ol.toc li,ol.items li{display:grid;grid-template-columns:22px 1fr;column-gap:3px;break-inside:avoid}.n{text-align:right;color:#2b4466}.toc{columns:3;column-gap:20px;font-size:9.2pt}.toc li{margin:0 0 3px}.lv{color:#B5530A;font-weight:700;font-size:8.4pt;white-space:nowrap}.ex{break-inside:avoid;margin:0 0 12px;padding:0 0 9px;border-bottom:1px solid #fbeadb}.items{columns:2;column-gap:24px;margin-top:5px}.items li{margin:0 0 5px}.gap{display:inline-block;width:3.1em;border-bottom:1px solid #06152F;margin:0 1px;vertical-align:baseline}.ins{color:#2b4466;font-size:9.4pt;margin:0 0 4px}.solrow{font-size:9pt;margin:0 0 5px;break-inside:avoid}`, ejerciciosBody));
 
-const built = { reyes, anoNuevo, escucha: { clips: clips.length, levels, seconds: [Math.min(...seconds), Math.max(...seconds)] }, ejercicios: { exercises: all.length, shorts: shorts.length, topics: topics.length, sentences, top } };
+const built = { reyes, anoNuevo, sanValentin, carnaval, escucha: { clips: clips.length, levels, seconds: [Math.min(...seconds), Math.max(...seconds)] }, ejercicios: { exercises: all.length, shorts: shorts.length, topics: topics.length, sentences, top } };
 
 console.log(JSON.stringify(built));
