@@ -187,7 +187,7 @@ test('a PDF asked for with the email arrives by mail: as the welcome for a new c
   assert.equal((await mod.POST(request({ email: 'Reyes@example.test', consent: true, source: '/material-ele/ejercicio/ser-y-estar', download: 'cuaderno-de-ejercicios-ele' }))).status, 201);
   assert.equal(mails().length, 2);
   const second = JSON.parse(mails()[1].init.body);
-  assert.equal(second.subject, 'Tu PDF: Cuaderno de ejercicios ELE: 980 frases con soluciones');
+  assert.equal(second.subject, 'Tu PDF: Cuaderno de ejercicios ELE: 1280 frases con soluciones');
   assert.equal(mails()[1].init.headers['idempotency-key'], `newsletter-download/${row.id}/ejercicios`);
   assert.match(second.html, /cuaderno-de-ejercicios-ele-a1-c1-spanishcue\.pdf/);
   assert.equal(events().length, 1);
