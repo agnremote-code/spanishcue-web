@@ -1,6 +1,6 @@
 # Board STATUS: the single source of truth for the next run
 
-_Last updated: 2026-12-21 by the Monday 3D routine (scheduled cloud run; facilitator as implementer, fresh subagents Alejandro and Martin as reviewers). Previously: 2026-12-18 by the Friday 3D + assessment routine (scheduled cloud run; fresh subagents Martin and two as Alejandro). Previously: 2026-12-17 by the Thursday reliability routine (scheduled cloud run; fresh subagents Sofia and Alejandro). Previously: 2026-12-16 by the Wednesday 3D routine (scheduled cloud run; fresh subagents Sofia, Martin and one code reviewer). Previously: 2026-12-15 by the Tuesday SEO routine (scheduled cloud run; facilitator plus one fresh agent as Martin for review). Previously: 2026-12-14 by the Monday 3D routine (scheduled cloud run; fresh subagents Martin and one as Alejandro). Previously: 2026-12-11 by the Friday 3D + assessment routine (scheduled cloud run; fresh subagents Martin and two as Alejandro). Previously: 2026-12-10 by the Thursday reliability routine (scheduled cloud run; two fresh subagents, Sofia and Alejandro; see "Current work")._
+_Last updated: 2026-12-22 by the Tuesday SEO routine (scheduled cloud run; facilitator for data, fresh subagents Alejandro, Martin and Sofia). Previously: 2026-12-21 by the Monday 3D routine (scheduled cloud run; facilitator as implementer, fresh subagents Alejandro and Martin as reviewers). Previously: 2026-12-18 by the Friday 3D + assessment routine (scheduled cloud run; fresh subagents Martin and two as Alejandro). Previously: 2026-12-17 by the Thursday reliability routine (scheduled cloud run; fresh subagents Sofia and Alejandro). Previously: 2026-12-16 by the Wednesday 3D routine (scheduled cloud run; fresh subagents Sofia, Martin and one code reviewer). Previously: 2026-12-15 by the Tuesday SEO routine (scheduled cloud run; facilitator plus one fresh agent as Martin for review). Previously: 2026-12-14 by the Monday 3D routine (scheduled cloud run; fresh subagents Martin and one as Alejandro). Previously: 2026-12-11 by the Friday 3D + assessment routine (scheduled cloud run; fresh subagents Martin and two as Alejandro). Previously: 2026-12-10 by the Thursday reliability routine (scheduled cloud run; two fresh subagents, Sofia and Alejandro; see "Current work")._
 
 ## Owner decisions in force
 | Date | Decision |
@@ -92,6 +92,32 @@ All five run on `claude-opus-5-5`, follow [ROUTINES.md](ROUTINES.md), and each i
 - Session 0 (lesson test) took 55 messages, about 15 of them caused by crossed messages over circle 6. That led to the lock rule.
 
 ## Current work and next action
+- **2026-12-22 (Tuesday SEO routine): PR #861** (branch `claude/board-tue-seo-20261222`, base main `2d5a657e`). Run-start marker `0ae83b2b` pushed at 02:10Z. Mon 12-21 records are on main (#850, `5b15ad30`). No board PR was open and red. Subscription usage: **UNKNOWN**.
+  - **Board:** convened as fresh subagents. The facilitator pulled the data. Alejandro (lead) verified every number against the raw pulls and wrote the reading; Martin drafted BOARD-DECISION-010; Sofia and Alejandro voted. The executives did not message each other, so there is no transcript. Martin did not review the evidence file this week (Alejandro did, as lead); recorded per the W52 convening rule.
+  - **W52 item 5 DONE (measurement only, no targets):** [evidence/2026-12-22-search-console.md](evidence/2026-12-22-search-console.md), data through **12-20**.
+    - 28 days 11-23..12-20: **2,157 clicks / 120,303 impressions / position 16.11**. First full W51: **930 / 38,356 / 13.29** (W50 820 / 40,164 / 15.79). Clicks were front-loaded (589 on 12-14..12-16, 215 on 12-18..12-20).
+    - **H3 closed:** the per-section daily split shows the 12-16 low (9.24) in both `/conjugacion/` (15.70 → 9.35) and the rest of the site (11.75 → 9.02), and both reverted by 12-18. Not a single-section artefact; no decision value (Alejandro, HYPOTHESIS).
+    - BD-007 level pages: **71 pages, 215 clicks, 1,954 impressions, position 8.63**; 10% of site clicks. `/descargas/material-ele-de-navidad` alone has 522 clicks (24%; seasonal, non-board).
+    - Indexed count UNKNOWN (R1).
+  - **Alejandro's lead reading (verbatim points, labels his):**
+    - (V) The 3D worlds get almost no search exposure: `formatos/mundos-3d` + levels 4 URLs, 1 click / 11 impressions; world routes one row; landing pages about 22 impressions, 0 clicks.
+    - (H) That is the one SEO gap the board owns; a future bounded test could link the 3D landings to the level-matched formatos and Comprensión auditiva level pages. No target; low demand is as likely as low discoverability.
+    - (V) **No implementation this week:** every file such a change would touch was changed by other streams since 12-15 (`app/material-ele/temas.ts`, `[slug]/[tema]/[nivel]/page.tsx`, `app/sitemap.ts` on 12-21; `World3D.tsx` files 12-18), and open PRs #510, #282, #324 overlap (rules 3 and 5). Re-check in W02.
+    - (H) Tue 12-29 should be a light, method-only read (holiday data); first readable normal week is likely W02 (01-05..01-11).
+  - **Review:** Alejandro APPROVE WITH CHANGES on the evidence (1 blocker: the "no 3D world rows" line was wrong; plus hub labels, denominators, wording). All applied in `1d7fea28`; follow-up **RESOLVED / APPROVE**.
+  - **W52 item 6 DONE: [BOARD-DECISION-010](decisions/BOARD-DECISION-010-country-a1-tense-policy.md) ADOPTED, option A (3–0): country A1 is present-only, enforced like Phase 1.**
+    - Evidence (three independent recounts agree): 46 files, P 512 / R 304; 304 of 920 A1 question items contain a past form; 38 model `help` answers are in the past. No A1 objective in `a1.ts` teaches a past form.
+    - Sofia and Alejandro: APPROVE WITH CHANGES; both changes applied to §5 (Phase 2 inverts `tests/a1-lint.test.mjs:26`; the new error tier is documented for country authors and each repair re-runs the rule-3 check).
+    - No content or code changed. Phase 2 lint (country shape, baseline 40 → 86) is a later slot; repairs are later gated repairs, one country per slot.
+    - Side finding (Martin): `cordoba.mjs:39–41` A1 `say` options use the present subjunctive. Logged, not fixed.
+  - **Owed smokes:** still owed; the proxy refuses spanishcue.com (`connect_rejected, HTTP 403`, 02:10Z). The Windsor >1 MB download host (`mcp.windsor.ai`) is refused too.
+  - **Checks:** docs only; `git diff --check` clean. No `npm test` (no code).
+  - **Release:** see the PR #861 timeline; merge/deploy facts go in the follow-up records PR.
+  - **Next action:**
+    1. If #861 or its records PR is still open at the next run, run the pipeline check and mark it ready (docs only).
+    2. Wed 12-23: W52 item 2 (NB5 batch).
+    3. A1 lint Phase 2 (country shape per BD-010 §5): a later slot, Sofia → Alejandro.
+    4. Owner list items 1–7, R5 first.
 - **2026-12-21 (Monday 3D routine): PR #848** (branch `claude/board-monday-a1-lint-20261221`, base main `c76f0f4d`). Run-start marker pushed at 02:07Z. Fri 12-18 records are on main (#842 `61601cd4`, #843 `daa6bec7`). No board PR was open and red. Subscription usage: **UNKNOWN**.
   - **No 3D unit this run.** No 3D backlog item has its dependencies met: «El ascensor del cerro» (#282) is held on R4; «El taller de la greda» (#510) is held on R5 (Codex #209 still open, last updated 10-16). A new world cannot close §9.2 either (BOARD-DECISION-006 needs the STT workflow, blocked by R5). So the slot took **W52 plan item 1, A1 lint Phase 1**, which is tooling, not a unit. The weekly unit count is unchanged.
   - **Board:** the facilitator did Sofia's implementer role (recorded per the W52 rule). Two fresh subagents reviewed: one as Alejandro (code), one as Martin (rubric). The executives did not message each other, so there is no transcript.
