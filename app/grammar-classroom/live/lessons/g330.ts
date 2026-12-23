@@ -249,6 +249,38 @@ export const lesson: LiveLesson = {
             { prompt: 'Lucía corre los martes. (every Tuesday)', instruction: 'Cambia la frase: Lucía corre solo este martes, una vez. (only this Tuesday)', accept: ['Lucía corre este martes', 'Este martes Lucía corre', 'Lucía corre el martes', 'El martes Lucía corre', 'Este martes corre Lucía'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Piensa en cuántas veces.', blocks: [
+          { kind: 'choice', title: '¿Con qué frecuencia?', items: [
+            { prompt: 'Tomo café cada mañana, sin excepción: ___ tomo café.', options: ['siempre', 'nunca', 'a veces'], answer: 0, why: 'Es algo que pasa el cien por cien de las veces.' },
+            { prompt: 'Mi padre no fuma: ___ fuma.', options: ['siempre', 'nunca', 'normalmente'], answer: 1, why: 'Cero veces.' },
+            { prompt: '___ sábados limpiamos la casa.', options: ['El', 'Los', 'Las'], answer: 1, why: 'Se refiere a todas las semanas, ese día.' },
+            { prompt: 'Voy a clase dos ___ por semana.', options: ['vez', 'días vez', 'veces'], answer: 2, why: 'El número es mayor que uno.' },
+            { prompt: 'Ana casi ___ come carne: una vez al año.', options: ['siempre', 'nunca', 'todos'], answer: 1, why: 'Muy poca frecuencia, casi cero.' },
+            { prompt: 'Estudio ___ los días, de lunes a domingo.', options: ['todos', 'todo', 'cada'], answer: 0, why: 'Se habla de cada uno de los días.' },
+            { prompt: 'No voy ___ al teatro en verano.', options: ['siempre', 'casi', 'nunca'], answer: 2, why: 'Delante del verbo ya hay una negación.' },
+            { prompt: '¿___ vas a la peluquería? —Cada dos meses.', options: ['Cuántas días', 'Cada cuánto tiempo', 'Cuándo veces'], answer: 1, why: 'La respuesta habla de la repetición.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Tu semana con sus hábitos.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Yo ___ ceno antes de las nueve. (casi nunca)', instruction: 'Escribe la frase completa.', accept: ['Yo casi nunca ceno antes de las nueve', 'Casi nunca ceno antes de las nueve'] },
+            { prompt: 'Mis amigos y yo ___ salimos los viernes. (a veces)', instruction: 'Escribe la frase completa.', accept: ['Mis amigos y yo a veces salimos los viernes', 'A veces mis amigos y yo salimos los viernes'] },
+            { prompt: 'Llamo a mi madre ___. (tres días cada semana: veces)', instruction: 'Escribe la frase completa.', accept: ['Llamo a mi madre tres veces por semana', 'Llamo a mi madre tres veces a la semana'] },
+            { prompt: '___ martes voy a yoga y ___ jueves juego al tenis. (cada semana)', instruction: 'Escribe la frase completa.', accept: ['Los martes voy a yoga y los jueves juego al tenis'] },
+            { prompt: 'Carlos no llega ___ tarde. (nunca)', instruction: 'Escribe la frase completa.', accept: ['Carlos no llega nunca tarde'] },
+            { prompt: 'Trabajo ___, pero no trabajo ___. (cada día / de la mañana a la noche)', instruction: 'Escribe la frase completa.', accept: ['Trabajo todos los días pero no trabajo todo el día'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Posición y número: revisa.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Nunca no desayuno en la calle.', ok: false, options: ['Nunca desayuno en la calle.', 'Nunca no desayuno no en la calle.', 'No desayuno en la nunca calle.'], answer: 0, why: 'Si esta palabra va delante, sobra la otra negación.' },
+            { sentence: 'Siempre leo antes de dormir.', ok: true, why: 'Correcta: la frecuencia va antes del verbo.' },
+            { sentence: 'Mi hija nada dos vez por semana.', ok: false, options: ['Mi hija nada dos veces por la semana.', 'Mi hija nada dos veces por semana.', 'Mi hija nada dos vez por semanas.'], answer: 1, why: 'El plural de la palabra cambia la z.' },
+            { sentence: 'Todos los días como fruta.', ok: true, why: 'Correcta: todos los días.' },
+            { sentence: 'El domingos visito a mis abuelos.', ok: false, options: ['El domingo visito a mis abuelos cada vez.', 'Las domingos visito a mis abuelos.', 'Los domingos visito a mis abuelos.'], answer: 2, why: 'El artículo debe concordar con un plural masculino.' },
+            { sentence: 'Yo corro nunca por la noche.', ok: false, options: ['Yo nunca corro por la noche.', 'Yo corro no por la nunca noche.', 'Yo no corro siempre nunca por la noche.'], answer: 0, why: 'Esta palabra no puede ir sola después del verbo.' },
+          ] },
+        ] },
       ],
     },
     {

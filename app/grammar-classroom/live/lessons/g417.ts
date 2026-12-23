@@ -280,6 +280,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno compara dos lugares que conoce bien (dos barrios, dos oficinas, dos ciudades) en tres frases: una con «además», una con «en cambio» o «mientras que» y una con «no… sino».' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Sumas, destacas, comparas o corriges?', blocks: [
+          { kind: 'choice', title: 'Sumar, destacar, comparar, corregir', items: [
+            { prompt: 'El carril bici ahorra ruido; ___, da más espacio a los peatones.', options: ['además', 'en cambio', 'sino'], answer: 0, why: 'Las dos ideas van en la misma dirección: se añade un argumento.' },
+            { prompt: 'En verano la calle está llena; en enero, ___, casi no pasa nadie.', options: ['además', 'incluso', 'en cambio'], answer: 2, why: 'Se comparan dos momentos opuestos.' },
+            { prompt: 'La floristería no cierra, ___ cambia de local.', options: ['sino que', 'pero', 'ni siquiera'], answer: 0, why: 'Se niega una idea y se corrige con otra oración con verbo conjugado.' },
+            { prompt: 'A la asamblea vino todo el mundo, ___ el dueño del bar, que nunca sale de la barra.', options: ['ni siquiera', 'en cambio', 'incluso'], answer: 2, why: 'Se destaca a alguien que no esperábamos ver allí.' },
+            { prompt: 'El informe no lo firmó la alcaldesa, ___ un técnico.', options: ['sino que', 'sino', 'pero'], answer: 1, why: 'Se corrige un dato y después del hueco no hay verbo.' },
+            { prompt: 'El aparcamiento nuevo está lejos, ___ es gratis.', options: ['sino', 'sino que', 'pero'], answer: 2, why: 'Las dos ideas son verdad: una pone un límite a la otra.' },
+            { prompt: 'Nadie trajo sillas para la reunión, ___ Silvia, que la organizaba.', options: ['ni siquiera', 'incluso', 'además'], answer: 0, why: 'Con «nadie», se subraya la persona de la que más lo esperábamos.' },
+            { prompt: 'Los ciclistas quieren más árboles, ___ los repartidores piden más sitio para parar.', options: ['sino que', 'mientras que', 'es más'], answer: 1, why: 'Se ponen frente a frente las peticiones de dos grupos en una sola oración.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase y cuida la puntuación.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'La obra es cara. ___ (queja coloquial, sumar), va a durar todo el verano.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La obra es cara. Encima, va a durar todo el verano.', 'La obra es cara. Y encima, va a durar todo el verano.'] },
+            { prompt: 'No pedimos que quiten los bancos, ___ (corregir, con verbo) pongan algunos más junto a la escuela.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No pedimos que quiten los bancos, sino que pongan algunos más junto a la escuela.'] },
+            { prompt: 'El concejal no respondió a la carta; ___ (destacar lo mínimo) confirmó que la había recibido.', instruction: 'Usa «ni siquiera» y escribe la frase completa.', accept: ['El concejal no respondió a la carta; ni siquiera confirmó que la había recibido.'] },
+            { prompt: 'Mi barrio tiene tres parques; el de mi oficina, ___ (comparar), no tiene ni un árbol.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Mi barrio tiene tres parques; el de mi oficina, en cambio, no tiene ni un árbol.', 'Mi barrio tiene tres parques; el de mi oficina, por el contrario, no tiene ni un árbol.'] },
+            { prompt: 'La prueba no empieza en mayo, ___ (corregir, sin verbo) en septiembre, cuando vuelven los colegios.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La prueba no empieza en mayo, sino en septiembre, cuando vuelven los colegios.'] },
+            { prompt: 'Los vecinos aceptan el horario; ___ (reforzar: «es…»), proponen ampliarlo los domingos.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Los vecinos aceptan el horario; es más, proponen ampliarlo los domingos.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Mira bien qué relación hay.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'No es una calle bonita, sino que práctica.', ok: false, options: ['No es una calle bonita, sino práctica.', 'No es una calle bonita, pero práctica.', 'No es una calle bonita, sino que es que práctica.'], answer: 0, why: 'Después del hueco solo hay un adjetivo, sin verbo.' },
+            { sentence: 'El quiosco vende poco por la mañana; por la tarde, en cambio, hace cola la gente.', ok: true, why: 'Correcto: compara dos momentos.' },
+            { sentence: 'Raúl no abre los lunes, pero los martes.', ok: false, options: ['Raúl no abre los lunes, sino que los martes.', 'Raúl no abre los lunes, sino los martes.', 'Raúl no abre los lunes, además los martes.'], answer: 1, why: 'El segundo dato sustituye al primero; no son dos verdades a la vez.' },
+            { sentence: 'La propuesta no solo reduce el ruido, sino que también mejora el aire.', ok: true, why: 'Correcto: suma dos ventajas y lleva verbo.' },
+            { sentence: 'El pan es bueno; en cambio, es barato.', ok: false, options: ['El pan es bueno; sino, es barato.', 'El pan es bueno; ni siquiera es barato.', 'El pan es bueno; además, es barato.'], answer: 2, why: 'No hay contraste: son dos virtudes que se suman.' },
+            { sentence: 'Ni siquiera los niños protestaron no.', ok: false, options: ['Los niños ni siquiera no protestaron.', 'Ni siquiera los niños protestaron.', 'No ni siquiera los niños protestaron.'], answer: 1, why: 'Cuando esta expresión va delante del verbo, no necesita otra negación.' },
+          ] },
+        ] },
       ],
     },
     {

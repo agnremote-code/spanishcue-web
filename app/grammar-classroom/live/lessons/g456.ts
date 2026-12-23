@@ -267,6 +267,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno defiende en voz alta una opinión sobre su ciudad en tres oraciones: una ventaja, un «sin embargo» y un «con todo» o «aun así».' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Piensa qué hace el conector y en qué registro estás.', blocks: [
+          { kind: 'choice', title: 'Objetar y conceder en el barrio', items: [
+            { prompt: 'La obra durará un mes; ___, los portales seguirán abiertos.', options: ['pese a', 'eso sí', 'así que'], answer: 1, why: 'Se acepta la molestia y se añade una precisión a favor.' },
+            { prompt: 'El bar cerró temprano, ___ había gente esperando mesa.', options: ['no obstante', 'de todas formas', 'y eso que'], answer: 2, why: 'Coloquial, al final: presenta un hecho contrario a lo esperable.' },
+            { prompt: '___ la lluvia, la asamblea empezó puntual.', options: ['Pese a', 'Si bien', 'Aun así'], answer: 0, why: 'Detrás solo hay un nombre.' },
+            { prompt: 'No digo que la idea no ___ buena, pero habría que probarla antes.', options: ['es', 'sea', 'será'], answer: 1, why: 'La fórmula para discrepar con cortesía pide otro modo.' },
+            { prompt: 'El informe reconoce mejoras. ___, advierte de que faltan plazas para residentes.', options: ['Aunque', 'Y eso que', 'No obstante'], answer: 2, why: 'Texto formal, después de punto y seguido de coma.' },
+            { prompt: 'No sé si al final habrá bancos nuevos; ___, yo pienso ir a la inauguración.', options: ['de todas maneras', 'si bien', 'pese a que'], answer: 0, why: 'La decisión vale pase lo que pase con el punto anterior.' },
+            { prompt: 'La tienda de Hugo vende menos tornillos, ___ más macetas que nunca.', options: ['sin embargo de', 'aunque', 'pese a'], answer: 1, why: 'Corrige lo anterior, va detrás y lleva indicativo sobrentendido.' },
+            { prompt: 'Han fallado los carteles, el horario y el permiso. ___, la fiesta salió bien.', options: ['Ahora bien', 'Por eso', 'Con todo'], answer: 2, why: 'Después de enumerar problemas, el resultado sigue en pie.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Completa con el conector o el verbo que se indica.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'El concejal prometió árboles; ___ (ahora bien), no dio ninguna fecha.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El concejal prometió árboles; ahora bien, no dio ninguna fecha.'] },
+            { prompt: 'Aunque el autobús dé un rodeo, muchos vecinos, ___ (aun así), prefieren la calle sin coches.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Aunque el autobús dé un rodeo, muchos vecinos, aun así, prefieren la calle sin coches.'] },
+            { prompt: 'Pese a que la prueba ___ (haber, durar) solo tres meses, ya se notan cambios en el comercio.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Pese a que la prueba ha durado solo tres meses, ya se notan cambios en el comercio.', 'Pese a que la prueba solo ha durado tres meses, ya se notan cambios en el comercio.'] },
+            { prompt: 'Puede que ___ (tener, tú) razón, pero yo no cerraría la calle también los domingos.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Puede que tengas razón, pero yo no cerraría la calle también los domingos.'] },
+            { prompt: 'Es cierto que hay menos humo; ___ (sin embargo), las furgonetas aparcan en las esquinas.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Es cierto que hay menos humo; sin embargo, las furgonetas aparcan en las esquinas.'] },
+            { prompt: 'Nuria se presentó voluntaria para repartir folletos, y eso que ___ (odiar, ella) hablar con desconocidos.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Nuria se presentó voluntaria para repartir folletos, y eso que odia hablar con desconocidos.', 'Nuria se presentó voluntaria para repartir folletos, y eso que odiaba hablar con desconocidos.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Fíjate en la puntuación, el modo y la preposición.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Se han plantado flores; ahora bien, nadie se ha ofrecido a regarlas.', ok: true, why: 'Correcta: acepta un logro y añade la objeción con la puntuación adecuada.' },
+            { sentence: 'La propuesta es cara; pero no obstante, la apoyaremos.', ok: false, options: ['La propuesta es cara no obstante que la apoyaremos.', 'La propuesta es cara; no obstante, la apoyaremos.', 'La propuesta es cara; pero sin embargo, la apoyaremos.'], answer: 1, why: 'Hay dos conectores de contraste seguidos y basta con uno.' },
+            { sentence: 'Pese de la oposición inicial, hoy casi todos están contentos.', ok: false, options: ['Pese que la oposición inicial, hoy casi todos están contentos.', 'Pese la oposición inicial, hoy casi todos están contentos.', 'Pese a la oposición inicial, hoy casi todos están contentos.'], answer: 2, why: 'La locución lleva siempre la misma preposición, que no es esta.' },
+            { sentence: 'Si bien el ruido ha bajado, todavía se oyen las motos por la noche.', ok: true, why: 'Correcta: concede un hecho en indicativo al principio de la frase.' },
+            { sentence: 'Aun así que protestaron, el plan siguió adelante.', ok: false, options: ['Aunque protestaron, el plan siguió adelante.', 'Con todo que protestaron, el plan siguió adelante.', 'Sin embargo protestaron, el plan siguió adelante.'], answer: 0, why: 'Ese conector une ideas independientes; no introduce una oración subordinada.' },
+            { sentence: 'No digo que el cambio es malo, pero llega en mal momento.', ok: false, options: ['No digo que el cambio será malo, pero llega en mal momento.', 'No digo que el cambio sea malo, pero llega en mal momento.', 'No digo que el cambio sería malo, pero llega en mal momento.'], answer: 1, why: 'Tras negar que se dice algo, el verbo no va en el modo de las afirmaciones.' },
+          ] },
+        ] },
       ],
     },
     {

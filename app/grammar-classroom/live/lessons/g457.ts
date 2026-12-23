@@ -271,6 +271,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno habla de una tarea real que tiene a medias (un curso, una mudanza, un informe): qué tiene hecho, cuánto lleva y cómo lo dejó ayer. Tú anotas cada participio y comprueban juntos la concordancia.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mira quién o qué recibe la acción y qué verbo va delante.', blocks: [
+          { kind: 'choice', title: 'El verbo que da el resultado', items: [
+            { prompt: 'Marina ___ contratada a la banda desde enero.', options: ['ha', 'tiene', 'queda'], answer: 1, why: 'El participio va en femenino porque se refiere a lo contratado.' },
+            { prompt: 'Hugo lleva ___ tres cajas de programas y aún faltan dos.', options: ['repartido', 'repartiendo', 'repartidas'], answer: 2, why: 'Concuerda con lo que ya se entregó.' },
+            { prompt: 'Con el apagón, los invitados ___ atrapados en el ascensor un rato.', options: ['dejaron', 'se quedaron', 'tuvieron'], answer: 1, why: 'Es un cambio involuntario que sufren unas personas.' },
+            { prompt: 'El desayuno de los autores va ___ en el precio del hotel.', options: ['incluido', 'incluyendo', 'incluida'], answer: 0, why: 'Acompaña a un nombre masculino singular.' },
+            { prompt: 'No toques la ventana del depósito: la he dejado ___ a propósito.', options: ['abierto', 'abierta', 'abriendo'], answer: 1, why: 'Concuerda con lo que señala el pronombre.' },
+            { prompt: 'Claudia anda muy ___ porque no encuentra su manuscrito.', options: ['preocupando', 'preocupado', 'preocupada'], answer: 2, why: 'Describe el estado de una mujer.' },
+            { prompt: 'La organización ha ___ de sillas a todos los puestos.', options: ['provistas', 'provisto', 'proveídas'], answer: 1, why: 'En un tiempo compuesto la forma no cambia.' },
+            { prompt: 'Ignacio es un chico muy ___: con dieciocho años ya pide la palabra ante cien personas.', options: ['atrevida', 'atreviendo', 'atrevido'], answer: 2, why: 'El participio funciona como adjetivo de carácter.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase completa con el participio en su forma correcta.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Las anécdotas de la novelista tienen ___ (encantar) al público del muelle.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Las anécdotas de la novelista tienen encantado al público del muelle.'] },
+            { prompt: 'Ya llevamos ___ (vender) más abonos que en toda la edición anterior.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Ya llevamos vendidos más abonos que en toda la edición anterior.'] },
+            { prompt: 'Antes de colgar, Marina dejó ___ (decir) que las carpas no se desmontan hasta el domingo.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Antes de colgar, Marina dejó dicho que las carpas no se desmontan hasta el domingo.'] },
+            { prompt: 'Después del recital, la poeta se quedó ___ (dormir) en el camerino sin avisar a nadie.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Después del recital, la poeta se quedó dormida en el camerino sin avisar a nadie.'] },
+            { prompt: 'Tenemos ___ (pensar) invitar a dos ilustradoras el año que viene.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Tenemos pensado invitar a dos ilustradoras el año que viene.'] },
+            { prompt: 'Las credenciales ya han sido revisadas, pero todavía no las hemos ___ (imprimir).', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Las credenciales ya han sido revisadas, pero todavía no las hemos impreso.', 'Las credenciales ya han sido revisadas, pero todavía no las hemos imprimido.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Comprueba con qué concuerda cada participio y si el verbo lo admite.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Te tengo dicho que los cables no se dejan sueltos junto al agua.', ok: true, why: 'Correcta: es una fórmula fija y el participio no cambia ante una oración.' },
+            { sentence: 'Lorena dejó firmado las dos autorizaciones.', ok: false, options: ['Lorena dejó firmada las dos autorizaciones.', 'Lorena dejó firmando las dos autorizaciones.', 'Lorena dejó firmadas las dos autorizaciones.'], answer: 2, why: 'El participio debe concordar con lo que quedó listo.' },
+            { sentence: 'La tormenta ha rompido una de las lonas.', ok: false, options: ['La tormenta ha rota una de las lonas.', 'La tormenta ha roto una de las lonas.', 'La tormenta ha rompida una de las lonas.'], answer: 1, why: 'Este verbo tiene un participio irregular.' },
+            { sentence: 'La sala quedó vacía en cuanto terminó el coloquio.', ok: true, why: 'Correcta: describe cómo resultó una cosa y concuerda con «la sala».' },
+            { sentence: 'La escritora tiene dormido en el mismo hotel tres veces.', ok: false, options: ['La escritora lleva dormida en el mismo hotel tres veces.', 'La escritora ha dormido en el mismo hotel tres veces.', 'La escritora tiene dormida en el mismo hotel tres veces.'], answer: 1, why: 'Ese verbo no lleva objeto directo, así que pide el auxiliar de siempre.' },
+            { sentence: 'Las traductoras se han quedadas calladas ante la pregunta.', ok: false, options: ['Las traductoras se han quedado calladas ante la pregunta.', 'Las traductoras se han quedado callado ante la pregunta.', 'Las traductoras se han quedadas callado ante la pregunta.'], answer: 0, why: 'Uno de los dos participios acompaña al auxiliar y no cambia.' },
+          ] },
+        ] },
       ],
     },
     {

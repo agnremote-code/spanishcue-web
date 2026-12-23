@@ -282,6 +282,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno describe la cafetería o el bar de su barrio con tres palabras de hoy: un diminutivo, un aumentativo y una palabra propia (sillón, cajón, ventanilla…).' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mira la letra final y lo que quieres expresar.', blocks: [
+          { kind: 'choice', title: '¿Qué terminación?', items: [
+            { prompt: 'Bruno, ponme un ___ de leche en el té, muy poquito.', options: ['chorrito', 'chorrazo', 'chorrón'], answer: 0, why: 'La frase pide muy poca cantidad.' },
+            { prompt: 'La perrita de doña Pilar tiene las ___ muy cortas.', options: ['patazas', 'patitas', 'patuchas'], answer: 1, why: 'Son pequeñas y se habla con cariño, sin burla.' },
+            { prompt: 'El perro de Hugo tiene una ___ enorme: casi no le cabe la pelota en una mano.', options: ['cabecita', 'cabecilla', 'cabezota'], answer: 2, why: 'La frase habla de algo muy grande.' },
+            { prompt: 'Leo coge una ___ del jardín para doña Pilar.', options: ['florecita', 'florita', 'florezita'], answer: 0, why: 'La palabra es de una sola sílaba y acaba en consonante: el diminutivo necesita una sílaba más, escrita con c.' },
+            { prompt: '¡Qué ___! Se ha roto la nevera y hoy tenemos cincuenta pedidos.', options: ['problemita', 'problemón', 'problemona'], answer: 1, why: 'Es algo muy grave y el nombre es masculino, aunque acabe en -a.' },
+            { prompt: 'No te quedes en ese ___: está sucio y no tiene ventana.', options: ['cuartito', 'cuartazo', 'cuartucho'], answer: 2, why: 'Se habla con desprecio de una habitación.' },
+            { prompt: 'Sirve la sopa con el ___ grande de metal.', options: ['cucharón', 'cucharita', 'cucharilla'], answer: 0, why: 'Es el utensilio grande para servir, con palabra propia.' },
+            { prompt: 'Cierra la ___ del coche, que hace frío y entra aire.', options: ['ventanita', 'ventanilla', 'ventanona'], answer: 1, why: 'Las de los coches tienen un nombre propio que ya no significa «pequeña».' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase entera con la palabra transformada.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Doña Pilar pasea a su ___ por la mañana y luego desayuna en La Espiga. (perro, con cariño, -ito)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Doña Pilar pasea a su perrito por la mañana y luego desayuna en La Espiga.'] },
+            { prompt: 'Bruno puso una ___ en cada mesa porque se fue la luz. (luz, diminutivo -cecita)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Bruno puso una lucecita en cada mesa porque se fue la luz.'] },
+            { prompt: 'Si tienes un ___, ayúdame con estas cajas. (momento, -ito)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si tienes un momentito, ayúdame con estas cajas.'] },
+            { prompt: 'La fiesta de cumpleaños de Rosa fue un ___: vino todo el barrio. (fiesta, aumentativo -ón)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La fiesta de cumpleaños de Rosa fue un fiestón: vino todo el barrio.'] },
+            { prompt: 'El niño se dio un ___ contra la puerta, pero no le pasó nada. (golpe, -azo)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El niño se dio un golpazo contra la puerta, pero no le pasó nada.'] },
+            { prompt: 'Mi ___ de la infancia ahora trabaja en una pastelería muy famosa. (amigo, -ito)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Mi amiguito de la infancia ahora trabaja en una pastelería muy famosa.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Cuidado con la ortografía y el género.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: '¿Me pones una cosilla más para llevar?', ok: true, why: '«Cosilla» es un diminutivo que suaviza la petición.' },
+            { sentence: 'Lidia quiere una tazita de chocolate caliente.', ok: false, options: ['Lidia quiere una tacita de chocolate caliente.', 'Lidia quiere un tacito de chocolate caliente.', 'Lidia quiere una tasita de chocolate caliente.'], answer: 0, why: 'Delante de i, el sonido se escribe con otra letra.' },
+            { sentence: 'Hay una problemita con la caja registradora.', ok: false, options: ['Hay una problemilla con la caja registradora.', 'Hay un problemita con la caja registradora.', 'Hay un problemito con la caja registradora.'], answer: 1, why: 'Este nombre acaba en -a, pero su género no es femenino.' },
+            { sentence: 'El café está calentito, justo como le gusta a doña Pilar.', ok: true, why: '«Calentito» significa agradablemente caliente.' },
+            { sentence: 'Rosa guarda las servilletas en la cajón de abajo.', ok: false, options: ['Rosa guarda las servilletas en el cajón de abajo.', 'Rosa guarda las servilletas en la cajona de abajo.', 'Rosa guarda las servilletas en el cajona de abajo.'], answer: 0, why: 'Aunque venga de «caja», esta palabra propia tiene otro género.' },
+            { sentence: 'El bebé de la vecina tiene unas manitas y unos piecitos muy pequeñazos.', ok: false, options: ['El bebé de la vecina tiene unas manitas y unos piecitos muy pequeñitos.', 'El bebé de la vecina tiene unos manitos y unos piececitos muy pequeñazos.', 'El bebé de la vecina tiene unas manitas y unos piecitos muy pequeñones.'], answer: 0, why: 'El último adjetivo debe expresar tamaño reducido, como el resto de la frase.' },
+          ] },
+        ] },
       ],
     },
     {

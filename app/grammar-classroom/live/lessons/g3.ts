@@ -262,6 +262,38 @@ export const lesson: LiveLesson = {
             { text: 'vos (subir)', answer: 'ir', why: 'Subir → vos subís.' },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mira el final del verbo.', blocks: [
+          { kind: 'choice', title: '¿Qué forma va con vos?', items: [
+            { prompt: 'Vos ___ café sin azúcar.', options: ['toma', 'tomás', 'toman'], answer: 1, why: 'Verbo en -ar con vos: busca el final con tilde.' },
+            { prompt: '¿Vos ___ la puerta a las ocho?', options: ['abre', 'abren', 'abrís'], answer: 2, why: 'Abrir termina en -ir.' },
+            { prompt: 'Si vos ___ la cena, yo lavo los platos.', options: ['hacés', 'hacen', 'hace'], answer: 0, why: 'Hacer termina en -er, y la persona es vos.' },
+            { prompt: 'Mis hermanos ___ en Rosario.', options: ['vivís', 'viven', 'vive'], answer: 1, why: 'El sujeto es plural: son ellos.' },
+            { prompt: '¿Y vos? ¿___ en bicicleta al trabajo?', options: ['Va', 'Voy', 'Vas'], answer: 2, why: 'Ir es especial: con vos se usa la misma forma que con tú.' },
+            { prompt: 'Che, vos ___ muy buen profesor.', options: ['sos', 'es', 'son'], answer: 0, why: 'Es el verbo ser con vos.' },
+            { prompt: '¿Cuántos gatos ___ vos?', options: ['tiene', 'tenés', 'tienen'], answer: 1, why: 'Con vos, este verbo no cambia la vocal de la raíz.' },
+            { prompt: 'Tú bailas tango, pero vos ___ folclore.', options: ['baila', 'bailan', 'bailás'], answer: 2, why: 'Bailar termina en -ar, y la persona es vos.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe toda la frase con vos.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Vos ___ el colectivo en la esquina. (esperar)', instruction: 'Escribe la frase completa con la forma de vos.', accept: ['Vos esperás el colectivo en la esquina', 'Esperás el colectivo en la esquina'] },
+            { prompt: '¿Qué ___ vos cuando salís de la oficina? (hacer)', instruction: 'Escribe la frase completa con la forma de vos.', accept: ['Qué hacés vos cuando salís de la oficina', 'Qué hacés cuando salís de la oficina'] },
+            { prompt: 'Si vos ___ tiempo, ___ venir con nosotros. (tener, poder)', instruction: 'Escribe la frase completa con la forma de vos.', accept: ['Si vos tenés tiempo podés venir con nosotros', 'Si tenés tiempo podés venir con nosotros'] },
+            { prompt: 'Vos ___ temprano porque ___ lejos. (salir, vivir)', instruction: 'Escribe la frase completa con la forma de vos.', accept: ['Vos salís temprano porque vivís lejos', 'Salís temprano porque vivís lejos'] },
+            { prompt: '¿Vos ___ estudiante o ___ acá? (ser, trabajar)', instruction: 'Escribe la pregunta completa con la forma de vos.', accept: ['Vos sos estudiante o trabajás acá', 'Sos estudiante o trabajás acá'] },
+            { prompt: 'Yo cocino y vos ___ las bebidas. (traer)', instruction: 'Escribe la frase completa con la forma de vos.', accept: ['Yo cocino y vos traés las bebidas', 'Cocino y vos traés las bebidas'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Cuidado: no todo está mal.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: '¿Vos vives en Mendoza?', ok: false, options: ['¿Vos vivís en Mendoza?', '¿Vos viven en Mendoza?', '¿Vos vive en Mendoza?'], answer: 0, why: 'Con vos, un verbo en -ir tiene otro final.' },
+            { sentence: 'Vos leés el diario en el bar.', ok: true, why: 'Correcta: leer con vos.' },
+            { sentence: 'Vos tienes una reunión a las tres.', ok: false, options: ['Vos tiene una reunión a las tres.', 'Vos tenés una reunión a las tres.', 'Vos tienen una reunión a las tres.'], answer: 1, why: 'Vos tiene su propia forma de este verbo, sin cambio de vocal.' },
+            { sentence: 'Tú podés pagar con tarjeta.', ok: false, options: ['Tú puede pagar con tarjeta.', 'Tú pueden pagar con tarjeta.', 'Tú puedes pagar con tarjeta.'], answer: 2, why: 'El pronombre y el verbo tienen que ser de la misma forma.' },
+            { sentence: '¿Querés un mate?', ok: true, why: 'Correcta: querer con vos no cambia la vocal.' },
+            { sentence: 'Vos y yo salís a las seis.', ok: false, options: ['Vos y yo salimos a las seis.', 'Vos y yo salen a las seis.', 'Vos y yo sale a las seis.'], answer: 0, why: 'Dos personas y una soy yo: la forma es de nosotros.' },
+          ] },
+        ] },
       ],
     },
     {

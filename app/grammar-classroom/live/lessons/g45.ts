@@ -251,6 +251,38 @@ export const lesson: LiveLesson = {
             { prompt: 'Compro una botella de agua.', instruction: 'Compra tres.', accept: ['Compro tres botellas de agua'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mira la palabra que va después del hueco.', blocks: [
+          { kind: 'choice', title: '¿Qué cantidad es?', items: [
+            { prompt: 'En mi calle hay ___ bares.', options: ['mucho', 'muchos', 'muchas'], answer: 1, why: '«Bares» es masculino y plural.' },
+            { prompt: 'Mi hermana tiene ___ paciencia con los niños.', options: ['muchos', 'mucho', 'mucha'], answer: 2, why: '«Paciencia» es femenino y singular.' },
+            { prompt: 'Los sábados mi padre camina ___.', options: ['mucho', 'mucha', 'muchos'], answer: 0, why: 'La palabra va después de un verbo: no cambia.' },
+            { prompt: 'Necesitamos ___ litro de aceite.', options: ['una', 'un', 'uno'], answer: 1, why: '«Litro» es masculino y va justo después.' },
+            { prompt: 'En la nevera quedan ___ huevos: solo dos.', options: ['poco', 'pocas', 'pocos'], answer: 2, why: '«Huevos» es masculino y plural.' },
+            { prompt: 'Limpio ___ la casa los domingos.', options: ['todo', 'toda', 'todas'], answer: 1, why: '«Casa» es femenino y singular.' },
+            { prompt: 'No compres más arroz: tenemos ___.', options: ['bastante', 'muchos', 'pocas'], answer: 0, why: 'Ya es suficiente y la palabra va sola después del verbo.' },
+            { prompt: 'Pablo toma dos ___ de café antes del trabajo.', options: ['taza', 'tazas de', 'tazas'], answer: 2, why: 'Con «dos», el recipiente va en plural y sin repetir «de».' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase completa. Mira la pista.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'En la fiesta hay ___ (mucho) música y poca comida.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['En la fiesta hay mucha música y poca comida.'] },
+            { prompt: 'Mis vecinos tienen ___ (mucho) plantas en el balcón.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Mis vecinos tienen muchas plantas en el balcón.'] },
+            { prompt: 'Antes de dormir bebo un ___ (vaso, de) leche.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Antes de dormir bebo un vaso de leche.'] },
+            { prompt: 'Trabajo ___ (todo) los lunes, pero descanso los viernes.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Trabajo todos los lunes, pero descanso los viernes.', 'Yo trabajo todos los lunes, pero descanso los viernes.'] },
+            { prompt: 'Hay ___ (poco) sillas y mis primos comen de pie.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Hay pocas sillas y mis primos comen de pie.'] },
+            { prompt: 'Si vas a la panadería, compra dos ___ (barra) de pan.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si vas a la panadería, compra dos barras de pan.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Dos frases están bien. Busca los errores en las otras.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'En la oficina hay mucho sillas libres.', ok: false, options: ['En la oficina hay mucha sillas libres.', 'En la oficina hay muchas sillas libres.', 'En la oficina hay muchos sillas libres.'], answer: 1, why: 'La palabra del final es femenina y plural.' },
+            { sentence: 'Mi abuelo come poco por la noche.', ok: true, why: 'Correcta: después del verbo, la forma no cambia.' },
+            { sentence: 'Compro uno kilo de tomates.', ok: false, options: ['Compro una kilo de tomates.', 'Compro unos kilo de tomates.', 'Compro un kilo de tomates.'], answer: 2, why: 'Delante de nombres masculinos, la forma es más corta.' },
+            { sentence: 'Todo las tardes estudio en la biblioteca.', ok: false, options: ['Todas las tardes estudio en la biblioteca.', 'Toda las tardes estudio en la biblioteca.', 'Todos las tardes estudio en la biblioteca.'], answer: 0, why: '«Tardes» es femenino y plural.' },
+            { sentence: 'Tengo bastantes libros para el viaje.', ok: true, why: 'Correcta: hay un plural, y la palabra lo acompaña en plural.' },
+            { sentence: 'Quiero una botella agua, por favor.', ok: false, options: ['Quiero una botella del agua, por favor.', 'Quiero una botella de agua, por favor.', 'Quiero un botella de agua, por favor.'], answer: 1, why: 'Entre el envase y la bebida falta algo que los une.' },
+          ] },
+        ] },
       ],
     },
     {

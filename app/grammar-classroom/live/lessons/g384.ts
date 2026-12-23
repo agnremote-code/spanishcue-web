@@ -270,6 +270,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno cuenta su último trabajo, curso o viaje en tres frases: cuánto tiempo duró, qué hacía siempre y cuándo terminó (con «hace»).' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Cuánto duró y cuántas veces.', blocks: [
+          { kind: 'choice', title: 'Entrevista y recuerdos', items: [
+            { prompt: 'Julián ___ en el puerto desde enero hasta junio.', options: ['trabajó', 'trabajaba de', 'trabaja'], answer: 0, why: 'El período tiene principio y final y ya terminó.' },
+            { prompt: 'De niña, Marta ___ a la playa todos los domingos.', options: ['fue', 'ha ido', 'iba'], answer: 2, why: 'Es una costumbre de una época.' },
+            { prompt: 'El curso de cocina ___ tres semanas.', options: ['duró', 'duraba', 'dura de'], answer: 0, why: 'Se dice cuánto tiempo, y ya está terminado.' },
+            { prompt: 'Daniela ___ su primer hotel hace ocho años.', options: ['visitaba', 'visita', 'visitó'], answer: 2, why: 'Un momento concreto que se cuenta desde hoy.' },
+            { prompt: 'En aquella época ___ café con mis compañeras a menudo.', options: ['tomé', 'tomaba', 'he tomado'], answer: 1, why: 'Se repetía, sin contar las veces.' },
+            { prompt: 'El año pasado Julián ___ a sus padres cuatro veces.', options: ['visitaba', 'visitó', 'visita'], answer: 1, why: 'Las veces están contadas dentro de un período cerrado.' },
+            { prompt: 'Mis abuelos vivieron en Cali ___ toda su juventud.', options: ['desde hace', 'hace', 'durante'], answer: 2, why: 'Expresa cuánto duró.' },
+            { prompt: 'Llegamos a Medellín ___ tres semanas y ya tenemos trabajo.', options: ['desde', 'hace', 'durante'], answer: 1, why: 'Cuentas el tiempo desde ese momento hasta hoy.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe en pasado.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Julián ___ en Toronto dos años y después ___ a Colombia. (vivir; volver)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Julián vivió en Toronto dos años y después volvió a Colombia'] },
+            { prompt: 'En el hostal, yo siempre ___ a las siete y ___ café para todos. (levantarse; preparar, costumbre)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['En el hostal, yo siempre me levantaba a las siete y preparaba café para todos', 'En el hostal, siempre me levantaba a las siete y preparaba café para todos'] },
+            { prompt: 'Marta ___ a Lisboa tres veces y la primera ___ una semana. (viajar; quedarse)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Marta viajó a Lisboa tres veces y la primera se quedó una semana'] },
+            { prompt: 'Daniela empezó el curso ___ cuatro meses. (tiempo hasta hoy: hace)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Daniela empezó el curso hace cuatro meses'] },
+            { prompt: 'De 2015 a 2018 ___ inglés en una academia. (yo, estudiar; total)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['De 2015 a 2018 estudié inglés en una academia', 'De 2015 a 2018 yo estudié inglés en una academia'] },
+            { prompt: 'Cuando vivíamos en Cartagena, ___ al mar dos veces por semana. (bañarse, nosotros)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Cuando vivíamos en Cartagena, nos bañábamos en el mar dos veces por semana', 'Cuando vivíamos en Cartagena, íbamos a bañarnos al mar dos veces por semana'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Duración, frecuencia y «hace».', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Julián estaba cuatro años en el hostal y luego cambió de trabajo.', ok: false, options: ['Julián está cuatro años en el hostal y luego cambió de trabajo.', 'Julián estaba desde cuatro años en el hostal y luego cambió de trabajo.', 'Julián estuvo cuatro años en el hostal y luego cambió de trabajo.'], answer: 2, why: 'El tiempo total de algo terminado pide otro pasado.' },
+            { sentence: 'Cuando era estudiante, casi nunca comía en casa.', ok: true, why: 'Correcto: costumbre de una época.' },
+            { sentence: 'Conocí a mi mejor amiga hace que cinco años.', ok: false, options: ['Conocí a mi mejor amiga hace cinco años.', 'Conocí a mi mejor amiga cinco años hace.', 'Conocí a mi mejor amiga desde hace cinco años.'], answer: 0, why: 'La expresión va justo delante de la cantidad, sin nada en medio.' },
+            { sentence: 'En mi vida escalaba una montaña solo una vez.', ok: false, options: ['En mi vida escalaba una montaña solo de una vez.', 'En mi vida escalo una montaña solo una vez ayer.', 'En mi vida escalé una montaña solo una vez.'], answer: 2, why: 'Las veces contadas en total piden el pasado terminado.' },
+            { sentence: 'Estuve en el hospital desde el lunes hasta el jueves.', ok: true, why: 'Correcto: período con principio y final.' },
+            { sentence: 'De pequeño visité a mis tíos cada sábado.', ok: false, options: ['De pequeño visito a mis tíos cada sábado.', 'De pequeño visitaba a mis tíos cada sábado.', 'De pequeño he visitado a mis tíos cada sábado.'], answer: 1, why: 'Se habla de una rutina repetida en la infancia.' },
+          ] },
+        ] },
       ],
     },
     {

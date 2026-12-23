@@ -244,6 +244,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno dice dos planes reales de la semana que viene con ir a y una promesa para ti con el futuro simple: «El martes voy a…; te mandaré…».' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Piensa: ¿plan, señal o promesa?', blocks: [
+          { kind: 'choice', title: '¿Voy a o futuro simple?', items: [
+            { prompt: 'Ya tengo los billetes: en agosto ___ a mi familia en Cali.', options: ['voy a visitar', 'voy visitar', 'voy a visitaré'], answer: 0, why: 'Es un plan decidido y la estructura lleva tres piezas.' },
+            { prompt: 'No te preocupes por las cajas; yo te ___.', options: ['ayudé', 'ayudaré', 'voy ayudar'], answer: 1, why: 'Es una promesa que nace en este momento.' },
+            { prompt: 'Mira cuántas nubes negras: ___.', options: ['lloverás', 'va llover', 'va a llover'], answer: 2, why: 'Es una señal que se ve ahora y falta poco.' },
+            { prompt: 'Según el pronóstico, mañana ___ frío en la montaña.', options: ['hará', 'hacerá', 'haré'], answer: 0, why: 'Es un anuncio y el verbo cambia la raíz.' },
+            { prompt: 'En diez años, este barrio ___ muy diferente.', options: ['va ser', 'será a', 'será'], answer: 2, why: 'Es una predicción lejana con una forma simple.' },
+            { prompt: 'El sábado nosotras ___ las mesas a las ocho, ya está acordado.', options: ['vamos a ponemos', 'vamos a poner', 'vamos poner'], answer: 1, why: 'Es un plan acordado: hacen falta las tres piezas, con el infinitivo al final.' },
+            { prompt: 'Te prometo que ___ temprano.', options: ['llegaré', 'llegué', 'llegaréis'], answer: 0, why: 'Es una promesa de la persona que habla.' },
+            { prompt: '¿Qué ___ tus vecinos el domingo? Ya lo tienen decidido.', options: ['van hacer', 'harán a', 'van a hacer'], answer: 2, why: 'Es un plan decidido de varias personas.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase completa con la forma que se indica.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Si quieres, yo ___ las plantas mientras estás de viaje. (regar, futuro)', instruction: 'Escribe la frase completa con el futuro simple.', accept: ['Si quieres, yo regaré las plantas mientras estás de viaje', 'Si quieres, regaré las plantas mientras estás de viaje'] },
+            { prompt: 'El sábado mis padres ___ y vamos a comer juntos en el huerto. (venir, «ir a»)', instruction: 'Escribe la frase completa con «ir a».', accept: ['El sábado mis padres van a venir y vamos a comer juntos en el huerto'] },
+            { prompt: 'Mañana no ___ sol y la jornada ___ a las diez. (hacer, empezar; futuro)', instruction: 'Escribe la frase completa con el futuro simple.', accept: ['Mañana no hará sol y la jornada empezará a las diez'] },
+            { prompt: 'Rosa, ¿tú ___ a la reunión o tienes trabajo? (venir, «ir a»)', instruction: 'Escribe la pregunta completa con «ir a».', accept: ['Rosa, ¿tú vas a venir a la reunión o tienes trabajo?', 'Rosa, ¿vas a venir a la reunión o tienes trabajo?'] },
+            { prompt: 'Este año nosotros ___ tomates y el próximo año ___ fresas. (plantar, «ir a»; plantar, futuro)', instruction: 'Escribe la frase completa.', accept: ['Este año nosotros vamos a plantar tomates y el próximo año plantaremos fresas', 'Este año vamos a plantar tomates y el próximo año plantaremos fresas'] },
+            { prompt: 'Te ___ cuando salga del trabajo, te lo prometo. (llamar, yo, futuro)', instruction: 'Escribe la frase completa.', accept: ['Te llamaré cuando salga del trabajo, te lo prometo'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Mira las tres piezas y las tildes.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Esta tarde voy a compraré las semillas.', ok: false, options: ['Esta tarde voy a comprar las semillas.', 'Esta tarde voy a compré las semillas.', 'Esta tarde voy a compro las semillas.'], answer: 0, why: 'Con esa estructura el último verbo no se conjuga.' },
+            { sentence: 'Si hace calor, las plantas necesitarán más agua.', ok: true, why: 'Correcta: futuro simple para una predicción.' },
+            { sentence: 'El domingo nosotros teneremos la reunión y comeremos juntos.', ok: false, options: ['El domingo nosotros tendremos la reunión y comeremos juntos.', 'El domingo nosotros tenderemos la reunión y comeremos juntos.', 'El domingo nosotros tendramos la reunión y comeremos juntos.'], answer: 0, why: 'Este verbo cambia la raíz en el futuro, y las terminaciones son las de siempre.' },
+            { sentence: 'Mis hijos va a plantar un árbol.', ok: false, options: ['Mis hijos vas a plantar un árbol.', 'Mis hijos van a plantar un árbol.', 'Mis hijos voy a plantar un árbol.'], answer: 1, why: 'El sujeto es plural: el verbo ir también.' },
+            { sentence: 'Tranquilo, yo haré la compra.', ok: true, why: 'Correcta: ofrecimiento con futuro irregular.' },
+            { sentence: 'Mañana Elena podrá a venir más tarde.', ok: false, options: ['Mañana Elena podrá de venir más tarde.', 'Mañana Elena poderá venir más tarde.', 'Mañana Elena podrá venir más tarde.'], answer: 2, why: 'El futuro simple se une directamente con el infinitivo y la raíz es corta.' },
+          ] },
+        ] },
       ],
     },
     {

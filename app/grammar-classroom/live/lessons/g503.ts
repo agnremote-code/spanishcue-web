@@ -260,6 +260,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno elige un aviso real de su trabajo o de su centro de estudios y lo dice de dos maneras: con una relativa que selecciona y con una que añade. Comentan juntos cómo cambia el sentido.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Selecciona o añade?', blocks: [
+          { kind: 'choice', title: 'Más avisos del instituto', items: [
+            { prompt: 'Los profesores ___ quieran ir a la excursión deben apuntarse hoy.', options: ['quienes', 'los cuales', 'que'], answer: 2, why: 'La relativa selecciona y no va entre comas: basta el relativo más simple.' },
+            { prompt: 'La secretaria, ___ lleva veinte años aquí, se jubila en junio.', options: ['que', 'cuyo', 'donde'], answer: 0, why: 'Se añade un dato sobre una persona ya identificada y el relativo es sujeto.' },
+            { prompt: 'Es el proyecto ___ más orgulloso estoy.', options: ['que', 'el que', 'del que'], answer: 2, why: 'El adjetivo «orgulloso» exige una preposición que va delante del relativo.' },
+            { prompt: 'El programa, sin ___ no habríamos podido corregir, se actualizó ayer.', options: ['el cual', 'que', 'cuyo'], answer: 0, why: 'Después de una preposición como esta, en texto cuidado se prefiere la forma con artículo.' },
+            { prompt: 'Es la mejor clase que ___ este curso.', options: ['diera', 'he dado', 'daré de'], answer: 1, why: 'Tras el superlativo, para un hecho comprobado se usa este modo.' },
+            { prompt: 'Los alumnos ___ trabajos ganaron el premio viajarán a Quito.', options: ['cuyos', 'cuyas', 'que sus'], answer: 0, why: 'El posesivo relativo concuerda con lo poseído, no con los poseedores.' },
+            { prompt: 'Se suspendió la feria, ___ molestó mucho a las familias.', options: ['que', 'el que', 'lo cual'], answer: 2, why: 'El antecedente es toda la frase anterior.' },
+            { prompt: 'Es el ciclo ___ se matricula la mayoría.', options: ['que', 'en el que', 'al que de'], answer: 1, why: 'El verbo «matricularse» pide su propia preposición delante del relativo.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Une las dos ideas en una sola frase.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'El aula de música, ___ hay un piano, se usa por las tardes. (lugar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El aula de música, donde hay un piano, se usa por las tardes.', 'El aula de música, en la que hay un piano, se usa por las tardes.'] },
+            { prompt: 'Este es el tutor ___ hablamos ayer. (con quien)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Este es el tutor con quien hablamos ayer.', 'Este es el tutor con el que hablamos ayer.'] },
+            { prompt: 'Los alumnos ___ entregaron tarde perderán medio punto. (solo los que entregaron tarde)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Los alumnos que entregaron tarde perderán medio punto.'] },
+            { prompt: 'El director, ___ hija estudia aquí, no votó. (posesivo relativo)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El director, cuya hija estudia aquí, no votó.'] },
+            { prompt: 'No hay nadie en el claustro ___ sepa usar el nuevo sistema. (antecedente negado)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No hay nadie en el claustro que sepa usar el nuevo sistema.'] },
+            { prompt: 'Cambiaron el horario sin avisar, ___ provocó muchas quejas. (se refiere a toda la frase)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Cambiaron el horario sin avisar, lo cual provocó muchas quejas.', 'Cambiaron el horario sin avisar, lo que provocó muchas quejas.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Dos son correctas.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'El instituto, que se fundó en 1960, va a ampliarse.', ok: true, why: 'El dato se añade sobre un instituto identificado: va entre comas.' },
+            { sentence: 'Es la herramienta con la que corregimos los exámenes.', ok: true, why: 'La preposición va delante del relativo: correcta.' },
+            { sentence: 'Tengo un compañero que su hermana trabaja en la biblioteca.', ok: false, options: ['Tengo un compañero que la hermana trabaja en la biblioteca.', 'Tengo un compañero cuya hermana trabaja en la biblioteca.', 'Tengo un compañero cuyo hermana trabaja en la biblioteca.'], answer: 1, why: 'La posesión se expresa con un relativo específico que concuerda con lo poseído.' },
+            { sentence: 'Los alumnos, cuyos apellido empieza por A, pasan primero. (solo esos alumnos)', ok: false, options: ['Los alumnos cuyo apellido empieza por A pasan primero.', 'Los alumnos que su apellido empieza por A pasan primero.', 'Los alumnos cuya apellido empieza por A pasan primero.'], answer: 0, why: 'Si se selecciona solo una parte del grupo, no hacen falta comas; además, el posesivo relativo concuerda con lo poseído.' },
+            { sentence: 'Ayer conocí a la profesora que le mandé el correo.', ok: false, options: ['Ayer conocí a la profesora la que le mandé el correo.', 'Ayer conocí a la profesora cual le mandé el correo.', 'Ayer conocí a la profesora a la que le mandé el correo.'], answer: 2, why: 'El relativo es el destinatario de la acción y necesita su preposición.' },
+            { sentence: 'Es el mejor curso que haya seguido nunca, y lo digo por experiencia propia.', ok: false, options: ['Es el mejor curso que he seguido nunca, y lo digo por experiencia propia.', 'Es el mejor curso que seguí de haber nunca, y lo digo por experiencia propia.', 'Es el mejor curso que seguiría nunca, y lo digo por experiencia propia.'], answer: 0, why: 'El hablante presenta un hecho que conoce de primera mano.' },
+          ] },
+        ] },
       ],
     },
     {

@@ -242,6 +242,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno valora tres planes reales de su semana: uno con «es importante que», uno con «es una pena que» y uno con «está claro que».' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mezcla todo lo que sabes.', blocks: [
+          { kind: 'choice', title: 'Valorar antes de la caminata', items: [
+            { prompt: 'Si hace mucho sol, es importante que ___ agua suficiente.', options: ['llevas', 'lleves', 'llevar'], answer: 1, why: 'Es una valoración sobre una persona concreta con «que»: subjuntivo.' },
+            { prompt: 'Está claro que Óscar ___ muchas ganas de repetir.', options: ['tenga', 'tiene', 'tener'], answer: 1, why: 'La frase presenta algo como seguro: se usa indicativo.' },
+            { prompt: 'Para cualquier excursión, es necesario ___ el pronóstico del tiempo.', options: ['mirar', 'que mirar', 'miramos'], answer: 0, why: 'No hay ninguna persona concreta: es una regla general sin «que».' },
+            { prompt: 'Es una lástima que Héctor no ___ venir a la ruta del domingo.', options: ['puede', 'poder', 'pueda'], answer: 2, why: 'Lamentar un hecho con «que» pide subjuntivo.' },
+            { prompt: 'Me parece que la subida de la cascada ___ bastante dura.', options: ['sea', 'es', 'ser'], answer: 1, why: 'Es una opinión sin «bien» ni «mal»: indicativo.' },
+            { prompt: 'Me parece genial que ustedes ___ a los nuevos.', options: ['esperan', 'esperar', 'esperen'], answer: 2, why: 'Con «bien», «genial» o «mal» estás juzgando: subjuntivo para «ustedes».' },
+            { prompt: 'Es normal que el primer día ___ cansado, Óscar.', options: ['estés', 'estás', 'estar'], answer: 0, why: 'Valoras cómo se va a sentir la otra persona: mira «que» y «Óscar».' },
+            { prompt: 'No hace falta que ___ botas caras para empezar.', options: ['compras', 'comprar', 'compres'], answer: 2, why: '«Hace falta que» no afirma nada: el verbo de la otra persona va en subjuntivo.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Frases largas: mira bien cada parte.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Es mejor que ___ (salir, nosotros) temprano para no caminar con el calor.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Es mejor que salgamos temprano para no caminar con el calor', 'Es mejor que nosotros salgamos temprano para no caminar con el calor'] },
+            { prompt: 'Es verdad que Lorena ___ (conocer) el camino, pero es necesario que todos tengan el mapa.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Es verdad que Lorena conoce el camino, pero es necesario que todos tengan el mapa'] },
+            { prompt: 'Está bien que Nuria ___ (traer) a su perra si la lleva con correa.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Está bien que Nuria traiga a su perra si la lleva con correa'] },
+            { prompt: 'Es evidente que este grupo ___ (saber) cuidar la montaña.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Es evidente que este grupo sabe cuidar la montaña'] },
+            { prompt: 'Es una pena que algunas personas ___ (dejar) basura junto al río.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Es una pena que algunas personas dejen basura junto al río'] },
+            { prompt: 'Para no perderse, es importante ___ (seguir) las señales amarillas.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Para no perderse, es importante seguir las señales amarillas'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'No todo está mal: piensa antes de corregir.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Es bueno que Óscar haga preguntas antes de la ruta.', ok: true, why: 'Valoración sobre una persona: que + subjuntivo.' },
+            { sentence: 'Me parece que hoy no va a llover.', ok: true, why: 'Es una opinión sin juicio: el indicativo está bien.' },
+            { sentence: 'Es necesario que cada persona tiene una linterna.', ok: false, options: ['Es necesario que cada persona tener una linterna.', 'Es necesario de cada persona tener una linterna.', 'Es necesario que cada persona tenga una linterna.'], answer: 2, why: 'Se juzga lo que debe hacer alguien concreto: cambia el modo del verbo.' },
+            { sentence: 'Es obvio que Héctor esté muy en forma.', ok: false, options: ['Es obvio que Héctor estar muy en forma.', 'Es obvio que Héctor está muy en forma.', 'Es obvio de que Héctor esté muy en forma.'], answer: 1, why: '«Es obvio» expresa certeza, no un juicio ni un deseo.' },
+            { sentence: 'Me parece bien que la ruta termina en el pueblo.', ok: false, options: ['Me parece bien que la ruta terminar en el pueblo.', 'Me parece bien la ruta termina en el pueblo.', 'Me parece bien que la ruta termine en el pueblo.'], answer: 2, why: 'Al añadir «bien», la opinión pasa a ser una valoración.' },
+            { sentence: 'Es mejor que no caminar solo por este sendero.', ok: false, options: ['Es mejor no caminar solo por este sendero.', 'Es mejor de no caminar solo por este sendero.', 'Es mejor que no caminando solo por este sendero.'], answer: 0, why: 'La recomendación es general: sobra una palabra delante del infinitivo.' },
+          ] },
+        ] },
       ],
     },
     {

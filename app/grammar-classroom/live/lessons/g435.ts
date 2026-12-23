@@ -259,6 +259,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno cuenta un hecho real de su pasado y su consecuencia de hoy («Si no hubiera…, ahora…»), y un rasgo suyo que cambió un día concreto («Si no fuera tan…, habría…»).' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Cuándo es cada parte?', blocks: [
+          { kind: 'choice', title: 'Pasado y presente cruzados', items: [
+            { prompt: 'Si Lucía no hubiera dejado la carrera, hoy no ___ una panadería.', options: ['habría tenido', 'tuviera', 'tendría'], answer: 2, why: 'El resultado se refiere a la situación de hoy.' },
+            { prompt: 'Si Felipe ___ menos tímido, anoche habría contado su historia.', options: ['fuera', 'sería', 'es'], answer: 0, why: 'La condición es un rasgo permanente de su carácter.' },
+            { prompt: 'Si Irene no ___ a todos hace un mes, ahora no estaríamos juntos.', options: ['llamara', 'hubiera llamado', 'habría llamado'], answer: 1, why: 'La condición es un hecho concreto ya terminado.' },
+            { prompt: 'Si me gustara bailar, anoche ___ hasta las cinco.', options: ['me quedaría', 'me habría quedado', 'me quedara'], answer: 1, why: 'El resultado pertenece a una noche que ya pasó.' },
+            { prompt: 'De ___ que Julián traía vino, no habría comprado tres botellas.', options: ['haber sabido', 'saber', 'hubiera sabido'], answer: 0, why: 'Después de la preposición va un infinitivo compuesto.' },
+            { prompt: 'Si hubiéramos guardado las fotos, hoy ___ enseñárselas a Felipe.', options: ['habríamos podido', 'pudiéramos', 'podríamos'], answer: 2, why: 'La pista temporal del resultado es el presente.' },
+            { prompt: 'Si Daniel ___ más cuidado con las cosas, no habría dejado el pasaporte en Cartagena.', options: ['tuviera', 'tendría', 'tiene'], answer: 0, why: 'Es su manera de ser, no un momento puntual.' },
+            { prompt: 'Si no hubieras insistido tanto, yo no ___ venido anoche.', options: ['habrás', 'haya', 'habría'], answer: 2, why: 'Resultado terminado: falta el auxiliar en el tiempo de la consecuencia.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Cada mitad, con su tiempo.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Si Rosa ___ (aceptar) la oferta de Madrid, ahora ___ (vivir) lejos de sus padres.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si Rosa hubiera aceptado la oferta de Madrid, ahora viviría lejos de sus padres.', 'Si Rosa hubiese aceptado la oferta de Madrid, ahora viviría lejos de sus padres.'] },
+            { prompt: 'Si yo ___ (saber) cocinar, anoche ___ (preparar) la cena en lugar de pedirla.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si yo supiera cocinar, anoche habría preparado la cena en lugar de pedirla.', 'Si supiera cocinar, anoche habría preparado la cena en lugar de pedirla.', 'Si yo supiera cocinar, anoche hubiera preparado la cena en lugar de pedirla.', 'Si supiera cocinar, anoche hubiera preparado la cena en lugar de pedirla.'] },
+            { prompt: 'Si no ___ (llover) tanto esta mañana, ahora ___ (nosotros, estar) en la terraza.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si no hubiera llovido tanto esta mañana, ahora estaríamos en la terraza.', 'Si no hubiese llovido tanto esta mañana, ahora estaríamos en la terraza.', 'Si no hubiera llovido tanto esta mañana, ahora nosotros estaríamos en la terraza.'] },
+            { prompt: 'Si Julián no ___ (ser) tan generoso, no ___ (pagar, él) la fiesta del año pasado.', instruction: 'Rasgo de carácter y resultado pasado.', accept: ['Si Julián no fuera tan generoso, no habría pagado la fiesta del año pasado.', 'Si Julián no fuera tan generoso, no hubiera pagado la fiesta del año pasado.'] },
+            { prompt: 'De ___ (estudiar, tú) Medicina, hoy ___ (trabajar, tú) en un hospital.', instruction: 'Usa «de» + infinitivo compuesto.', accept: ['De haber estudiado Medicina, hoy trabajarías en un hospital.'] },
+            { prompt: 'Si Felipe ___ (volver) a Bogotá en 2020, sus hijos no ___ (hablar) francés ahora.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si Felipe hubiera vuelto a Bogotá en 2020, sus hijos no hablarían francés ahora.', 'Si Felipe hubiese vuelto a Bogotá en 2020, sus hijos no hablarían francés ahora.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Revisa la condición y el resultado.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Si no fuera tan perezosa, habría terminado la maqueta a tiempo.', ok: true, why: 'Correcto: rasgo permanente y resultado pasado.' },
+            { sentence: 'Si no habría conocido a mi socia, hoy no tendría estudio.', ok: false, options: ['Si no conocería a mi socia, hoy no tendría estudio.', 'Si no he conocido a mi socia, hoy no tendría estudio.', 'Si no hubiera conocido a mi socia, hoy no tendría estudio.'], answer: 2, why: 'El condicional no puede ir pegado a la conjunción.' },
+            { sentence: 'Si hubieras venido a la cena, ahora sabes la noticia.', ok: false, options: ['Si hubieras venido a la cena, ahora habrías sabido la noticia.', 'Si hubieras venido a la cena, ahora sabrías la noticia.', 'Si hubieras venido a la cena, ahora supieras la noticia.'], answer: 1, why: 'El resultado es presente e hipotético.' },
+            { sentence: 'Si hubiera ahorrado de joven, hoy tendría casa propia.', ok: true, why: 'Correcto: pasado irreal y consecuencia presente.' },
+            { sentence: 'Si Irene sería más impaciente, nunca habría organizado esta reunión.', ok: false, options: ['Si Irene fuera más impaciente, nunca habría organizado esta reunión.', 'Si Irene es más impaciente, nunca habría organizado esta reunión.', 'Si Irene habría sido más impaciente, nunca habría organizado esta reunión.'], answer: 0, why: 'La condición describe cómo es ella y necesita subjuntivo.' },
+            { sentence: 'De haber salido antes, no perderíamos el avión ayer.', ok: false, options: ['De haber salido antes, no perderemos el avión.', 'De haber salido antes, no hayamos perdido el avión.', 'De haber salido antes, no habríamos perdido el avión.'], answer: 2, why: 'La consecuencia es pasada y pide el tiempo compuesto.' },
+          ] },
+        ] },
       ],
     },
     {

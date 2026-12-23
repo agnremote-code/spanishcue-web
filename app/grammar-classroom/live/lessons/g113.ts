@@ -242,6 +242,38 @@ export const lesson: LiveLesson = {
             { prompt: '¿Quieres té? ¿Quieres café?', instruction: 'Haz una sola pregunta con dos opciones.', accept: ['Quieres te o cafe', 'Quieres cafe o te'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Piensa en el orden y en lo que quieres destacar.', blocks: [
+          { kind: 'choice', title: 'Cuándo, dónde, cómo y «esto o aquello»', items: [
+            { prompt: '¿Pagas en efectivo ___ con tarjeta?', options: ['o', 'y', 'ni'], answer: 0, why: 'Ofreces dos opciones y la otra persona elige una.' },
+            { prompt: 'Habla muy ___: así los alumnos lo entienden.', options: ['después', 'debajo', 'despacio'], answer: 2, why: 'Necesitas una palabra que diga cómo habla.' },
+            { prompt: '—¿Dónde haces yoga? — ___', options: ['Los miércoles.', 'En un centro cerca de mi casa.', 'Con mucha calma.'], answer: 1, why: 'La pregunta pide un lugar.' },
+            { prompt: '—¿Cuándo llega tu hermano? — ___', options: ['El jueves por la noche.', 'En el aeropuerto.', 'En tren.'], answer: 0, why: 'La pregunta pide un momento.' },
+            { prompt: '¿Qué oración tiene el orden normal? ___', options: ['Por la noche en el sofá música escucho tranquilamente.', 'Escucho música tranquilamente en el sofá por la noche.', 'Escucho en el sofá por la noche música tranquilamente.'], answer: 1, why: 'Primero el verbo con su cosa; después cómo, dónde y cuándo.' },
+            { prompt: 'Quieres destacar el momento. ___', options: ['Voy al mercado con mi madre los sábados.', 'Con mi madre voy al mercado los sábados.', 'Los sábados voy al mercado con mi madre.'], answer: 2, why: 'Lo que más se nota es lo primero que escuchan.' },
+            { prompt: '¿Comemos dentro o ___?', options: ['después', 'en la terraza', 'despacio'], answer: 1, why: 'La segunda opción tiene que ser del mismo tipo que «dentro»: un lugar.' },
+            { prompt: '—¿Prefieres ir a pie o en metro? — ___', options: ['A pie, por favor.', 'Sí.', 'No, gracias.'], answer: 0, why: 'La respuesta elige una de las dos opciones.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase completa con la palabra o el orden que te piden.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: '___ en casa de Julia. (cenamos, el viernes: empieza por el tiempo)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El viernes cenamos en casa de Julia'] },
+            { prompt: 'De primero, ¿quieres ___? (sopa, ensalada: ofrece las dos en una sola pregunta)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['De primero, ¿quieres sopa o ensalada?', 'De primero, ¿quieres ensalada o sopa?'] },
+            { prompt: '___ en el parque. (ordena: por la mañana / corro / los domingos; empieza por «Los domingos»)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Los domingos por la mañana corro en el parque', 'Los domingos corro en el parque por la mañana'] },
+            { prompt: 'Los dos trabajamos ___ en la sala pequeña. (modo, con -mente: tranquilo)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Los dos trabajamos tranquilamente en la sala pequeña'] },
+            { prompt: '¿Nos vemos antes ___ clase o ___ la clase? (antes de + la; después de)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['¿Nos vemos antes de la clase o después de la clase?', '¿Nos vemos antes de la clase o después de clase?'] },
+            { prompt: '___ con calma en la cocina. (siempre, desayuno, antes de salir: empieza por «Antes de salir»)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Antes de salir siempre desayuno con calma en la cocina', 'Antes de salir desayuno siempre con calma en la cocina'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: '¿El orden suena natural? ¿La pregunta ofrece dos opciones?', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'En verano cenamos despacio en el balcón.', ok: true, why: 'Correcta: el tiempo al principio y después el verbo, el modo y el lugar.' },
+            { sentence: 'Mi padre en el taller trabaja los lunes.', ok: false, options: ['Mi padre trabaja en el taller los lunes.', 'Mi padre los lunes en el taller trabaja.', 'En el taller mi padre los lunes trabaja.'], answer: 0, why: 'El lugar no va entre el sujeto y el verbo en el orden normal.' },
+            { sentence: '¿Quieres el asiento de ventana y el de pasillo? (Solo puedes elegir uno)', ok: false, options: ['¿Quieres el asiento de ventana ni el de pasillo?', '¿Quieres el asiento de ventana o el de pasillo?', '¿Quieres el asiento de ventana pero el de pasillo?'], answer: 1, why: 'La otra persona tiene que elegir solo uno.' },
+            { sentence: '¿Prefieres llamar antes o después de la reunión?', ok: true, why: 'Correcta: ofrece dos momentos y usa «después de».' },
+            { sentence: 'Vamos al gimnasio después trabajar.', ok: false, options: ['Vamos al gimnasio después a trabajar.', 'Vamos al gimnasio después que trabajar.', 'Vamos al gimnasio después de trabajar.'], answer: 2, why: 'Delante del infinitivo falta una pequeña palabra.' },
+            { sentence: '—¿Vienes el sábado o el domingo? —Sí.', ok: false, options: ['—¿Vienes el sábado o el domingo? —No, sí.', '—¿Vienes el sábado o el domingo? —El domingo.', '—¿Vienes el sábado o el domingo? —Claro que sí.'], answer: 1, why: 'La pregunta no es de sí o no: hay que elegir.' },
+          ] },
+        ] },
       ],
     },
     {

@@ -248,6 +248,38 @@ export const lesson: LiveLesson = {
             { prompt: 'Me gusta la mesa grande, pero voy a comprar la mesa pequeña.', instruction: 'Evita repetir «mesa».', accept: ['Me gusta la mesa grande, pero voy a comprar la pequeña'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Pregúntate qué nombre falta y si puede haber confusión.', blocks: [
+          { kind: 'choice', title: 'Sin repetir: de quién, cuál y quién es', items: [
+            { prompt: 'Mi horario es de mañana y ___, de tarde.', options: ['tu', 'el tuyo', 'la tuya'], answer: 1, why: 'Falta un nombre masculino singular que ya se ha dicho.' },
+            { prompt: 'Hay dos maletas. La de ruedas es de Nora y ___ de cuero es mía.', options: ['la', 'el', 'lo'], answer: 0, why: 'El nombre que falta es femenino.' },
+            { prompt: 'De todos los pisos que vimos, me quedo con ___ tiene terraza.', options: ['el de que', 'que el', 'el que'], answer: 2, why: 'Se elige uno entre varios con una acción o característica.' },
+            { prompt: 'Sofía, ___, nos preparó la cena.', options: ['que una cocinera excelente', 'una cocinera excelente', 'de una cocinera excelente'], answer: 1, why: 'La parte entre comas es otro nombre para la misma persona.' },
+            { prompt: 'Mis hijos estudian en Sevilla; ___ de mi hermana, en Bilbao.', options: ['las', 'el', 'los'], answer: 2, why: '«Hijos»: masculino plural.' },
+            { prompt: 'Tus padres viven cerca, pero ___ viven muy lejos.', options: ['los míos', 'mis', 'las mías'], answer: 0, why: 'Sin nombre detrás, el posesivo lleva artículo y va en masculino plural.' },
+            { prompt: '¿Qué frase habla solo de una parte de los vecinos? ___', options: ['Los vecinos, que por cierto tienen perro, protestaron.', 'Los vecinos, todos con perro, protestaron.', 'Los vecinos que tienen perro protestaron.'], answer: 2, why: 'Sin comas, la información elige un grupo.' },
+            { prompt: 'Compré dos revistas: una de viajes y ___ de cocina.', options: ['otro', 'otra', 'la otro'], answer: 1, why: 'El nombre es femenino y es la segunda de dos.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase completa sin repetir lo que ya se sabe.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Mi móvil no tiene batería. ¿Me dejas ___? (tu móvil, sin repetir «móvil»)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Mi móvil no tiene batería. ¿Me dejas el tuyo?'] },
+            { prompt: 'Álvaro, ___, trabaja también los sábados. (él es mi dentista: usa una aposición)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Álvaro, mi dentista, trabaja también los sábados'] },
+            { prompt: 'Nuestra casa es antigua y ___ es nueva. (la casa de ellos, sin repetir «casa»)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Nuestra casa es antigua y la suya es nueva', 'Nuestra casa es antigua y la de ellos es nueva'] },
+            { prompt: 'De todos los cursos, me interesa ___ en marzo. (empezar; no repitas «curso»)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['De todos los cursos, me interesa el que empieza en marzo'] },
+            { prompt: 'Las entradas de Pedro están aquí y ___ están en el coche. (las entradas de Marta, sin repetir)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Las entradas de Pedro están aquí y las de Marta están en el coche'] },
+            { prompt: 'Los empleados que hablan portugués pueden solicitar el puesto; ___, no. (los empleados que no hablan portugués, sin repetir)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Los empleados que hablan portugués pueden solicitar el puesto; los que no hablan portugués, no', 'Los empleados que hablan portugués pueden solicitar el puesto; los que no, no'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Mira las comas, el género del artículo y los posesivos.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Mi abuelo, un antiguo marinero, cuenta historias increíbles.', ok: true, why: 'Correcta: la explicación sobre alguien ya identificado va entre dos comas.' },
+            { sentence: 'Estas gafas no son las mías, son las tus.', ok: false, options: ['Estas gafas no son las mías, son tuyas las.', 'Estas gafas no son las mías, son las tuyas.', 'Estas gafas no son las mías, son los tuyos.'], answer: 1, why: 'Sin nombre detrás hace falta el posesivo largo, en femenino plural.' },
+            { sentence: 'Entre los dos abrigos, prefiero la de lana.', ok: false, options: ['Entre los dos abrigos, prefiero lo de lana.', 'Entre los dos abrigos, prefiero los de la lana.', 'Entre los dos abrigos, prefiero el de lana.'], answer: 2, why: 'El artículo concuerda con el nombre que falta: «abrigo».' },
+            { sentence: 'Quiero la habitación que da al patio.', ok: true, why: 'Correcta: la información elige una habitación y por eso no lleva comas.' },
+            { sentence: 'Clara que la jefa de ventas presentó los datos ayer.', ok: false, options: ['Clara, la jefa de ventas, presentó los datos ayer.', 'Clara, de la jefa de ventas, presentó los datos ayer.', 'Clara, quien la jefa de ventas, presentó los datos ayer.'], answer: 0, why: 'Para explicar quién es alguien basta otro nombre, sin palabras delante.' },
+            { sentence: 'Mi equipo ganó, pero el de tu perdió.', ok: false, options: ['Mi equipo ganó, pero el tu perdió.', 'Mi equipo ganó, pero tuyo de perdió.', 'Mi equipo ganó, pero el tuyo perdió.'], answer: 2, why: 'Para no repetir «equipo» con una persona «tú», se usa el posesivo largo.' },
+          ] },
+        ] },
       ],
     },
     {

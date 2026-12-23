@@ -292,6 +292,38 @@ export const lesson: LiveLesson = {
             { prompt: 'Mis amigos vienen a verme. (Me alegra.)', instruction: 'Empieza con «Me alegra que…».', accept: ['Me alegra que mis amigos vengan a verme'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Quién hace la acción? ¿Hay dos personas distintas?', blocks: [
+          { kind: 'choice', title: 'Deseos, consejos, reacciones y objetivos', items: [
+            { prompt: 'Ojalá los niños ___ bien esta noche.', options: ['duermen', 'dorman', 'duerman'], answer: 2, why: 'Es un deseo y el verbo cambia la vocal.' },
+            { prompt: 'Mi entrenador me recomienda que ___ más agua.', options: ['bebo', 'beba', 'bebe'], answer: 1, why: 'Una persona aconseja a otra: los verbos en -er usan la otra vocal.' },
+            { prompt: 'Me encanta que mis vecinos ___ fiestas pequeñas y sin ruido.', options: ['hagan', 'hacen', 'hagáis'], answer: 0, why: 'Es una reacción personal y el sujeto son ellos.' },
+            { prompt: 'Trabajo los sábados para ___ para un viaje.', options: ['que ahorre', 'ahorro', 'ahorrar'], answer: 2, why: 'El sujeto de las dos acciones es el mismo.' },
+            { prompt: 'Te dejo las llaves para que ___ a mi gato.', options: ['des de comer', 'das de comer', 'dar de comer'], answer: 0, why: 'El objetivo lo cumple otra persona.' },
+            { prompt: 'Es normal que un bebé ___ por la noche.', options: ['llora', 'llore', 'llorar'], answer: 1, why: 'Valoración general sobre un sujeto concreto.' },
+            { prompt: 'Espero que no ___ tarde al aeropuerto.', options: ['lleguemos', 'llegamos', 'llegemos'], answer: 0, why: 'Cuidado con la ortografía y con «nosotros».' },
+            { prompt: 'No quiero que mi hijo ___ tanto tiempo delante de la pantalla.', options: ['está', 'estar', 'esté'], answer: 2, why: 'Deseo sobre otra persona, con un verbo irregular en la tilde.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase completa con subjuntivo o infinitivo.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Mi madre quiere que yo la ___ más, pero yo prefiero ___ los domingos. (llamar; visitarla)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Mi madre quiere que yo la llame más, pero yo prefiero visitarla los domingos', 'Mi madre quiere que la llame más, pero yo prefiero visitarla los domingos'] },
+            { prompt: 'Te presto el coche para que ___ a tus padres y ___ con ellos. (tú: ir, comer)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Te presto el coche para que vayas a tus padres y comas con ellos'] },
+            { prompt: 'Me alegra que ___ en la nueva empresa y que te ___ tus compañeros. (tú: estar; caer bien)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Me alegra que estés en la nueva empresa y que te caigan bien tus compañeros'] },
+            { prompt: 'La casera nos pide que ___ el alquiler antes del día cinco. (nosotros: pagar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La casera nos pide que paguemos el alquiler antes del día cinco'] },
+            { prompt: 'No es bueno que los niños ___ tan tarde; es importante que ___ pronto. (acostarse; dormirse)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No es bueno que los niños se acuesten tan tarde; es importante que se duerman pronto'] },
+            { prompt: 'Aunque no puedo ir, espero que la boda ___ preciosa y que no ___. (ser; llover)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Aunque no puedo ir, espero que la boda sea preciosa y que no llueva'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Revisa el modo, la forma irregular y el sujeto.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Queremos conocer a tu familia en verano.', ok: true, why: 'Correcta: con el mismo sujeto se usa el infinitivo.' },
+            { sentence: 'Me molesta que siempre interrumpes cuando hablo.', ok: false, options: ['Me molesta que siempre interrumpir cuando hablo.', 'Me molesta que siempre interrumpiste cuando hablo.', 'Me molesta que siempre interrumpas cuando hablo.'], answer: 2, why: 'Una reacción sobre la acción de otra persona cambia el modo.' },
+            { sentence: 'Espero que sepas nadar antes del viaje en barco.', ok: true, why: 'Correcta: «saber» tiene un subjuntivo irregular.' },
+            { sentence: 'El dentista me aconseja que no como dulces.', ok: false, options: ['El dentista me aconseja que no coma dulces.', 'El dentista me aconseja que no comer dulces.', 'El dentista me aconseja que no comas dulces.'], answer: 0, why: 'Después de un consejo con «que», la acción todavía no es un hecho.' },
+            { sentence: 'Hablo con calma para que los niños entienden.', ok: false, options: ['Hablo con calma para que los niños entender.', 'Hablo con calma para que los niños entiendan.', 'Hablo con calma para que los niños entenderán.'], answer: 1, why: 'Cuando el objetivo es para otros, hace falta otro modo.' },
+            { sentence: 'Ojalá mañana haga sol y podemos ir al campo.', ok: false, options: ['Ojalá mañana haga sol y podamos ir al campo.', 'Ojalá mañana hace sol y podamos ir al campo.', 'Ojalá mañana haga sol y puedamos ir al campo.'], answer: 0, why: 'Los dos deseos van en el mismo modo; en «nosotros» no cambia la vocal de la raíz.' },
+          ] },
+        ] },
       ],
     },
     {

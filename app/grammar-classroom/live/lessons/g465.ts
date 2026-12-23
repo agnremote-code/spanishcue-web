@@ -280,6 +280,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno defiende en voz alta una idea en cuatro oraciones: un orden («en primer lugar»), un ejemplo, una consecuencia con «de ahí que» y un cierre con «en definitiva».' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Decide primero qué función tiene el hueco.', blocks: [
+          { kind: 'choice', title: 'Construir y rebatir un argumento', items: [
+            { prompt: 'La entrada libre atrae público. ___, el café del museo vende más.', options: ['En cambio de', 'Además', 'Al contrario'], answer: 1, why: 'Se suma otro argumento a favor.' },
+            { prompt: 'El museo abre tarde; ___ que los trabajadores puedan visitarlo después de su jornada.', options: ['por lo tanto', 'por consiguiente', 'de ahí'], answer: 2, why: 'La consecuencia continúa con «que» y subjuntivo.' },
+            { prompt: 'Por un lado, el precio aleja a los jóvenes; ___, los horarios no ayudan.', options: ['por otro', 'en otro caso', 'de lo contrario'], answer: 0, why: 'Completa la pareja de la primera parte.' },
+            { prompt: 'Las salas no están vacías: ___, a las doce hay cola.', options: ['en absoluto de', 'al contrario', 'es decir que no'], answer: 1, why: 'Se niega algo y se afirma lo opuesto.' },
+            { prompt: 'Es verdad que la gratuidad cuesta dinero; ___, también genera ingresos en la tienda.', options: ['de ahí que', 'mejor dicho', 'ahora bien'], answer: 2, why: 'Se admite algo y se matiza, antes del verbo en indicativo.' },
+            { prompt: 'No es cierto que nadie ___ las salas de arte antiguo.', options: ['visita', 'visite', 'visitará'], answer: 1, why: 'La frase de arriba niega la afirmación.' },
+            { prompt: 'El museo no es un gasto, ___ una inversión.', options: ['pero', 'sino que', 'sino más bien'], answer: 2, why: 'Se corrige la etiqueta con un nombre, sin verbo conjugado.' },
+            { prompt: 'Se han abierto dos salas, ha subido la asistencia y hay más escuelas. ___, el año ha sido muy bueno.', options: ['En definitiva', 'Es el caso de', 'Pongamos por caso'], answer: 0, why: 'Es la frase que recoge todo lo anterior y cierra.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase completa con la forma adecuada.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'La sala infantil fue un éxito; de ahí que el ayuntamiento ___ (querer) abrir otra este año.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La sala infantil fue un éxito; de ahí que el ayuntamiento quiera abrir otra este año.'] },
+            { prompt: 'No es verdad que los estudiantes solo ___ (venir) cuando los obliga el profesor.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No es verdad que los estudiantes solo vengan cuando los obliga el profesor.', 'No es verdad que los estudiantes solo vengan cuando los obligue el profesor.'] },
+            { prompt: 'Lejos de ___ (perder) socios, la asociación de amigos del museo ha ganado trescientos.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Lejos de perder socios, la asociación de amigos del museo ha ganado trescientos.'] },
+            { prompt: 'Es cierto que las obras ___ (costar, presente) mucho; sin embargo, se pagan con fondos europeos.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Es cierto que las obras cuestan mucho; sin embargo, se pagan con fondos europeos.'] },
+            { prompt: 'El recinto está lejos del centro; ___ (de ahí + la importancia) de un autobús gratuito.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El recinto está lejos del centro; de ahí la importancia de un autobús gratuito.'] },
+            { prompt: 'Por una parte, la visita es corta; por ___ (otro), la guía se puede escuchar en casa.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Por una parte, la visita es corta; por otra, la guía se puede escuchar en casa.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Algunas frases están bien. Revisa modo, preposiciones y signos.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'En otras palabras, quien no puede pagar se queda fuera.', ok: true, why: 'Correcta: la expresión inicial reformula lo dicho y va seguida de coma.' },
+            { sentence: 'No es verdad que la entrada libre atrae solo a jubilados.', ok: false, options: ['No es verdad de que la entrada libre atrae solo a jubilados.', 'No es verdad que la entrada libre atraiga solo a jubilados.', 'No es verdad que la entrada libre atraerá solo a jubilados.'], answer: 1, why: 'La afirmación se niega, así que no va en el modo de los hechos.' },
+            { sentence: 'Por una parte se ahorra, por otro parte se pierde.', ok: false, options: ['Por una parte se ahorra; por otra parte, se pierde.', 'Por una parte se ahorra; por otro parte, se pierde.', 'Por un parte se ahorra; por otro parte, se pierde.'], answer: 0, why: 'El nombre es femenino en las dos mitades, y conviene separar con signos.' },
+            { sentence: 'El museo infantil, pongamos por caso, recibe colegios cada mañana.', ok: true, why: 'Correcta: el ejemplo va intercalado entre comas.' },
+            { sentence: 'De acuerdo a que el director, habrá más horas de apertura.', ok: false, options: ['De acuerdo que el director, habrá más horas de apertura.', 'Según de el director, habrá más horas de apertura.', 'De acuerdo con el director, habrá más horas de apertura.'], answer: 2, why: 'Para citar una fuente, va seguida solo de un nombre.' },
+            { sentence: 'Las visitas se duplicaron; de ahí que se contrataron dos guías.', ok: false, options: ['Las visitas se duplicaron; de ahí que se contrataran dos guías.', 'Las visitas se duplicaron; de ahí que se contratarán dos guías.', 'Las visitas se duplicaron; de ahí que se contraten dos guías.'], answer: 0, why: 'Detrás va subjuntivo, y el tiempo lo marca la primera oración.' },
+          ] },
+        ] },
       ],
     },
     {

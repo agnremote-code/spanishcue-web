@@ -253,6 +253,38 @@ export const lesson: LiveLesson = {
             { context: 'Una norma en la sala de lectura.', prompt: '¿Qué cartel es correcto?', options: ['No se come en la sala.', 'No se comen en la sala.', 'No es comido en la sala.'], answer: 0, why: 'Una norma general sin objeto: impersonal en singular.', en: 'A rule in the reading room: no eating.' },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Importa quién lo hace?', blocks: [
+          { kind: 'choice', title: 'Avisos, carteles y noticias', items: [
+            { prompt: 'En la puerta: «___ pisos para estudiantes».', options: ['Se alquila', 'Se alquilan', 'Es alquilado'], answer: 1, why: 'Las cosas que siguen están en plural y no hay agente.' },
+            { prompt: 'El puente ___ por el alcalde el sábado pasado.', options: ['se fueron inaugurado', 'fue inaugurada', 'fue inaugurado'], answer: 2, why: 'El agente aparece y el participio concuerda con el sujeto.' },
+            { prompt: 'En esta clínica ___ a los niños por las tardes.', options: ['se atiende', 'se atienden', 'es atendido'], answer: 0, why: 'Delante de personas concretas, el verbo no cambia de número.' },
+            { prompt: 'Las entradas ___ el mes que viene.', options: ['se venderá', 'se venderán', 'será vendidas'], answer: 1, why: 'La cosa es plural y manda en el verbo.' },
+            { prompt: 'Las obras de la piscina ___ por una empresa local.', options: ['serán realizados', 'se realizará', 'serán realizadas'], answer: 2, why: 'Participio y sujeto coinciden en género y número.' },
+            { prompt: 'En este taller ___ con las manos y sin prisa.', options: ['se trabajan', 'son trabajados', 'se trabaja'], answer: 2, why: 'No hay sujeto y es una actividad general.' },
+            { prompt: 'Ayer ___ a todos los socios del cambio de horario.', options: ['se informó', 'se informaron', 'fueron informó'], answer: 0, why: 'Con «a» y personas, el verbo va en singular.' },
+            { prompt: 'El nuevo catálogo ___ por dos diseñadoras.', options: ['ha sido preparados', 'ha sido preparado', 'se ha preparados'], answer: 1, why: 'El sujeto es masculino singular y hay agente.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Ser concuerda; con «se», mira la cosa.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'La lista de admitidos ___ el viernes. (ser)', instruction: 'Escribe la frase completa con la forma correcta. Frase original: Publicarán la lista de admitidos el viernes.', accept: ['La lista de admitidos será publicada el viernes.'] },
+            { prompt: 'Las farolas ___ la semana pasada. (se)', instruction: 'Escribe la frase completa con la forma correcta. Frase original: Alguien reparó las farolas la semana pasada.', accept: ['Las farolas se repararon la semana pasada.'] },
+            { prompt: 'Aquí ___ gafas y ___ audífonos sin cita previa. (arreglar, revisar; se)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Aquí se arreglan gafas y se revisan audífonos sin cita previa.'] },
+            { prompt: 'Las dos fotógrafas ___ por el jurado. (ser, pasado)', instruction: 'Escribe la frase completa con la forma correcta. Frase original: El jurado premió a las dos fotógrafas.', accept: ['Las dos fotógrafas fueron premiadas por el jurado.'] },
+            { prompt: 'A partir de junio, ___ a las familias en la primera planta y los documentos ___ por correo. (recibir con se; enviar con se, futuro)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['A partir de junio, se recibirá a las familias en la primera planta y los documentos se enviarán por correo.'] },
+            { prompt: 'Han cancelado dos conciertos, pero el dinero de las entradas ya ___ por la sala. (devolver, ser, pretérito perfecto)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Han cancelado dos conciertos, pero el dinero de las entradas ya ha sido devuelto por la sala.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Revisa la concordancia.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Se reparten folletos en la entrada del mercado.', ok: true, why: 'Correcta: la cosa es plural y el verbo concuerda.' },
+            { sentence: 'Se necesita dos camareros para el verano.', ok: false, options: ['Se necesitan dos camareros para el verano.', 'Se necesitamos dos camareros para el verano.', 'Son necesitan dos camareros para el verano.'], answer: 0, why: 'El verbo concuerda con lo que se busca, que es plural.' },
+            { sentence: 'La biblioteca fue cerrado por la tormenta.', ok: false, options: ['La biblioteca fue cerrados por la tormenta.', 'La biblioteca fue cerrada por la tormenta.', 'La biblioteca estuvo siendo cerrado por la tormenta.'], answer: 1, why: 'El participio concuerda con el sujeto en género.' },
+            { sentence: 'Se invita a las vecinas a la reunión del jueves.', ok: true, why: 'Correcta: con «a» y personas, verbo en singular.' },
+            { sentence: 'Se avisaron a los pasajeros del retraso.', ok: false, options: ['Se fue avisado a los pasajeros del retraso.', 'Se avisados a los pasajeros del retraso.', 'Se avisó a los pasajeros del retraso.'], answer: 2, why: 'Hay «a» delante de las personas y eso fija el número del verbo.' },
+            { sentence: 'Los billetes pueden comprarse, y el descuento se aplican en la taquilla.', ok: false, options: ['Los billetes pueden comprarse, y el descuento son aplicado en la taquilla.', 'Los billetes pueden comprarse, y el descuento se aplica en la taquilla.', 'Los billetes pueden comprarse, y el descuento se aplicamos en la taquilla.'], answer: 1, why: 'La segunda cosa está en singular.' },
+          ] },
+        ] },
       ],
     },
     {

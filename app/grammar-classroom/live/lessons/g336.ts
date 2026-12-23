@@ -246,6 +246,38 @@ export const lesson: LiveLesson = {
             { prompt: '¿Cuál es tu carpeta? — Mi carpeta es la carpeta azul.', instruction: 'Escribe la respuesta corta, sin repetir «carpeta». (short answer)', accept: ['La azul', 'Es la azul', 'Mi carpeta es la azul'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mira el artículo antes de elegir.', blocks: [
+          { kind: 'choice', title: '¿Qué forma y qué verbo?', items: [
+            { prompt: 'En el perchero hay una chaqueta ___ y un abrigo gris.', options: ['blanco', 'blanca', 'blancas'], answer: 1, why: 'El nombre es femenino y solo hay una.' },
+            { prompt: 'Un señor busca sus gafas ___.', options: ['negra', 'negros', 'negras'], answer: 2, why: 'Gafas es femenino y va en plural.' },
+            { prompt: 'La llave que busco ___ en el cajón de recepción.', options: ['es', 'está', 'son'], answer: 1, why: 'La frase dice dónde, y la llave es una sola.' },
+            { prompt: 'Hay dos paraguas. ¿El tuyo es grande o pequeño? — Es ___ pequeño.', options: ['la', 'los', 'el'], answer: 2, why: 'No se repite «paraguas»: hace falta un artículo para un nombre masculino singular.' },
+            { prompt: 'Mis cuadernos ___ azules y tienen mi nombre.', options: ['son', 'están', 'es'], answer: 0, why: 'Describe una característica de varias cosas.' },
+            { prompt: 'Busco una mochila ___ con dos bolsillos.', options: ['gris', 'grisa', 'grises'], answer: 0, why: 'Los adjetivos en consonante no cambian con el femenino. Hay una mochila.' },
+            { prompt: '¿Cuáles son tus llaves? — ___ que están al lado del teléfono.', options: ['La', 'Las', 'Los'], answer: 1, why: 'Se refiere a llaves sin repetir el nombre: femenino plural.' },
+            { prompt: 'El diccionario de Marta es el ___ que está en la mesa.', options: ['rojas', 'roja', 'rojo'], answer: 2, why: 'Diccionario es masculino y es uno.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase entera y revisa cada terminación.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Busco una carpeta ___ que tiene mis fotos. (amarillo)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Busco una carpeta amarilla que tiene mis fotos', 'Yo busco una carpeta amarilla que tiene mis fotos'] },
+            { prompt: 'Mis zapatillas son ___ que están debajo de la silla. (artículo)', instruction: 'Escribe la frase completa sin repetir «zapatillas».', accept: ['Mis zapatillas son las que están debajo de la silla'] },
+            { prompt: 'Los paraguas ___ están en la puerta y la bufanda está en la silla. (verde)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Los paraguas verdes están en la puerta y la bufanda está en la silla'] },
+            { prompt: '¿El abrigo de Ana? Es el ___ y largo, no el corto. (marrón)', instruction: 'Escribe las dos frases con la forma correcta.', accept: ['¿El abrigo de Ana? Es el marrón y largo, no el corto'] },
+            { prompt: 'Hay dos cajas: la grande ___ en el suelo y la pequeña ___ en la mesa. (estar)', instruction: 'Escribe las dos partes completas.', accept: ['Hay dos cajas: la grande está en el suelo y la pequeña está en la mesa'] },
+            { prompt: 'Carmen, mis guantes son ___ y pequeños, y están en tu mesa. (negro)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Carmen, mis guantes son negros y pequeños, y están en tu mesa'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Busca el género, el número y el verbo.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'La maleta pequeño de Sara está en recepción.', ok: false, options: ['La maleta pequeños de Sara está en recepción.', 'La maleta pequeña de Sara está en recepción.', 'La maleta pequeñas de Sara está en recepción.'], answer: 1, why: 'El adjetivo copia el género y el número del nombre.' },
+            { sentence: 'Las llaves que están en la caja son de Iván.', ok: true, why: 'Correcta: verbo en plural y «estar» para el lugar.' },
+            { sentence: 'Mi estuche está azul y tiene tres lápices.', ok: false, options: ['Mi estuche es azul y tiene tres lápices.', 'Mi estuche hay azul y tiene tres lápices.', 'Mi estuche son azul y tiene tres lápices.'], answer: 0, why: 'Los colores describen una característica: no hablan sobre un lugar.' },
+            { sentence: '¿Cuál es tu gorra? — El verde que está en el perchero.', ok: false, options: ['— Los verde que está en el perchero.', '— Lo verde que está en el perchero.', '— La verde que está en el perchero.'], answer: 2, why: 'Se refiere a «gorra»: mira su género y número.' },
+            { sentence: 'Los abrigos grises son de dos alumnas nuevas.', ok: true, why: 'Correcta: «grises» es el plural y el nombre es «abrigos».' },
+            { sentence: 'El móvil que están en la silla es de Carmen.', ok: false, options: ['El móvil que está en la silla es de Carmen.', 'El móvil que es en la silla es de Carmen.', 'El móvil que son en la silla es de Carmen.'], answer: 0, why: 'Hay un solo móvil y la parte con «que» dice dónde.' },
+          ] },
+        ] },
       ],
     },
     {

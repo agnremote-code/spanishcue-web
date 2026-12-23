@@ -269,6 +269,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno cuenta un mensaje real que recibió hace tiempo desde otro lugar (una llamada, un audio) y tú preguntas por las palabras exactas para comparar.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Antes de elegir, pregúntate cuándo y dónde habla quien lo cuenta.', blocks: [
+          { kind: 'choice', title: 'Recalcula desde donde estás', items: [
+            { prompt: '(Una tejedora, en marzo: «Hoy tiño el hilo». Lucía lo cuenta en junio.) La tejedora nos dijo que ___ teñía el hilo.', options: ['hoy', 'ese día', 'al otro año'], answer: 1, why: 'Han pasado meses: aquel momento ya no es el presente.' },
+            { prompt: '(Sonia, en la oficina: «Ayer pagué el hotel». Pablo lo cuenta dos semanas después.) Sonia dijo que había pagado el hotel ___.', options: ['ayer', 'al día siguiente', 'el día anterior'], answer: 2, why: 'Se cuenta mucho después y pagar fue previo a aquella conversación.' },
+            { prompt: '(Elvira, en el museo: «Traigan sus cámaras mañana». Raúl lo cuenta esa noche desde el hotel.) Doña Elvira pidió que ___ las cámaras mañana.', options: ['lleváramos', 'trajéramos', 'llevaremos'], answer: 0, why: 'Quien cuenta ya no está en el museo, y es una petición.' },
+            { prompt: '(Lucía, hace un rato, en esta furgoneta: «Aquí falta una batería».) Lucía dice que ___ falta una batería.', options: ['allá', 'aquí', 'en aquel lugar'], answer: 1, why: 'No han cambiado ni el lugar ni el momento.' },
+            { prompt: '(Raúl a Pablo, por teléfono: «Te devuelvo mi grabadora». Pablo se lo cuenta a Sonia.) Raúl me dijo que me devolvía ___ grabadora.', options: ['mi', 'tu', 'su'], answer: 2, why: 'El objeto es de Raúl, y ahora se habla de él en tercera persona.' },
+            { prompt: '(Pablo, el lunes: «Pasado mañana firmamos». Sonia lo cuenta un año después.) Pablo dijo que ___ firmaban.', options: ['pasado mañana', 'dos días después', 'dos días antes'], answer: 1, why: 'El cálculo parte de aquel lunes y mira hacia adelante.' },
+            { prompt: '(Un vecino, en el taller: «Vengan otra vez». Lucía lo cuenta desde la capital.) El vecino nos pidió que ___ otra vez.', options: ['vengamos aquí', 'viniéramos', 'fuéramos'], answer: 2, why: 'Desde la capital, el movimiento ya no es hacia quien habla.' },
+            { prompt: '(Elvira, el año pasado: «Este mes no abrimos».) Doña Elvira explicó que ___ mes no abrían.', options: ['aquel', 'este', 'el próximo'], answer: 0, why: 'El mes del que hablaba quedó muy atrás.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase completa desde el momento y el lugar indicados.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: '(Lucía: «Mañana entrevisto al alcalde». Lo cuentas un mes después.) Lucía comentó que ___ (mañana) entrevistaba al alcalde.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Lucía comentó que al día siguiente entrevistaba al alcalde.'] },
+            { prompt: '(Pablo, en la capital: «Aquí no hay presupuesto». Lo cuenta Lucía, en Oaxaca, días después.) Pablo avisó de que ___ (aquí) no había presupuesto.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Pablo avisó de que allá no había presupuesto.', 'Pablo avisó de que allí no había presupuesto.'] },
+            { prompt: '(Sonia: «La semana pasada mandé los contratos». Lo cuentas un año después.) Sonia aseguró que ___ (la semana pasada) había mandado los contratos.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Sonia aseguró que la semana anterior había mandado los contratos.', 'Sonia aseguró que la semana antes había mandado los contratos.'] },
+            { prompt: '(Raúl, desde Oaxaca, a ti: «Ven y trae mis audífonos». Sigues en la capital y lo cuentas.) Raúl me pidió que ___ (ir) y que ___ (llevar) sus audífonos.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Raúl me pidió que fuera y que llevara sus audífonos.', 'Raúl me pidió que fuese y que llevase sus audífonos.'] },
+            { prompt: '(Elvira, hace meses: «Esta tarde les enseño mi telar». Lo cuentas ahora.) Doña Elvira prometió que ___ (esta) tarde nos enseñaría ___ (mi) telar.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Doña Elvira prometió que aquella tarde nos enseñaría su telar.', 'Doña Elvira prometió que esa tarde nos enseñaría su telar.'] },
+            { prompt: '(Lucía, hace una hora, aquí mismo: «Hoy cenamos aquí».) Lucía ha dicho que ___ (hoy) cenamos ___ (aquí).', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Lucía ha dicho que hoy cenamos aquí.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Comprueba fecha, lugar, persona y movimiento antes de corregir.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: '(Un año después) Sonia recordó que aquella noche habían dormido en el taller.', ok: true, why: 'Correcta: tanto tiempo después, «esta noche» se convierte en una referencia lejana.' },
+            { sentence: '(Contado desde la capital, semanas después) Lucía dijo que le encantaba el mercado de aquí.', ok: false, options: ['Lucía dijo que le encantaba el mercado de allá.', 'Lucía dijo que me encantaba el mercado de aquí.', 'Lucía dijo que le encantaba este mercado de aquí.'], answer: 0, why: 'Quien habla ahora está lejos del mercado.' },
+            { sentence: '(Un mes después) Pablo me contó que ayer se le había perdido el guion.', ok: false, options: ['Pablo me contó que mañana se le había perdido el guion.', 'Pablo me contó que el día anterior se le había perdido el guion.', 'Pablo me contó que al día siguiente se le había perdido el guion.'], answer: 1, why: 'El momento de referencia es la charla de hace un mes, no la fecha actual.' },
+            { sentence: '(Raúl te dijo: «Te presto mi chamarra». Lo cuentas.) Raúl me dijo que te prestaba mi chamarra.', ok: false, options: ['Raúl me dijo que te prestaba su chamarra.', 'Raúl me dijo que me prestaba mi chamarra.', 'Raúl me dijo que me prestaba su chamarra.'], answer: 2, why: 'Revisa quién recibe la prenda y a quién pertenece.' },
+            { sentence: '(Diez minutos después, en el mismo estudio) Sonia dice que aquí mismo firmamos hoy.', ok: true, why: 'Correcta: no han cambiado ni la sala ni el día, así que no hay nada que recalcular.' },
+            { sentence: '(Desde Oaxaca, sobre un viaje de la capital a Oaxaca) Pablo nos prometió que iría a Oaxaca con las luces.', ok: false, options: ['Pablo nos prometió que fuera a Oaxaca con las luces.', 'Pablo nos prometió que vendría a Oaxaca con las luces.', 'Pablo nos prometió que venga a Oaxaca con las luces.'], answer: 1, why: 'Quien lo cuenta está en el destino del viaje: cambia el verbo de movimiento.' },
+          ] },
+        ] },
       ],
     },
     {

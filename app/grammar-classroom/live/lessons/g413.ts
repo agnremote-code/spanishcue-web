@@ -259,6 +259,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno elige un tema pendiente real (en casa, en el trabajo, en su barrio) y lo presenta en tres frases: «Lo de… », «Lo que me preocupa es…», «Lo bueno / lo malo es que…».' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mezcla todo lo que sabes.', blocks: [
+          { kind: 'choice', title: 'Los temas de la reunión de la calle Olmo', items: [
+            { prompt: '___ me gusta del patio es que tiene mucha luz.', options: ['Lo que', 'El que', 'Qué'], answer: 0, why: 'No hay nombre delante y se habla de una idea.' },
+            { prompt: '¿Sabes algo ___ la cocina de Pilar?', options: ['que lo', 'de lo que', 'de lo de'], answer: 2, why: 'Es un asunto conocido seguido de un nombre.' },
+            { prompt: '___ importante es que la fuga ya está arreglada.', options: ['El', 'Lo', 'La'], answer: 1, why: 'Se habla de un aspecto de una situación: artículo neutro y adjetivo.' },
+            { prompt: 'Pilar no entiende ___ dijo el técnico por teléfono.', options: ['que', 'lo que', 'el de'], answer: 1, why: 'Equivale a «las cosas que» y no hay nombre antes.' },
+            { prompt: 'El ascensor nuevo es más rápido que ___ teníamos antes.', options: ['el que', 'lo que', 'que'], answer: 0, why: 'Se sustituye un nombre masculino ya mencionado.' },
+            { prompt: '¿Has visto ___ Hugo? Quiere cambiar la puerta del patio.', options: ['el que', 'qué', 'lo de'], answer: 2, why: 'Se habla de un asunto relacionado con una persona.' },
+            { prompt: 'No sé ___ decidieron sobre las bicicletas.', options: ['el que', 'qué', 'lo de'], answer: 1, why: 'Hay una pregunta indirecta sobre el contenido.' },
+            { prompt: '___ peor es que no podemos usar el ascensor hasta el viernes.', options: ['El', 'Los', 'Lo'], answer: 2, why: 'Delante de un adjetivo que resume una situación va el neutro.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Frases largas: mira bien cada parte.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: '___ (la cosa que) necesitamos es un fontanero que venga hoy mismo.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Lo que necesitamos es un fontanero que venga hoy mismo'] },
+            { prompt: 'No me preocupa el dinero, sino ___ (el asunto de) la humedad en la pared.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No me preocupa el dinero, sino lo de la humedad en la pared'] },
+            { prompt: '___ (mejor) es que todos los vecinos están de acuerdo en pagar.', instruction: 'Escribe la frase completa con «lo».', accept: ['Lo mejor es que todos los vecinos están de acuerdo en pagar'] },
+            { prompt: 'Lucía, cuéntame todo ___ (relativo para ideas) pasó en la reunión de ayer.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Lucía, cuéntame todo lo que pasó en la reunión de ayer'] },
+            { prompt: 'Lo que me molesta ___ (ser) las bicis en la escalera.', instruction: 'Escribe la frase completa. Concuerda el verbo con lo que viene después.', accept: ['Lo que me molesta son las bicis en la escalera'] },
+            { prompt: '___ (el asunto de) mudarte a otro piso, ¿va en serio?', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Lo de mudarte a otro piso, ¿va en serio?', '¿Lo de mudarte a otro piso va en serio?'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'No todo está mal: piensa antes de corregir.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Lo que dijo Pilar me parece muy razonable.', ok: true, why: '«Lo que» resume sus palabras.' },
+            { sentence: 'Lo del presupuesto lo vemos el próximo jueves.', ok: true, why: '«Lo de» + nombre para un asunto conocido.' },
+            { sentence: 'El importante es que nadie se quedó encerrado.', ok: false, options: ['La importante es que nadie se quedó encerrado.', 'Lo que importante es que nadie se quedó encerrado.', 'Lo importante es que nadie se quedó encerrado.'], answer: 2, why: 'Se habla de una idea, no de un nombre.' },
+            { sentence: 'No sé qué quiero es un edificio tranquilo.', ok: false, options: ['Lo que quiero es un edificio tranquilo.', 'El que quiero es un edificio tranquilo.', 'Que lo quiero es un edificio tranquilo.'], answer: 0, why: 'No es una pregunta: se presenta una idea para destacarla.' },
+            { sentence: 'Lo que me preocupa son que el agua siga saliendo.', ok: false, options: ['Lo que me preocupan es que el agua siga saliendo.', 'Lo que me preocupa es de que el agua siga saliendo.', 'Lo que me preocupa es que el agua siga saliendo.'], answer: 2, why: 'Lo que sigue es una frase entera, no varias cosas.' },
+            { sentence: 'Hugo propone lo de cuarto de las bicis.', ok: false, options: ['Hugo propone lo de el cuarto de las bicis.', 'Hugo propone lo del cuarto de las bicis.', 'Hugo propone lo cuarto de las bicis.'], answer: 1, why: 'Falta el artículo, que debe unirse a la preposición.' },
+          ] },
+        ] },
       ],
     },
     {

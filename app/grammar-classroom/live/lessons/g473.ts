@@ -259,6 +259,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno cuenta un rumor que ha oído esta semana dos veces: primero como en una conversación (al parecer, por lo visto) y después como en un periódico (según…, + condicional).' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Cuánto sabes y de dónde lo sabes?', blocks: [
+          { kind: 'choice', title: 'Certeza y fuente · Certainty and source', items: [
+            { prompt: 'Es muy poco probable que el pleno ___ la venta sin debatirla.', options: ['aprueba', 'apruebe', 'aprobará'], answer: 1, why: 'La expresión inicial marca un grado bajo de certeza.', en: 'It is very unlikely the council will approve the sale without debating it.' },
+            { prompt: 'Han cambiado la cerradura del teatro, así que alguien ___ tener ya las llaves nuevas.', options: ['debe de', 'puede que', 'a lo mejor'], answer: 0, why: 'Es una deducción y detrás va un infinitivo.', en: 'They’ve changed the lock, so someone must already have the new keys.' },
+            { prompt: '___, el director presentó su renuncia ayer: me lo ha dicho su secretaria.', options: ['A simple vista', 'Por si acaso', 'Por lo visto'], answer: 2, why: 'El hablante repite algo que le han contado.', en: 'Apparently, the director resigned yesterday: his secretary told me.' },
+            { prompt: 'No cabe duda de que la fachada ___ protegida por la ley.', options: ['esté', 'está', 'estuviera'], answer: 1, why: 'Se presenta como un hecho totalmente seguro.', en: 'There is no doubt the façade is legally protected.' },
+            { prompt: 'Según el comunicado, la sala ___ cerrada hasta nuevo aviso, aunque nadie lo ha confirmado.', options: ['esté', 'estuviese', 'estaría'], answer: 2, why: 'La prensa usa un tiempo especial para lo no confirmado.', en: 'According to the statement, the hall would be closed until further notice.' },
+            { prompt: '___ lo que saben los acomodadores, la función del sábado se mantiene.', options: ['Por', 'Con', 'De'], answer: 0, why: 'Fórmula fija: limita lo dicho al conocimiento de alguien.', en: 'As far as the ushers know, Saturday’s show is still on.' },
+            { prompt: 'Difícilmente ___ a tiempo la reforma si todavía no han empezado las obras.', options: ['terminen', 'terminando', 'terminarán'], answer: 2, why: 'Ese adverbio equivale a una negación, pero no cambia el modo.', en: 'They will hardly finish the works in time if they haven’t started.' },
+            { prompt: 'Quizá Lucía ___ algo de la reunión: ha salido muy seria del ayuntamiento.', options: ['sabiendo', 'sepa', 'saber'], answer: 1, why: 'Detrás de ese adverbio hace falta un verbo conjugado.', en: 'Perhaps Lucía knows something about the meeting.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escoge el modo según el grado de certeza.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Lo más probable es que el ayuntamiento ___ (esperar) al verano, aunque está claro que ___ (querer, él) vender.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Lo más probable es que el ayuntamiento espere al verano, aunque está claro que quiere vender'] },
+            { prompt: 'Puede que Gabriel ___ (tener) razón, pero, que yo ___ (saber), no hay ningún comprador firme.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Puede que Gabriel tenga razón, pero, que yo sepa, no hay ningún comprador firme'] },
+            { prompt: 'No creo que los técnicos ___ (cobrar) todavía; según me han contado, la empresa les ___ (deber) dos meses.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No creo que los técnicos hayan cobrado todavía; según me han contado, la empresa les debe dos meses', 'No creo que los técnicos hayan cobrado todavía; según me han contado, la empresa les debía dos meses', 'No creo que los técnicos cobren todavía; según me han contado, la empresa les debe dos meses'] },
+            { prompt: 'Las taquillas están cerradas y hoy sin duda ___ (ser) día de función: ___ (haber: futuro de conjetura) huelga.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Las taquillas están cerradas y hoy sin duda es día de función: habrá huelga'] },
+            { prompt: 'A lo mejor la concejala no ___ (enterarse) aún, pero seguro que alguien se lo ___ (contar: futuro) hoy.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['A lo mejor la concejala no se ha enterado aún, pero seguro que alguien se lo contará hoy', 'A lo mejor la concejala no se entera aún, pero seguro que alguien se lo contará hoy'] },
+            { prompt: 'Es probable que la obra ___ (costar) más de lo previsto, ya que, por lo visto, el techo ___ (estar) peor de lo que se creía.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Es probable que la obra cueste más de lo previsto, ya que, por lo visto, el techo está peor de lo que se creía', 'Es probable que la obra cueste más de lo previsto, ya que, por lo visto, el techo estaba peor de lo que se creía'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'No marques como error lo que solo expresa otra certeza.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'El teatro lleva un mes a oscuras; el dueño tiene que estar buscando comprador.', ok: true, why: 'Correcta: la perífrasis expresa una deducción a partir de un indicio.' },
+            { sentence: 'Puede que la asamblea de vecinos pide una reunión urgente.', ok: false, options: ['Puede que la asamblea de vecinos pedirá una reunión urgente.', 'Puede que la asamblea de vecinos pida una reunión urgente.', 'Puede que la asamblea de vecinos pidiendo una reunión urgente.'], answer: 1, why: 'La posibilidad así presentada exige otro modo.' },
+            { sentence: 'A lo mejor el grupo hotelero haga una segunda oferta.', ok: false, options: ['A lo mejor el grupo hotelero hiciera una segunda oferta.', 'A lo mejor el grupo hotelero haciendo una segunda oferta.', 'A lo mejor el grupo hotelero hace una segunda oferta.'], answer: 2, why: 'Este marcador, aunque exprese duda, tiene su modo fijo.' },
+            { sentence: 'Que yo sepa, ningún periódico ha publicado todavía los planos.', ok: true, why: 'Correcta: la fórmula limita la afirmación a lo que sabe el hablante.' },
+            { sentence: 'No cabe duda de que la compañía tenga que irse antes de abril.', ok: false, options: ['No cabe duda de que la compañía tiene que irse antes de abril.', 'No cabe duda que la compañía tenga que irse antes de abril.', 'No cabe duda de que la compañía tuviera que irse antes de abril.'], answer: 0, why: 'La expresión afirma con total certeza.' },
+            { sentence: 'Sinceramente, dudo que la concejala está informada del derribo.', ok: false, options: ['Sinceramente, dudo de que la concejala está informada del derribo.', 'Sinceramente, dudo que la concejala estará informada del derribo.', 'Sinceramente, dudo que la concejala esté informada del derribo.'], answer: 2, why: 'Una expresión de duda pide un modo distinto del que aparece aquí.' },
+          ] },
+        ] },
       ],
     },
     {

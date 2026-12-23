@@ -264,6 +264,38 @@ export const lesson: LiveLesson = {
             { prompt: 'Mi hermano cocina los domingos.', instruction: 'Cambia el sujeto a «Mis hermanos».', accept: ['Mis hermanos cocinan los domingos'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mira quién hace la acción y dónde va «no».', blocks: [
+          { kind: 'choice', title: 'Afirmar, negar y preguntar en el trabajo y en casa', items: [
+            { prompt: 'Mi vecina ___ música por la noche.', options: ['escuchan', 'escucha', 'escuchamos'], answer: 1, why: 'El sujeto es una sola persona.' },
+            { prompt: 'Los clientes ___ a las diez.', options: ['llegan', 'llega', 'llegamos'], answer: 0, why: 'El sujeto está en plural y no te incluye.' },
+            { prompt: 'Mi novia y yo ___ en el mismo hospital.', options: ['trabajan', 'trabaja', 'trabajamos'], answer: 2, why: 'El grupo incluye «yo».' },
+            { prompt: 'Hoy es domingo y yo ___.', options: ['trabajo no', 'no trabajo', 'no trabaja'], answer: 1, why: 'La palabra de negación va delante del verbo, y el sujeto es «yo».' },
+            { prompt: '—¿___ es tu cumpleaños? —En mayo.', options: ['Dónde', 'Quién', 'Cuándo'], answer: 2, why: 'La respuesta habla de una fecha.' },
+            { prompt: '—¿___ vives? —Cerca del centro.', options: ['Dónde', 'Qué', 'Quién'], answer: 0, why: 'La respuesta habla de un lugar.' },
+            { prompt: 'La gente de mi calle ___ muy amable.', options: ['son', 'somos', 'es'], answer: 2, why: 'Aunque habla de muchas personas, ese nombre es singular.' },
+            { prompt: '—¿Fumas? —___, no fumo.', options: ['Nada', 'No', 'Sí'], answer: 1, why: 'Primero respondes a la pregunta y después niegas el verbo.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase completa. Revisa el verbo y los signos.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Mis compañeros ___ en la oficina los viernes. (no, comer)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Mis compañeros no comen en la oficina los viernes', 'Los viernes mis compañeros no comen en la oficina'] },
+            { prompt: '___ tu hermana y tú? (dónde, estudiar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['¿Dónde estudian tu hermana y tú?', '¿Dónde estudian tú y tu hermana?', '¿Dónde estudiáis tu hermana y tú?'] },
+            { prompt: 'Yo ___ café por la noche porque ___ dormir bien. (no, tomar; querer)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Yo no tomo café por la noche porque quiero dormir bien', 'No tomo café por la noche porque quiero dormir bien', 'Por la noche no tomo café porque quiero dormir bien'] },
+            { prompt: '¿___ la clase de baile? (cuándo, empezar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['¿Cuándo empieza la clase de baile?'] },
+            { prompt: 'Mi padre y yo ___ los domingos, pero mi madre ___. (cocinar; no, cocinar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Mi padre y yo cocinamos los domingos, pero mi madre no cocina', 'Los domingos mi padre y yo cocinamos, pero mi madre no cocina'] },
+            { prompt: '¿___ las llaves de la sala? (quién, tener)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['¿Quién tiene las llaves de la sala?'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Busca problemas de concordancia, negación y preguntas.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: '¿Dónde viven tus abuelos?', ok: true, why: 'Correcta: tiene los dos signos, la palabra de pregunta con tilde y el verbo en plural.' },
+            { sentence: 'Los niños no quiere dormir.', ok: false, options: ['Los niños quieren no dormir.', 'Los niños no quieren dormir.', 'Los niños no queremos dormir.'], answer: 1, why: 'El verbo tiene que ir como «los niños».' },
+            { sentence: 'Mi jefe contesta no los correos.', ok: false, options: ['Mi jefe contesta los no correos.', 'Mi jefe contesta los correos no.', 'Mi jefe no contesta los correos.'], answer: 2, why: 'La negación tiene un lugar fijo en la frase.' },
+            { sentence: 'Tú y yo no tenemos clase hoy.', ok: true, why: 'Correcta: «tú y yo» es «nosotros» y «no» va delante del verbo.' },
+            { sentence: '¿Qué Marta prepara para la cena?', ok: false, options: ['¿Qué prepara Marta para la cena?', '¿Qué preparan Marta para la cena?', '¿Qué prepara para la cena Marta está?'], answer: 0, why: 'Después de la palabra de pregunta va primero el verbo y luego el sujeto.' },
+            { sentence: 'Elena y su primo vive en Quito.', ok: false, options: ['Elena y su primo vivimos en Quito.', 'Elena y su primo vives en Quito.', 'Elena y su primo viven en Quito.'], answer: 2, why: 'Son dos personas y tú no estás en el grupo.' },
+          ] },
+        ] },
       ],
     },
     {

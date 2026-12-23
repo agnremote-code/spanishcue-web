@@ -276,6 +276,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno habla de una persona de su familia en tres frases: qué le interesa, qué le molesta y qué le falta. Tú preguntas: «¿Y a ti?».' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Busca la cosa: ¿una o varias?', blocks: [
+          { kind: 'choice', title: 'Gustar, interesar, doler, faltar', items: [
+            { prompt: 'A mis padres les ___ las películas antiguas.', options: ['interesa', 'interesan', 'interesamos'], answer: 1, why: 'Lo que despierta interés es plural.' },
+            { prompt: 'Después de tanto caminar, a Lola le ___ la espalda.', options: ['duele', 'duelen', 'duelo'], answer: 0, why: 'Solo es una parte del cuerpo.' },
+            { prompt: 'Para terminar la tarta nos ___ dos huevos.', options: ['falta', 'faltamos', 'faltan'], answer: 2, why: 'La cosa que no tienes es un número mayor que uno.' },
+            { prompt: 'A ti te ___ viajar y conocer lugares nuevos.', options: ['encanta', 'encantan', 'encantas'], answer: 0, why: 'Son infinitivos: el verbo va en singular.' },
+            { prompt: 'A mí me ___ el ruido de las motos por la noche.', options: ['molestan', 'molesta', 'molesto'], answer: 1, why: 'Una sola cosa es el sujeto.' },
+            { prompt: 'A los niños ___ falta paciencia para esperar.', options: ['le', 'se', 'les'], answer: 2, why: 'El pronombre repite a varias personas.' },
+            { prompt: 'Ayer me ___ mucho los pies en el concierto.', options: ['dolieron', 'dolió', 'duelen'], answer: 0, why: 'Es pasado y son dos.' },
+            { prompt: 'A Marcos ___ interesa la fotografía.', options: ['les', 'le', 'se'], answer: 1, why: 'El pronombre repite a una sola persona.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase completa.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'A mi hermana y a mí ___ los documentales, pero a mis padres ___ aburridos. (encantar, parecer)', instruction: 'Escribe la frase completa.', accept: ['A mi hermana y a mí nos encantan los documentales, pero a mis padres les parecen aburridos'] },
+            { prompt: 'Hoy a Javier ___ la cabeza y por eso no viene. (doler)', instruction: 'Escribe la frase completa.', accept: ['Hoy a Javier le duele la cabeza y por eso no viene'] },
+            { prompt: 'A nosotros ___ tiempo para ver todas las salas. (faltar, ayer)', instruction: 'Escribe la frase en pasado.', accept: ['A nosotros nos faltó tiempo para ver todas las salas'] },
+            { prompt: '¿A ustedes ___ comer en un restaurante típico? (interesar)', instruction: 'Escribe la pregunta completa.', accept: ['¿A ustedes les interesa comer en un restaurante típico?'] },
+            { prompt: 'A Rosa ___ los zapatos nuevos porque son pequeños. (molestar)', instruction: 'Escribe la frase completa.', accept: ['A Rosa le molestan los zapatos nuevos porque son pequeños'] },
+            { prompt: 'A mí ___ diez minutos para terminar y no tengo más paciencia. (faltar)', instruction: 'Escribe la frase completa.', accept: ['A mí me faltan diez minutos para terminar y no tengo más paciencia'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Revisa el sujeto, el pronombre y la «a».', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'A mi abuela le molesta los ruidos fuertes.', ok: false, options: ['A mi abuela le molestan los ruidos fuertes.', 'A mi abuela le molesto los ruidos fuertes.', 'A mi abuela le molestamos los ruidos fuertes.'], answer: 0, why: 'El verbo concuerda con la cosa, que es plural.' },
+            { sentence: 'A nosotros nos falta paciencia con los trámites.', ok: true, why: 'Correcta: lo que falta no se cuenta, así que el verbo va en singular.' },
+            { sentence: 'Mi hermano le duele la garganta.', ok: false, options: ['Mi hermano duele la garganta.', 'A mi hermano le duele la garganta.', 'Mi hermano se duele la garganta.'], answer: 1, why: 'La persona que siente va introducida por una preposición.' },
+            { sentence: 'Me encantó cocinar contigo el sábado.', ok: true, why: 'Correcta: infinitivo y pasado en singular.' },
+            { sentence: 'A los turistas le interesa el mercado.', ok: false, options: ['A los turistas se interesa el mercado.', 'A los turistas lo interesa el mercado.', 'A los turistas les interesa el mercado.'], answer: 2, why: 'El pronombre tiene que concordar con varias personas.' },
+            { sentence: 'Ayer me dolió las piernas.', ok: false, options: ['Ayer me duelió las piernas.', 'Ayer me dolieron las piernas.', 'Ayer me dolí las piernas.'], answer: 1, why: 'Lo que duele es plural y el tiempo es pasado.' },
+          ] },
+        ] },
       ],
     },
     {

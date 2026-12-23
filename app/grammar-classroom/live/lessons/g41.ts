@@ -268,6 +268,38 @@ export const lesson: LiveLesson = {
             { prompt: 'Un chico colombiano muy inteligente.', instruction: 'Escribe «Una chica…».', accept: ['Una chica colombiana muy inteligente'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mezcla todo lo que sabes.', blocks: [
+          { kind: 'choice', title: 'Las salas de Clara y Marcos', items: [
+            { prompt: 'La mesa de Marcos es ___.', options: ['blanca', 'blanco', 'blancas'], answer: 0, why: 'El nombre es femenino y singular.' },
+            { prompt: 'Los armarios son muy ___.', options: ['altas', 'alto', 'altos'], answer: 2, why: 'El nombre es masculino y plural.' },
+            { prompt: 'Clara quiere unas sillas ___.', options: ['rojos', 'rojas', 'roja'], answer: 1, why: 'Mira «unas sillas»: género y número.' },
+            { prompt: 'El sofá nuevo es ___.', options: ['azula', 'azules', 'azul'], answer: 2, why: 'Este color no cambia por género y aquí hay una sola cosa.' },
+            { prompt: 'Las salas de arriba son ___.', options: ['grandes', 'grandos', 'grande'], answer: 0, why: 'Son varias: este adjetivo solo cambia en número.' },
+            { prompt: 'Mi jefa es ___.', options: ['francés', 'franceses', 'francesa'], answer: 2, why: 'Una nacionalidad en consonante cambia cuando hablamos de una mujer.' },
+            { prompt: 'Marcos y Clara son muy ___.', options: ['trabajadoras', 'trabajadores', 'trabajador'], answer: 1, why: 'Son un hombre y una mujer juntos.' },
+            { prompt: 'La lámpara del rincón es muy ___.', options: ['moderno', 'moderna', 'modernos'], answer: 1, why: 'Mira el género de la cosa que describes.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Frases largas: mira bien cada parte.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Las cortinas son ___ (amarillo).', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Las cortinas son amarillas'] },
+            { prompt: 'El despacho de Clara es ___ (pequeño) y muy ___ (luminoso).', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El despacho de Clara es pequeño y muy luminoso'] },
+            { prompt: 'Los muebles nuevos son ___ (marrón).', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Los muebles nuevos son marrones'] },
+            { prompt: 'Las compañeras de Marcos son ___ (inglés).', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Las compañeras de Marcos son inglesas'] },
+            { prompt: 'En la sala hay dos ventanas ___ (enorme).', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['En la sala hay dos ventanas enormes'] },
+            { prompt: 'La oficina es ___ (bonito), pero un poco ___ (ruidoso).', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La oficina es bonita, pero un poco ruidosa'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'No todo está mal: piensa antes de corregir.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Las paredes son verdes.', ok: true, why: '«Verde» solo cambia en número.' },
+            { sentence: 'Mi compañero es muy amable.', ok: true, why: '«Amable» es igual en masculino y femenino.' },
+            { sentence: 'La silla es negro.', ok: false, options: ['La silla es negros.', 'La silla es negras.', 'La silla es negra.'], answer: 2, why: 'El adjetivo tiene que concordar con un nombre femenino singular.' },
+            { sentence: 'Los cuadros son bonita.', ok: false, options: ['Los cuadros son bonitos.', 'Los cuadros son bonitas.', 'Los cuadros son bonito.'], answer: 0, why: 'Mira el género y el número del nombre.' },
+            { sentence: 'Es una grande mesa redondo.', ok: false, options: ['Es una mesa grande y redondo.', 'Es un mesa grande y redonda.', 'Es una mesa grande y redonda.'], answer: 2, why: 'Revisa dónde van los adjetivos y con qué concuerdan.' },
+            { sentence: 'Clara y Ana son español.', ok: false, options: ['Clara y Ana son españoles.', 'Clara y Ana son españolas.', 'Clara y Ana son española.'], answer: 1, why: 'Son dos mujeres: mira el final del adjetivo.' },
+          ] },
+        ] },
       ],
     },
     {

@@ -7,13 +7,19 @@ import { LiveContext, UI_EN, type Mode } from './Rich';
 import { blockId, LessonStoreProvider, progressOf, usePreference, useStore, useStored, type Position } from './store';
 import { StudentBar } from './StudentBar';
 import type { CoursePosition } from '../curriculum';
-import type { LiveLesson, VisualKey } from './types';
+import type { LiveLesson, StepLevel, VisualKey } from './types';
+import { LEVEL_LABEL, stepLevel } from './levels';
 import { FREE_WALL_ACCOUNT_LABEL, FREE_WALL_CONSENT, FREE_WALL_LOCKED_LABEL, FREE_WALL_PASS_LABEL, FREE_WALL_PLANS_LABEL, FREE_WALL_TEXT, type FreeWall } from './free-wall';
 import CheckoutButton from '../../acceso/CheckoutButton';
 import { trackMarketingEvent } from '../../marketing/analytics';
 import { CONTINUE_CLASS_KEY, OPEN_REGISTRATION_EVENT } from '../../marketing/free-lesson-gate.mjs';
 import PdfButton from './PdfButton';
 import './live.css';
+
+/** Lo difícil que es un paso de la práctica. */
+function LevelTag({ level }: { level?: StepLevel }) {
+  return level ? <span className="gl-step-level" data-level={level}>{LEVEL_LABEL[level]}</span> : null;
+}
 
 /** Poses the mascot uses to react to a checked answer. */
 const cheer = { ok: { pose: '/brand/mascot/kneeling.webp', line: '¡Bien! Eso es.' }, retry: { pose: '/autoestudio/mascot/noting.webp', line: 'Casi. Lee la pista y prueba otra vez.' } };
@@ -65,6 +71,8 @@ function Classroom({ lesson, scenes, course, mode, setMode, studentId, setStuden
   // At A0 the English help opens by default: the learner starts from zero.
   const [english, setEnglish] = useStored('english', lesson.level === 'A0');
   const [large, setLarge] = useStored('large', false);
+  // Oculta el personaje y sus comentarios. Es de este navegador, así que vale para todas las clases.
+  const [focus, setFocus] = usePreference<'on' | 'off'>('focus', 'off');
   const [menu, setMenu] = useState(false);
   const [reaction, setReaction] = useState<{ ok: boolean } | null>(null);
   const stageRef = useRef<HTMLElement>(null);
@@ -207,7 +215,7 @@ function Classroom({ lesson, scenes, course, mode, setMode, studentId, setStuden
         </button>
         {p.total > 0 && <span className="gl-stage-meter" aria-hidden="true"><span style={{ width: `${(p.done / p.total) * 100}%` }} /></span>}
         {i === at.stage && s.steps.length > 1 && <ol className="gl-substeps">{s.steps.map((st, j) => <li key={j}>
-          <button type="button" data-step={j} aria-current={j === at.step ? 'true' : undefined} onClick={() => go(i, j)}>{st.title}{en(st.title)}</button>
+          <button type="button" data-step={j} aria-current={j === at.step ? 'true' : undefined} onClick={() => go(i, j)}>{st.title}{en(st.title)}<LevelTag level={stepLevel(s, st)} /></button>
         </li>)}</ol>}
       </li>;
     })}{wall?.lockedStages.map(s => <li key={s.id} className="gl-locked-stage" data-locked-stage={s.id}>
@@ -217,7 +225,7 @@ function Classroom({ lesson, scenes, course, mode, setMode, studentId, setStuden
   </nav>;
 
   return <LiveContext.Provider value={settings}>
-    <div className="gl-shell" style={style} data-live-class={lesson.id} data-mode={mode} data-large-text={large}>
+    <div className="gl-shell" style={style} data-live-class={lesson.id} data-mode={mode} data-large-text={large} data-focus={focus}>
       <header className="gl-topbar">
         {homework
           ? <Link href={homework.returnTo} className="gl-brand" aria-label="SPANISHCUE, volver a Homework"><SpanishCueBrand variant="compact" context="HOMEWORK" /></Link>
@@ -228,6 +236,7 @@ function Classroom({ lesson, scenes, course, mode, setMode, studentId, setStuden
           </div>}
           {pdf && !homework && <PdfButton lessonId={lesson.id} />}
           {hasEnglish && <button type="button" data-tool="english" aria-pressed={english} onClick={() => setEnglish(!english)} title="Mostrar u ocultar la ayuda en inglés">EN</button>}
+          <button type="button" data-tool="focus" aria-pressed={focus === 'on'} onClick={() => setFocus(focus === 'on' ? 'off' : 'on')} aria-label="Modo sin distracciones" title="Ocultar el personaje y sus comentarios">◎<span className="gl-tool-label"> Enfoque</span></button>
           <button type="button" data-tool="large" aria-pressed={large} onClick={() => setLarge(!large)} title="Texto más grande">A+</button>
         </div>
       </header>
@@ -267,7 +276,7 @@ function Classroom({ lesson, scenes, course, mode, setMode, studentId, setStuden
           <header className="gl-stage-head">
             <span className="gl-stage-icon" aria-hidden="true">{stage.icon}</span>
             <div>
-              <small>{String(at.stage + 1).padStart(2, '0')} · {stage.label}{stage.steps.length > 1 ? ` · ${at.step + 1}/${stage.steps.length}` : ''}</small>
+              <small>{String(at.stage + 1).padStart(2, '0')} · {stage.label}{stage.steps.length > 1 ? ` · ${at.step + 1}/${stage.steps.length}` : ''}<LevelTag level={stepLevel(stage, step)} /></small>
               <h2 ref={headRef} tabIndex={-1}>{stage.steps.length > 1 ? step.title : stage.title}{en(stage.steps.length > 1 ? step.title : stage.title)}</h2>
             </div>
             <figure className="gl-coach" data-mood={coach.mood} aria-hidden="true"><figcaption>{coach.line}{en(coach.line)}</figcaption><img key={coach.pose} src={coach.pose} alt="" width="600" height="1350" /></figure>

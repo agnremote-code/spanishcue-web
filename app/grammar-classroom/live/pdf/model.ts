@@ -1,4 +1,6 @@
 import type { Block, ChoiceItem, LiveLesson } from '../types';
+import { normalize } from '../hints';
+import { optionOrders, tileOrder } from '../order';
 
 /**
  * The downloadable topic sheet of a grammar class (Ale, 2026-12-03): the WHOLE topic of the class, not
@@ -146,10 +148,14 @@ export function buildSheet(lesson: LiveLesson, extras: PdfExtras | undefined, co
     exercises.push({ ...ex, n });
     if (key?.length) answers.push({ n, title: ex.title.es, lines: key });
   };
-  const choiceItems = (items: ChoiceItem[], key: string[]): ExerciseItem[] => items.map((item, i) => {
-    key.push(`${i + 1}. ${LETTERS[item.answer]}) ${plain(item.options[item.answer] ?? '')}`);
-    return { text: item.prompt, context: item.context, en: item.en, options: item.options };
-  });
+  // Las opciones salen en el mismo orden que en la clase.
+  const choiceItems = (items: ChoiceItem[], key: string[]): ExerciseItem[] => {
+    const orders = optionOrders(items.map(item => ({ text: item.prompt, options: item.options, answer: item.answer })));
+    return items.map((item, i) => {
+      key.push(`${i + 1}. ${LETTERS[orders[i].indexOf(item.answer)]}) ${plain(item.options[item.answer] ?? '')}`);
+      return { text: item.prompt, context: item.context, en: item.en, options: orders[i].map(o => item.options[o]) };
+    });
+  };
 
   let stageIndex = 0;
   for (const stage of lesson.stages) {
@@ -204,10 +210,11 @@ export function buildSheet(lesson: LiveLesson, extras: PdfExtras | undefined, co
             break;
           }
           case 'fix': {
+            const orders = optionOrders(b.items.map(item => item.options ? { text: item.sentence, options: item.options, answer: item.answer ?? 0 } : undefined));
             const key = b.items.map((item, i) => `${i + 1}. ${item.ok ? `${SHEET.correct}` : plain(item.options?.[item.answer ?? 0] ?? '')}`);
             addExercise({
               title: exTitle(b.title, SHEET.titles.fix), instruction: SHEET.instructions.fix,
-              items: b.items.map(item => ({ text: item.sentence, options: item.ok ? undefined : item.options, line: !item.options })),
+              items: b.items.map((item, i) => ({ text: item.sentence, options: item.ok || !item.options ? undefined : orders[i].map(o => item.options![o]), line: !item.options })),
             }, key);
             break;
           }
@@ -222,11 +229,12 @@ export function buildSheet(lesson: LiveLesson, extras: PdfExtras | undefined, co
           case 'chat-fill': {
             const key: string[] = [];
             let gap = 0;
-            const items = b.lines.map(line => {
+            const orders = optionOrders(b.lines.map(line => line.options ? { text: line.text, options: line.options, answer: line.answer ?? 0 } : undefined));
+            const items = b.lines.map((line, i) => {
               if (line.options && typeof line.answer === 'number') {
                 gap++;
                 key.push(`${gap}. ${plain(line.options[line.answer])}`);
-                return { text: line.text, context: line.who, options: line.options };
+                return { text: line.text, context: line.who, options: orders[i].map(o => line.options![o]) };
               }
               return { text: line.text, context: line.who };
             });
@@ -236,7 +244,7 @@ export function buildSheet(lesson: LiveLesson, extras: PdfExtras | undefined, co
           case 'build':
             addExercise({
               title: exTitle(b.title, SHEET.titles.build), instruction: SHEET.instructions.build,
-              items: b.items.map(item => ({ text: shuffle(item.tiles).join('  /  '), en: item.en, line: true })),
+              items: b.items.map(item => ({ text: tileOrder(item.tiles, said => item.accept.some(a => normalize(a) === normalize(said))).map(t => item.tiles[t]).join('  /  '), en: item.en, line: true })),
             }, b.items.map((item, i) => `${i + 1}. ${plain(item.accept[0] ?? '')}`));
             break;
           case 'machine':
@@ -288,18 +296,6 @@ export function buildSheet(lesson: LiveLesson, extras: PdfExtras | undefined, co
   };
 }
 
-/** Same order on every download (seeded by the tiles), never the answer order when another exists. */
-function shuffle(tiles: string[]): string[] {
-  const out = [...tiles];
-  let seed = tiles.join('').split('').reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
-  for (let i = out.length - 1; i > 0; i--) {
-    seed = (seed * 1103515245 + 12345) >>> 0;
-    const j = seed % (i + 1);
-    [out[i], out[j]] = [out[j], out[i]];
-  }
-  if (out.length > 1 && out.every((t, i) => t === tiles[i])) out.push(out.shift() as string);
-  return out;
-}
 
 /** Every Spanish line of the theory that the sheet shows with English; what has none is missing. */
 export function missingEnglish(sheet: PdfSheet): string[] {

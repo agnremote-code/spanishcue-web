@@ -373,6 +373,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno hace de vendedor: elige tres objetos de la mesa, les pone precio en una moneda hispana y tú preguntas, pides descuento y pagas.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Moneda, precio y forma de pago.', blocks: [
+          { kind: 'choice', title: 'Monedas y pagos', items: [
+            { prompt: 'En Lima, un jugo cuesta ocho ___.', options: ['soles', 'sols', 'sol'], answer: 0, why: 'Es la moneda de Perú en plural.' },
+            { prompt: '¿___ cuestan estas postales?', options: ['Cuánto', 'Cuántos', 'Cuál'], answer: 0, why: 'Preguntas por el precio total: la palabra no cambia.' },
+            { prompt: 'Necesito sacar dinero. ¿Dónde hay un ___?', options: ['cambio', 'cajero', 'billete'], answer: 1, why: 'Buscas la máquina del banco.' },
+            { prompt: 'El banco cobra una ___ de dos euros por cambiar.', options: ['propina', 'cuenta', 'comisión'], answer: 2, why: 'Es el dinero que pide el banco por el servicio.' },
+            { prompt: 'En Argentina, Lucía paga en ___ para recibir descuento.', options: ['efectivo', 'tarjeta', 'transferencia'], answer: 0, why: 'Se refiere a billetes y monedas.' },
+            { prompt: '¿A ___ está el euro hoy?', options: ['cuánta', 'cuánto', 'cuántos'], answer: 1, why: 'Pregunta por el tipo de cambio.' },
+            { prompt: 'En Guatemala el dinero se llama ___.', options: ['colón', 'bolívar', 'quetzal'], answer: 2, why: 'Tiene el nombre de un ave nacional.' },
+            { prompt: 'La mochila cuesta veinte euros ___ cincuenta céntimos.', options: ['con', 'por', 'de'], answer: 0, why: 'Así se unen la parte entera y la decimal del precio.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase entera con las cifras en letras.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'En la tienda de Santiago, el recuerdo cuesta ___ pesos. (5000, en letras)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['En la tienda de Santiago, el recuerdo cuesta cinco mil pesos.'] },
+            { prompt: 'Las dos camisetas ___ treinta euros en total. (costar, presente)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Las dos camisetas cuestan treinta euros en total.'] },
+            { prompt: 'Antes de viajar a México, quiero cambiar ___ a pesos. (100 €, en letras)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Antes de viajar a México, quiero cambiar cien euros a pesos.'] },
+            { prompt: 'Si no tienes efectivo, ___ con el móvil en casi todas las tiendas. (pagar, tú, presente)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si no tienes efectivo, pagas con el móvil en casi todas las tiendas.', 'Si no tienes efectivo, puedes pagar con el móvil en casi todas las tiendas.'] },
+            { prompt: 'En Caracas, Lucía pregunta cuántos ___ cuesta el taxi. (bolívar, plural)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['En Caracas, Lucía pregunta cuántos bolívares cuesta el taxi.'] },
+            { prompt: 'La cena cuesta ___ soles y Lucía deja una propina. (45, en letras)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La cena cuesta cuarenta y cinco soles y Lucía deja una propina.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Lee el precio y la preposición.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Aquí se puede pagar en efectivo o con tarjeta.', ok: true, why: '«En efectivo» y «con tarjeta» son las preposiciones habituales.' },
+            { sentence: 'La entrada del museo cuestan quince mil pesos.', ok: false, options: ['La entrada del museo cuesta quince mil pesos.', 'La entrada del museo costar quince mil pesos.', 'La entrada del museo cuesto quince mil pesos.'], answer: 0, why: 'El sujeto es una sola entrada.' },
+            { sentence: '¿Me da dos billetes y algunas monedas de cambio en colóns?', ok: false, options: ['¿Me da dos billetes y algunas monedas de cambio en colones?', '¿Me da dos billetes y algunos monedas de cambio en colones?', '¿Me da dos billetas y algunas monedas de cambio en colones?'], answer: 0, why: 'Revisa el plural de la moneda de Costa Rica.' },
+            { sentence: 'Perdone, ¿se puede pagar con código QR?', ok: true, why: 'Es una pregunta natural sobre la forma de pago.' },
+            { sentence: 'Voy a cambiar mis dólares en pesos en el aeropuerto.', ok: false, options: ['Voy a cambiar mis dólares de pesos en el aeropuerto.', 'Voy a cambiar mis dólares a pesos en el aeropuerto.', 'Voy a cambiar mis dólares con pesos en el aeropuerto.'], answer: 1, why: 'Mira la preposición que indica la moneda de destino.' },
+            { sentence: 'Aquí son veinte euro, por favor.', ok: false, options: ['Aquí son veinte euros, por favor.', 'Aquí es veinte euro, por favor.', 'Aquí es veinte euros, por favor.'], answer: 0, why: 'El nombre de la moneda se escribe en minúscula y concuerda con el número.' },
+          ] },
+        ] },
       ],
     },
     {

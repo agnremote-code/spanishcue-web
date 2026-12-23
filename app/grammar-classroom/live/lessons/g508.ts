@@ -250,6 +250,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno toma un titular real con condicional de rumor y lo reescribe dos veces: con la fuente explícita y con lo único verificable («X investiga si…», «X no ha confirmado…»).' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Di solo lo que puedes comprobar.', blocks: [
+          { kind: 'choice', title: 'Más noticias sin confirmar', items: [
+            { prompt: 'Según testigos, el autobús ___ sin frenos cuando chocó, pero la empresa no lo ha confirmado.', options: ['vaya', 'iría', 'fuera'], answer: 1, why: 'Se refiere a una situación pasada que el periodista no puede asegurar.' },
+            { prompt: 'La emisora ha comprobado el documento: la concejala ___ la compra en mayo.', options: ['habría firmado', 'firmaría', 'firmó'], answer: 2, why: 'El dato está verificado: no hace falta ninguna forma de reserva.' },
+            { prompt: 'Fuentes sindicales apuntan a que la plantilla ___ una huelga la próxima semana.', options: ['prepararía', 'preparara', 'preparaba de'], answer: 0, why: 'Es información presente o futura sin confirmar, atribuida a otros.' },
+            { prompt: '¿___ usted repetir su nombre para el registro?', options: ['Querrá de', 'Quisiese', 'Querría'], answer: 2, why: 'Es una petición educada dirigida a un entrevistado.' },
+            { prompt: 'El ___ responsable del incendio declarará mañana; no hay sentencia.', options: ['presunto', 'confirmado', 'conocido'], answer: 0, why: 'Hace falta una palabra que respete la presunción de inocencia.' },
+            { prompt: 'Cuando sonó la alarma, ___ las tres de la madrugada; nadie miró el reloj.', options: ['habrían sido de', 'serían', 'fueran'], answer: 1, why: 'Expresa una hora aproximada en el pasado.' },
+            { prompt: 'Si el ayuntamiento hubiera actuado antes, el puente no ___.', options: ['se habría hundido', 'se hubiera hundiría', 'se habría de hundir'], answer: 0, why: 'Es la consecuencia de una condición irreal en el pasado.' },
+            { prompt: 'El informe, al que ha tenido acceso esta emisora, ___ que faltan quince facturas.', options: ['indicaría de', 'indicara', 'indica'], answer: 2, why: 'La redacción tiene el texto delante: informa sin reservas.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase completa con el valor que se pide.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Según la oposición, el alcalde ___ a favor de la empresa antes del concurso. (intervenir; rumor sobre el pasado)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Según la oposición, el alcalde habría intervenido a favor de la empresa antes del concurso.'] },
+            { prompt: 'Según fuentes del hospital, los dos heridos ___ fuera de peligro. (estar; rumor sobre el presente)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Según fuentes del hospital, los dos heridos estarían fuera de peligro.'] },
+            { prompt: 'El testigo ___ unos cuarenta años, aunque nadie le preguntó la edad. (tener; suposición en el pasado)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El testigo tendría unos cuarenta años, aunque nadie le preguntó la edad.'] },
+            { prompt: 'Me ___ hacerle una última pregunta antes de cerrar la entrevista. (gustar; cortesía)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Me gustaría hacerle una última pregunta antes de cerrar la entrevista.'] },
+            { prompt: 'La juez ha confirmado que el empresario ___ en libertad con cargos desde ayer. (quedar; hecho confirmado, pretérito perfecto)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La juez ha confirmado que el empresario ha quedado en libertad con cargos desde ayer.'] },
+            { prompt: 'Sin una auditoría, nadie ___ que faltaba dinero. (descubrir; hipótesis pasada)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Sin una auditoría, nadie habría descubierto que faltaba dinero.', 'Sin una auditoría, nadie hubiera descubierto que faltaba dinero.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Dos titulares son responsables.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'La policía ha confirmado que hubo dos detenidos anoche.', ok: true, why: 'Es un dato verificado por la fuente oficial: va en indicativo.' },
+            { sentence: 'El ex director habría cobrado comisiones, según fuentes cercanas al caso.', ok: true, why: 'Rumor atribuido y marcado con condicional compuesto: correcta.' },
+            { sentence: 'El presunto culpable ha sido condenado esta mañana por el tribunal.', ok: false, options: ['El presunto condenado ha sido culpable esta mañana por el tribunal.', 'El culpable ha sido condenado esta mañana por el tribunal.', 'El presunto culpable habría sido presuntamente condenado esta mañana.'], answer: 1, why: 'Una vez hay sentencia, la palabra de reserva sobra.' },
+            { sentence: 'Según el sindicato, la empresa cerrará la planta habría en enero.', ok: false, options: ['Según el sindicato, la empresa cerraría la planta en enero.', 'Según el sindicato, la empresa cerrara la planta en enero.', 'Según el sindicato, la empresa habría cerrará la planta en enero.'], answer: 0, why: 'Es un plan no confirmado: basta una sola forma, la de rumor.' },
+            { sentence: 'Fuentes del ayuntamiento aseguran que habría presuntamente supuesto fraude.', ok: false, options: ['Fuentes del ayuntamiento aseguran que habría presuntamente fraude supuesto.', 'Fuentes del ayuntamiento aseguran que hay indicios de fraude.', 'Fuentes presuntas del ayuntamiento aseguran que habría fraude.'], answer: 1, why: 'Se acumulan tres marcas de duda; conviene una fuente clara y una sola reserva.' },
+            { sentence: 'El acusado, que todavía no ha sido juzgado, robó las joyas.', ok: false, options: ['El acusado, que todavía no ha sido juzgado, habría robado las joyas, según la policía.', 'El acusado, que todavía no ha sido juzgado, habrá robado de las joyas.', 'El acusado, que todavía no ha sido juzgado, robaría las joyas sin duda.'], answer: 0, why: 'No se puede afirmar un delito sin sentencia: hay que atribuirlo y marcar la reserva.' },
+          ] },
+        ] },
       ],
     },
     {

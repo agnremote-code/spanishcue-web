@@ -275,6 +275,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno describe con tres lítotes (una de refuerzo, una irónica y una atenuadora) un espectáculo, un partido o una película que ha visto hace poco.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Lee la intención, no solo las palabras.', blocks: [
+          { kind: 'choice', title: 'Lo que se dice y lo que se quiere decir', items: [
+            { prompt: 'Marisa, al ver el decorado caído: «Pues sí que ___ bien el ensayo general». (Ironía.)', options: ['empiece', 'empieza', 'empezaría'], answer: 1, why: 'La exclamación irónica afirma en apariencia un hecho presente.' },
+            { prompt: '«En ___ he visto un apuntador tan despistado.»', options: ['mi vida', 'absoluto', 'ningún caso no'], answer: 0, why: 'Antepuesta al verbo, la expresión niega sola y habla de toda la experiencia del hablante.' },
+            { prompt: '«No me preocupa lo más ___ la opinión del festival.»', options: ['poco', 'menos', 'mínimo'], answer: 2, why: 'Es una expresión fija que refuerza la negación.' },
+            { prompt: '«No ensayamos de noche porque nos ___, sino porque la sala está ocupada de día.»', options: ['guste', 'gusta', 'gustará'], answer: 0, why: 'Se rechaza el motivo, no el hecho.' },
+            { prompt: '«Por poco ___ al suelo el telón.» (Al final no cayó.)', options: ['habría caído de', 'se cae', 'cayendo'], answer: 1, why: 'Con esta expresión el español usa un tiempo presente o pasado simple aunque el hecho no ocurriera.' },
+            { prompt: 'Lidia evita la ironía en el correo: «La oferta ___ suficiente para cubrir los gastos».', options: ['no es lo que se dice', 'no es precisamente que', 'no resulta'], answer: 2, why: 'En un correo formal conviene la negación directa, sin fórmulas burlonas.' },
+            { prompt: '«¿Que si estoy nervioso? Para ___.»', options: ['nada', 'ninguno', 'nadie'], answer: 0, why: 'Respuesta coloquial de negación total.' },
+            { prompt: '«El problema no es que falte público, sino ___ llega tarde.»', options: ['pero', 'que', 'si no'], answer: 1, why: 'Lo siguiente lleva un verbo conjugado y es paralelo a lo anteriormente negado.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Cuida el alcance y el modo.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'No ___ (ser, presente) ningún secreto que el director del festival ___ (preferir, presente) las comedias cortas.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No es ningún secreto que el director del festival prefiere las comedias cortas'] },
+            { prompt: 'No cancelamos la función porque ___ (llover, imperfecto de subjuntivo), sino porque se rompió el equipo de sonido.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No cancelamos la función porque lloviera, sino porque se rompió el equipo de sonido', 'No cancelamos la función porque lloviese, sino porque se rompió el equipo de sonido'] },
+            { prompt: 'En ningún momento ___ (nosotros, decir, indefinido) que la oferta fuera aceptable, ni mucho menos.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['En ningún momento dijimos que la oferta fuera aceptable, ni mucho menos', 'En ningún momento dijimos que la oferta fuese aceptable, ni mucho menos'] },
+            { prompt: 'Temo que la madrina no ___ (llegar, presente de subjuntivo) a tiempo, y sin ella no empezamos.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Temo que la madrina no llegue a tiempo, y sin ella no empezamos'] },
+            { prompt: 'El actor no solo no se sabe el texto, ___ (corrección con verbo conjugado) que además llega tarde.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El actor no solo no se sabe el texto, sino que además llega tarde'] },
+            { prompt: '¡Cuántas veces no te ___ (yo, decir, futuro perfecto) que apagues el móvil antes de salir a escena!', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['¡Cuántas veces no te habré dicho que apagues el móvil antes de salir a escena!'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Ojo con el «no» que no niega.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'No todos los focos funcionan, así que hay que revisarlos antes del estreno.', ok: true, why: 'Negación parcial clara: algunos fallan y otros no.' },
+            { sentence: 'Nadie de la compañía ha visto en su vida semejante tormenta.', ok: true, why: 'Con la palabra negativa delante del verbo no hace falta otro «no».' },
+            { sentence: 'La función de ayer fue nada mal.', ok: false, options: ['La función de ayer no fue nada mal.', 'La función de ayer fue no nada mal.', 'La función de ayer nada no fue mal.'], answer: 0, why: 'La palabra negativa pospuesta al verbo necesita otra negación delante.' },
+            { sentence: 'No ensayamos en la plaza, pero en el patio del instituto.', ok: false, options: ['No ensayamos en la plaza, si no en el patio del instituto.', 'No ensayamos en la plaza, sino en el patio del instituto.', 'No ensayamos en la plaza, sino que en el patio del instituto.'], answer: 1, why: 'Se sustituye un lugar por otro y no hay verbo nuevo detrás.' },
+            { sentence: 'Tampoco no me ha llamado el programador del festival.', ok: false, options: ['Tampoco no me llamó el programador del festival.', 'No tampoco me ha llamado el programador del festival.', 'Tampoco me ha llamado el programador del festival.'], answer: 2, why: 'Delante del verbo, esta palabra ya expresa la negación.' },
+            { sentence: 'El vestuario no es precisamente barato, sino que lo regaló una vecina. (Quiere decir: no costó dinero.)', ok: false, options: ['El vestuario no es precisamente caro, si no lo regaló una vecina.', 'El vestuario no es caro: nos lo regaló una vecina.', 'El vestuario no es nada barato: nos lo regaló una vecina.'], answer: 1, why: 'La lítote irónica significa lo contrario de lo que aquí se quiere contar.' },
+          ] },
+        ] },
       ],
     },
     {

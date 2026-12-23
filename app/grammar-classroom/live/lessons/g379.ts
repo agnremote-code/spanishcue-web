@@ -251,6 +251,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno pide tres favores reales a su profesor o profesora, de usted o de tú según su relación: uno con ¿podría(s)…?, otro con ¿le / te importaría…? y otro con «quería pedirle / pedirte…».' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Pedir con suavidad.', blocks: [
+          { kind: 'choice', title: 'Vecinos, llaves y favores', items: [
+            { prompt: 'Señora Ochoa, ¿___ prestarme el taburete un momento?', options: ['podrías', 'podrían', 'podría'], answer: 2, why: 'A una sola persona de usted, sin la -s final.' },
+            { prompt: 'Chicos, ¿___ hablar un poco más bajo?', options: ['podrían', 'podría', 'podrías'], answer: 0, why: 'Te diriges a varias personas a la vez.' },
+            { prompt: 'Paula, ¿___ importaría regar mis plantas?', options: ['le', 'les', 'te'], answer: 2, why: 'Hablas con una amiga, de tú.' },
+            { prompt: 'Don Ramiro, ¿___ importaría avisarme cuando llegue el camión?', options: ['te', 'le', 'les'], answer: 1, why: 'Es un vecino mayor al que tratas de usted.' },
+            { prompt: '¿Me harías el favor ___ cerrar la puerta de abajo?', options: ['a', 'de', 'que'], answer: 1, why: 'La expresión lleva una preposición antes del infinitivo.' },
+            { prompt: '___ mucho conocer a mis nuevos vecinos; ¿les parece una cena?', options: ['Yo gustaría', 'Me gustarían', 'Me gustaría'], answer: 2, why: 'Detrás va un infinitivo y el que desea eres tú.' },
+            { prompt: 'Buenos días, señora. ___ preguntarle por el horario del agua.', options: ['Querías', 'Quería', 'Quiso'], answer: 1, why: 'Es una forma de cortesía que parece pasado, en primera persona.' },
+            { prompt: '—¿Te importaría prestarme el taladro? —___, ahora te lo llevo.', options: ['No, para nada', 'Sí, me importa', 'Sí, claro que sí me importa'], answer: 0, why: 'Aceptas el favor: la pregunta es si es un problema.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Pide el favor con cortesía.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Paula, ¿___ abrirme la puerta? (poder, tú)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Paula, ¿podrías abrirme la puerta?', 'Paula, ¿me podrías abrir la puerta?'] },
+            { prompt: 'Señora Ochoa, ¿___ firmar este recibo, por favor? (importar, usted; usa «le importaría»)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Señora Ochoa, ¿le importaría firmar este recibo, por favor?'] },
+            { prompt: 'Don Ramiro, ¿___ el favor de guardar mi paquete? (hacer, usted, «me»)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Don Ramiro, ¿me haría el favor de guardar mi paquete?'] },
+            { prompt: '___ pedirte una cosa: ¿___ cuidar mi gato el fin de semana? (querer, cortesía; poder, tú)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Quería pedirte una cosa: ¿podrías cuidar mi gato el fin de semana?', 'Quería pedirte una cosa: ¿me podrías cuidar el gato el fin de semana?'] },
+            { prompt: 'Vecinos, ¿___ no dejar las bicicletas en la entrada? (importar, ustedes)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Vecinos, ¿les importaría no dejar las bicicletas en la entrada?'] },
+            { prompt: '___ vivir en un edificio con azotea, porque me gusta mirar las estrellas. (gustar, yo)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Me gustaría vivir en un edificio con azotea, porque me gusta mirar las estrellas'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Tú, usted y la forma justa.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Señora Ochoa, ¿podrías explicarme cómo funciona la llave?', ok: false, options: ['Señora Ochoa, ¿podría explicarme cómo funciona la llave?', 'Señora Ochoa, ¿podrían explicarme cómo funciona la llave?', 'Señora Ochoa, ¿podría de explicarme cómo funciona la llave?'], answer: 0, why: 'Con usted, el verbo no lleva la -s.' },
+            { sentence: '¿Te importaría esperar un momento? Estoy bajando.', ok: true, why: 'Correcto: tú, con «importar» y un infinitivo.' },
+            { sentence: '¿Les importaría de cerrar el portón cuando entren?', ok: false, options: ['¿Les importaría a cerrar el portón cuando entren?', '¿Les importarían cerrar el portón cuando entren?', '¿Les importaría cerrar el portón cuando entren?'], answer: 2, why: 'Este verbo va seguido directamente del infinitivo y no concuerda con las personas.' },
+            { sentence: 'Me gustaría que pedirle una escalera.', ok: false, options: ['Me gustaría de pedirle una escalera.', 'Me gustaría pedirle una escalera.', 'Me gustaría a pedirle una escalera.'], answer: 1, why: 'Si tú deseas y tú haces la acción, no hace falta nada entre los dos verbos.' },
+            { sentence: 'Beto, ¿me harías el favor de traer la caja azul?', ok: true, why: 'Correcto: la preposición antes del infinitivo.' },
+            { sentence: 'Don Ramiro, venía a devolverle su martillo; ¿tienes un minuto?', ok: false, options: ['Don Ramiro, venía a devolverle su martillo; ¿tienen un minuto?', 'Don Ramiro, venía a devolverle su martillo; ¿tengo un minuto?', 'Don Ramiro, venía a devolverle su martillo; ¿tiene un minuto?'], answer: 2, why: 'Toda la frase va dirigida a una persona de usted.' },
+          ] },
+        ] },
       ],
     },
     {

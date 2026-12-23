@@ -204,6 +204,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno compara tres cosas suyas con las de un amigo o familiar: «Mi casa es…, la suya es…».' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mira el género y el número de la cosa.', blocks: [
+          { kind: 'choice', title: 'Mío, tuyo, suyo, nuestro', items: [
+            { prompt: 'Inés, esta linterna es ___, ¿no? La usaste anoche.', options: ['tuyo', 'tuya', 'tu'], answer: 1, why: 'La cosa es femenina singular y va detrás del verbo ser.' },
+            { prompt: 'Paula, mis llaves están aquí. ¿Dónde están ___?', options: ['las tuyas', 'los tuyos', 'las tus'], answer: 0, why: 'Se repite la idea de llaves: femenino plural con artículo.' },
+            { prompt: 'Marcos y yo compramos el mapa: es ___.', options: ['nuestra', 'nuestros', 'nuestro'], answer: 2, why: 'El objeto es masculino singular.' },
+            { prompt: 'Señora Ruiz, ¿este abrigo es ___?', options: ['tuyo', 'suyo', 'su'], answer: 1, why: 'Se habla de usted y el posesivo va solo, sin nombre detrás.' },
+            { prompt: 'Leo duerme en casa de un primo ___.', options: ['suyo', 'su', 'suya'], answer: 0, why: 'El nombre es masculino y el posesivo va detrás.' },
+            { prompt: 'Mi saco de dormir es azul y ___ es verde. (de ti)', options: ['la tuya', 'el tuyo', 'tuya'], answer: 1, why: '«Saco» es masculino y hay que evitar repetirlo.' },
+            { prompt: 'Esos platos son de mis padres: son ___.', options: ['suyo', 'sus', 'suyos'], answer: 2, why: 'Los dueños son ellos y las cosas son varias.' },
+            { prompt: 'Yo llevo mi mochila y Paula lleva ___.', options: ['la suya', 'el suyo', 'su'], answer: 0, why: 'Femenino singular, sin repetir el nombre.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase completa sin repetir el nombre.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Estas sandalias no son mías; son ___. (de Paula)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Estas sandalias no son mías; son suyas.'] },
+            { prompt: 'Tu coche es nuevo, pero ___ tiene quince años. (el coche de nosotros)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Tu coche es nuevo, pero el nuestro tiene quince años.'] },
+            { prompt: 'Leo perdió su gorra y yo le presté ___. (la gorra de mí)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Leo perdió su gorra y yo le presté la mía.', 'Leo perdió su gorra y le presté la mía.'] },
+            { prompt: 'Inés vino con dos amigas ___ a la cabaña. (de ella)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Inés vino con dos amigas suyas a la cabaña.'] },
+            { prompt: 'Mis botas están mojadas, así que hoy uso ___. (las botas de ti)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Mis botas están mojadas, así que hoy uso las tuyas.'] },
+            { prompt: 'Ese cargador es ___, por eso lleva nuestro nombre. (nosotros)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Ese cargador es nuestro, por eso lleva nuestro nombre.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'El posesivo concuerda con la cosa, no con la persona.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'La toalla azul es mía y la roja es de Leo.', ok: true, why: '«Mía» concuerda con toalla.' },
+            { sentence: 'Los sacos de dormir que están en la puerta son nuestras.', ok: false, options: ['Los sacos de dormir que están en la puerta son nuestros.', 'Los sacos de dormir que están en la puerta son los nuestras.', 'Los sacos de dormir que están en la puerta son nuestro.'], answer: 0, why: 'Busca el nombre del principio: su género y su número mandan.' },
+            { sentence: 'Paula invitó a una su compañera a la cabaña.', ok: false, options: ['Paula invitó a una suya compañera a la cabaña.', 'Paula invitó a una compañera suya a la cabaña.', 'Paula invitó a una compañera su a la cabaña.'], answer: 1, why: 'Con «una», el posesivo cambia de forma y de lugar.' },
+            { sentence: '¿De quién es este gorro? ¿Es tuyo, Marcos?', ok: true, why: '«Tuyo» concuerda con gorro.' },
+            { sentence: 'Mi mochila pesa más que el tuyo.', ok: false, options: ['Mi mochila pesa más que la tuya.', 'Mi mochila pesa más que tuya.', 'Mi mochila pesa más que la tu.'], answer: 0, why: 'Lo que se compara es un objeto femenino.' },
+            { sentence: 'Mamá, estas fotos son el mías.', ok: false, options: ['Mamá, estas fotos son mías.', 'Mamá, estas fotos son míos.', 'Mamá, estas fotos son mi.'], answer: 0, why: 'Después de ser, para decir de quién es, sobra una palabra y hay que revisar el género.' },
+          ] },
+        ] },
       ],
     },
     {

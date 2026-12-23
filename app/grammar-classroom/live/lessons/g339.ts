@@ -249,6 +249,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Después de cada plan, tu alumno dice la frase en negativo: «Este sábado no voy a trabajar».' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mira las palabras de tiempo.', blocks: [
+          { kind: 'choice', title: '¿Plan, hábito o destino?', items: [
+            { prompt: 'Este viernes mis compañeros y yo ___ a cenar en un restaurante peruano.', options: ['van', 'vamos', 'vais'], answer: 1, why: 'Mis compañeros y yo somos nosotros.' },
+            { prompt: 'Mi vecina va a ___ un perro la semana que viene.', options: ['adopta', 'adoptando', 'adoptar'], answer: 2, why: 'Después de «va a», el segundo verbo no cambia.' },
+            { prompt: 'Los domingos mi padre ___ tortilla para todos; es una costumbre.', options: ['hace', 'va a hacer', 'vais a hacer'], answer: 0, why: 'Es lo normal todas las semanas, no un plan.' },
+            { prompt: '¿A qué hora ___ a salir del trabajo hoy, Pablo?', options: ['vas a ir', 'vas', 'va'], answer: 1, why: 'Hablas con Pablo de tú y después ya está la «a».' },
+            { prompt: 'Mañana por la mañana voy ___ el banco antes de la oficina.', options: ['al', 'a', 'a la'], answer: 0, why: '«Banco» es masculino: preposición y artículo forman una sola palabra.' },
+            { prompt: 'No vamos ___ comprar el coche este año; es muy caro.', options: ['de', 'a', 'en'], answer: 1, why: 'Entre el verbo ir y el infinitivo va siempre la misma palabra.' },
+            { prompt: 'Esta noche Ana y Luis ___ a ver a sus abuelos.', options: ['va', 'vamos', 'van'], answer: 2, why: 'Son dos personas y no estás tú.' },
+            { prompt: 'Normalmente ___ en casa, pero el sábado voy a comer fuera.', options: ['voy a comer', 'como', 'comer'], answer: 1, why: '«Normalmente» habla de la rutina.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase entera: verbo ir, a y el infinitivo.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'El mes que viene yo ___ un curso de cocina y mi hermana va a estudiar fotografía. (empezar)', instruction: 'Escribe la frase completa con el plan.', accept: ['El mes que viene yo voy a empezar un curso de cocina y mi hermana va a estudiar fotografía', 'El mes que viene voy a empezar un curso de cocina y mi hermana va a estudiar fotografía'] },
+            { prompt: 'Hoy llueve, así que nosotros no ___ al parque. (ir)', instruction: 'Escribe la frase completa.', accept: ['Hoy llueve, así que nosotros no vamos a ir al parque', 'Hoy llueve, así que no vamos a ir al parque'] },
+            { prompt: '¿Qué ___ tú y tus amigos el domingo por la tarde? (hacer, con «ustedes»)', instruction: 'Escribe la pregunta con «ustedes».', accept: ['¿Qué van a hacer ustedes el domingo por la tarde?'] },
+            { prompt: 'Mis padres siempre viajan en tren, pero este verano ___ en avión. (viajar)', instruction: 'Escribe las dos partes completas.', accept: ['Mis padres siempre viajan en tren, pero este verano van a viajar en avión'] },
+            { prompt: 'Después de la clase, tú ___ al supermercado y yo voy a preparar la cena. (ir)', instruction: 'Escribe la frase completa.', accept: ['Después de la clase, tú vas a ir al supermercado y yo voy a preparar la cena', 'Después de la clase, vas a ir al supermercado y yo voy a preparar la cena'] },
+            { prompt: 'La próxima semana Daniel ___ temprano porque tiene un examen. (levantarse)', instruction: 'Escribe la frase completa.', accept: ['La próxima semana Daniel va a levantarse temprano porque tiene un examen', 'La próxima semana Daniel se va a levantar temprano porque tiene un examen'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Busca la «a», la persona y el destino.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Esta tarde mi jefa va a tiene una reunión.', ok: false, options: ['Esta tarde mi jefa va a teniendo una reunión.', 'Esta tarde mi jefa va a tener una reunión.', 'Esta tarde mi jefa va a tengo una reunión.'], answer: 1, why: 'Después de «va a» el verbo no se conjuga.' },
+            { sentence: 'Los jueves voy a la piscina, pero este jueves no voy a ir.', ok: true, why: 'Correcta: presente para la rutina e «ir a» + infinitivo para el plan.' },
+            { sentence: 'Mañana yo va a llamar al dentista.', ok: false, options: ['Mañana yo vas a llamar al dentista.', 'Mañana yo voy a llamar al dentista.', 'Mañana yo van a llamar al dentista.'], answer: 1, why: 'La forma de ir tiene que ser la de «yo».' },
+            { sentence: '¿Vosotros vais comprar las entradas?', ok: false, options: ['¿Vosotros vais a comprar las entradas?', '¿Vosotros vais de comprar las entradas?', '¿Vosotros vais en comprar las entradas?'], answer: 0, why: 'Falta la pieza entre ir y el infinitivo.' },
+            { sentence: 'El sábado vamos a ir al cine y después vamos a cenar.', ok: true, why: 'Correcta: «ir a ir» también existe para un destino en el futuro.' },
+            { sentence: 'Esta noche voy a el concierto de mi primo.', ok: false, options: ['Esta noche voy en el concierto de mi primo.', 'Esta noche voy a la concierto de mi primo.', 'Esta noche voy al concierto de mi primo.'], answer: 2, why: 'La preposición y el artículo masculino se juntan.' },
+          ] },
+        ] },
       ],
     },
     {

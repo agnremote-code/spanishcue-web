@@ -292,6 +292,38 @@ export const lesson: LiveLesson = {
             { prompt: 'Desayuno. Voy a clase.', instruction: 'Une las dos frases con «primero» y «después».', accept: ['Primero desayuno y después voy a clase', 'Primero desayuno, después voy a clase', 'Primero desayuno y luego voy a clase'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mira quién está cerca y qué palabra acompañas.', blocks: [
+          { kind: 'choice', title: 'Lugar, tiempo y cantidad', items: [
+            { prompt: 'Tengo las llaves en el bolsillo. Las llaves están ___, conmigo.', options: ['allí', 'aquí', 'ayer'], answer: 1, why: 'La cosa está con la persona que habla.' },
+            { prompt: 'Marta, ¿qué es eso que tienes ___, en tu silla?', options: ['ahí', 'aquí', 'mañana'], answer: 0, why: 'El objeto está cerca de la persona que escucha.' },
+            { prompt: '¿Ves aquella montaña? Mi pueblo está ___, muy lejos.', options: ['aquí', 'ahora', 'allí'], answer: 2, why: 'Está lejos de las dos personas.' },
+            { prompt: 'Hoy es lunes. ___ es martes.', options: ['Ayer', 'Mañana', 'Allí'], answer: 1, why: 'Es el día siguiente.' },
+            { prompt: 'Diego está ___ cansado esta noche.', options: ['mucho', 'mucha', 'muy'], answer: 2, why: 'Va delante de un adjetivo.' },
+            { prompt: 'En agosto hace ___ sol en mi ciudad.', options: ['mucho', 'muy', 'mucha'], answer: 0, why: '«Sol» es un nombre masculino.' },
+            { prompt: 'Lucía lee ___ libros en verano.', options: ['muy', 'mucho', 'muchos'], answer: 2, why: 'El nombre es masculino y plural.' },
+            { prompt: '___ me ducho y después desayuno.', options: ['Allí', 'Primero', 'Mucho'], answer: 1, why: 'Ordena la acción que va antes.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe toda la frase, no solo una palabra.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Mi oficina está ___ cerca, pero trabajo ___ en casa. (muy o mucho)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Mi oficina está muy cerca, pero trabajo mucho en casa', 'Mi oficina está muy cerca pero trabajo mucho en casa'] },
+            { prompt: '___ no trabajo, pero mañana tengo ___ tareas. (este día / mucho)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Hoy no trabajo, pero mañana tengo muchas tareas'] },
+            { prompt: 'Primero compro el pan y ___ preparo la cena. (la segunda acción)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Primero compro el pan y después preparo la cena', 'Primero compro el pan y luego preparo la cena'] },
+            { prompt: 'Yo estoy en la puerta. El ascensor está ___, lejos de ti y de mí. (lugar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Yo estoy en la puerta. El ascensor está allí, lejos de ti y de mí', 'Estoy en la puerta. El ascensor está allí, lejos de ti y de mí'] },
+            { prompt: 'Ayer dormí ___ y hoy estoy ___ bien. (mucho / muy)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Ayer dormí mucho y hoy estoy muy bien'] },
+            { prompt: 'En la fiesta hay ___ comida y la música es ___ alegre. (mucho / muy)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['En la fiesta hay mucha comida y la música es muy alegre'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Dos frases están bien. ¿Cuáles?', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'La biblioteca está muy cerca de mi casa.', ok: true, why: 'Correcta: «cerca» es un adverbio y lleva «muy».' },
+            { sentence: 'Hoy tengo muy trabajo.', ok: false, options: ['Hoy tengo mucha trabajo.', 'Hoy tengo mucho trabajo.', 'Hoy tengo muchos trabajo.'], answer: 1, why: '«Trabajo» es un nombre masculino singular.' },
+            { sentence: 'Ana habla mucha por teléfono.', ok: false, options: ['Ana habla muy por teléfono.', 'Ana habla muchas por teléfono.', 'Ana habla mucho por teléfono.'], answer: 2, why: 'Después de un verbo no cambia de género.' },
+            { sentence: 'Primero abro la ventana y después preparo café.', ok: true, why: 'Correcta: las dos palabras ordenan las acciones.' },
+            { sentence: 'Estas sillas son mucho cómodas.', ok: false, options: ['Estas sillas son muy cómodas.', 'Estas sillas son muchas cómodas.', 'Estas sillas son muchos cómodas.'], answer: 0, why: '«Cómodas» es un adjetivo.' },
+            { sentence: 'En mi clase hay mucho chicas.', ok: false, options: ['En mi clase hay muy chicas.', 'En mi clase hay muchos chicas.', 'En mi clase hay muchas chicas.'], answer: 2, why: 'El nombre es femenino y plural.' },
+          ] },
+        ] },
       ],
     },
     {

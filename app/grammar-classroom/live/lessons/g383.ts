@@ -251,6 +251,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno piensa en un lugar nuevo (un hotel, una oficina, un barrio) y hace tres preguntas indirectas: una con «¿Me puede decir…?», una con «¿Sabe si…?» y una con «No sé…».' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Preguntas dentro de otra frase.', blocks: [
+          { kind: 'choice', title: 'Recados en el edificio', items: [
+            { prompt: 'No recuerdo ___ puse las llaves del buzón.', options: ['qué donde', 'dónde', 'adónde'], answer: 1, why: 'Es una pregunta por el lugar metida en otra frase.' },
+            { prompt: '¿Sabes ___ hay que pagar la comunidad este mes?', options: ['si', 'qué si', 'de si'], answer: 0, why: 'La pregunta original se contesta afirmando o negando.' },
+            { prompt: 'Julián quiere saber ___ personas vienen a la reunión.', options: ['cuántos', 'cuánta', 'cuántas'], answer: 2, why: 'Concuerda con «personas».' },
+            { prompt: 'No sé ___ quién dejar el paquete.', options: ['con', 'de que', 'porque'], answer: 0, why: 'La preposición de la pregunta va delante de «quién».' },
+            { prompt: '¿Me puedes decir ___ es la contraseña del portal?', options: ['cuándo', 'cuáles', 'cuál'], answer: 2, why: 'Preguntas por un dato concreto y singular con «ser».' },
+            { prompt: 'Marta pregunta ___ qué piso vive la administradora.', options: ['que', 'en', 'si'], answer: 1, why: 'Se conserva la preposición que pide «vivir en un piso».' },
+            { prompt: 'Don Héctor no sabe ___ arregló la puerta.', options: ['quien si', 'quién', 'que quién'], answer: 1, why: 'Preguntas por la persona que hizo la acción.' },
+            { prompt: 'Dime ___ te parece el nuevo jardín.', options: ['cómo de', 'cuál de', 'qué'], answer: 2, why: 'Es una pregunta por la opinión y lleva tilde.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Convierte la pregunta.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'No sé ___ . (¿Cuándo pasa el cartero?)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No sé cuándo pasa el cartero'] },
+            { prompt: '¿Sabes ___ ? (¿Funciona el ascensor?)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['¿Sabes si funciona el ascensor?', '¿Sabes si el ascensor funciona?'] },
+            { prompt: 'No recuerdo ___ . (¿A qué hora empieza la reunión?)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No recuerdo a qué hora empieza la reunión'] },
+            { prompt: '¿Me puede decir ___ ? (¿Con quién tengo que hablar?)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['¿Me puede decir con quién tengo que hablar?'] },
+            { prompt: 'Elena quiere saber ___ y ___ . (¿Cuánto cuesta el garaje? ¿Hay uno libre?)', instruction: 'Escribe la frase completa uniendo las dos preguntas.', accept: ['Elena quiere saber cuánto cuesta el garaje y si hay uno libre'] },
+            { prompt: 'No sé ___ . (¿De quién son estas llaves?)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No sé de quién son estas llaves'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Tildes, «si» y orden.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Marta no sabe se puede aparcar delante del portal.', ok: false, options: ['Marta no sabe que si se puede aparcar delante del portal.', 'Marta no sabe si se puede aparcar delante del portal.', 'Marta no sabe cómo de se puede aparcar delante del portal.'], answer: 1, why: 'La pregunta original se contesta afirmando o negando: falta la palabra que une las dos partes.' },
+            { sentence: 'No sé cuánto hay que pagar por la plaza de garaje.', ok: true, why: 'Correcto: palabra interrogativa con tilde y verbo después.' },
+            { sentence: 'No sé qué la portería cierra por la noche.', ok: false, options: ['No sé que si la portería cierra por la noche.', 'No sé qué si la portería cierra por la noche.', 'No sé si la portería cierra por la noche.'], answer: 2, why: 'La pregunta original se responde con sí o no.' },
+            { sentence: 'Marta quiere saber qué hora abre la lavandería.', ok: false, options: ['Marta quiere saber a qué hora abre la lavandería.', 'Marta quiere saber en qué hora abre la lavandería.', 'Marta quiere saber a que hora abre la lavandería.'], answer: 0, why: 'Se pregunta por el momento y se necesita una preposición delante.' },
+            { sentence: '¿Me dices si el portero está ahora en el portal?', ok: true, why: 'Correcto: pregunta de sí o no introducida sin tilde.' },
+            { sentence: 'Dime cuáles es tu apartamento.', ok: false, options: ['Dime cuales son tu apartamento.', 'Dime qué cuál es tu apartamento.', 'Dime cuál es tu apartamento.'], answer: 2, why: 'Se pregunta por un solo apartamento.' },
+          ] },
+        ] },
       ],
     },
     {

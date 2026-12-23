@@ -211,6 +211,38 @@ export const lesson: LiveLesson = {
             { prompt: 'Antes de comer, me lavo las manos.', instruction: 'Usa «Después de…» con el mismo orden real.', accept: ['Después de lavarme las manos, como', 'Después de lavarme las manos como', 'Como después de lavarme las manos'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Qué pasa primero?', blocks: [
+          { kind: 'choice', title: 'El orden de tu día', items: [
+            { prompt: '___ entrar en la piscina, me ducho.', options: ['Antes de', 'Después de', 'Cuando'], answer: 0, why: 'La ducha pasa primero y detrás hay un infinitivo.' },
+            { prompt: '___ terminar la película, hablamos un rato.', options: ['Cuando', 'Después de', 'Antes que'], answer: 1, why: 'La primera acción tiene que acabar para empezar la otra.' },
+            { prompt: '___ tengo hambre, como una fruta.', options: ['Antes de', 'Después de', 'Cuando'], answer: 2, why: 'Detrás hay un verbo conjugado.' },
+            { prompt: 'Antes de ___, leo las noticias en el móvil.', options: ['trabajo', 'trabajando', 'trabajar'], answer: 2, why: 'Después de «de» va siempre la forma sin conjugar.' },
+            { prompt: 'Cuando ___ al gimnasio, escucho música.', options: ['ir', 'voy', 'yendo'], answer: 1, why: 'Esta unión lleva un verbo conjugado en presente.' },
+            { prompt: 'Después de ___ los platos, mi pareja y yo vemos una serie.', options: ['lavar', 'lavamos', 'lavando'], answer: 0, why: 'Después de «de» no se conjuga.' },
+            { prompt: 'Cuando mis hijos duermen, ___ en la cocina con calma.', options: ['trabajar', 'trabajando', 'trabajo'], answer: 2, why: 'La segunda parte tiene que llevar un verbo conjugado, en primera persona.' },
+            { prompt: 'Me pongo el casco antes ___ salir en bicicleta.', options: ['que', 'de', 'a'], answer: 1, why: 'Falta la preposición que va con esta expresión.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Infinitivo o verbo conjugado.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: '___ al trabajo, preparo el café para toda la oficina. (yo: cuando, llegar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Cuando llego al trabajo, preparo el café para toda la oficina.'] },
+            { prompt: 'Antes de ___ a la cama, siempre apago el ordenador y leo un poco. (ir)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Antes de ir a la cama, siempre apago el ordenador y leo un poco.'] },
+            { prompt: 'Después de ___, mi abuelo duerme una siesta de media hora. (comer)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Después de comer, mi abuelo duerme una siesta de media hora.'] },
+            { prompt: 'Cuando ___ buen tiempo, comemos en el balcón. (hacer)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Cuando hace buen tiempo, comemos en el balcón.'] },
+            { prompt: '___ cocinar, hago la compra. (primero la compra y luego la comida)', instruction: 'Escribe la frase completa con la expresión de orden.', accept: ['Antes de cocinar, hago la compra.'] },
+            { prompt: '___ la tienda, llamo a mi jefa. (primero cerrar, luego llamar)', instruction: 'Escribe la frase completa con la expresión de orden.', accept: ['Después de cerrar la tienda, llamo a mi jefa.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Revisa la forma del verbo.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Cuando viajo en tren, siempre llevo un libro.', ok: true, why: 'Correcta: dos hechos habituales en presente.' },
+            { sentence: 'Antes de desayuno, hago ejercicio.', ok: false, options: ['Antes de desayunando, hago ejercicio.', 'Antes de desayunar, hago ejercicio.', 'Antes desayunar de, hago ejercicio.'], answer: 1, why: 'Después de «de» va el infinitivo.' },
+            { sentence: 'Cuando salir de clase, llamo a mi hermana.', ok: false, options: ['Cuando salgo de clase, llamo a mi hermana.', 'Cuando saliendo de clase, llamo a mi hermana.', 'Cuando de salir de clase, llamo a mi hermana.'], answer: 0, why: 'Aquí hace falta un verbo conjugado.' },
+            { sentence: 'Después de la reunión, tomamos un café juntos.', ok: true, why: 'Correcta: se puede usar un nombre.' },
+            { sentence: 'Después de llego a casa, abro las ventanas.', ok: false, options: ['Después llego de a casa, abro las ventanas.', 'Después de llegando a casa, abro las ventanas.', 'Después de llegar a casa, abro las ventanas.'], answer: 2, why: 'Con esta expresión el verbo no se conjuga.' },
+            { sentence: 'Antes que dormir, apago el móvil.', ok: false, options: ['Antes de dormir, apago el móvil.', 'Antes de duermo, apago el móvil.', 'Antes a dormir, apago el móvil.'], answer: 0, why: 'La expresión lleva otra preposición.' },
+          ] },
+        ] },
       ],
     },
     {

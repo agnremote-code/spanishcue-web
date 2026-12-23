@@ -262,6 +262,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Si sobra tiempo: tu alumno elige cinco frases neutras de un mensaje suyo reciente y las intensifica con recursos distintos; tú dices en qué registro encajaría cada versión.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Sube la intensidad sin pasarte.', blocks: [
+          { kind: 'choice', title: 'Más comentarios sobre el cine', items: [
+            { prompt: '___ mi abuela, que se duerme con todo, aguantó despierta hasta el final.', options: ['Hasta', 'Ni siquiera', 'Tampoco'], answer: 0, why: 'Se presenta un caso extremo y afirmativo dentro de una escala.' },
+            { prompt: 'No quedó ___ sola butaca libre en toda la sala.', options: ['ni', 'una ni', 'ni una'], answer: 2, why: 'Para negar incluso la mínima cantidad delante de «sola» hace falta el artículo.' },
+            { prompt: 'No sabes lo ___ que salieron los actores de la rueda de prensa.', options: ['contentos', 'contento', 'contentas'], answer: 0, why: 'En la construcción ponderativa, el adjetivo concuerda con el sujeto de la oración.' },
+            { prompt: '—¿No te impresionó el final? —¡___ que me impresionó!', options: ['Vaya si', 'Sí', 'Cuánto'], answer: 1, why: 'Se responde con una afirmación enfática y detrás viene «que».' },
+            { prompt: 'La segunda temporada es ___ entretenida: no te la pierdas.', options: ['la mar de', 'la de', 'de la mar'], answer: 0, why: 'Es una locución coloquial invariable que intensifica un adjetivo.' },
+            { prompt: 'Estaba ___ cansada que me quedé dormida en los créditos.', options: ['muy', 'tanto', 'tan'], answer: 2, why: 'El intensificador que anuncia una consecuencia con «que» va delante del adjetivo en su forma corta.' },
+            { prompt: '¡___ lloramos con la carta del padre!', options: ['La que', 'Lo que', 'Lo de'], answer: 1, why: 'Pondera la cantidad de una acción: va seguido directamente de un verbo.' },
+            { prompt: 'El guion es ___ previsible; desde el minuto cinco lo adivinas.', options: ['de los más', 'lo más de', 'de lo más'], answer: 2, why: 'Es una fórmula fija que intensifica un adjetivo y no cambia de número.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase entera y cuida la concordancia.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'No te imaginas lo ___ que estaban las butacas de la primera fila. (incómodo)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No te imaginas lo incómodas que estaban las butacas de la primera fila.'] },
+            { prompt: 'Ni siquiera el productor, que conocía el guion de memoria, ___ aguantar las lágrimas. (poder, pretérito indefinido)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Ni siquiera el productor, que conocía el guion de memoria, pudo aguantar las lágrimas.'] },
+            { prompt: 'La banda sonora era ___ buena que la escuché toda la semana. (intensificador con consecuencia)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La banda sonora era tan buena que la escuché toda la semana.'] },
+            { prompt: 'No sabes lo bien que ___ esas dos actrices cuando discuten en la cocina. (actuar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No sabes lo bien que actúan esas dos actrices cuando discuten en la cocina.', 'No sabes lo bien que actuaban esas dos actrices cuando discuten en la cocina.'] },
+            { prompt: 'Los protagonistas no se miraron ni ___ sola vez en toda la escena. (artículo)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Los protagonistas no se miraron ni una sola vez en toda la escena.'] },
+            { prompt: '¡Qué escena ___ larga y qué diálogos ___ flojos! (intensificador)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['¡Qué escena tan larga y qué diálogos tan flojos!', '¡Qué escena más larga y qué diálogos más flojos!'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Lee con calma: dos están bien.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'No vi ni un solo anuncio antes de la película.', ok: true, why: 'Con el verbo negado delante, «ni un solo» refuerza la negación: correcta.' },
+            { sentence: '¡Lo mal que lo pasamos en la escena del sótano!', ok: true, why: 'La fórmula ponderativa con adverbio y verbo es correcta.' },
+            { sentence: 'Incluso ni mi hermana quiso ver la segunda parte.', ok: false, options: ['Ni incluso mi hermana quiso ver la segunda parte.', 'Ni siquiera mi hermana quiso ver la segunda parte.', 'Hasta ni mi hermana quiso ver la segunda parte.'], answer: 1, why: 'En una escala negativa no se combinan el elemento afirmativo y el negativo.' },
+            { sentence: 'No sabes lo preciosa que son los paisajes de la película.', ok: false, options: ['No sabes lo preciosos que son los paisajes de la película.', 'No sabes los preciosos que son los paisajes de la película.', 'No sabes lo precioso que son los paisajes de la película.'], answer: 0, why: 'El artículo neutro no cambia, pero el adjetivo sí concuerda con el nombre.' },
+            { sentence: 'El actor principal está súper guapísimo en esa escena.', ok: false, options: ['El actor principal está muy guapísimo en esa escena.', 'El actor principal está súper muy guapo en esa escena.', 'El actor principal está guapísimo en esa escena.'], answer: 2, why: 'No se acumulan dos marcas de grado máximo sobre el mismo adjetivo.' },
+            { sentence: '¡Qué un final más precioso!', ok: false, options: ['¡Qué final más precioso!', '¡Que un final más precioso!', '¡Qué el final más precioso!'], answer: 0, why: 'La exclamación con nombre no lleva ningún artículo.' },
+          ] },
+        ] },
       ],
     },
     {

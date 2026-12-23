@@ -243,6 +243,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno redacta en voz alta dos versiones de la misma frase con «informar», una con cada construcción, y explica qué pronombre pide cada una.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Primero busca el complemento directo.', blocks: [
+          { kind: 'choice', title: 'Función, número y norma', items: [
+            { prompt: '«A la profesora Ruiz ___ comunicaron el cambio de aula por correo.»', options: ['la', 'le', 'lo'], answer: 1, why: 'Lo comunicado es el cambio; la persona solo lo recibe.' },
+            { prompt: '«Los certificados ___ recogí en secretaría esta mañana.»', options: ['los', 'les', 'le'], answer: 0, why: 'Son cosas y son el complemento directo: aquí ninguna variedad culta admite otra forma.' },
+            { prompt: 'Carta a una estudiante: «___ informamos de que su beca está aprobada». (Directo femenino.)', options: ['Los', 'Lo', 'La'], answer: 2, why: 'Se le informa a una estudiante y lo comunicado va con preposición: ella es complemento directo.' },
+            { prompt: '«Diles a tus compañeros que el aula cambió y que ayer ___ escribí una nota.»', options: ['le', 'les', 'los'], answer: 1, why: 'Se escribe algo a varias personas: ellas son quienes reciben, y el número tiene que verse.' },
+            { prompt: '«La secretaria ___ llamó por teléfono a la una; Sofía no contestó.»', options: ['la', 'le', 'les'], answer: 0, why: 'Llamar por teléfono toma un complemento directo, y es femenino.' },
+            { prompt: '«El acta ya ___ envié a los tres vocales.»', options: ['se las', 'se los', 'se la'], answer: 2, why: 'Se envía un solo documento, aunque los destinatarios sean varios.' },
+            { prompt: '«A los miembros del comité ___ rogamos puntualidad.»', options: ['les', 'los', 'le'], answer: 0, why: 'Lo rogado es la puntualidad: ellos son el complemento indirecto, en plural.' },
+            { prompt: 'Carta formal a una catedrática: «___ saludamos muy atentamente». El comité busca la fórmula de cortesía extendida también en América.', options: ['La', 'Le', 'Les'], answer: 1, why: 'En los saludos con usted hay un uso de cortesía que la norma admite, sea quien sea la persona.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Ojo con el número y el género.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'A las nuevas tutoras ___ (pronombre + enviar, indefinido: nosotros) las claves antes de que empezara el curso.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['A las nuevas tutoras les enviamos las claves antes de que empezara el curso', 'A las nuevas tutoras les enviamos las claves antes de que empezase el curso'] },
+            { prompt: 'El informe ___ (pronombre + leer, pretérito perfecto: yo) dos veces y aún no lo entiendo.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El informe lo he leído dos veces y aún no lo entiendo'] },
+            { prompt: 'Si los estudiantes no entienden la norma, el tutor ___ (pronombre directo + ayudar, futuro) a resolver las dudas.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si los estudiantes no entienden la norma, el tutor los ayudará a resolver las dudas', 'Si los estudiantes no entienden la norma, el tutor les ayudará a resolver las dudas'] },
+            { prompt: 'Señora Vidal, ___ (pronombre directo femenino + informar, presente: nosotros) de que su matrícula ha sido anulada.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Señora Vidal, la informamos de que su matrícula ha sido anulada'] },
+            { prompt: 'A Mauricio ___ (pronombre + llamar, indefinido: ellos) la atención porque había escrito «la dije» en la guía.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['A Mauricio le llamaron la atención porque había escrito «la dije» en la guía', 'A Mauricio le llamaron la atención porque había escrito la dije en la guía'] },
+            { prompt: 'El enlace ya ___ (se + pronombre + mandar, indefinido: nosotros) a ustedes, así que revisen la carpeta de correo no deseado.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El enlace ya se lo mandamos a ustedes, así que revisen la carpeta de correo no deseado'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Con la norma escrita en la mano.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'A la vicerrectora la escribimos una carta de agradecimiento.', ok: false, options: ['A la vicerrectora lo escribimos una carta de agradecimiento.', 'A la vicerrectora las escribimos una carta de agradecimiento.', 'A la vicerrectora le escribimos una carta de agradecimiento.'], answer: 2, why: 'Lo escrito es la carta: la persona que la recibe no puede llevar marca de género.' },
+            { sentence: 'A don Julián le vimos en la ceremonia de apertura.', ok: true, why: 'Persona, masculino y singular: la norma culta admite este leísmo.' },
+            { sentence: 'Los horarios les publicaremos el lunes en la plataforma.', ok: false, options: ['Los horarios los publicaremos el lunes en la plataforma.', 'Los horarios le publicaremos el lunes en la plataforma.', 'Los horarios las publicaremos el lunes en la plataforma.'], answer: 0, why: 'Son cosas y funcionan como complemento directo, en masculino plural.' },
+            { sentence: 'Les comunicamos a los interesados que el acto se aplaza.', ok: true, why: 'Correcta: la persona es complemento indirecto plural y lo comunicado va sin preposición.' },
+            { sentence: 'Los informamos que la biblioteca cierra a las seis.', ok: false, options: ['Las informamos que la biblioteca cierra a las seis.', 'Los informamos de que la biblioteca cierra a las seis.', 'Los informamos sobre que la biblioteca cierra a las seis.'], answer: 1, why: 'Si las personas van como complemento directo, lo comunicado necesita una preposición.' },
+            { sentence: 'Le enviamos a las candidatas el temario de la prueba.', ok: false, options: ['La enviamos a las candidatas el temario de la prueba.', 'Las enviamos a las candidatas el temario de la prueba.', 'Les enviamos a las candidatas el temario de la prueba.'], answer: 2, why: 'El pronombre que anticipa el indirecto tiene que concordar en número con las personas.' },
+          ] },
+        ] },
       ],
     },
     {

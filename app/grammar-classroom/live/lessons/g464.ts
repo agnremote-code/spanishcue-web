@@ -262,6 +262,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno pide algo pequeño a tres personas de su vida (un familiar, un vecino, su jefe) y explica por qué elige cada forma.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Piensa en quién escucha y cuánta distancia quieres poner.', blocks: [
+          { kind: 'choice', title: 'Pedir, mandar y tomar distancia', items: [
+            { prompt: '(Lucía pide a su hijo que no grite; ya se lo ha dicho tres veces.) ¡Que ___ de gritar, Bruno!', options: ['dejarías', 'dejas', 'dejes'], answer: 2, why: 'Tras ese «que» inicial de orden enfática va un solo modo.' },
+            { prompt: '(Ernesto escribe a todos los propietarios.) ___ confirmar su asistencia antes del jueves.', options: ['Se ruega', 'Ruégase de', 'Se ruegan'], answer: 0, why: 'Es una fórmula sin destinatario concreto y va delante de un infinitivo.' },
+            { prompt: '(A una vecina a la que tratas de usted.) ¿___ que aparcara un momento delante de su puerta?', options: ['Le importa', 'Le importaría', 'Se importaría'], answer: 1, why: 'El verbo de detrás está en imperfecto de subjuntivo.' },
+            { prompt: '(Lucía a la administración.) ___ que me enviaran el acta de la junta anterior.', options: ['Quiera', 'Querré', 'Quisiera'], answer: 2, why: 'Hace falta una forma que aleje el deseo para sonar muy formal.' },
+            { prompt: '(Facundo, a Lucía, con su forma de hablar rioplatense.) ___ la llave del portón, porfa.', options: ['Pásesme', 'Pasame', 'Pásame usted'], answer: 1, why: 'Con «vos», el acento del imperativo cae en otra sílaba que con «tú», y al unir el pronombre no lleva tilde.' },
+            { prompt: '(Mariela, de usted, a Ernesto.) Haga el favor de ___ el buzón roto.', options: ['revise', 'que revisa', 'revisar'], answer: 2, why: 'Esta fórmula siempre introduce la forma no personal del verbo.' },
+            { prompt: '(Lucía recuerda lo que pidió.) Le pedí al administrador que ___ las luces del garaje.', options: ['cambiara', 'cambie', 'cambiaría'], answer: 0, why: 'El verbo de influencia está en pasado.' },
+            { prompt: '(Cartel junto al contenedor.) ___ el cartón antes de tirarlo.', options: ['Doblaría', 'Doblar', 'Doblando'], answer: 1, why: 'En las instrucciones para cualquiera se usa la forma sin persona.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Transforma o completa sin cambiar la intención.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: '¿Le molestaría que ___ (abrir, yo) un poco la ventana del portal?', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['¿Le molestaría que abriera un poco la ventana del portal?', '¿Le molestaría que abriese un poco la ventana del portal?'] },
+            { prompt: 'Les rogamos que ___ (no, usar, ustedes) el ascensor mientras dure la mudanza.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Les rogamos que no usen el ascensor mientras dure la mudanza.'] },
+            { prompt: '¿Serían tan amables de ___ (guardar silencio) a partir de las once?', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['¿Serían tan amables de guardar silencio a partir de las once?'] },
+            { prompt: 'Me gustaría que el nuevo portero automático ___ (funcionar) antes de que termine el mes.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Me gustaría que el nuevo portero automático funcionara antes de que termine el mes.', 'Me gustaría que el nuevo portero automático funcionase antes de que termine el mes.'] },
+            { prompt: 'Anoche Ernesto nos pidió que ___ (dejar, nosotros) libre la entrada del garaje hoy.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Anoche Ernesto nos pidió que dejáramos libre la entrada del garaje hoy.', 'Anoche Ernesto nos pidió que dejásemos libre la entrada del garaje hoy.'] },
+            { prompt: 'Sírvanse ___ (firmar) el documento adjunto y devolverlo en la portería.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Sírvanse firmar el documento adjunto y devolverlo en la portería.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Comprueba el tiempo del subjuntivo, las preposiciones y el tono.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: '¡Que descansen todos y gracias por venir a la junta!', ok: true, why: 'Correcta: es un buen deseo, con «que» y subjuntivo.' },
+            { sentence: '¿Sería tan amable de que firmar el registro de entrada?', ok: false, options: ['¿Sería tan amable a firmar el registro de entrada?', '¿Sería tan amable de firmar el registro de entrada?', '¿Sería tan amable de que firma el registro de entrada?'], answer: 1, why: 'Si firma la misma persona a la que se pide, no hace falta ningún nexo más.' },
+            { sentence: 'Quisiera que me llama el técnico esta semana.', ok: false, options: ['Quisiera que me llamara el técnico esta semana.', 'Quisiera que me llamaría el técnico esta semana.', 'Quisiera que me llamó el técnico esta semana.'], answer: 0, why: 'La forma de cortesía inicial arrastra el subjuntivo en un tiempo pasado.' },
+            { sentence: 'Haga el favor de cerrar el portón cuando salga.', ok: true, why: 'Correcta: es una orden con fórmula de cortesía, seguida de infinitivo.' },
+            { sentence: '¡No toca los botones del ascensor, Bruno!', ok: false, options: ['¡No tocar tú los botones del ascensor, Bruno!', '¡No toques los botones del ascensor, Bruno!', '¡No tocá los botones del ascensor, Bruno!'], answer: 1, why: 'Las órdenes negativas no usan la misma forma que las afirmativas.' },
+            { sentence: 'Se agradecerían que respeten los turnos de la lavandería.', ok: false, options: ['Se agradecería que respetan los turnos de la lavandería.', 'Se agradecerían que respetaran los turnos de la lavandería.', 'Se agradecería que respetaran los turnos de la lavandería.'], answer: 2, why: 'Cuando lo que se agradece es una oración, el verbo no va en plural.' },
+          ] },
+        ] },
       ],
     },
     {

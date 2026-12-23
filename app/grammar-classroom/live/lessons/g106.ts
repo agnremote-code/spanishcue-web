@@ -268,6 +268,38 @@ export const lesson: LiveLesson = {
             { prompt: 'Doy las carpetas a mis compañeros.', instruction: 'Cambia «a mis compañeros» por un pronombre.', accept: ['Les doy las carpetas', 'Les doy las carpetas a mis compañeros'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mira: ¿es la cosa o es quien recibe?', blocks: [
+          { kind: 'choice', title: 'Cosas que llevas, mensajes que mandas', items: [
+            { prompt: '¿Dónde están mis gafas? No ___ encuentro.', options: ['los', 'les', 'las'], answer: 2, why: '«Gafas» es femenino plural y es la cosa que buscas.' },
+            { prompt: 'Mi hermano cumple años hoy. ___ compro una camiseta.', options: ['Lo', 'Le', 'Les'], answer: 1, why: 'Tu hermano es una sola persona y recibe algo.' },
+            { prompt: 'El café está muy caliente. ___ tomo en cinco minutos.', options: ['Lo', 'La', 'Le'], answer: 0, why: '«Café» es masculino singular y es la cosa que tomas.' },
+            { prompt: 'Mis vecinos están de viaje. ___ mando fotos de su gato.', options: ['Los', 'Le', 'Les'], answer: 2, why: 'Son varias personas y ellas reciben las fotos.' },
+            { prompt: 'La receta es muy fácil. ¿___ quieres ver? ___ tengo aquí.', options: ['La', 'Lo', 'Le'], answer: 0, why: '«Receta» es femenino singular y es la cosa que tienes.' },
+            { prompt: 'Mis compañeros llegan a las nueve. ___ espero en la puerta.', options: ['Les', 'Los', 'Las'], answer: 1, why: 'Con «esperar», son las personas esperadas, en masculino plural.' },
+            { prompt: 'Nosotros estamos en el bar. ¿___ ves desde la calle?', options: ['Nos', 'Les', 'Los'], answer: 0, why: 'La persona vista es «nosotros».' },
+            { prompt: 'La médica tiene una pregunta. ___ explico mi problema.', options: ['La', 'Les', 'Le'], answer: 2, why: 'Ella recibe la explicación y es una sola persona.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase completa. El pronombre va delante del verbo.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Compro unas naranjas y ___ pongo en la mesa. (las naranjas)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Compro unas naranjas y las pongo en la mesa', 'Yo compro unas naranjas y las pongo en la mesa'] },
+            { prompt: 'Mis padres viven lejos y ___ escribo cada semana. (a mis padres)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Mis padres viven lejos y les escribo cada semana', 'Mis padres viven lejos y yo les escribo cada semana'] },
+            { prompt: 'El paquete es para Marta; esta tarde ___ llevo a su casa. (el paquete)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El paquete es para Marta; esta tarde lo llevo a su casa', 'El paquete es para Marta; esta tarde yo lo llevo a su casa'] },
+            { prompt: 'Pablo no tiene coche, así que ___ dejo el mío. (a Pablo)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Pablo no tiene coche, así que le dejo el mío', 'Pablo no tiene coche, así que yo le dejo el mío'] },
+            { prompt: 'Si ves a Lucía y a Carmen, ¿___ invitas a la cena? (a Lucía y a Carmen)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si ves a Lucía y a Carmen, ¿las invitas a la cena?', 'Si ves a Lucía y a Carmen, ¿tú las invitas a la cena?'] },
+            { prompt: 'Mis primos no conocen la ciudad, así que ___ mando un mapa. (a mis primos)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Mis primos no conocen la ciudad, así que les mando un mapa', 'Mis primos no conocen la ciudad, así que yo les mando un mapa'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Busca el error en el pronombre y en su lugar.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Busco mi pasaporte, pero no lo veo.', ok: true, why: 'Correcta: «lo» = el pasaporte y va después de «no», delante del verbo.' },
+            { sentence: 'La cena está lista. Sirvo la ahora.', ok: false, options: ['La cena está lista. Lo sirvo ahora.', 'La cena está lista. Le sirvo ahora.', 'La cena está lista. La sirvo ahora.'], answer: 2, why: 'El pronombre no va pegado detrás del verbo conjugado.' },
+            { sentence: 'Mi jefa necesita el informe. La mando el informe hoy.', ok: false, options: ['Mi jefa necesita el informe. Le mando el informe hoy.', 'Mi jefa necesita el informe. Lo mando el informe hoy.', 'Mi jefa necesita el informe. Les mando el informe hoy.'], answer: 0, why: 'Tu jefa recibe el informe: piensa en la persona que recibe, una sola.' },
+            { sentence: 'A mis amigas les preparo una tarta.', ok: true, why: 'Correcta: varias personas reciben la tarta, así que usamos «les».' },
+            { sentence: '¿Las llaves? Sí, yo lo tengo.', ok: false, options: ['¿Las llaves? Sí, yo les tengo.', '¿Las llaves? Sí, yo las tengo.', '¿Las llaves? Sí, yo la tengo.'], answer: 1, why: 'El pronombre tiene que coincidir con «las llaves» en género y número.' },
+            { sentence: 'Los niños tienen hambre. Los doy fruta.', ok: false, options: ['Los niños tienen hambre. Les doy fruta.', 'Los niños tienen hambre. Le doy fruta.', 'Los niños tienen hambre. Las doy fruta.'], answer: 0, why: 'Los niños reciben la fruta y son varios.' },
+          ] },
+        ] },
       ],
     },
     {

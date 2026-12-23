@@ -253,6 +253,38 @@ export const lesson: LiveLesson = {
             { text: 'Hugo … a la cafetería.', answer: 'va', why: 'A + lugar: movimiento, va a la cafetería.' },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Quién, dónde, adónde o cuántos?', blocks: [
+          { kind: 'choice', title: 'Ser, estar, ir o tener', items: [
+            { prompt: 'Los sábados yo ___ al gimnasio.', options: ['va', 'voy', 'estoy'], answer: 1, why: 'Movimiento hacia un sitio, y la persona soy yo.' },
+            { prompt: 'El contrato ___ en la carpeta azul.', options: ['es', 'va en', 'está'], answer: 2, why: 'Indica el lugar de un documento.' },
+            { prompt: 'Mi jefa ___ una reunión con el cliente.', options: ['tiene', 'es', 'está'], answer: 0, why: 'Es algo que hay en su agenda.' },
+            { prompt: 'Nosotros ___ al notario a las once.', options: ['van', 'vamos', 'estamos'], answer: 1, why: 'Nos movemos hacia allí; el grupo me incluye.' },
+            { prompt: 'Ellos ___ los nuevos socios.', options: ['están', 'van', 'son'], answer: 2, why: 'Expresa identidad: quiénes forman el grupo nuevo.' },
+            { prompt: '¿___ tú el responsable de ventas?', options: ['Estás', 'Vas', 'Eres'], answer: 2, why: 'Preguntas por el puesto de alguien.' },
+            { prompt: '¿Adónde ___ usted tan temprano?', options: ['vas', 'va', 'está'], answer: 1, why: 'Movimiento, y hablas con respeto a una persona.' },
+            { prompt: 'Elsa y Nico ___ prisa: el tren sale ya.', options: ['están', 'van de', 'tienen'], answer: 2, why: 'La prisa es algo que se «posee».' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Tu semana en frases completas.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Yo ___ al banco después del trabajo. (ir)', instruction: 'Escribe la frase completa.', accept: ['Voy al banco después del trabajo', 'Yo voy al banco después del trabajo'] },
+            { prompt: 'Nosotros ___ en la sala de espera. (estar)', instruction: 'Escribe la frase completa.', accept: ['Nosotros estamos en la sala de espera', 'Estamos en la sala de espera'] },
+            { prompt: '¿Cuántas reuniones ___ tú esta semana? (tener)', instruction: 'Escribe la pregunta completa.', accept: ['Cuántas reuniones tienes tú esta semana', 'Cuántas reuniones tienes esta semana'] },
+            { prompt: 'El lunes mis compañeros ___ a Lima y ___ muy contentos. (ir, estar)', instruction: 'Escribe la frase completa.', accept: ['El lunes mis compañeros van a Lima y están muy contentos'] },
+            { prompt: 'Yo ___ diseñadora y ___ un estudio pequeño. (ser, tener)', instruction: 'Escribe la frase completa.', accept: ['Yo soy diseñadora y tengo un estudio pequeño', 'Soy diseñadora y tengo un estudio pequeño'] },
+            { prompt: 'Marta no ___ aquí: ___ al médico. (estar, ir)', instruction: 'Escribe la frase completa.', accept: ['Marta no está aquí va al médico'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Verbos irregulares: mira bien.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Yo tieno el informe de enero.', ok: false, options: ['Yo tengo el informe de enero.', 'Yo tiene el informe de enero.', 'Yo teno el informe de enero.'], answer: 0, why: 'La forma de «yo» de este verbo termina en -go.' },
+            { sentence: 'Vamos a la feria en tren.', ok: true, why: 'Correcta: ir + a + lugar.' },
+            { sentence: 'Sofía va en la peluquería.', ok: false, options: ['Sofía va de la a peluquería.', 'Sofía va a la peluquería.', 'Sofía está a la peluquería.'], answer: 1, why: 'El destino lleva otra preposición.' },
+            { sentence: 'Mis padres son en casa esta tarde.', ok: false, options: ['Mis padres van en casa esta tarde.', 'Mis padres tienen en casa esta tarde.', 'Mis padres están en casa esta tarde.'], answer: 2, why: 'Es un lugar, no una identidad.' },
+            { sentence: '¿Tienes tiempo el miércoles por la mañana?', ok: true, why: 'Correcta: tú + tienes.' },
+            { sentence: 'Luis y yo somos al restaurante de la esquina.', ok: false, options: ['Luis y yo vamos al restaurante de la esquina.', 'Luis y yo van al restaurante de la esquina.', 'Luis y yo voy al restaurante de la esquina.'], answer: 0, why: 'Con «al» hay movimiento, y el grupo me incluye.' },
+          ] },
+        ] },
       ],
     },
     {

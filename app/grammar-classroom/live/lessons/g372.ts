@@ -250,6 +250,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno se queja de un hotel o una casa real o inventada en cuatro frases: una con no… nadie, una con no… nada, una con nunca antes del verbo y una con ni… ni.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Negar sin miedo.', blocks: [
+          { kind: 'choice', title: 'Más problemas en el apartamento', items: [
+            { prompt: 'La ducha no funciona y el ventilador ___.', options: ['tampoco', 'también', 'ni'], answer: 0, why: 'La frase anterior es negativa y añades otra cosa igual.' },
+            { prompt: '___ contesta en la recepción a estas horas.', options: ['Nada', 'Alguien', 'Nadie'], answer: 2, why: 'Hablas de personas y la palabra va delante del verbo, sin «no».' },
+            { prompt: 'En este apartamento ___ hay agua caliente por la mañana.', options: ['nunca', 'no nunca', 'siempre no'], answer: 0, why: 'La palabra negativa va antes del verbo y ella sola niega.' },
+            { prompt: 'No encuentro ___ toalla limpia.', options: ['ningún', 'ningunas', 'ninguna'], answer: 2, why: 'Con nombre femenino, y esta palabra casi siempre va en singular.' },
+            { prompt: '—Yo ya estoy muy cansada. —Yo ___.', options: ['tampoco', 'también', 'no'], answer: 1, why: 'La otra frase es afirmativa.' },
+            { prompt: 'Lorena no quiere hablar con ___ hasta desayunar.', options: ['alguien', 'nadie', 'nada'], answer: 1, why: 'Se trata de personas y el verbo ya está negado.' },
+            { prompt: 'No tenemos ___ sábanas ___ almohadas.', options: ['no, no', 'tampoco, tampoco', 'ni, ni'], answer: 2, why: 'Niegas dos cosas a la vez, con la misma palabra delante de cada una.' },
+            { prompt: 'Marina no ha comido ___ desde el vuelo.', options: ['nadie', 'nada', 'algo'], answer: 1, why: 'Cero comida, con «no» delante del verbo.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe en negativo.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'No vino ___ a revisar el aire. (personas: cero)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No vino nadie a revisar el aire'] },
+            { prompt: '___ el portero ___ el dueño contestan el teléfono. (negar los dos)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Ni el portero ni el dueño contestan el teléfono', 'Ni el portero ni el dueño contesta el teléfono'] },
+            { prompt: 'En este barrio ___ hay taxis por la noche. (en ningún momento)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['En este barrio nunca hay taxis por la noche', 'En este barrio no hay taxis nunca por la noche'] },
+            { prompt: '—No me gusta este colchón. —A mí ___ . (yo, igual)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['—No me gusta este colchón. —A mí tampoco', 'No me gusta este colchón. A mí tampoco'] },
+            { prompt: 'No conozco ___ aquí, así que no puedo pedir ayuda. (personas: cero)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No conozco a nadie aquí, así que no puedo pedir ayuda'] },
+            { prompt: 'La puerta del balcón no se abre y la ventana ___ . (igual; añade «se abre»)', instruction: 'Escribe la frase completa sin repetir «no».', accept: ['La puerta del balcón no se abre y la ventana tampoco se abre'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Dos negaciones bien puestas.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Nadie no nos dio las llaves del segundo cuarto.', ok: false, options: ['Nada nos dio las llaves del segundo cuarto.', 'Alguien no nos dio las llaves del segundo cuarto de nadie.', 'Nadie nos dio las llaves del segundo cuarto.'], answer: 2, why: 'Si la palabra negativa va delante del verbo, sobra otra negación.' },
+            { sentence: 'No hay nada interesante en la tele del salón.', ok: true, why: 'Correcto: «no» delante del verbo y la palabra negativa después.' },
+            { sentence: 'En la cocina hay ningún vaso limpio.', ok: false, options: ['En la cocina no hay ningún vaso limpio.', 'En la cocina hay no ningún vaso limpio.', 'En la cocina no hay ninguno vaso limpio.'], answer: 0, why: 'Cuando la palabra negativa va detrás, falta algo antes del verbo.' },
+            { sentence: '—El wifi no funciona en mi móvil. —En el mío también no.', ok: false, options: ['—El wifi no funciona en mi móvil. —En el mío también.', '—El wifi no funciona en mi móvil. —En el mío tampoco no.', '—El wifi no funciona en mi móvil. —En el mío tampoco.'], answer: 2, why: 'Para coincidir con una frase negativa hay una sola palabra especial.' },
+            { sentence: 'Federico nunca deja la basura en la escalera.', ok: true, why: 'Correcto: la palabra negativa delante del verbo, sin «no».' },
+            { sentence: 'Desde que llegamos no hemos visto nadie en el pasillo.', ok: false, options: ['Desde que llegamos hemos visto a nadie en el pasillo.', 'Desde que llegamos no hemos visto a nadie en el pasillo.', 'Desde que llegamos no hemos visto a nada en el pasillo.'], answer: 1, why: 'La persona que se ve necesita una preposición.' },
+          ] },
+        ] },
       ],
     },
     {

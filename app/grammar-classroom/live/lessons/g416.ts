@@ -240,6 +240,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno cuenta un viaje con problemas en cuatro frases: una causa con «como», dos resultados con «así que» y «por eso», y una frase final formal con «por lo tanto».' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Hablas o reclamas? Luego elige.', blocks: [
+          { kind: 'choice', title: 'Causa, resultado y registro', items: [
+            { prompt: 'El proyector de la sala no funcionaba, ___ Julián contó el cuento sin imágenes.', options: ['ya que', 'así que', 'para que'], answer: 1, why: 'La avería está antes del hueco; después viene lo que pasó por ella, contado al hablar.' },
+            { prompt: '___ la imprenta cerraba en agosto, Rocío pidió los catálogos en julio.', options: ['Como', 'Así que', 'Por eso'], answer: 0, why: 'La frase empieza con la razón y todavía no ha llegado el resultado.' },
+            { prompt: 'El pedido llegó con veinte libros dañados; ___, solicitamos una reposición urgente.', options: ['para que', 'porque', 'por lo tanto'], answer: 2, why: 'Es una carta: hace falta el conector formal de resultado, entre punto y coma y coma.' },
+            { prompt: 'Ordena las cajas por colores, de modo que Julián las ___ enseguida.', options: ['encuentre', 'encuentra', 'encontró'], answer: 0, why: 'Es una orden con un objetivo, no un hecho que ya ocurrió.' },
+            { prompt: 'La autora perdió su vuelo y ___ la firma de libros pasó al domingo.', options: ['así que', 'como', 'por eso'], answer: 2, why: 'Ya hay una «y» delante: solo uno de estos conectores puede ir detrás de ella.' },
+            { prompt: 'Había tanta cola en el stand, de manera que Elena ___ a ayudar.', options: ['salga', 'salió', 'saliera'], answer: 1, why: 'Cuenta algo que ocurrió de verdad en el pasado.' },
+            { prompt: 'Me dices que no queda ningún ejemplar. ¿___ tenemos que imprimir más?', options: ['Porque', 'Ya que', 'Así que'], answer: 2, why: 'Al empezar a hablar, sacas una conclusión de la noticia recién oída.' },
+            { prompt: 'La compañía no respondió en treinta días; ___, presentaremos la queja ante consumo.', options: ['en consecuencia', 'como', 'ya que'], answer: 0, why: 'Después de la causa, el escrito oficial pide un conector muy formal de resultado.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Primero la causa, después el resultado.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Julián tenía fiebre, ___ (conversación; conector con «así») Rocío presentó sola los libros.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Julián tenía fiebre, así que Rocío presentó sola los libros.'] },
+            { prompt: '___ (causa al principio) el hotel no tenía ascensor, subimos las cajas por la escalera y llegamos agotados.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Como el hotel no tenía ascensor, subimos las cajas por la escalera y llegamos agotados.', 'Ya que el hotel no tenía ascensor, subimos las cajas por la escalera y llegamos agotados.'] },
+            { prompt: 'El tren salió con dos horas de retraso; ___ (formal, con «tanto»), pedimos la devolución de una parte del precio.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El tren salió con dos horas de retraso; por lo tanto, pedimos la devolución de una parte del precio.', 'El tren salió con dos horas de retraso; por tanto, pedimos la devolución de una parte del precio.'] },
+            { prompt: 'Te mando el plano del recinto, de modo que no te ___ (perder) cuando llegues.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Te mando el plano del recinto, de modo que no te pierdas cuando llegues.'] },
+            { prompt: 'Se acabaron los marcapáginas el sábado, de manera que el domingo ___ (nosotros, regalar, indefinido) pegatinas.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Se acabaron los marcapáginas el sábado, de manera que el domingo regalamos pegatinas.', 'Se acabaron los marcapáginas el sábado, de manera que el domingo nosotros regalamos pegatinas.'] },
+            { prompt: 'Al taxista no le funcionaba el datáfono. ___ (con «eso») tuve que buscar un cajero antes de entrar.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Al taxista no le funcionaba el datáfono. Por eso tuve que buscar un cajero antes de entrar.', 'Al taxista no le funcionaba el datáfono. Por eso yo tuve que buscar un cajero antes de entrar.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Dirección, modo y puntuación.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'El stand era muy pequeño, así que pusimos la mitad de los libros debajo de la mesa.', ok: true, why: 'Correcto: primero la causa y después el resultado.' },
+            { sentence: 'Julián reservó dos habitaciones, así que la feria dura tres días.', ok: false, options: ['Así que la feria dura tres días, Julián reservó dos habitaciones.', 'Julián reservó dos habitaciones, ya que así que la feria dura tres días.', 'La feria dura tres días, así que Julián reservó dos habitaciones.'], answer: 2, why: 'La dirección está invertida: la duración es la causa y la reserva es la consecuencia.' },
+            { sentence: 'Como la sala estaba a oscuras, por eso nadie vio los carteles.', ok: false, options: ['Como la sala estaba a oscuras, nadie vio los carteles.', 'Como la sala estaba a oscuras, así que nadie vio los carteles.', 'Por eso la sala estaba a oscuras, como nadie vio los carteles.'], answer: 0, why: 'Sobra un conector: con la causa al principio, el resultado va sin nada delante.' },
+            { sentence: 'Anunciaron lluvia, de modo que montamos el puesto dentro.', ok: true, why: 'Correcto: es un resultado real, con indicativo.' },
+            { sentence: 'El tren no tenía cafetería, de modo que compremos bocadillos en la estación.', ok: false, options: ['El tren no tenía cafetería, de modo que comprar bocadillos en la estación.', 'El tren no tenía cafetería, de modo que compramos bocadillos en la estación.', 'El tren no tenía cafetería, de modo que compráramos bocadillos en la estación.'], answer: 1, why: 'Aquí se cuenta lo que hicieron de verdad, no un objetivo.' },
+            { sentence: 'El paquete no llegó, porque pedimos otro envío.', ok: false, options: ['El paquete no llegó; por lo tanto, pedimos otro envío.', 'El paquete no llegó; ya que, pedimos otro envío.', 'El paquete no llegó, como pedimos otro envío.'], answer: 0, why: 'Fíjate en la dirección: el pedido nuevo es consecuencia del problema, nunca su razón.' },
+          ] },
+        ] },
       ],
     },
     {

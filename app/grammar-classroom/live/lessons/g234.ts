@@ -253,6 +253,38 @@ export const lesson: LiveLesson = {
             { prompt: 'Nos adaptamos a unas normas. Las normas son muy claras.', instruction: 'Empieza con «Las normas…».', accept: ['Las normas a las que nos adaptamos son muy claras'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Primero el verbo; después, el nombre.', blocks: [
+          { kind: 'choice', title: '¿Qué relativo falta? · Which relative is missing?', items: [
+            { prompt: 'El notario ___ firmamos el contrato trabaja cerca del puerto.', options: ['ante el que', 'ante la que', 'que'], answer: 0, why: 'Se firma delante de una persona y «notario» es masculino singular.', en: 'The notary before whom we signed the contract works near the port.' },
+            { prompt: 'Las becas ___ optamos cubren el alquiler del estudio.', options: ['a los que', 'a las que', 'de las que'], answer: 1, why: 'Piensa en lo que pide «optar»; además, «becas» es femenino plural.', en: 'The grants we are applying for cover the studio rent.' },
+            { prompt: 'El vecino ___ perro te quejaste se mudó ayer.', options: ['del que', 'al que', 'de cuyo'], answer: 2, why: 'Es una relación posesiva: el perro pertenece al vecino, y «quejarse» exige preposición.', en: 'The neighbour whose dog you complained about moved out yesterday.' },
+            { prompt: 'Los fotógrafos ___ compartimos la sala pagan puntualmente.', options: ['con quien', 'con quienes', 'con los quienes'], answer: 1, why: 'Se comparte algo «con» alguien. Son varias personas y este relativo no lleva artículo.', en: 'The photographers we share the room with pay on time.' },
+            { prompt: 'No encuentro el cajón ___ guardé las llaves del local.', options: ['en el que', 'en la que', 'al que'], answer: 0, why: 'Se guarda algo dentro de un sitio, y «cajón» es masculino.', en: 'I can\'t find the drawer where I put the keys to the premises.' },
+            { prompt: 'La reforma ___ tanto habíamos hablado por fin empieza.', options: ['la que', 'con la que', 'de la que'], answer: 2, why: 'Es el tema sobre el que conversaban: mira qué pide «hablar»; «reforma» es femenino.', en: 'The refurbishment we had talked about so much is finally starting.' },
+            { prompt: 'Los permisos sin ___ no podemos abrir llegan el lunes.', options: ['los que', 'las que', 'quienes'], answer: 0, why: 'La preposición ya está delante; falta un relativo masculino plural para cosas.', en: 'The permits without which we can\'t open arrive on Monday.' },
+            { prompt: 'La cooperativa ___ pertenece Nuria busca más socios.', options: ['de la que', 'a la que', 'la que'], answer: 1, why: 'Recuerda qué preposición exige siempre el verbo «pertenecer»: la misma que «asistir».', en: 'The cooperative Nuria belongs to is looking for more members.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Frases largas: no pierdas la preposición.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'La gestora ___ confiamos los trámites se jubila en junio. (a + relativo con persona)', instruction: 'Escribe la frase completa con la preposición y el relativo.', accept: ['La gestora a la que confiamos los trámites se jubila en junio', 'La gestora a quien confiamos los trámites se jubila en junio'] },
+            { prompt: 'El presupuesto ___ te hablé no incluye la pintura. (hablar de)', instruction: 'Escribe la frase completa con la preposición y el relativo.', accept: ['El presupuesto del que te hablé no incluye la pintura', 'El presupuesto del cual te hablé no incluye la pintura'] },
+            { prompt: 'Las compañeras ___ trabajo dicen que la sala es pequeña. (trabajar con)', instruction: 'Escribe la frase completa con la preposición y el relativo.', accept: ['Las compañeras con las que trabajo dicen que la sala es pequeña', 'Las compañeras con quienes trabajo dicen que la sala es pequeña', 'Las compañeras con las cuales trabajo dicen que la sala es pequeña'] },
+            { prompt: 'El día ___ firmamos el alquiler llovía muchísimo. (firmar en ese día)', instruction: 'Escribe la frase completa. Usa preposición + relativo o «que».', accept: ['El día en que firmamos el alquiler llovía muchísimo', 'El día en el que firmamos el alquiler llovía muchísimo', 'El día que firmamos el alquiler llovía muchísimo'] },
+            { prompt: 'Los clientes ___ envié el catálogo todavía no han contestado. (enviar a)', instruction: 'Escribe la frase completa con la preposición y el relativo.', accept: ['Los clientes a los que envié el catálogo todavía no han contestado', 'Los clientes a quienes envié el catálogo todavía no han contestado', 'Los clientes a los cuales envié el catálogo todavía no han contestado'] },
+            { prompt: 'La razón ___ rechazaron la solicitud no está clara. (rechazar por esa razón)', instruction: 'Escribe la frase completa con la preposición y el relativo.', accept: ['La razón por la que rechazaron la solicitud no está clara', 'La razón por la cual rechazaron la solicitud no está clara'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Reconstruye la frase original.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'La impresora con que imprimimos los carteles está estropeada en ella.', ok: false, options: ['La impresora con la que imprimimos los carteles está estropeada.', 'La impresora que imprimimos los carteles con está estropeada.', 'La impresora con el que imprimimos los carteles está estropeada.'], answer: 0, why: 'No repitas al final una idea que ya está en el relativo; revisa también la concordancia.' },
+            { sentence: 'El abogado a quien consultamos nos pidió una copia del contrato.', ok: true, why: 'Correcta: «consultar a» una persona, sin artículo delante del relativo.' },
+            { sentence: 'Los socios con las que fundé el estudio viven en Lima.', ok: false, options: ['Los socios con quien fundé el estudio viven en Lima.', 'Los socios con los que fundé el estudio viven en Lima.', 'Los socios que fundé el estudio con viven en Lima.'], answer: 1, why: 'Es un nombre masculino plural: revisa la concordancia del artículo.' },
+            { sentence: 'Es un proyecto que merece la pena y que estamos muy orgullosos.', ok: false, options: ['Es un proyecto que merece la pena y el que estamos muy orgullosos.', 'Es un proyecto que merece la pena y en que estamos muy orgullosos.', 'Es un proyecto que merece la pena y del que estamos muy orgullosos.'], answer: 2, why: 'Revisa la preposición que exige «estar orgulloso» y colócala delante.' },
+            { sentence: 'La esquina desde la que se ve el local siempre tiene sombra.', ok: true, why: 'Correcta: «se ve desde» un lugar, y «esquina» es femenino.' },
+            { sentence: 'La persona de quien te hablé ella vuelve mañana.', ok: false, options: ['La persona de quien te hablé vuelve mañana.', 'La persona quien te hablé de vuelve mañana.', 'La persona de quienes te hablé vuelve mañana.'], answer: 0, why: 'El sujeto ya está dicho: sobra el pronombre después de la relativa.' },
+          ] },
+        ] },
       ],
     },
     {

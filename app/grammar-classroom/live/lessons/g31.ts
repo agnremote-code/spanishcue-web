@@ -238,6 +238,38 @@ export const lesson: LiveLesson = {
             { prompt: 'Puede pasar: Marta no viene. En ese caso, haremos una videollamada.', instruction: 'Une las ideas con «si».', accept: ['Si Marta no viene, haremos una videollamada', 'Haremos una videollamada si Marta no viene'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mira qué va después de «si».', blocks: [
+          { kind: 'choice', title: 'Condiciones y consejos · Conditions and advice', items: [
+            { prompt: 'Si el vuelo ___ con retraso, avisaremos al hotel.', options: ['llegará', 'llega', 'llegaría'], answer: 1, why: 'Después de «si», aunque sea futuro, no se usa futuro ni condicional.', en: 'If the flight arrives late, we\'ll let the hotel know.' },
+            { prompt: 'Si me pagan antes del viernes, ___ el alquiler sin problema.', options: ['pagaría de', 'pagaré', 'pagaban'], answer: 1, why: 'La condición es real y esta es la consecuencia futura.', en: 'If I get paid before Friday, I\'ll pay the rent with no problem.' },
+            { prompt: 'En tu lugar, yo ___ con tu jefa antes de dimitir.', options: ['hablo ya', 'hablé', 'hablaría'], answer: 2, why: 'Es un consejo suave: di lo que harías tú en su lugar.', en: 'In your place, I\'d talk to your boss before quitting.' },
+            { prompt: 'Si la impresora se atasca, ___ el técnico.', options: ['llamamos a', 'llamaríamos a', 'llamábamos a'], answer: 0, why: 'Es una norma de oficina que se repite.', en: 'If the printer jams, we call the technician.' },
+            { prompt: 'Si el restaurante está lleno, ¿___ en otro sitio?', options: ['cenaríamos ayer', 'cenamos', 'cenábamos'], answer: 1, why: 'Se pacta un plan para un caso posible.', en: 'If the restaurant is full, shall we have dinner somewhere else?' },
+            { prompt: 'Yo ___ los ahorros para un viaje corto, no para un coche.', options: ['uso', 'usaré seguro', 'usaría'], answer: 2, why: 'Es una recomendación sin orden: la otra persona decide.', en: 'I\'d use the savings for a short trip, not for a car.' },
+            { prompt: 'Si tu madre ___ a visitarte, ¿dónde va a dormir?', options: ['vendrá', 'viene', 'vendría'], answer: 1, why: 'La condición es posible; el verbo de «si» no va en futuro.', en: 'If your mother comes to visit, where will she sleep?' },
+            { prompt: 'Yo no ___ eso por correo: mejor díselo en persona.', options: ['diría', 'decería', 'decirá'], answer: 0, why: 'Consejo con un verbo de raíz irregular.', en: 'I wouldn\'t say that by email: better tell her in person.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Condición, plan y consejo en una sola frase.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Si ___ tiempo, ___ a cenar el sábado. (tener, venir, yo: plan seguro)', instruction: 'Escribe la frase completa. La consecuencia va en presente o futuro.', accept: ['Si tengo tiempo vengo a cenar el sábado', 'Si tengo tiempo vendré a cenar el sábado', 'Si tengo tiempo yo vendré a cenar el sábado'] },
+            { prompt: 'Yo en tu caso ___ un seguro antes de viajar. (contratar)', instruction: 'Escribe el consejo completo.', accept: ['Yo en tu caso contrataría un seguro antes de viajar', 'En tu caso contrataría un seguro antes de viajar'] },
+            { prompt: 'Si no ___ el autobús, ___ un taxi. (pasar, pedir, nosotros)', instruction: 'Escribe la frase completa con presente y futuro.', accept: ['Si no pasa el autobús pediremos un taxi', 'Si el autobús no pasa pediremos un taxi', 'Pediremos un taxi si no pasa el autobús', 'Pediremos un taxi si el autobús no pasa'] },
+            { prompt: 'Yo ___ una copia de las llaves a tu vecina. (dejar)', instruction: 'Escribe el consejo completo.', accept: ['Yo dejaría una copia de las llaves a tu vecina', 'Dejaría una copia de las llaves a tu vecina', 'Yo le dejaría una copia de las llaves a tu vecina'] },
+            { prompt: 'Si los niños ___ hambre antes de las ocho, ___ fruta. (tener; comer, ellos; regla de casa)', instruction: 'Escribe la regla completa en presente.', accept: ['Si los niños tienen hambre antes de las ocho comen fruta'] },
+            { prompt: 'En tu lugar, yo no ___ el contrato hoy; ___ una semana más. (firmar, esperar)', instruction: 'Escribe el consejo completo.', accept: ['En tu lugar yo no firmaría el contrato hoy esperaría una semana más', 'En tu lugar no firmaría el contrato hoy esperaría una semana más'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Presente, futuro o condicional: decide.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Si lloverá el domingo, comemos dentro.', ok: false, options: ['Si llovería el domingo, comemos dentro.', 'Si llueve el domingo, comemos dentro.', 'Si llueva el domingo, comemos dentro.'], answer: 1, why: 'La condición va en presente, aunque sea sobre el domingo.' },
+            { sentence: 'Si el médico lo recomienda, cambiaré de dieta.', ok: true, why: 'Correcta: presente después de «si» y futuro en la consecuencia.' },
+            { sentence: 'Yo podería ayudarte con la declaración de impuestos.', ok: false, options: ['Yo podría ayudarte con la declaración de impuestos.', 'Yo puedería ayudarte con la declaración de impuestos.', 'Yo podríe ayudarte con la declaración de impuestos.'], answer: 0, why: 'El condicional de «poder» tiene una raíz irregular.' },
+            { sentence: 'Si sales tarde, me avisarías antes.', ok: false, options: ['Si sales tarde, me avisabas antes.', 'Si saldrás tarde, me avisas antes.', 'Si sales tarde, me avisas antes.'], answer: 2, why: 'Es una petición para un caso real: no es un consejo ni algo hipotético.' },
+            { sentence: 'Yo ponería las maletas en el coche esta noche.', ok: false, options: ['Yo poniría las maletas en el coche esta noche.', 'Yo pondería las maletas en el coche esta noche.', 'Yo pondría las maletas en el coche esta noche.'], answer: 2, why: 'Este verbo cambia la raíz en condicional: aparece una «d».' },
+            { sentence: 'Yo saldría antes: a las seis hay mucho tráfico.', ok: true, why: 'Correcta: consejo con la raíz irregular de «salir».' },
+          ] },
+        ] },
       ],
     },
     {

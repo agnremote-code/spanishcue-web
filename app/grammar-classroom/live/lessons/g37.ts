@@ -251,6 +251,38 @@ export const lesson: LiveLesson = {
             { text: 'No creí que lo hubieran conseguido tan rápido.', answer: 'plus', why: 'Marco pasado, logro anterior.' },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Marco y anterioridad.', blocks: [
+          { kind: 'choice', title: 'Informes, expectativas y peticiones', items: [
+            { prompt: 'Ojalá el proveedor ___ antes del viernes; todavía no ha contestado.', options: ['responderá', 'responda', 'responde'], answer: 1, why: 'El deseo se formula desde hoy y la acción está pendiente.' },
+            { prompt: 'La gerente nos rogó que ___ la cifra en secreto hasta nuevo aviso.', options: ['mantenemos', 'mantuviéramos', 'hayamos mantenido'], answer: 1, why: 'El verbo principal está en pasado y lo pedido es posterior al ruego.' },
+            { prompt: 'Lamento que anoche no ___ quedarte hasta el final.', options: ['puedas', 'podrás', 'hayas podido'], answer: 2, why: 'Lo lamentas ahora y el hecho ya terminó.' },
+            { prompt: 'Me extrañó que Julia ya ___ cuando llegué a las ocho.', options: ['se haya marchado', 'se hubiera marchado', 'se marche'], answer: 1, why: 'Reacción pasada ante algo que había ocurrido antes de ese momento.' },
+            { prompt: 'El cliente no cree que el prototipo ___ listo en mayo.', options: ['esté', 'estará siendo', 'estará'], answer: 0, why: 'Se duda desde el presente de algo futuro.' },
+            { prompt: 'Era imprescindible que alguien ___ las cuentas antes de firmar.', options: ['revisa', 'haya revisado', 'revisara'], answer: 2, why: 'La valoración está en pasado y la acción no es anterior a ella.' },
+            { prompt: 'Nos sorprende que hasta hoy nadie ___ el fallo.', options: ['haya detectado', 'hubiera detectado', 'detectará'], answer: 0, why: 'Se valora ahora algo acumulado hasta este momento.' },
+            { prompt: 'Si Valeria quería que lo ___, ¿por qué no lo dijo entonces?', options: ['aplazamos', 'hayamos aplazado', 'aplazáramos'], answer: 2, why: 'El verbo de voluntad está en pasado.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Ajusta el tiempo.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Me preocupaba que el equipo no ___ las instrucciones antes de empezar. (leer, anterior)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Me preocupaba que el equipo no hubiera leído las instrucciones antes de empezar', 'Me preocupaba que el equipo no hubiese leído las instrucciones antes de empezar'] },
+            { prompt: 'Te agradezco que me ___ ayer, cuando más lo necesitaba. (ayudar, tú)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Te agradezco que me hayas ayudado ayer, cuando más lo necesitaba', 'Te agradezco que me ayudaras ayer, cuando más lo necesitaba', 'Te agradezco que me ayudases ayer, cuando más lo necesitaba'] },
+            { prompt: 'Nos pidieron que no ___ nada hasta que la junta ___ el plan. (publicar, nosotros; aprobar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Nos pidieron que no publicáramos nada hasta que la junta aprobara el plan', 'Nos pidieron que no publicásemos nada hasta que la junta aprobase el plan', 'Nos pidieron que no publicáramos nada hasta que la junta aprobase el plan', 'Nos pidieron que no publicásemos nada hasta que la junta aprobara el plan', 'Nos pidieron que no publicáramos nada hasta que la junta hubiera aprobado el plan'] },
+            { prompt: 'Es una lástima que la semana pasada no ___ coincidir. (poder, nosotros)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Es una lástima que la semana pasada no hayamos podido coincidir', 'Es una lástima que la semana pasada no pudiéramos coincidir', 'Es una lástima que la semana pasada no pudiésemos coincidir'] },
+            { prompt: 'Quiero que, cuando vuelva de la reunión, ___ el borrador. (terminar, tú, anterior a su vuelta)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Quiero que, cuando vuelva de la reunión, hayas terminado el borrador'] },
+            { prompt: 'Valeria no imaginaba que la prueba ___ tan bien antes de ver los datos. (funcionar, anterior)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Valeria no imaginaba que la prueba hubiera funcionado tan bien antes de ver los datos', 'Valeria no imaginaba que la prueba hubiese funcionado tan bien antes de ver los datos'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Revisa la concordancia.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'El director exigió que entreguemos el acta el mismo lunes.', ok: false, options: ['El director exigió que entregamos el acta el mismo lunes.', 'El director exigió que hayamos entregado el acta el mismo lunes.', 'El director exigió que entregáramos el acta el mismo lunes.'], answer: 2, why: 'El marco es pasado y el acto pedido era posterior a la exigencia.' },
+            { sentence: 'Me parece increíble que en tan poco tiempo hayan renovado todo el local.', ok: true, why: 'Correcto: se valora desde hoy un resultado ya completado.' },
+            { sentence: 'Dudo que Andrés viera el mensaje todavía; lo envié hace un minuto.', ok: false, options: ['Dudo que Andrés haya visto el mensaje todavía; lo envié hace un minuto.', 'Dudo que Andrés ha visto el mensaje todavía; lo envié hace un minuto.', 'Dudo que Andrés hubiera visto el mensaje todavía; lo envié hace un minuto.'], answer: 0, why: 'La duda es actual y «todavía» conecta el hecho con este momento.' },
+            { sentence: 'Cuando me lo contaron, me dolió que no me llaman.', ok: false, options: ['Cuando me lo contaron, me dolió que no me hayan llamado.', 'Cuando me lo contaron, me dolió que no me habían llamado.', 'Cuando me lo contaron, me dolió que no me hubieran llamado.'], answer: 2, why: 'La reacción es pasada y la falta de aviso ocurrió antes de ella.' },
+            { sentence: 'Les sugerí que hablaran primero con la persona afectada.', ok: true, why: 'Correcto: sugerencia pasada con una acción posterior.' },
+            { sentence: 'Espero que para el jueves ya recibieras la confirmación.', ok: false, options: ['Espero que para el jueves ya habrás recibido la confirmación.', 'Espero que para el jueves ya hayas recibido la confirmación.', 'Espero que para el jueves ya hubieras recibido la confirmación.'], answer: 1, why: 'El deseo es de hoy y la acción estará completada antes de un plazo futuro.' },
+          ] },
+        ] },
       ],
     },
     {

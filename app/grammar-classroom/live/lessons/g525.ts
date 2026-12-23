@@ -278,6 +278,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Si sobra tiempo: tu alumno escribe en una sola frase el resultado principal de un estudio real o imaginado de su campo y lo formula tres veces: con exceso de seguridad, con la cautela justa y con exceso de cautela.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Ajusta la fuerza al dato.', blocks: [
+          { kind: 'choice', title: 'Voz y cautela en el artículo', items: [
+            { prompt: 'Resumen: «___ 240 cuestionarios entre marzo y junio».', options: ['Se analizó', 'Se analizaron', 'Se analizó a'], answer: 1, why: 'En la pasiva con esta partícula, el verbo concuerda con las cosas analizadas.' },
+            { prompt: '«___ a 240 residentes de tres comunas.»', options: ['Se encuestó', 'Se encuestaron', 'Se encuestaba de'], answer: 0, why: 'Cuando la persona lleva preposición, el verbo no concuerda con ella.' },
+            { prompt: '«Este artículo ___ la relación entre áreas verdes y bienestar.»', options: ['se analiza', 'analizamos', 'examina'], answer: 2, why: 'El sujeto es inanimado y el verbo va en forma personal, sin partícula.' },
+            { prompt: 'Respuesta al evaluador: «Coincidimos en ___ la muestra es limitada».', options: ['de que', 'que', 'a que'], answer: 1, why: 'Recuerda cómo se une «coincidir» a una oración: la preposición ya está escrita y falta el nexo.' },
+            { prompt: '«Los datos sugieren que la edad no ___ el resultado.»', options: ['modifica', 'modificara', 'modifique'], answer: 0, why: 'El sujeto son los datos: se informa de una inferencia, no se propone nada.' },
+            { prompt: '«Paula sugiere que el análisis ___ por comuna.»', options: ['se repite', 'se repetirá', 'se repita'], answer: 2, why: 'Una persona propone hacer algo.' },
+            { prompt: '«Vera (2017) ___ a 80 vecinos y halló diferencias por barrio.»', options: ['entrevista a ha', 'entrevistó', 'entrevistaría'], answer: 1, why: 'Se narra un hallazgo concreto de un estudio ya cerrado.' },
+            { prompt: '«El tiempo de desplazamiento ___ un papel importante en el uso de los parques.»', options: ['desempeña', 'juega a', 'hace'], answer: 0, why: 'Se busca la combinación recomendada, sin calcos.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Cita con postura.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'En el presente trabajo ___ (se + proponer) dos indicadores que, a nuestro juicio, podrían completar la encuesta.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['En el presente trabajo se proponen dos indicadores que, a nuestro juicio, podrían completar la encuesta'] },
+            { prompt: 'El diseño transversal no permite ___ (establecer) relaciones causales, por lo que los datos deben ___ (interpretarse) con cautela.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El diseño transversal no permite establecer relaciones causales, por lo que los datos deben interpretarse con cautela', 'El diseño transversal no permite establecer relaciones causales, por lo que los datos se deben interpretar con cautela'] },
+            { prompt: 'Morales niega que la cercanía a los parques ___ (tener) efecto alguno cuando se controla el ingreso.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Morales niega que la cercanía a los parques tenga efecto alguno cuando se controla el ingreso'] },
+            { prompt: 'Es posible que los vecinos más satisfechos ___ (responder, pretérito perfecto de subjuntivo) con más frecuencia a la encuesta.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Es posible que los vecinos más satisfechos hayan respondido con más frecuencia a la encuesta'] },
+            { prompt: 'Agradecemos la observación; tal como ___ (sugerir, presente) el evaluador, ___ (se + añadir, pretérito perfecto) una sección de limitaciones.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Agradecemos la observación; tal como sugiere el evaluador, se ha añadido una sección de limitaciones'] },
+            { prompt: 'Con las debidas precauciones, cabe pensar que la sombra ___ (influir) en la frecuencia con que se visitan las plazas.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Con las debidas precauciones, cabe pensar que la sombra influye en la frecuencia con que se visitan las plazas', 'Con las debidas precauciones, cabe pensar que la sombra influye en la frecuencia con la que se visitan las plazas'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Una cautela basta.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Los datos parecen indicar que la percepción varía según la comuna.', ok: true, why: 'Una sola cautela e indicativo tras un verbo que informa de una inferencia.' },
+            { sentence: 'Como señalan varios trabajos, la sombra influye en el uso de las plazas.', ok: true, why: 'El verbo de cita compromete a quien escribe y la concordancia es correcta.' },
+            { sentence: 'Se entrevistó veinte dirigentes vecinales.', ok: false, options: ['Se entrevistó a veinte dirigentes vecinales.', 'Se entrevistaron a veinte dirigentes vecinales.', 'Se entrevistó de veinte dirigentes vecinales.'], answer: 0, why: 'Las personas concretas como objeto exigen preposición, y entonces el verbo queda en singular.' },
+            { sentence: 'Quizás los resultados podrían posiblemente sugerir cierta tendencia.', ok: false, options: ['Quizás posiblemente los resultados sugieran acaso cierta tendencia.', 'Los resultados sugieren cierta tendencia.', 'Los resultados demuestran sin ninguna duda cierta tendencia.'], answer: 1, why: 'Acumular varias marcas de duda vacía la afirmación; tampoco conviene saltar al otro extremo.' },
+            { sentence: 'La correlación observada prueba que los parques causan felicidad.', ok: false, options: ['La correlación observada demuestra que los parques causan felicidad.', 'La correlación observada prueba de que los parques causan felicidad.', 'La correlación observada apunta a una asociación entre parques y bienestar.'], answer: 2, why: 'Dos variables pueden ir juntas sin que ninguna produzca la otra.' },
+            { sentence: 'Ruiz cuestiona que la muestra es representativa.', ok: false, options: ['Ruiz cuestiona que la muestra sea representativa.', 'Ruiz cuestiona de que la muestra es representativa.', 'Ruiz cuestiona que la muestra será representativa.'], answer: 0, why: 'El verbo de cita expresa duda y eso decide el modo.' },
+          ] },
+        ] },
       ],
     },
     {

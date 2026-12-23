@@ -253,6 +253,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno cuenta algo que hizo la semana pasada para que otra persona pudiera hacer algo, y algo que hizo sin que nadie lo supiera.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Quién hace cada cosa?', blocks: [
+          { kind: 'choice', title: 'Para qué y qué evitar', items: [
+            { prompt: 'Irene apagó el timbre para que Amparo no ___ a los invitados.', options: ['oye', 'oiga', 'oyera'], answer: 2, why: 'El objetivo depende de un pasado y ya está cerrado.' },
+            { prompt: 'Raúl se levantó temprano para ___ las flores.', options: ['recoger', 'que recogiera', 'que recoge'], answer: 0, why: 'La misma persona hace las dos acciones.' },
+            { prompt: 'Cerremos la ventana, no ___ que se vuelen las tarjetas.', options: ['es', 'sería', 'sea'], answer: 2, why: 'Es una fórmula preventiva que pide un modo concreto.' },
+            { prompt: 'Envié la lista con vistas a ___ las sillas necesarias.', options: ['que calculamos', 'calcular', 'calculando'], answer: 1, why: 'Después de esta locución, sin sujeto nuevo, va la forma no personal.' },
+            { prompt: 'Mónica nos llamó sin que nosotros se lo ___.', options: ['pedimos', 'pedir', 'pidiéramos'], answer: 2, why: 'Cambia el sujeto y el marco es pasado.' },
+            { prompt: 'El bibliotecario habla bajito, de modo que nadie le ___ bien ayer.', options: ['oyó', 'oyera', 'oiga'], answer: 0, why: 'Es una consecuencia real, no una intención.' },
+            { prompt: 'Ven al despacho, que te ___ el álbum.', options: ['enseñaré a', 'enseñe', 'enseñar'], answer: 1, why: 'Es un objetivo coloquial tras un imperativo.' },
+            { prompt: 'Guarda el pastel en la cocina, que ___ calor aquí.', options: ['haga', 'hace', 'hiciera'], answer: 1, why: 'Se da la razón de la orden.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Sujeto, marco y conector.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Hicimos el cartel en secreto a fin de que Amparo no ___ (sospechar) nada.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Hicimos el cartel en secreto a fin de que Amparo no sospechara nada.', 'Hicimos el cartel en secreto a fin de que Amparo no sospechase nada.'] },
+            { prompt: 'Don Julián abrió la puerta de atrás para que los lectores ___ (poder) entrar sin ___ (ser) vistos.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Don Julián abrió la puerta de atrás para que los lectores pudieran entrar sin ser vistos.', 'Don Julián abrió la puerta de atrás para que los lectores pudiesen entrar sin ser vistos.'] },
+            { prompt: 'Te mando el programa para que lo ___ (revisar, tú) antes de que lo ___ (yo, imprimir).', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Te mando el programa para que lo revises antes de que lo imprima.', 'Te mando el programa para que lo revises antes de que yo lo imprima.'] },
+            { prompt: 'Llevamos otra cámara, no fuera a ser que la primera ___ (fallar).', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Llevamos otra cámara, no fuera a ser que la primera fallara.', 'Llevamos otra cámara, no fuera a ser que la primera fallase.'] },
+            { prompt: 'Amparo se marchó sin que nadie le ___ (dar) el segundo regalo y sin ___ (despedirse).', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Amparo se marchó sin que nadie le diera el segundo regalo y sin despedirse.', 'Amparo se marchó sin que nadie le diese el segundo regalo y sin despedirse.'] },
+            { prompt: 'Escribimos al ayuntamiento con el objeto de que nos ___ (prestar, ellos) el salón de actos.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Escribimos al ayuntamiento con el objeto de que nos prestaran el salón de actos.', 'Escribimos al ayuntamiento con el objeto de que nos prestasen el salón de actos.', 'Escribimos al ayuntamiento con el objeto de que nos presten el salón de actos.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Modo, sujeto y tiempo.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Irene habló despacio para que todos la entendieran.', ok: true, why: 'Correcto: finalidad en pasado.' },
+            { sentence: 'Puse el regalo arriba para que Amparo no lo ve.', ok: false, options: ['Puse el regalo arriba para que Amparo no lo veía.', 'Puse el regalo arriba para que Amparo no lo viera.', 'Puse el regalo arriba para que Amparo no lo vería.'], answer: 1, why: 'Finalidad pasada con sujeto distinto.' },
+            { sentence: 'Raúl preparó el discurso para que leerlo él mismo.', ok: false, options: ['Raúl preparó el discurso para que leyera él mismo.', 'Raúl preparó el discurso para que lee él mismo.', 'Raúl preparó el discurso para leerlo él mismo.'], answer: 2, why: 'No hay cambio de sujeto, así que sobra la conjunción.' },
+            { sentence: 'Cambia las pilas del micrófono, no vaya a ser que se apague.', ok: true, why: 'Correcto: fórmula preventiva con subjuntivo.' },
+            { sentence: 'Entraron en silencio sin que Amparo se da cuenta.', ok: false, options: ['Entraron en silencio sin que Amparo se daba cuenta.', 'Entraron en silencio sin que Amparo se diera cuenta.', 'Entraron en silencio sin que Amparo darse cuenta.'], answer: 1, why: 'Otro sujeto y marco pasado.' },
+            { sentence: 'Abre la carta, que la leemos todos, con el fin de que sabemos qué dice.', ok: false, options: ['Abre la carta con el fin de que sepamos qué dice.', 'Abre la carta con el fin de que sabemos qué dice.', 'Abre la carta con el fin que sabemos qué dice.'], answer: 0, why: 'Una locución final como esta nunca admite indicativo.' },
+          ] },
+        ] },
       ],
     },
     {

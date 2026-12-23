@@ -266,6 +266,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno elige una petición real de su vida (al casero, a un compañero, en una tienda) y la dice en tres grados: directa, con imperfecto y con condicional. Después decide cuál usaría y por qué.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'El tiempo verbal no siempre dice cuándo.', blocks: [
+          { kind: 'choice', title: 'Más mensajes en el centro cultural', items: [
+            { prompt: 'Perdone, ___ saber si todavía quedan plazas para el coro.', options: ['querré', 'quería', 'quisiste'], answer: 1, why: 'Es una petición presente suavizada con una forma del pasado.' },
+            { prompt: 'Tú ___ y no vuelves a hablar de eso en el ensayo.', options: ['te callaste', 'te callaras', 'te callas'], answer: 2, why: 'Se da una orden con la forma que normalmente describe el presente.' },
+            { prompt: '¡___ posible! ¡Otra vez se ha ido la luz en el teatro!', options: ['Será', 'Era', 'Sería'], answer: 0, why: 'Es una exclamación de indignación con una forma que normalmente mira al futuro.' },
+            { prompt: 'Ayer ___ tranquilamente en el vestuario y de repente entra Simón gritando.', options: ['estaré', 'estuviere', 'estoy'], answer: 2, why: 'Es un relato oral vivo: se cuenta el pasado como si ocurriera ahora.' },
+            { prompt: '—El sábado ___ a Cali, pero han cancelado la función. ¡Qué pena!', options: ['iba', 'voy', 'habré ido'], answer: 0, why: 'El plan quedó sin cumplirse.' },
+            { prompt: '___ caro, pero el vestuario nuevo dura diez años.', options: ['Fuera', 'Será', 'Sería de'], answer: 1, why: 'Se admite un punto del otro y luego se opone un «pero».' },
+            { prompt: '¿___ prestarme tus gafas un momento? No veo el texto.', options: ['Podrías', 'Podrás de', 'Pudiste'], answer: 0, why: 'Petición cortés con la forma más habitual en lengua oral.' },
+            { prompt: 'No ___ nunca la confianza de tus compañeros de escena.', options: ['traicionaste', 'traicionabas', 'traicionarás'], answer: 2, why: 'Es una norma solemne, como un mandamiento.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase entera con el tiempo no literal.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Buenas tardes, ___ para preguntar por el horario del taller. (llamar, yo; cortesía)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Buenas tardes, llamaba para preguntar por el horario del taller.'] },
+            { prompt: '¿Cómo me dijiste que ___? Es que no apunté tu nombre. (llamarse, tú; recuperar un dato)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['¿Cómo me dijiste que te llamabas? Es que no apunté tu nombre.'] },
+            { prompt: 'Mañana ___ a las ocho y no se discute: todos puntuales. (ensayar, nosotros; presente con valor de orden)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Mañana ensayamos a las ocho y no se discute: todos puntuales.'] },
+            { prompt: 'No sé la edad exacta del director, pero ___ unos cuarenta años cuando estrenó la obra. (tener, él; suposición sobre el pasado)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No sé la edad exacta del director, pero tendría unos cuarenta años cuando estrenó la obra.'] },
+            { prompt: 'Yo ___ que el final funciona mejor sin música. (decir; opinión suave)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Yo diría que el final funciona mejor sin música.'] },
+            { prompt: '¡Ahora mismo ___ a la sala y pides disculpas! (volver, tú; orden)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['¡Ahora mismo vuelves a la sala y pides disculpas!'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Lee con calma: dos están bien.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Venía a devolverle las llaves del almacén.', ok: true, why: 'El imperfecto suaviza lo que se hace ahora: correcta.' },
+            { sentence: 'Imagínate: ayer voy por la calle y me encuentro al director.', ok: true, why: 'El presente histórico en un relato oral es correcto.' },
+            { sentence: 'Disculpe, ¿podrá de decirme dónde firmo?', ok: false, options: ['Disculpe, ¿podría decirme dónde firmo?', 'Disculpe, ¿podría de decirme dónde firmo?', 'Disculpe, ¿pudiera de decirme dónde firmo?'], answer: 0, why: 'La petición de cortesía usa una forma condicional sin preposición delante del infinitivo.' },
+            { sentence: 'Quisiera que me firmas la hoja, por favor.', ok: false, options: ['Quisiera que me firmaría la hoja, por favor.', 'Quisiera que me firmara la hoja, por favor.', 'Quisiera que me firmará la hoja, por favor.'], answer: 1, why: 'Tras esa fórmula cortés, la petición a otra persona exige un tiempo del subjuntivo.' },
+            { sentence: 'Anoche soñé que canto en un estadio y todos me aplaudirán.', ok: false, options: ['Anoche soñé que cantaba en un estadio y todos me aplaudían.', 'Anoche soñé que cantaré en un estadio y todos me aplaudieron.', 'Anoche soñé que cantara en un estadio y todos me aplaudan.'], answer: 0, why: 'El relato de un sueño usa un tiempo del pasado que presenta la escena desde dentro.' },
+            { sentence: 'Si tendrías un momento, me gustaría comentarte algo.', ok: false, options: ['Si tendrás un momento, me gustaría comentarte algo.', 'Si tendrías de un momento, me gustaría comentarte algo.', 'Si tienes un momento, me gustaría comentarte algo.'], answer: 2, why: 'Después de «si» condicional no va el condicional.' },
+          ] },
+        ] },
       ],
     },
     {

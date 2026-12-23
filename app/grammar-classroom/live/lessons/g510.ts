@@ -244,6 +244,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno elige una frase larga de un texto real (un contrato, una noticia, un correo de trabajo) y la reescribe en voz alta con el verbo principal a la vista y un solo candidato para cada pronombre.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Un solo candidato para cada referente.', blocks: [
+          { kind: 'choice', title: 'Más alegaciones', items: [
+            { prompt: 'El perito entregó el informe a la jueza y ___ (el informe) resultó incompleto.', options: ['este', 'esta', 'esa'], answer: 0, why: 'El demostrativo concuerda con el último nombre masculino que se quiere retomar.' },
+            { prompt: 'El tribunal se dio cuenta ___ que faltaba una firma.', options: ['en', 'a', 'de'], answer: 2, why: '«Darse cuenta» rige una preposición.' },
+            { prompt: 'La abogada insistió ___ que el testigo estaba presente.', options: ['en', 'de', 'a'], answer: 0, why: 'El verbo «insistir» rige su propia preposición.' },
+            { prompt: 'La demandante habló con la hija del arquitecto, ___ reconoció el error. (la hija)', options: ['el cual', 'la cual', 'lo cual'], answer: 1, why: 'El género del relativo deja claro a quién de los dos se refiere.' },
+            { prompt: 'El plazo de recurso venció el lunes, ___ complica la defensa.', options: ['lo cual', 'el que', 'cuyo'], answer: 0, why: 'Se retoma toda la oración anterior, no un nombre concreto.' },
+            { prompt: 'Me alegra ___ el acuerdo se haya firmado.', options: ['de que', 'a que', 'que'], answer: 2, why: 'El sujeto de «alegra» es la oración entera y no lleva preposición.' },
+            { prompt: 'La revisión de los expedientes que entregaron los peritos ___ tres semanas.', options: ['tardaron', 'tardó', 'tardaste'], answer: 1, why: 'El núcleo del sujeto es un nombre en singular.' },
+            { prompt: 'Rubén y su abogado recogieron el acta; ___ último la firmó.', options: ['el', 'aquel', 'este'], answer: 2, why: 'Se señala al último mencionado.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la oración entera sin ambigüedad.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'El notario leyó el acta a la viuda; ___ pidió una copia. (quien la pidió fue la viuda)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El notario leyó el acta a la viuda; esta pidió una copia.'] },
+            { prompt: 'El ayuntamiento no se opuso ___ que se reabriera el caso. (preposición)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El ayuntamiento no se opuso a que se reabriera el caso.'] },
+            { prompt: 'La jueza, ___ sentencia se esperaba en junio, ha pedido más tiempo. (posesivo relativo)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La jueza, cuya sentencia se esperaba en junio, ha pedido más tiempo.'] },
+            { prompt: 'Los vecinos se quejan ___ que nadie les ha explicado el fallo. (preposición)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Los vecinos se quejan de que nadie les ha explicado el fallo.'] },
+            { prompt: 'El inquilino denunció al propietario y aseguró que el coche ___ estaba aparcado en el portal. (el coche es del propietario)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El inquilino denunció al propietario y aseguró que el coche de este estaba aparcado en el portal.'] },
+            { prompt: 'El tribunal admitió las pruebas, ___ sorprendió a la defensa. (retoma toda la decisión)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El tribunal admitió las pruebas, lo que sorprendió a la defensa.', 'El tribunal admitió las pruebas, lo cual sorprendió a la defensa.', 'El tribunal admitió las pruebas, algo que sorprendió a la defensa.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Dos están bien construidas.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'La lista de testigos que presentó la defensa incluye a cinco personas.', ok: true, why: 'El verbo concuerda con el núcleo del sujeto, «la lista».' },
+            { sentence: 'Estoy convencida de que el fallo será favorable.', ok: true, why: '«Convencido» rige preposición: la frase es correcta.' },
+            { sentence: 'El abogado dijo que, si el juicio se aplaza, que no podrá asistir.', ok: false, options: ['El abogado dijo que si el juicio se aplaza, de que no podrá asistir.', 'El abogado dijo que, si el juicio se aplaza, no podrá asistir.', 'El abogado dijo, si el juicio se aplaza, que que no podrá asistir.'], answer: 1, why: 'Al intercalar una condición, la conjunción no se repite.' },
+            { sentence: 'No cabe duda que los plazos se cumplieron.', ok: false, options: ['No cabe duda de que los plazos se cumplieron.', 'No cabe duda a que los plazos se cumplieron.', 'No cabe de duda que los plazos se cumplieron.'], answer: 0, why: 'El sustantivo de esta expresión necesita una preposición.' },
+            { sentence: 'El informe de los peritos que la jueza solicitaron no ha llegado.', ok: false, options: ['El informe de los peritos que la jueza solicitaron no han llegado.', 'El informe de los peritos que las jueza solicitó no han llegado.', 'El informe de los peritos que la jueza solicitó no ha llegado.'], answer: 2, why: 'El verbo de la relativa tiene que concordar con quien pide.' },
+            { sentence: 'El director llamó a Luis cuando estaba en su despacho. (en el despacho estaba Luis)', ok: false, options: ['El director llamó a Luis cuando él estaban en su despacho.', 'El director llamó a Luis cuando este estaba en su despacho.', 'El director llamó a Luis cuando aquel primero estaba en su despacho.'], answer: 1, why: 'El sujeto omitido puede ser cualquiera de los dos: hay que señalar al último mencionado.' },
+          ] },
+        ] },
       ],
     },
     {

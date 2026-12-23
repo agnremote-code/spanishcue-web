@@ -312,6 +312,38 @@ export const lesson: LiveLesson = {
             { prompt: 'Are you cold? (tú)', instruction: 'Escribe la pregunta en español.', accept: ['¿Tienes frío?', '¿Tú tienes frío?', '¿Tienes frío tú?'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Edad, sensación o estado?', blocks: [
+          { kind: 'choice', title: '¿Tener, ser o estar?', items: [
+            { prompt: 'Mi abuelo ___ ochenta y dos años.', options: ['es', 'tiene', 'está'], answer: 1, why: 'Es la edad: en español no se usa «to be».' },
+            { prompt: 'Cierra la ventana, ___ frío.', options: ['tengo', 'estoy', 'soy'], answer: 0, why: 'Es lo que siente mi cuerpo, con un nombre.' },
+            { prompt: 'Los jugadores ___ mucha sed.', options: ['están', 'tienen', 'son'], answer: 1, why: 'Sensación y son varios.' },
+            { prompt: 'Trabajo de noche y ahora tengo ___ sueño.', options: ['muy', 'mucha', 'mucho'], answer: 2, why: '«Sueño» es un nombre masculino.' },
+            { prompt: 'Mi compañera ___ ocupada hoy.', options: ['tiene', 'está', 'es de'], answer: 1, why: 'Es un estado, con un adjetivo.' },
+            { prompt: '¿Vosotros ___ calor en la oficina?', options: ['estáis', 'tienen', 'tenéis'], answer: 2, why: 'Es una sensación y hablas con dos amigos en España.' },
+            { prompt: 'En agosto aquí ___ mucho calor.', options: ['hace', 'tiene', 'está'], answer: 0, why: 'Hablas del tiempo, sin persona.' },
+            { prompt: 'Nosotros no ___ hambre todavía.', options: ['estamos de', 'tenemos', 'somos'], answer: 1, why: 'Sensación con nosotros.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Dos ideas en una frase.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Yo ___ cuarenta y un años. (tener)', instruction: 'Escribe la frase completa.', accept: ['Tengo cuarenta y un años', 'Yo tengo cuarenta y un años'] },
+            { prompt: 'Mi hija ___ mucho sueño. (tener)', instruction: 'Escribe la frase completa.', accept: ['Mi hija tiene mucho sueño'] },
+            { prompt: 'Nosotros ___ frío porque no hay calefacción. (tener)', instruction: 'Escribe la frase completa.', accept: ['Nosotros tenemos frío porque no hay calefacción', 'Tenemos frío porque no hay calefacción'] },
+            { prompt: '¿Cuántos años ___ tus hermanos? (tener)', instruction: 'Escribe la pregunta completa.', accept: ['Cuántos años tienen tus hermanos'] },
+            { prompt: 'Hoy ___ mucho viento y yo ___ frío. (hacer, tener)', instruction: 'Escribe la frase completa.', accept: ['Hoy hace mucho viento y yo tengo frío', 'Hoy hace mucho viento y tengo frío'] },
+            { prompt: 'Tú ___ cansado y ___ hambre. (estar, tener)', instruction: 'Escribe la frase completa.', accept: ['Tú estás cansado y tienes hambre', 'Estás cansado y tienes hambre'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Cuidado con «muy» y «mucho».', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Mi tía es cincuenta años.', ok: false, options: ['Mi tía tiene cincuenta años.', 'Mi tía está cincuenta años.', 'Mi tía tengo cincuenta años.'], answer: 0, why: 'La edad usa otro verbo, con ella.' },
+            { sentence: 'El bebé tiene mucha hambre.', ok: true, why: 'Correcta: «hambre» es femenino.' },
+            { sentence: 'Tenemos mucho sed después de correr.', ok: false, options: ['Tenemos muy sed después de correr.', 'Tenemos mucha sed después de correr.', 'Tenemos muchos sed después de correr.'], answer: 1, why: '«Sed» es un nombre femenino.' },
+            { sentence: 'Estoy sueño, me voy a la cama.', ok: false, options: ['Soy sueño, me voy a la cama.', 'Estoy de sueño mucho, me voy a la cama.', 'Tengo sueño, me voy a la cama.'], answer: 2, why: 'Es una sensación que se expresa con un nombre.' },
+            { sentence: 'Hace mucho frío en la montaña.', ok: true, why: 'Correcta: el tiempo se dice con «hacer».' },
+            { sentence: '¿Tienes muy calor con esa chaqueta?', ok: false, options: ['¿Tienes mucha calor con esa chaqueta?', '¿Tienes mucho calor con esa chaqueta?', '¿Estás mucho calor con esa chaqueta?'], answer: 1, why: 'Delante de un nombre masculino no va «muy».' },
+          ] },
+        ] },
       ],
     },
     {

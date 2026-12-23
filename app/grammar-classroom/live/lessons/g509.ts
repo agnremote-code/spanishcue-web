@@ -235,6 +235,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno elige una noticia de hoy y la cuenta oralmente como si fuera dentro de un mes: qué se anunció, qué se pidió y qué había pasado antes.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Desde dónde mides cada tiempo?', blocks: [
+          { kind: 'choice', title: 'Más recuerdos del cine', items: [
+            { prompt: 'En 1975, Amparo prometió que ___ la taquilla hasta jubilarse.', options: ['atenderá', 'atienda', 'atendería'], answer: 2, why: 'La promesa se hizo en el pasado y mira a un futuro que ya queda atrás.' },
+            { prompt: 'Fernando me ha dicho esta mañana que la crónica ___ el sábado. (todavía no es sábado)', options: ['saldrá', 'hubiera salido', 'saliera'], answer: 0, why: 'El plan sigue vigente cuando lo cuentas y la fecha no ha pasado.' },
+            { prompt: 'Don Ernesto lamentó que nadie ___ la película hasta el final aquella noche.', options: ['habrá visto', 'vea', 'hubiera visto'], answer: 2, why: 'La queja se refiere a un hecho anterior a otro pasado.' },
+            { prompt: 'Cuando abrimos la sala, comprobamos que alguien ___ las butacas.', options: ['había movido', 'movería', 'ha movido'], answer: 0, why: 'La acción es anterior a otra que ya es pasada.' },
+            { prompt: 'Me pidió que, cuando ___ las fotos, se las enviara.', options: ['encontraré', 'encontrara', 'encontraría'], answer: 1, why: 'Acción futura vista desde el pasado, dentro de una petición ya situada atrás.' },
+            { prompt: 'Dijo que para junio ya ___ las obras del tejado.', options: ['habrían terminado', 'terminaban de', 'terminaran'], answer: 0, why: 'Es un futuro que se completa antes de otra fecha, visto desde el pasado.' },
+            { prompt: 'Es el año 1961. Amparo, con veinte años, ___ por primera vez en la taquilla.', options: ['se sentaría de', 'se habrá sentado', 'se sienta'], answer: 2, why: 'Es una narración en presente histórico.' },
+            { prompt: 'Antes de irse, me recomendó que ___ al archivo municipal; todavía no he ido y el archivo sigue abierto.', options: ['iré', 'vaya', 'iría'], answer: 1, why: 'La recomendación sigue valiendo ahora, así que se puede anclar en el presente.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase completa cambiando el plano temporal.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Lucía anunció que el viernes ___ el nuevo cartel en la puerta. (colgar, nosotros; futuro visto desde el pasado)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Lucía anunció que el viernes colgaríamos el nuevo cartel en la puerta.'] },
+            { prompt: 'Cuando llegué, los vecinos ya ___ todas las sillas en el vestíbulo. (colocar; anterior a la llegada)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Cuando llegué, los vecinos ya habían colocado todas las sillas en el vestíbulo.'] },
+            { prompt: 'Don Ernesto quería que, antes de cerrar, alguien ___ las cintas antiguas. (guardar, ya hecho; pluscuamperfecto de subjuntivo)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Don Ernesto quería que, antes de cerrar, alguien hubiera guardado las cintas antiguas.', 'Don Ernesto quería que, antes de cerrar, alguien hubiese guardado las cintas antiguas.'] },
+            { prompt: 'Me contó que, si le dejaban, ___ a proyectar la película de 1987. (volver, él; futuro desde el pasado)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Me contó que, si le dejaban, volvería a proyectar la película de 1987.'] },
+            { prompt: 'La alcaldesa ha explicado hoy que la sala ___ en primavera. (reabrir, se; todavía no ha llegado)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La alcaldesa ha explicado hoy que la sala se reabrirá en primavera.', 'La alcaldesa ha explicado hoy que la sala reabrirá en primavera.'] },
+            { prompt: 'Amparo pensó: ¿quién ___ a ver una película en un cine sin techo? (ir; estilo indirecto libre, pasado)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Amparo pensó: ¿quién iría a ver una película en un cine sin techo?', 'Amparo pensó: ¿quién iba a ir a ver una película en un cine sin techo?'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Dos frases están bien ancladas.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Me aseguró que, cuando todo terminara, escribiría sus memorias.', ok: true, why: 'Las dos acciones se miden desde el pasado: correcta.' },
+            { sentence: 'La semana pasada Lucía nos comunicó que la reunión es el próximo lunes, que todavía no ha llegado.', ok: true, why: 'Si el dato sigue vigente, el presente se puede mantener: correcta.' },
+            { sentence: 'En 1987 el alcalde anunció que la sala volverá a abrir pronto.', ok: false, options: ['En 1987 el alcalde anunció que la sala volvería a abrir pronto.', 'En 1987 el alcalde anunció que la sala volviera a abrir pronto.', 'En 1987 el alcalde anunció que la sala vuelva a abrir pronto.'], answer: 0, why: 'El anuncio es de hace décadas y ese futuro ya no se mide desde hoy.' },
+            { sentence: 'Cuando llegamos a la plaza, la función ya empezó hacía media hora.', ok: false, options: ['Cuando llegamos a la plaza, la función ya empezaría hacía media hora.', 'Cuando llegamos a la plaza, la función ya había empezado hacía media hora.', 'Cuando llegamos a la plaza, la función ya ha empezado hacía media hora.'], answer: 1, why: 'Lo que ya estaba en marcha antes de la llegada necesita un tiempo de anterioridad.' },
+            { sentence: 'Le pidió que le guarde el recibo hasta el día siguiente, y eso fue en 1975.', ok: false, options: ['Le pidió que le guardara el recibo hasta el día siguiente, y eso fue en 1975.', 'Le pidió que le guardaba el recibo hasta el día siguiente, y eso fue en 1975.', 'Le pidió que le guardaría el recibo hasta el día siguiente, y eso fue en 1975.'], answer: 0, why: 'La petición y su plazo quedaron en el pasado.' },
+            { sentence: 'Fernando creía que Amparo se habrá marchado ya cuando llamó.', ok: false, options: ['Fernando creía que Amparo se ha marchado ya cuando llamó.', 'Fernando creía que Amparo se marche ya cuando llamó.', 'Fernando creía que Amparo se habría marchado ya cuando llamó.'], answer: 2, why: 'El verbo principal está en pasado: la suposición también se mide desde allí.' },
+          ] },
+        ] },
       ],
     },
     {

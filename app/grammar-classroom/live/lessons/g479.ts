@@ -268,6 +268,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno elige un edificio que conoce bien y dice tres frases sobre él: una con preposición + el cual, una con «cuyo» y una perífrasis («Es aquí donde…»).' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mira la preposición, la coma y el antecedente.', blocks: [
+          { kind: 'choice', title: 'El relativo exacto · The exact relative', items: [
+            { prompt: 'El archivo municipal, sin ___ esta exposición no existiría, cumple cien años.', options: ['el cual', 'que', 'quien'], answer: 0, why: 'Preposición larga delante y antecedente de cosa.', en: 'The municipal archive, without which this exhibition would not exist, turns one hundred.' },
+            { prompt: 'Rosario guarda un cuaderno ___ páginas están escritas a lápiz.', options: ['cuyos', 'que sus', 'cuyas'], answer: 2, why: 'El relativo posesivo concuerda con lo poseído.', en: 'Rosario keeps a notebook whose pages are written in pencil.' },
+            { prompt: 'Se presentaron tres proyectos, ninguno de ___ convenció al jurado.', options: ['que', 'los cuales', 'quien'], answer: 1, why: 'Detrás de un cuantificador con preposición hace falta artículo y relativo variable.', en: 'Three projects were submitted, none of which convinced the jury.' },
+            { prompt: 'El sindicato exigió turnos de ocho horas, ___ la dirección respondió con despidos.', options: ['a la cual', 'al cual', 'a lo cual'], answer: 2, why: 'El antecedente es toda la oración anterior.', en: 'The union demanded eight-hour shifts, to which management responded with sackings.' },
+            { prompt: 'Fue Leonor ___ insistió en abrir la escuela nocturna.', options: ['quien', 'que', 'la cual'], answer: 0, why: 'Estructura enfática con persona: el relativo va sin antecedente expreso.', en: 'It was Leonor who insisted on opening the night school.' },
+            { prompt: 'La vitrina central, ___ se guardan las cartas, permanece cerrada.', options: ['que', 'cuya', 'en la que'], answer: 2, why: 'Indica un lugar: hace falta preposición y artículo.', en: 'The central case, in which the letters are kept, stays closed.' },
+            { prompt: 'El río junto ___ se levantó la colonia bajaba teñido de azul.', options: ['que', 'al que', 'a cuyo'], answer: 1, why: 'La locución «junto a» se contrae con el artículo.', en: 'The river beside which the mill village was built ran dyed blue.' },
+            { prompt: 'No entiendo ___ por qué nadie conservó los planos.', options: ['el motivo', 'la razón', 'la causa por la'], answer: 1, why: 'Detrás ya viene «por qué»: solo encaja un sustantivo femenino sin más relativo.', en: 'I don’t understand the reason why nobody kept the plans.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe el relativo con su preposición.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'La maestra, ___ (cuyo) alumnos todavía viven en el barrio, llegó a Villaseca sin conocer a nadie.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La maestra, cuyos alumnos todavía viven en el barrio, llegó a Villaseca sin conocer a nadie'] },
+            { prompt: 'El documento ___ (según + el cual) se fijaron los salarios lleva la firma de tres obreras.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El documento según el cual se fijaron los salarios lleva la firma de tres obreras'] },
+            { prompt: 'La fábrica empleaba a ochenta aprendices, la mitad de ___ (el cual) no sabían leer.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La fábrica empleaba a ochenta aprendices, la mitad de los cuales no sabían leer', 'La fábrica empleaba a ochenta aprendices, la mitad de los cuales no sabía leer'] },
+            { prompt: 'El ingeniero con ___ (cuyo) planos se restauró la turbina vino a la inauguración.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El ingeniero con cuyos planos se restauró la turbina vino a la inauguración'] },
+            { prompt: 'Fue en la huelga de 1919 ___ (adverbio relativo de tiempo) las tejedoras consiguieron una guardería.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Fue en la huelga de 1919 cuando las tejedoras consiguieron una guardería', 'Fue en la huelga de 1919 en la que las tejedoras consiguieron una guardería'] },
+            { prompt: 'El ayuntamiento cerró el museo en enero, a raíz de ___ (lo cual) los vecinos ___ (organizar) una recogida de firmas.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El ayuntamiento cerró el museo en enero, a raíz de lo cual los vecinos organizaron una recogida de firmas', 'El ayuntamiento cerró el museo en enero, a raíz de lo cual los vecinos han organizado una recogida de firmas'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Busca calcos del habla en las cartelas.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'La nave en cuyo sótano aparecieron los libros de cuentas se abrirá en junio.', ok: true, why: 'Correcta: preposición delante del relativo posesivo, que concuerda con «sótano».' },
+            { sentence: 'Es una obrera que nadie recuerda su apellido.', ok: false, options: ['Es una obrera la cual nadie recuerda su apellido.', 'Es una obrera cuya nadie recuerda el apellido.', 'Es una obrera cuyo apellido nadie recuerda.'], answer: 2, why: 'El habla coloquial parte el posesivo; la prosa cuidada usa un solo relativo.' },
+            { sentence: 'Los planos, mediante que se rehízo la turbina, estaban en un baúl.', ok: false, options: ['Los planos, mediante los cuales se rehízo la turbina, estaban en un baúl.', 'Los planos, mediante cuales se rehízo la turbina, estaban en un baúl.', 'Los planos, mediante quienes se rehízo la turbina, estaban en un baúl.'], answer: 0, why: 'Las preposiciones largas piden un relativo con artículo.' },
+            { sentence: 'Hablé con la nieta del capataz, la cual conserva su reloj.', ok: true, why: 'Correcta: en la explicativa, el artículo aclara que se trata de la nieta.' },
+            { sentence: 'El libro el cual leí antes de la visita explica la huelga.', ok: false, options: ['El libro cual leí antes de la visita explica la huelga.', 'El libro quien leí antes de la visita explica la huelga.', 'El libro que leí antes de la visita explica la huelga.'], answer: 2, why: 'Sin preposición ni coma, se prefiere el relativo más sencillo.' },
+            { sentence: 'Las obreras, muchas de quien eran menores, trabajaban diez horas.', ok: false, options: ['Las obreras, muchas de que eran menores, trabajaban diez horas.', 'Las obreras, muchas de las cuales eran menores, trabajaban diez horas.', 'Las obreras, muchas cuyas eran menores, trabajaban diez horas.'], answer: 1, why: 'Con un cuantificador y antecedente plural, el relativo debe concordar.' },
+          ] },
+        ] },
       ],
     },
     {

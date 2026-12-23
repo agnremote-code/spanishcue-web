@@ -230,6 +230,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno toma un párrafo real (prensa, redes, una novela) y señala qué pasados delatan la variedad y cuáles no.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'La pista manda, no la costumbre.', blocks: [
+          { kind: 'choice', title: 'Elige según la pista y el público', items: [
+            { prompt: 'Edición española, narración de la editora: «Hasta ahora, nadie ___ objeciones al índice».', options: ['puso', 'ha puesto', 'había puesto'], answer: 1, why: 'El periodo llega hasta el momento de hablar: eso decide la forma en las dos orillas.' },
+            { prompt: 'Nota para lectores mexicanos: «Hace un rato ___ de la imprenta; todo está en orden».', options: ['habían llamado', 'han estado llamando desde 2020', 'llamaron'], answer: 2, why: 'Hecho puntual de hoy y público americano: piensa en la forma más habitual allí.' },
+            { prompt: '«Desde niña, Eulalia ___ coplas a sus vecinos, y todavía lo hace.»', options: ['ha cantado', 'cantó', 'hubo cantado'], answer: 0, why: 'La actividad empezó en el pasado y sigue: ninguna variedad la daría por cerrada.' },
+            { prompt: 'Valeria abre la maleta, ve el pasaporte que creía perdido y dice: «¡Aquí ___ estado!».', options: ['habrá', 'había', 'hube'], answer: 1, why: 'Se acaba de descubrir algo que ya era así: en el habla andina hay un tiempo pasado para eso.' },
+            { prompt: '«En 1998 la familia ___ de Puno a Lima.»', options: ['se ha mudado', 'se había mudado hoy', 'se mudó'], answer: 2, why: 'La fecha cierra el periodo y la frase no depende de otro momento pasado.' },
+            { prompt: 'Una madrileña cuenta su jornada a las diez de la noche: «Hoy ___ tres horas en la imprenta».', options: ['he pasado', 'hube pasado', 'pasaré'], answer: 0, why: 'Es del día de hoy y habla alguien de la norma del centro de España.' },
+            { prompt: 'Último minuto para un diario de Madrid: «La editorial ___ que la antología saldrá en mayo».', options: ['anunciara', 'ha anunciado', 'había anunciado'], answer: 1, why: 'Una noticia recién producida, sin fecha cerrada, para lectores de la norma peninsular central.' },
+            { prompt: '«Cuando llegué a la estación, el tren ya ___.»', options: ['ha salido', 'sale', 'había salido'], answer: 2, why: 'Hay dos momentos pasados y este ocurrió antes que el otro: no es ninguna sorpresa.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Fíjate en para quién escribes.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'En esta década ___ (nosotros / recoger, edición española) más de doscientas historias que nadie había escrito.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['En esta década hemos recogido más de doscientas historias que nadie había escrito'] },
+            { prompt: 'Hoy en la mañana ___ (yo / enviar, edición americana) las pruebas y ya me respondió la imprenta.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Hoy en la mañana envié las pruebas y ya me respondió la imprenta', 'Hoy en la mañana yo envié las pruebas y ya me respondió la imprenta'] },
+            { prompt: 'Todavía ___ (él / no contestar, compuesto) el adaptador, aunque le escribimos el lunes pasado.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Todavía no ha contestado el adaptador, aunque le escribimos el lunes pasado', 'Todavía el adaptador no ha contestado, aunque le escribimos el lunes pasado', 'El adaptador todavía no ha contestado, aunque le escribimos el lunes pasado'] },
+            { prompt: '¡___ (haber: valor de descubrimiento, «había sido») tu vecina la autora del testimonio, y nosotros buscándola por todo Cusco!', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['¡Había sido tu vecina la autora del testimonio, y nosotros buscándola por todo Cusco!'] },
+            { prompt: 'El mes pasado Ernesto ___ (viajar) a Monterrey y desde entonces no ___ (parar, compuesto) de grabar.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El mes pasado Ernesto viajó a Monterrey y desde entonces no ha parado de grabar'] },
+            { prompt: 'Esta mañana, antes de que abriera la oficina, Marta ya ___ (leer, edición española) los dos capítulos.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Esta mañana, antes de que abriera la oficina, Marta ya había leído los dos capítulos', 'Esta mañana, antes de que abriera la oficina, Marta ya se había leído los dos capítulos'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Las citas se respetan.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Edición española: «El pasado martes se presentó la antología en Sevilla».', ok: true, why: 'Con un tiempo cerrado, el simple es la norma general, también en España.' },
+            { sentence: 'Cita de una señora de Arequipa: «¡Había sido mi nieto el que rompió la maceta!».', ok: true, why: 'Descubrimiento sorpresivo descrito en el habla andina; en una cita se conserva tal cual.' },
+            { sentence: 'Edición española, narración: «Desde enero hasta hoy recibimos ya cincuenta manuscritos».', ok: false, options: ['Edición española, narración: «Desde enero hasta hoy hemos recibido ya cincuenta manuscritos».', 'Edición española, narración: «Desde enero hasta hoy habíamos recibido ya cincuenta manuscritos».', 'Edición española, narración: «Desde enero hasta hoy recibiéramos ya cincuenta manuscritos».'], answer: 0, why: 'El periodo incluye el momento presente: en la norma peninsular central pide la forma que lo une con el ahora.' },
+            { sentence: 'Prólogo: «Toda mi vida viví entre libros y sigo viviendo entre ellos».', ok: false, options: ['Prólogo: «Toda mi vida había vivido entre libros y sigo viviendo entre ellos».', 'Prólogo: «Toda mi vida he vivido entre libros y sigo viviendo entre ellos».', 'Prólogo: «Toda mi vida viviría entre libros y sigo viviendo entre ellos».'], answer: 1, why: 'La situación continúa hoy, así que la forma no puede presentarla como terminada en ninguna variedad.' },
+            { sentence: 'Nota de estilo: «En una cita de un hablante de Lima, cambiaremos todos los simples de hoy por compuestos».', ok: false, options: ['Nota de estilo: «En una cita de un hablante de Lima, cambiaremos todos los simples de hoy por pluscuamperfectos».', 'Nota de estilo: «En una cita de un hablante de Lima, borraremos todos los pasados».', 'Nota de estilo: «En una cita de un hablante de Lima, mantendremos los tiempos que usó».'], answer: 2, why: 'Las palabras citadas pertenecen a quien las dijo: el criterio editorial no puede alterar su variedad.' },
+            { sentence: 'Narración de la editora: «Anoche hemos cerrado el índice», en la edición americana.', ok: false, options: ['Narración de la editora: «Anoche cerramos el índice», en la edición americana.', 'Narración de la editora: «Anoche habíamos cerrado el índice», en la edición americana.', 'Narración de la editora: «Anoche cerraríamos el índice», en la edición americana.'], answer: 0, why: 'El momento ya no pertenece al día de hoy y los lectores son americanos.' },
+          ] },
+        ] },
       ],
     },
     {

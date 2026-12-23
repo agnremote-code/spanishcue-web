@@ -240,6 +240,38 @@ export const lesson: LiveLesson = {
             { prompt: 'La propuesta es útil, pero es cara.', instruction: 'Usa «aunque» + adjetivo.', accept: ['La propuesta es útil, aunque cara', 'La propuesta es útil aunque cara'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Descartar, equilibrar o matizar?', blocks: [
+          { kind: 'choice', title: 'Matizar una opinión', items: [
+            { prompt: '___ el alquiler ni los gastos me asustan tanto como la distancia.', options: ['Ni', 'No', 'Sino'], answer: 0, why: 'Se descartan dos elementos antes del verbo.' },
+            { prompt: 'El taller es gratuito. ___, hay que reservar con dos semanas de antelación.', options: ['Aunque', 'Sin embargo', 'Sino que'], answer: 1, why: 'Es un contrapeso entre dos oraciones completas, con punto antes y coma después.' },
+            { prompt: 'El piso nuevo es amplio, ___ algo ruidoso.', options: ['sino', 'ni', 'aunque'], answer: 2, why: 'Se añade un matiz breve, con un adjetivo.' },
+            { prompt: 'No me interesa ___ el sueldo ni el horario; quiero aprender.', options: ['ni', 'sino', 'aunque'], answer: 0, why: 'La negación va delante del verbo y se refuerza.' },
+            { prompt: 'No cancelamos el viaje, ___ lo adelantamos una semana.', options: ['pero sino', 'sin embargo que', 'sino que'], answer: 2, why: 'Se corrige algo negado y detrás hay un verbo conjugado.' },
+            { prompt: 'La entrevista no es el jueves, ___ el viernes.', options: ['pero que', 'sino', 'si no'], answer: 1, why: 'Lo primero es falso y se sustituye por otro dato.' },
+            { prompt: '___ confirman la sala, haremos la reunión por videollamada.', options: ['Sino', 'Ni', 'Si no'], answer: 2, why: 'Es una condición negativa.' },
+            { prompt: 'El nuevo jefe no solo escucha, ___ también propone soluciones.', options: ['sino', 'pero', 'aunque'], answer: 0, why: 'Se suma una segunda idea más fuerte.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Lee qué peso tiene cada idea.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'El contrato no es temporal ___ indefinido, y eso me da mucha tranquilidad. (corregir)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El contrato no es temporal sino indefinido, y eso me da mucha tranquilidad.', 'El contrato no es temporal, sino indefinido, y eso me da mucha tranquilidad.'] },
+            { prompt: 'No me gustan ___ las reuniones largas ___ los correos a medianoche. (negar dos)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No me gustan ni las reuniones largas ni los correos a medianoche.'] },
+            { prompt: 'El curso es intensivo. ___, la profesora se adapta muy bien a cada grupo. (contrapeso formal)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El curso es intensivo. Sin embargo, la profesora se adapta muy bien a cada grupo.'] },
+            { prompt: 'La propuesta es interesante, ___ arriesgada, y todavía no la hemos aprobado. (matiz breve)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La propuesta es interesante, aunque arriesgada, y todavía no la hemos aprobado.'] },
+            { prompt: '___ mi jefa ___ yo sabíamos que la impresora estaba rota. (negar a las dos personas)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Ni mi jefa ni yo sabíamos que la impresora estaba rota.'] },
+            { prompt: 'No vendemos la casa, ___ la alquilamos durante un año; ___ nos conviene, la vendemos después. (corregir; condición negativa)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No vendemos la casa, sino que la alquilamos durante un año; si no nos conviene, la vendemos después.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Mira la puntuación y las negaciones.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'El trabajo está lejos de casa; sin embargo, el horario es flexible.', ok: true, why: 'Correcta: conecta dos afirmaciones completas y lleva coma detrás.' },
+            { sentence: 'Ni el ordenador ni el proyector no funcionan.', ok: false, options: ['Ni el ordenador ni el proyector funcionan.', 'Ni el ordenador y ni el proyector no funcionan.', 'No ni el ordenador ni el proyector funcionan.'], answer: 0, why: 'Cuando el grupo va delante del verbo, sobra una negación.' },
+            { sentence: 'La oficina es pequeña. Aunque, tiene terraza.', ok: false, options: ['La oficina es pequeña. Sino, tiene terraza.', 'La oficina es pequeña. Sin embargo, tiene terraza.', 'La oficina es pequeña. Ni, tiene terraza.'], answer: 1, why: 'Hace falta el conector que equilibra dos oraciones completas.' },
+            { sentence: 'No solo ha aprobado el examen, sino también ha encontrado prácticas.', ok: true, why: 'Correcta: suma una segunda idea más importante.' },
+            { sentence: 'No compramos un coche, sino alquilamos uno.', ok: false, options: ['No compramos un coche, sino que de alquilar uno.', 'No compramos un coche, pero que alquilamos uno.', 'No compramos un coche, sino que alquilamos uno.'], answer: 2, why: 'La corrección lleva un verbo conjugado.' },
+            { sentence: 'Sino llegas antes de las diez, no podrás entrar.', ok: false, options: ['Si no llegas antes de las diez, no podrás entrar.', 'Sino que llegas antes de las diez, no podrás entrar.', 'Ni llegas antes de las diez, no podrás entrar.'], answer: 0, why: 'Es una condición y se escribe en dos palabras.' },
+          ] },
+        ] },
       ],
     },
     {

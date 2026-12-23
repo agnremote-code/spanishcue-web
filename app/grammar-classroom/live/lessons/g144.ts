@@ -231,6 +231,38 @@ export const lesson: LiveLesson = {
             { prompt: 'Hacemos la presentación el lunes.', instruction: 'Escríbelo con el futuro simple.', accept: ['Haremos la presentación el lunes', 'El lunes haremos la presentación', 'Nosotros haremos la presentación el lunes'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Usa el infinitivo más la terminación, salvo en los irregulares.', blocks: [
+          { kind: 'choice', title: 'Predicciones, promesas y consecuencias', items: [
+            { prompt: 'Te prometo que mañana ___ contigo al médico.', options: ['iraré', 'iré', 'iría'], answer: 1, why: 'Es una promesa: futuro de «yo».' },
+            { prompt: 'Si no comes nada, ___ hambre en la reunión.', options: ['tendrás', 'teneras', 'tendrías'], answer: 0, why: 'Consecuencia prevista y raíz irregular.' },
+            { prompt: 'Creo que en veinte años las ciudades ___ más verdes.', options: ['serarán', 'sería', 'serán'], answer: 2, why: 'Predicción en plural con la forma regular del infinitivo.' },
+            { prompt: 'Este año no ___ vacaciones en julio. Mi jefa ya lo ha dicho.', options: ['habrán', 'habrá', 'haberá'], answer: 1, why: 'El futuro de «hay» es siempre singular e irregular.' },
+            { prompt: '¿Me ___ una foto cuando llegues?', options: ['hacerás', 'harían', 'harás'], answer: 2, why: 'Raíz irregular de «hacer», para «tú».' },
+            { prompt: 'Seguramente los invitados ___ tarde por el tráfico.', options: ['llegarán', 'llegaron', 'llegaremos'], answer: 0, why: 'Una predicción: fíjate en la tilde y la persona.' },
+            { prompt: 'Mi pareja y yo ___ de casa a las siete en punto.', options: ['saliremos', 'saldrán', 'saldremos'], answer: 2, why: 'Irregular con «d», y el grupo te incluye.' },
+            { prompt: 'Si hace buen tiempo el domingo, ___ en la terraza.', options: ['comiremos', 'comeremos', 'comieron'], answer: 1, why: 'Después de la condición, el resultado futuro conserva el infinitivo entero.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase completa en futuro.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Mañana yo ___ temprano y ___ el informe antes de las diez. (levantarse, terminar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Mañana yo me levantaré temprano y terminaré el informe antes de las diez', 'Mañana me levantaré temprano y terminaré el informe antes de las diez'] },
+            { prompt: 'Si mis padres ___ el viernes, ___ todos juntos. (venir, cenar: nosotros)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si mis padres vienen el viernes, cenaremos todos juntos'] },
+            { prompt: 'Te prometo que no ___ nada y que ___ tu regalo. (yo: decir, guardar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Te prometo que no diré nada y que guardaré tu regalo'] },
+            { prompt: 'El año que viene mi hermana ___ más tiempo y ___ clases de baile. (tener, poder tomar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El año que viene mi hermana tendrá más tiempo y podrá tomar clases de baile'] },
+            { prompt: '¿Dónde ___ Pedro? ___ en el trabajo, seguro. (suposición con «estar»)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['¿Dónde estará Pedro? Estará en el trabajo, seguro'] },
+            { prompt: 'Si ___ todos los días, en un mes ___ la diferencia. (tú: practicar, notar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si practicas todos los días, en un mes notarás la diferencia'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Revisa las raíces irregulares y la frase con «si».', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Si no hay autobús, volveremos en taxi.', ok: true, why: 'Correcta: presente después de «si» y futuro en el resultado.' },
+            { sentence: 'El jueves saliré antes del trabajo.', ok: false, options: ['El jueves salderé antes del trabajo.', 'El jueves saldré antes del trabajo.', 'El jueves saldró antes del trabajo.'], answer: 1, why: 'Este verbo cambia la raíz con una «d».' },
+            { sentence: 'Si tendremos dinero, compraremos un sofá.', ok: false, options: ['Si tendremos dinero, compramos un sofá.', 'Si tengamos dinero, compraremos un sofá.', 'Si tenemos dinero, compraremos un sofá.'], answer: 2, why: 'Detrás de la condición no se usa el tiempo del resultado.' },
+            { sentence: 'Habrá tres talleres por la tarde.', ok: true, why: 'Correcta: «habrá» va en singular aunque siga un plural.' },
+            { sentence: 'Mis amigos hacerán una paella el domingo.', ok: false, options: ['Mis amigos harán una paella el domingo.', 'Mis amigos haberán una paella el domingo.', 'Mis amigos hacerían una paella el domingo.'], answer: 0, why: 'La raíz de este verbo se acorta y la terminación lleva tilde.' },
+            { sentence: 'Te lo digaré mañana.', ok: false, options: ['Te lo deciré mañana.', 'Te lo dirá yo mañana.', 'Te lo diré mañana.'], answer: 2, why: 'El futuro de este verbo tiene una raíz muy corta.' },
+          ] },
+        ] },
       ],
     },
     {

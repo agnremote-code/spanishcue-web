@@ -277,6 +277,38 @@ export const lesson: LiveLesson = {
             { text: '… a la panadería ahora mismo.', answer: 'voy', why: 'A la panadería = destino: voy a la panadería.' },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Ojo con la forma de «yo».', blocks: [
+          { kind: 'choice', title: 'Hacer, poner, salir y venir', items: [
+            { prompt: 'Los domingos yo ___ la cama tarde.', options: ['hago', 'hazo', 'hace'], answer: 0, why: 'La persona soy yo y la forma termina en -go.' },
+            { prompt: '¿Dónde ___ tú las llaves cuando llegas a casa?', options: ['pongues', 'pones', 'ponen'], answer: 1, why: 'Con «tú» no aparece la g.' },
+            { prompt: 'Mi marido ___ de la oficina a las seis.', options: ['salge', 'salgo', 'sale'], answer: 2, why: 'La tercera persona es regular.' },
+            { prompt: 'Mis suegros ___ a comer este domingo.', options: ['venen', 'vienen', 'venimos'], answer: 1, why: 'Son ellos y la vocal cambia.' },
+            { prompt: 'Nosotros ___ en autobús desde el centro.', options: ['vienemos', 'vienen', 'venimos'], answer: 2, why: 'En la forma del grupo la vocal no cambia.' },
+            { prompt: 'Yo ___ temprano para no encontrar tráfico.', options: ['salo', 'salgo', 'sale'], answer: 1, why: 'Forma especial de la primera persona.' },
+            { prompt: 'Ustedes ___ las compras los viernes, ¿no?', options: ['hacen', 'hacéis', 'hagan'], answer: 0, why: 'Ustedes usa la misma forma que ellos.' },
+            { prompt: 'Yo ___ el coche en el garaje del vecino.', options: ['pono', 'pone', 'pongo'], answer: 2, why: 'La persona que habla necesita la forma con g.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Frases sobre tu día, completas.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Yo ___ la cena y tú ___ la mesa. (hacer, poner)', instruction: 'Escribe la frase completa.', accept: ['Yo hago la cena y tú pones la mesa', 'Hago la cena y tú pones la mesa', 'Yo hago la cena y pones la mesa'] },
+            { prompt: '¿A qué hora ___ de casa tus hijos? (salir)', instruction: 'Escribe la pregunta completa.', accept: ['A qué hora salen de casa tus hijos', 'A qué hora salen tus hijos de casa'] },
+            { prompt: 'Yo ___ del dentista y ___ muy cansada. (venir, estar)', instruction: 'Escribe la frase completa.', accept: ['Yo vengo del dentista y estoy muy cansada', 'Vengo del dentista y estoy muy cansada'] },
+            { prompt: 'Los lunes yo ___ deporte antes de trabajar. (hacer)', instruction: 'Escribe la frase completa.', accept: ['Los lunes hago deporte antes de trabajar', 'Los lunes yo hago deporte antes de trabajar'] },
+            { prompt: 'Nosotros ___ la radio mientras ___ la comida. (poner, hacer)', instruction: 'Escribe la frase completa.', accept: ['Nosotros ponemos la radio mientras hacemos la comida', 'Ponemos la radio mientras hacemos la comida'] },
+            { prompt: 'Si tú ___ el sábado, yo ___ un pastel. (venir, hacer)', instruction: 'Escribe la frase completa.', accept: ['Si tú vienes el sábado yo hago un pastel', 'Si vienes el sábado hago un pastel', 'Si vienes el sábado yo hago un pastel'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Busca la forma que no existe.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Yo salo del gimnasio a las ocho.', ok: false, options: ['Yo salgo del gimnasio a las ocho.', 'Yo sale del gimnasio a las ocho.', 'Yo saligo del gimnasio a las ocho.'], answer: 0, why: 'La primera persona de este verbo lleva una g.' },
+            { sentence: 'Mi hija pone los juguetes en la caja.', ok: true, why: 'Correcta: ella + pone.' },
+            { sentence: '¿Tú venes a la cena del viernes?', ok: false, options: ['¿Tú vengas a la cena del viernes?', '¿Tú vienes a la cena del viernes?', '¿Tú viene a la cena del viernes?'], answer: 1, why: 'Con «tú» la vocal de la raíz cambia.' },
+            { sentence: 'Los vecinos hagan mucho ruido por la noche.', ok: false, options: ['Los vecinos hace mucho ruido por la noche.', 'Los vecinos hacemos mucho ruido por la noche.', 'Los vecinos hacen mucho ruido por la noche.'], answer: 2, why: 'Es un hecho en presente sobre ellos.' },
+            { sentence: 'Nosotros salimos a cenar los sábados.', ok: true, why: 'Correcta: nosotros + salimos.' },
+            { sentence: 'Voy de la farmacia: aquí están tus pastillas.', ok: false, options: ['Vengo de la farmacia: aquí están tus pastillas.', 'Veno de la farmacia: aquí están tus pastillas.', 'Viene de la farmacia: aquí están tus pastillas.'], answer: 0, why: 'Indica el origen: ya estás aquí con las pastillas.' },
+          ] },
+        ] },
       ],
     },
     {

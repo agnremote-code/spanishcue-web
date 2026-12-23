@@ -249,6 +249,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno dice una frase real sobre su semana («El martes tengo clase») y la convierte en tres: pregunta de sí / no, pregunta con «¿cuándo?» y negación.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mira quién hace la acción.', blocks: [
+          { kind: 'choice', title: 'Orden, preguntas y negación', items: [
+            { prompt: '—¿___ abre la oficina por la mañana? —Diego.', options: ['Qué', 'Quién', 'Cuándo'], answer: 1, why: 'La respuesta es una persona.' },
+            { prompt: '—¿___ prepara Lucía para los clientes? —Café y fruta.', options: ['Qué', 'Quién', 'Cuándo'], answer: 0, why: 'La respuesta son cosas.' },
+            { prompt: '—¿___ llama Elena? —El viernes por la tarde.', options: ['Qué', 'Dónde', 'Cuándo'], answer: 2, why: 'La respuesta es un día y un momento.' },
+            { prompt: 'Elena y Raúl ___ la sala antes de la comida.', options: ['limpia', 'limpian', 'limpias'], answer: 1, why: 'Son dos personas en el sujeto.' },
+            { prompt: 'Ana ___ los vasos; los compra Diego.', options: ['compra no', 'no compra', 'no compran'], answer: 1, why: 'La negación va delante y Ana es una persona.' },
+            { prompt: '¿Las sillas? Marta ___ trae mañana.', options: ['lo', 'la', 'las'], answer: 2, why: 'La palabra sustituye a un nombre femenino plural.' },
+            { prompt: 'El lunes por la mañana ___ los empleados una reunión.', options: ['tienen', 'tiene', 'tienes'], answer: 0, why: 'El sujeto está después del verbo y es plural.' },
+            { prompt: '¿___ los clientes? En la sala de reuniones.', options: ['Qué comen', 'Cuándo comen', 'Dónde comen'], answer: 2, why: 'La respuesta es un lugar.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la pregunta o la frase entera.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Elena paga la comida el viernes. (pregunta: ¿___ paga la comida el viernes?)', instruction: 'Escribe la pregunta por la persona.', accept: ['¿Quién paga la comida el viernes?'] },
+            { prompt: '¿___ los clientes el viernes? (llegar, hora: «a qué hora»)', instruction: 'Escribe la pregunta completa con «a qué hora».', accept: ['¿A qué hora llegan los clientes el viernes?', '¿A qué hora llegan el viernes los clientes?'] },
+            { prompt: '¿El pastel? Raúl ___ hoy, lo compra mañana. (no comprar)', instruction: 'Escribe la frase completa con «lo».', accept: ['¿El pastel? Raúl no lo compra hoy, lo compra mañana'] },
+            { prompt: 'Diego y Ana ___ el miércoles porque tienen una reunión fuera. (no venir)', instruction: 'Escribe la frase completa.', accept: ['Diego y Ana no vienen el miércoles porque tienen una reunión fuera', 'El miércoles Diego y Ana no vienen porque tienen una reunión fuera'] },
+            { prompt: '¿___ Marta en la sala antes de la comida? (qué, hacer)', instruction: 'Escribe la pregunta completa con «qué».', accept: ['¿Qué hace Marta en la sala antes de la comida?'] },
+            { prompt: '¿La nota? Ana ___ porque no está en su mesa. (no, ver, la)', instruction: 'Escribe la frase completa con «la».', accept: ['¿La nota? Ana no la ve porque no está en su mesa'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Revisa el orden, la concordancia y la negación.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: '¿Cuándo Elena vuelve de su viaje?', ok: false, options: ['¿Cuándo vuelve Elena de su viaje?', '¿Vuelve cuándo Elena de su viaje?', '¿Cuándo de su viaje Elena vuelve?'], answer: 0, why: 'Después de la palabra de pregunta va enseguida la acción.' },
+            { sentence: 'Mañana Raúl no trabaja en la oficina.', ok: true, why: 'Correcta: el día puede ir delante y «no» va antes del verbo.' },
+            { sentence: 'Los clientes no quiere café.', ok: false, options: ['Los clientes no quieren café.', 'Los clientes no quiero café.', 'Los clientes no quieres café.'], answer: 0, why: 'El verbo concuerda con las personas del principio.' },
+            { sentence: '¿Las bebidas? Diego no compra las.', ok: false, options: ['¿Las bebidas? Diego las no compra.', '¿Las bebidas? Diego no las compra.', '¿Las bebidas? No las Diego compra.'], answer: 1, why: 'La palabra corta va entre la negación y el verbo.' },
+            { sentence: '—¿Lucía cocina el viernes? —No, no cocina.', ok: true, why: 'Correcta: el primer «no» responde y el segundo niega el verbo.' },
+            { sentence: '¿A qué hora la reunión empieza?', ok: false, options: ['¿A qué hora empieza reunión la?', '¿A qué hora la empieza reunión?', '¿A qué hora empieza la reunión?'], answer: 2, why: 'Después de la expresión de pregunta va enseguida el verbo.' },
+          ] },
+        ] },
       ],
     },
     {

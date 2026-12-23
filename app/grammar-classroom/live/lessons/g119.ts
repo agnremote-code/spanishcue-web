@@ -257,6 +257,38 @@ export const lesson: LiveLesson = {
             { prompt: 'La sesión resolvió las dudas y quedaron así.', instruction: 'Usa «dejar» + participio.', accept: ['La sesión dejó resueltas las dudas'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Pregunta: ¿proceso, estado o cantidad acumulada?', blocks: [
+          { kind: 'choice', title: 'Procesos, resultados y avances', items: [
+            { prompt: 'A medida que pasan las semanas, los alumnos ___ perdiendo el miedo a hablar.', options: ['van', 'vienen de', 'están de'], answer: 0, why: 'Se presenta un avance gradual, con «a medida que».' },
+            { prompt: 'El sindicato ___ reclamando mejoras desde hace años.', options: ['va a', 'tiene', 'viene'], answer: 2, why: 'El proceso arranca en el pasado y llega hasta hoy.' },
+            { prompt: 'Llevo ___ tres de las cinco cajas de la mudanza.', options: ['empaquetado', 'empaquetadas', 'empaquetados'], answer: 1, why: 'El participio mira a «cajas».' },
+            { prompt: 'Después de la tormenta, la calle quedó y sigue ___.', options: ['cortada', 'cortado', 'cortando'], answer: 0, why: 'Describe el estado que resultó de algo.' },
+            { prompt: 'La cocinera dejó ___ los ingredientes antes de irse.', options: ['preparado', 'preparados', 'preparadas'], answer: 1, why: 'Concuerda con el objeto, que es masculino plural.' },
+            { prompt: 'Ya tenemos ___ las entradas para el festival.', options: ['comprado', 'comprando', 'compradas'], answer: 2, why: 'El resultado está disponible y el participio concuerda.' },
+            { prompt: 'Han ___ las ventanas de la oficina esta mañana.', options: ['limpiadas', 'limpiado', 'limpios'], answer: 1, why: 'Con «haber», la forma no cambia.' },
+            { prompt: 'La gente del barrio anda ___ que van a cerrar el mercado.', options: ['diciendo', 'decir', 'dicho'], answer: 0, why: 'Es una actividad repetida y dispersa.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase completa con la perífrasis que corresponde.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Desde enero, mi padre ___ caminando una hora diaria, y le sienta muy bien. (venir, presente)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Desde enero, mi padre viene caminando una hora diaria, y le sienta muy bien'] },
+            { prompt: 'Poco a poco, nosotros ___ a la nueva ciudad. (ir + acostumbrarse)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Poco a poco, nosotros nos vamos acostumbrando a la nueva ciudad', 'Poco a poco, nos vamos acostumbrando a la nueva ciudad', 'Poco a poco, vamos acostumbrándonos a la nueva ciudad', 'Poco a poco, nosotros vamos acostumbrándonos a la nueva ciudad'] },
+            { prompt: 'Llevamos ___ más de doscientas cartas, y aún quedan cien. (escribir)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Llevamos escritas más de doscientas cartas, y aún quedan cien'] },
+            { prompt: 'Antes de viajar, dejamos ___ las facturas y ___ las ventanas. (pagar, cerrar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Antes de viajar, dejamos pagadas las facturas y cerradas las ventanas'] },
+            { prompt: 'Cuando llegamos, las mesas ya ___, pero el menú todavía no. (estar + poner, imperfecto)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Cuando llegamos, las mesas ya estaban puestas, pero el menú todavía no'] },
+            { prompt: 'He ___ tres informes, pero solo tengo ___ uno. (leer; revisar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['He leído tres informes, pero solo tengo revisado uno'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Revisa la concordancia del participio y el auxiliar.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Tenemos reservados los billetes, pero todavía no hemos hecho la maleta.', ok: true, why: 'Correcta: participio concordado con «tener» e invariable con «haber».' },
+            { sentence: 'Ya llevo corregido la mitad de las redacciones.', ok: false, options: ['Ya llevo corregida la mitad de las redacciones.', 'Ya llevo corrigiendo la mitad de las redacciones hechas.', 'Ya llevo corregidos la mitad de las redacciones.'], answer: 0, why: 'El participio concuerda con el núcleo femenino singular del objeto.' },
+            { sentence: 'Mis padres han vendidos el piso este año.', ok: false, options: ['Mis padres han vendida el piso este año.', 'Mis padres han vendido el piso este año.', 'Mis padres han vendidas el piso este año.'], answer: 1, why: 'En un tiempo compuesto el participio no varía.' },
+            { sentence: 'La situación económica viene empeorando desde la primavera.', ok: true, why: 'Correcta: proceso que empezó antes y llega hasta el momento actual.' },
+            { sentence: 'Cuando llegó el técnico, la impresora era estropeada.', ok: false, options: ['Cuando llegó el técnico, la impresora fue estropeado.', 'Cuando llegó el técnico, la impresora estaba estropeando.', 'Cuando llegó el técnico, la impresora estaba estropeada.'], answer: 2, why: 'Para un resultado que se observa, el verbo auxiliar es otro.' },
+            { sentence: 'El equipo dejó terminado las dos presentaciones.', ok: false, options: ['El equipo dejó terminada las dos presentaciones.', 'El equipo dejó terminadas las dos presentaciones.', 'El equipo dejó terminando las dos presentaciones.'], answer: 1, why: 'El participio concuerda con lo que queda en ese estado.' },
+          ] },
+        ] },
       ],
     },
     {

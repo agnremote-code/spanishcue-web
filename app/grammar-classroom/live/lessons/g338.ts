@@ -271,6 +271,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Después de cada frase, tu alumno dice la misma hora de otra manera: 18:30 → «las seis y media de la tarde»; 13:00 → «la una de la tarde».' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Primero piensa: ¿ahora, cuándo o qué día?', blocks: [
+          { kind: 'choice', title: 'La hora, el día y la fecha', items: [
+            { prompt: 'El médico me atiende ___ las nueve y veinte.', options: ['son', 'en', 'a'], answer: 2, why: 'Es la hora en que pasa algo.' },
+            { prompt: 'En el reloj de la cocina ___ la una menos cuarto.', options: ['es', 'son', 'está'], answer: 0, why: 'Con «la una» el verbo va en singular.' },
+            { prompt: 'La fiesta de Marta es ___ sábado.', options: ['en', 'el', 'a'], answer: 1, why: 'Antes del día de la semana va un artículo, no una preposición.' },
+            { prompt: 'Mi cumpleaños es el 6 ___ mayo.', options: ['en', 'a', 'de'], answer: 2, why: 'Entre el número y el mes va siempre la misma preposición.' },
+            { prompt: 'Son las siete ___ cuarto; tengo que salir a las siete.', options: ['y', 'menos', 'de'], answer: 1, why: 'Todavía no son las siete: se resta.' },
+            { prompt: 'La farmacia abre a las nueve ___ la mañana.', options: ['por', 'en', 'de'], answer: 2, why: 'Antes aparece una hora exacta: eso decide la preposición.' },
+            { prompt: 'El museo cierra ___ lunes.', options: ['los', 'en', 'el de'], answer: 0, why: 'Pasa todas las semanas: artículo en plural.' },
+            { prompt: '___ la una en punto, la hora de comer en mi trabajo.', options: ['Son', 'Es', 'Está'], answer: 1, why: 'Con la hora «una», el verbo va en singular.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe los números con palabras cuando puedas.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'El avión sale ___ diez y media de la noche y llego mañana. (artículo y preposición)', instruction: 'Escribe la frase completa.', accept: ['El avión sale a las diez y media de la noche y llego mañana'] },
+            { prompt: 'Ahora ___ cinco menos veinte y la clase empieza a las cinco. (ser)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Ahora son las cinco menos veinte y la clase empieza a las cinco'] },
+            { prompt: 'Mi entrevista es ___ jueves a la una y cuarto. (artículo)', instruction: 'Escribe la frase completa.', accept: ['Mi entrevista es el jueves a la una y cuarto'] },
+            { prompt: 'Hoy es miércoles y mañana es ___ de junio. (15, con palabras)', instruction: 'Escribe la frase completa con la fecha.', accept: ['Hoy es miércoles y mañana es quince de junio', 'Hoy es miércoles y mañana es el quince de junio', 'Hoy es miércoles y mañana es 15 de junio', 'Hoy es miércoles y mañana es el 15 de junio'] },
+            { prompt: 'Trabajo ___ lunes por la tarde y ___ viernes por la mañana. (todas las semanas)', instruction: 'Escribe la frase completa con los artículos.', accept: ['Trabajo los lunes por la tarde y los viernes por la mañana', 'Yo trabajo los lunes por la tarde y los viernes por la mañana'] },
+            { prompt: '¿___ qué hora llega tu madre el domingo? (preposición)', instruction: 'Escribe la pregunta completa.', accept: ['¿A qué hora llega tu madre el domingo?'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Revisa el artículo y la preposición.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'El concierto empieza en las ocho.', ok: false, options: ['El concierto empieza de las ocho.', 'El concierto empieza son las ocho.', 'El concierto empieza a las ocho.'], answer: 2, why: 'Para decir cuándo pasa algo se usa otra preposición.' },
+            { sentence: 'Son las doce menos diez y el banco cierra a las dos.', ok: true, why: 'Correcta: «son» para la hora de ahora y «a las» para el cierre.' },
+            { sentence: 'Es las tres y diez, vamos tarde.', ok: false, options: ['Son las tres y diez, vamos tarde.', 'Está las tres y diez, vamos tarde.', 'Hay las tres y diez, vamos tarde.'], answer: 0, why: 'Desde las dos, la hora es plural.' },
+            { sentence: 'Nos vemos en el domingo por la mañana.', ok: false, options: ['Nos vemos al domingo por la mañana.', 'Nos vemos el domingo por la mañana.', 'Nos vemos de domingo por la mañana.'], answer: 1, why: 'Con un día, basta su artículo: sobra una palabra.' },
+            { sentence: 'La reunión es el 2 de septiembre a la una.', ok: true, why: 'Correcta: artículo con la fecha y «a la» con la una.' },
+            { sentence: 'Ceno a las nueve por la noche.', ok: false, options: ['Ceno a las nueve en la noche del.', 'Ceno a las nueve a la noche de.', 'Ceno a las nueve de la noche.'], answer: 2, why: 'Cuando hay una hora exacta, cambia la preposición que une la parte del día.' },
+          ] },
+        ] },
       ],
     },
     {

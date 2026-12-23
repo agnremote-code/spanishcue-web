@@ -248,6 +248,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno da tres instrucciones reales a alguien que va a cuidar su casa: una con «cuando», una con «en cuanto» y una con «antes de que».' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mezcla todo lo que sabes.', blocks: [
+          { kind: 'choice', title: 'Mientras Gabriel está en Lima', items: [
+            { prompt: 'Cuando ___ a Tula por la noche, ponle agua fresca.', options: ['sacas', 'sacarás', 'saques'], answer: 2, why: 'La acción todavía no ha pasado y hay una instrucción.' },
+            { prompt: 'Nuria siempre riega las plantas cuando ___ del trabajo.', options: ['vuelva', 'vuelve', 'volverá'], answer: 1, why: 'La palabra «siempre» describe una costumbre.' },
+            { prompt: 'Ayer, en cuanto ___ la comida, Tula vino corriendo.', options: ['saco', 'saqué', 'sacaré'], answer: 1, why: 'Mira «ayer»: la acción ya terminó.' },
+            { prompt: 'Voy a quedarme con Tula hasta que tú ___.', options: ['regreses', 'regresas', 'regresarás'], answer: 0, why: 'El momento final está en el futuro.' },
+            { prompt: 'Antes de que ___ la tienda, compra comida para la perra.', options: ['cierra', 'cerrará', 'cierre'], answer: 2, why: 'Después de «antes de que» el modo no cambia nunca.' },
+            { prompt: 'Te mando fotos después de que Tula ___ su paseo.', options: ['da', 'dé', 'dar'], answer: 1, why: 'El paseo aún no ha ocurrido.' },
+            { prompt: 'Mientras ___ en Lima, no te preocupes por nada.', options: ['estás', 'estarás', 'estés'], answer: 2, why: '«Mientras» mira a unos días que todavía no terminan y hay un consejo.' },
+            { prompt: '¿Cuándo ___ a regar las plantas, hoy o mañana?', options: ['vienes', 'vengas', 'venir'], answer: 0, why: 'Es una pregunta, no una oración temporal.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Frases largas: mira bien cada parte.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'En cuanto ___ (aterrizar, tú) en Lima, avísame para quedarme tranquila.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['En cuanto aterrices en Lima, avísame para quedarme tranquila', 'En cuanto tú aterrices en Lima, avísame para quedarme tranquila'] },
+            { prompt: 'No voy a abrir la ventana hasta que ___ (dejar) de llover.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No voy a abrir la ventana hasta que deje de llover'] },
+            { prompt: 'Cuando Gabriel ___ (tener) tiempo, llama a Nuria desde el hotel. (hoy y mañana, plan)', instruction: 'Gabriel todavía no ha llamado: es un plan. Escribe la frase completa.', accept: ['Cuando Gabriel tenga tiempo, llama a Nuria desde el hotel', 'Cuando Gabriel tenga tiempo, va a llamar a Nuria desde el hotel', 'Cuando Gabriel tenga tiempo, llamará a Nuria desde el hotel'] },
+            { prompt: 'La semana pasada, cuando Tula ___ (ver) la maleta, se puso muy nerviosa.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La semana pasada, cuando Tula vio la maleta, se puso muy nerviosa'] },
+            { prompt: 'Dale la pastilla antes de que ___ (dormirse).', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Dale la pastilla antes de que se duerma'] },
+            { prompt: 'Antes de ___ (salir) de casa, Nuria siempre revisa que la puerta esté cerrada.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Antes de salir de casa, Nuria siempre revisa que la puerta esté cerrada'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'No todo está mal: piensa antes de corregir.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Cuando vuelvas, te cuento todas las travesuras de Tula.', ok: true, why: 'Plan futuro: cuando + subjuntivo.' },
+            { sentence: 'Cuando llego a casa, Tula siempre me trae un zapato.', ok: true, why: 'Costumbre: cuando + presente de indicativo.' },
+            { sentence: 'Espérame en el portal hasta que llego.', ok: false, options: ['Espérame en el portal hasta que llegue.', 'Espérame en el portal hasta que llegaré.', 'Espérame en el portal hasta que llegar.'], answer: 0, why: 'Todavía no ha pasado: fíjate en la orden.' },
+            { sentence: 'En cuanto sabrás la hora del vuelo, mándamela.', ok: false, options: ['En cuanto sabes la hora del vuelo, mándamela.', 'En cuanto saber la hora del vuelo, mándamela.', 'En cuanto sepas la hora del vuelo, mándamela.'], answer: 2, why: 'Las temporales que miran adelante no usan el futuro.' },
+            { sentence: 'Ayer, cuando llego a tu casa, las plantas estaban secas.', ok: false, options: ['Ayer, cuando llegaré a tu casa, las plantas estaban secas.', 'Ayer, cuando llegué a tu casa, las plantas estaban secas.', 'Ayer, cuando llegara a tu casa, las plantas estaban secas.'], answer: 1, why: 'Es un hecho que ya ocurrió.' },
+            { sentence: 'Cierra el gas antes de sales.', ok: false, options: ['Cierra el gas antes de que sales.', 'Cierra el gas antes de salgas.', 'Cierra el gas antes de salir.'], answer: 2, why: 'El sujeto de las dos acciones es el mismo: mira lo que va detrás de la preposición.' },
+          ] },
+        ] },
       ],
     },
     {

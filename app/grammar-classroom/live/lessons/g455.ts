@@ -249,6 +249,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno cuenta algo de su semana con «cuanto más…, más…» y un plan con «cuanto antes…, mejor».' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mira qué palabra va después y cuándo ocurre.', blocks: [
+          { kind: 'choice', title: 'Proporciones en el obrador', items: [
+            { prompt: '___ más harina integral lleva la masa, más agua admite.', options: ['Cuanto', 'Cuanta', 'Cuantas'], answer: 1, why: 'Acompaña directamente a un sustantivo femenino y singular.' },
+            { prompt: 'Cuanto más tarde ___ mañana, menos pan quedará en las estanterías.', options: ['llegarás', 'llegas', 'llegues'], answer: 2, why: 'Se habla de algo que aún no ha pasado.' },
+            { prompt: 'El horno de leña es pequeño; cuantos más ___ metemos, peor se doran.', options: ['panes', 'pan', 'panecillo'], answer: 0, why: 'El cuantificador ya está en plural y exige lo mismo detrás.' },
+            { prompt: 'Rosa nos advirtió que cuanto más ___ la sal, más lenta iría la fermentación.', options: ['subamos', 'subiéramos', 'subimos'], answer: 1, why: 'Es un consejo sobre el futuro contado desde el pasado.' },
+            { prompt: 'Cuanto ___ sea el molde, más tiempo necesita.', options: ['más mayor', 'mayores', 'mayor'], answer: 2, why: 'El adjetivo ya es comparativo y el molde es uno solo.' },
+            { prompt: 'Desde que sale en la radio, la cola es ___ larga.', options: ['cuanto más', 'cada vez más', 'lo más'], answer: 1, why: 'Es un solo cambio que avanza con el tiempo.' },
+            { prompt: 'Cuanto antes ___ a los proveedores, mejor para todos.', options: ['paguemos', 'pagaremos', 'pagaríamos'], answer: 0, why: 'La fórmula mira hacia una acción pendiente.' },
+            { prompt: 'Mientras ___ se trabaja la masa de centeno, menos se pega a las manos.', options: ['lo menos', 'el menos', 'menos'], answer: 2, why: 'Esta variante americana tampoco lleva artículo.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase completa con la forma que falta.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Cuanto más temprano ___ (levantarse, yo), más cunde la mañana en el obrador.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Cuanto más temprano me levanto, más cunde la mañana en el obrador.'] },
+            { prompt: 'Cuantas más recetas ___ (probar, tú) este mes, más segura te sentirás el día de la feria.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Cuantas más recetas pruebes este mes, más segura te sentirás el día de la feria.'] },
+            { prompt: '___ (cuanto) menos azúcar pongas en las galletas, mejor se notará la mantequilla.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Cuanto menos azúcar pongas en las galletas, mejor se notará la mantequilla.'] },
+            { prompt: 'Daniel creía que cuanto antes ___ (abrir, nosotros) el segundo local, antes recuperaríamos el dinero.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Daniel creía que cuanto antes abriéramos el segundo local, antes recuperaríamos el dinero.', 'Daniel creía que cuanto antes abriésemos el segundo local, antes recuperaríamos el dinero.'] },
+            { prompt: 'En verano, cuanta más calor ___ (hacer), menos tarda la masa en doblar su tamaño.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['En verano, cuanta más calor hace, menos tarda la masa en doblar su tamaño.'] },
+            { prompt: 'El pan de queso está ___ (cada vez, rico), y eso que no hemos cambiado la receta.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El pan de queso está cada vez más rico, y eso que no hemos cambiado la receta.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Revisa concordancia, modo y palabras que sobran.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Cuantos más clientes repiten, menos publicidad necesitamos.', ok: true, why: 'Correcta: es una regla que ya se cumple y la concordancia está bien.' },
+            { sentence: 'Cuanto más pasteles horneas, más práctica ganas.', ok: false, options: ['Cuantos más pasteles horneas, más práctica ganas.', 'Cuantas más pasteles horneas, más práctica ganas.', 'Los más pasteles horneas, más práctica ganas.'], answer: 0, why: 'El cuantificador acompaña a un nombre y debe concordar con él.' },
+            { sentence: 'Cuanto antes entregarás el pedido, antes cobrarás.', ok: false, options: ['Cuanto antes entregarías el pedido, antes cobrarás.', 'Cuanto antes entregues el pedido, antes cobrarás.', 'Cuanto antes entregabas el pedido, antes cobrarás.'], answer: 1, why: 'La primera parte habla del futuro, pero no admite ese tiempo verbal.' },
+            { sentence: 'Mientras más reposa la mezcla, más aroma desprende.', ok: true, why: 'Correcta: es la variante frecuente en muchos países de América, en indicativo general.' },
+            { sentence: 'Con los años, el oficio me gusta cada vez más mejor.', ok: false, options: ['Con los años, el oficio me gusta cuanto mejor.', 'Con los años, el oficio me gusta lo más mejor.', 'Con los años, el oficio me gusta cada vez más.'], answer: 2, why: 'Hay dos palabras comparativas compitiendo al final.' },
+            { sentence: 'Cuanto que más lees sobre fermentos, más dudas te surgen.', ok: false, options: ['Cuanto más lees sobre fermentos, más dudas te surgen.', 'Cuanto más lees sobre fermentos, que más dudas te surgen.', 'Lo más lees sobre fermentos, más dudas te surgen.'], answer: 0, why: 'Entre las dos piezas de la fórmula no se intercala ningún nexo.' },
+          ] },
+        ] },
       ],
     },
     {

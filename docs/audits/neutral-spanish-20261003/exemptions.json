@@ -17742,6 +17742,1044 @@
       "text": "Regulares en -er e -ir: comí, comiste, comió, comimos, comisteis, comieron",
       "reason": "First-person preterite inside the full paradigm of the tense, in a grammar key point for teachers; not a voseo command.",
       "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g115.ts",
+      "text": "seguí",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g142.ts",
+      "text": "Ayer yo me levanté a las siete y salí a correr por el parque",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g142.ts",
+      "text": "Ayer me levanté a las siete y salí a correr por el parque",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g147.ts",
+      "text": "Cuando abrí la nevera, no quedaba leche: alguien la ___.",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g148.ts",
+      "text": "Es normal que un bebé ___ por la noche.",
+      "reason": "«bebé» is the noun (baby), not a vos imperative.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g154.ts",
+      "text": "Cuando yo ___ la carta, salí sin despedirme de nadie.",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g154.ts",
+      "text": "En un mensaje de hoy a una amiga, lo natural es: «Apenas ___, te escribí».",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g18.ts",
+      "text": "recibí",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g218.ts",
+      "text": "El bolso que lo perdí en el metro era de mi madre.",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g218.ts",
+      "text": "El bolso quien perdí en el metro era de mi madre.",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g218.ts",
+      "text": "El bolso que la perdí en el metro era de mi madre.",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g218.ts",
+      "text": "El bolso que perdí en el metro era de mi madre.",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g233.ts",
+      "text": "El lunes Tomás dijo: «Mañana no voy». El viernes lo cuentas: «Dijo que no iría ___».",
+      "reason": "«Tomás» is a person’s name.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g239.ts",
+      "text": "Vos ___ muy simpático, abuelo.",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "¿Qué forma va con vos?",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "Vos ___ café sin azúcar.",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "tomás",
+      "reason": "«Tomás» is a person’s name.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "Verbo en -ar con vos: busca el final con tilde.",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "¿Vos ___ la puerta a las ocho?",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "abrís",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "Si vos ___ la cena, yo lavo los platos.",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "hacés",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "Hacer termina en -er, y la persona es vos.",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "¿Y vos? ¿___ en bicicleta al trabajo?",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "Ir es especial: con vos se usa la misma forma que con tú.",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "Che, vos ___ muy buen profesor.",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "sos",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "Es el verbo ser con vos.",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "¿Cuántos gatos ___ vos?",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "tenés",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "Con vos, este verbo no cambia la vocal de la raíz.",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "Tú bailas tango, pero vos ___ folclore.",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "bailás",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "Bailar termina en -ar, y la persona es vos.",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "Escribe toda la frase con vos.",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "Vos ___ el colectivo en la esquina. (esperar)",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "Escribe la frase completa con la forma de vos.",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "Vos esperás el colectivo en la esquina",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "¿Qué ___ vos cuando salís de la oficina? (hacer)",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "Qué hacés vos cuando salís de la oficina",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "Qué hacés cuando salís de la oficina",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "Si vos ___ tiempo, ___ venir con nosotros. (tener, poder)",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "Si vos tenés tiempo podés venir con nosotros",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "Si tenés tiempo podés venir con nosotros",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "Vos ___ temprano porque ___ lejos. (salir, vivir)",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "Vos salís temprano porque vivís lejos",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "Salís temprano porque vivís lejos",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "¿Vos ___ estudiante o ___ acá? (ser, trabajar)",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "Escribe la pregunta completa con la forma de vos.",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "Vos sos estudiante o trabajás acá",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "Sos estudiante o trabajás acá",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "Yo cocino y vos ___ las bebidas. (traer)",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "Yo cocino y vos traés las bebidas",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "Cocino y vos traés las bebidas",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "¿Vos vives en Mendoza?",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "¿Vos vivís en Mendoza?",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "¿Vos viven en Mendoza?",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "¿Vos vive en Mendoza?",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "Con vos, un verbo en -ir tiene otro final.",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "Vos leés el diario en el bar.",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "Correcta: leer con vos.",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "Vos tienes una reunión a las tres.",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "Vos tiene una reunión a las tres.",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "Vos tenés una reunión a las tres.",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "Vos tienen una reunión a las tres.",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "Vos tiene su propia forma de este verbo, sin cambio de vocal.",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "Tú podés pagar con tarjeta.",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "¿Querés un mate?",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "Correcta: querer con vos no cambia la vocal.",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "Vos y yo salís a las seis.",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "Vos y yo salimos a las seis.",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "Vos y yo salen a las seis.",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g3.ts",
+      "text": "Vos y yo sale a las seis.",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g314.ts",
+      "text": "El bebé tiene mucha hambre.",
+      "reason": "«bebé» is the noun (baby), not a vos imperative.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g327.ts",
+      "text": "Como el bocadillo con no tomate.",
+      "reason": "«tomate» is the noun (tomato).",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g327.ts",
+      "text": "Como el bocadillo sin tomate.",
+      "reason": "«tomate» is the noun (tomato).",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g327.ts",
+      "text": "Como el bocadillo de no tomate.",
+      "reason": "«tomate» is the noun (tomato).",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g327.ts",
+      "text": "Como el bocadillo no con tomate.",
+      "reason": "«tomate» is the noun (tomato).",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g331.ts",
+      "text": "La abuela viste al bebé antes de salir.",
+      "reason": "«bebé» is the noun (baby), not a vos imperative.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g333.ts",
+      "text": "Este paquete es para ___: lo pedí ayer.",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g341.ts",
+      "text": "Silencio, por favor: el bebé ___.",
+      "reason": "«bebé» is the noun (baby), not a vos imperative.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g348.ts",
+      "text": "Anoche ___ tan cansada que me dormí vestida. (estar, yo)",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g348.ts",
+      "text": "En el restaurante, Pedro ___ una sopa de tomate. (pedir)",
+      "reason": "«tomate» is the noun (tomato).",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g348.ts",
+      "text": "pedí",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g348.ts",
+      "text": "El bebé ___ toda la noche sin despertarse. (dormir)",
+      "reason": "«bebé» is the noun (baby), not a vos imperative.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g348.ts",
+      "text": "dormí",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g351.ts",
+      "text": "Hoy no comí con Pablo porque salió temprano.",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g351.ts",
+      "text": "Esta tarde he escribí el informe.",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g351.ts",
+      "text": "Esta tarde ha escribí el informe.",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g353.ts",
+      "text": "Anoche no dormí bien y todavía tengo sueño.",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g358.ts",
+      "text": "Tú, vos o usted",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g358.ts",
+      "text": "escribí",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g358.ts",
+      "text": "Che, Martín, ___ a mi casa esta noche. (vos)",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g358.ts",
+      "text": "Valeria, ___ la receta y ___ las cantidades. (leer, decir; vos)",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g358.ts",
+      "text": "Escribe la frase completa con vos.",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g358.ts",
+      "text": "Valeria, leé la receta y decí las cantidades",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g358.ts",
+      "text": "Lucía, salí a la terraza y ven con las sillas.",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g358.ts",
+      "text": "Señora, hacé la fila a la derecha, por favor.",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g358.ts",
+      "text": "Vení temprano y traé el postre. (vos)",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g358.ts",
+      "text": "Correcta: vos con acento al final.",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g360.ts",
+      "text": "Ayer yo ___ tarde, ___ en diez minutos y salí corriendo. (despertarse, vestirse)",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g360.ts",
+      "text": "Ayer yo me desperté tarde, me vestí en diez minutos y salí corriendo",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g360.ts",
+      "text": "Ayer me desperté tarde, me vestí en diez minutos y salí corriendo",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g361.ts",
+      "text": "Cuando el director dijo mi nombre, yo ___ rojo como un tomate.",
+      "reason": "«tomate» is the noun (tomato).",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g367.ts",
+      "text": "Recuerdo el verano cuando aprendí a nadar.",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g367.ts",
+      "text": "Recuerdo el verano en que aprendí a nadar.",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g367.ts",
+      "text": "Recuerdo el verano donde aprendí a nadar.",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g367.ts",
+      "text": "Recuerdo el verano lo que aprendí a nadar.",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g398.ts",
+      "text": "Dale la pastilla antes de que ___ (dormirse).",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g398.ts",
+      "text": "Dale la pastilla antes de que se duerma",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g406.ts",
+      "text": "El bebé se echó a llorarse en la última fila.",
+      "reason": "«bebé» is the noun (baby), not a vos imperative.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g406.ts",
+      "text": "El bebé echó a llorarse en la última fila.",
+      "reason": "«bebé» is the noun (baby), not a vos imperative.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g406.ts",
+      "text": "El bebé se echó a llorar en la última fila.",
+      "reason": "«bebé» is the noun (baby), not a vos imperative.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g406.ts",
+      "text": "El bebé se echó llorar en la última fila.",
+      "reason": "«bebé» is the noun (baby), not a vos imperative.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g409.ts",
+      "text": "Marta, ___ (volver a contarme) lo que dijo el señor de la agencia, que no lo entendí.",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g409.ts",
+      "text": "Marta, vuelve a contarme lo que dijo el señor de la agencia, que no lo entendí",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g409.ts",
+      "text": "Marta, vuélveme a contar lo que dijo el señor de la agencia, que no lo entendí",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g411.ts",
+      "text": "A mis padres les escribí una postal desde el congreso",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g411.ts",
+      "text": "A mis padres les escribí yo una postal desde el congreso",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g415.ts",
+      "text": "Perdonen el retraso; es que perdí el autobús de las siete",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g415.ts",
+      "text": "Perdonen el retraso; es que yo perdí el autobús de las siete",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g425.ts",
+      "text": "Cuando abrí la maleta, me di cuenta de que ___ los zapatos en casa.",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g425.ts",
+      "text": "Perdí el primer tren. ___ que la boda empezaba a las doce y cogí el siguiente.",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g425.ts",
+      "text": "El portero me dijo que ___ (él, ver) un gato en mi balcón, ___ (con «total») que subí corriendo.",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g425.ts",
+      "text": "El portero me dijo que había visto un gato en mi balcón, total que subí corriendo.",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g429.ts",
+      "text": "que repetí",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g463.ts",
+      "text": "Los pedí",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g463.ts",
+      "text": "Les pedí",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g463.ts",
+      "text": "La pedí",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g464.ts",
+      "text": "Con «vos», el acento del imperativo cae en otra sílaba que con «tú», y al unir el pronombre no lleva tilde.",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g464.ts",
+      "text": "(Lucía recuerda lo que pidió.) Le pedí al administrador que ___ las luces del garaje.",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g464.ts",
+      "text": "¡No tocá los botones del ascensor, Bruno!",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g469.ts",
+      "text": "Es la mejor entrega de premios que asistí en mi vida.",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g47.ts",
+      "text": "Ayer dormí ___ y hoy estoy ___ bien. (mucho / muy)",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g47.ts",
+      "text": "Ayer dormí mucho y hoy estoy muy bien",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g499.ts",
+      "text": "Le pedí silencio y ___ puso la música más alta.",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g499.ts",
+      "text": "Ayer no salí, y eso que tenía fiebre: me quedé en la cama.",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g499.ts",
+      "text": "Ayer no salí, y es que tenía fiebre: me quedé en la cama.",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g499.ts",
+      "text": "Ayer no salí, y eso es que tenía fiebre: me quedé en la cama.",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g499.ts",
+      "text": "Ayer no salí, y eso de que tenía fiebre: me quedé en la cama.",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g503.ts",
+      "text": "Es el mejor curso que seguí de haber nunca, y lo digo por experiencia propia.",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g515.ts",
+      "text": "Valeria, a su hermana, en Rosario: «Vos ___ la única que me entiende».",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g515.ts",
+      "text": "sos",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g515.ts",
+      "text": "enviame",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g515.ts",
+      "text": "Che, si ___ (vos / poder) venir temprano, ___ (vos, imperativo: traer) las pruebas de sonido.",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g515.ts",
+      "text": "Che, si podés venir temprano, traé las pruebas de sonido",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g515.ts",
+      "text": "Che, si vos podés venir temprano, traé las pruebas de sonido",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g515.ts",
+      "text": "No ___ (vos, imperativo negativo: preocuparse; forma de tú, muy común), que yo ___ (encargarse) de avisarle a Marta.",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g515.ts",
+      "text": "Ayer vos me ___ (decir, indefinido) que ___ (vos / querer) cambiar el final, y hoy no te acordás.",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g515.ts",
+      "text": "Ayer vos me dijiste que querías cambiar el final, y hoy no te acordás",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g515.ts",
+      "text": "¿Nos tratamos de vos, o preferís que sigamos como hasta ahora?",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g515.ts",
+      "text": "Propuesta rioplatense coherente: «preferís» es la forma de vos.",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g515.ts",
+      "text": "Valeria, vos puedes venir más tarde si querés. (Versión rioplatense.)",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g515.ts",
+      "text": "Valeria, vos podés venir más tarde si querés.",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g515.ts",
+      "text": "Valeria, vos podéis venir más tarde si queréis.",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g515.ts",
+      "text": "Valeria, vos puede venir más tarde si quiere.",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g515.ts",
+      "text": "Para ti traje esto; no se lo digas a nadie, ¿sí? Vos sos el primero. (Versión neutra, de tú.)",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g515.ts",
+      "text": "Para vos traje esto; no se lo digas a nadie, ¿sí? Vos sos el primero.",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g515.ts",
+      "text": "Antes eras más amable conmigo, ¿o es que ahora soy «usted»? Sentate y contame. (Todo en tú.)",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g516.ts",
+      "text": "Prólogo: «Toda mi vida viví entre libros y sigo viviendo entre ellos».",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g517.ts",
+      "text": "«Diles a tus compañeros que el aula cambió y que ayer ___ escribí una nota.»",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g524.ts",
+      "text": "Joaquín reformula lo que ha oído para comprobarlo, sin pelea: «___ que preferís lanzar después del verano, ¿es así?».",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g524.ts",
+      "text": "dale",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g537.ts",
+      "text": "La película de anoche duró tres horas y ___ tan aburrida que me dormí.",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g540.ts",
+      "text": "El bebé de la vecina tiene unas manitas y unos piecitos muy pequeñazos.",
+      "reason": "«bebé» is the noun (baby), not a vos imperative.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g540.ts",
+      "text": "El bebé de la vecina tiene unas manitas y unos piecitos muy pequeñitos.",
+      "reason": "«bebé» is the noun (baby), not a vos imperative.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g540.ts",
+      "text": "El bebé de la vecina tiene unos manitos y unos piececitos muy pequeñazos.",
+      "reason": "«bebé» is the noun (baby), not a vos imperative.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g540.ts",
+      "text": "El bebé de la vecina tiene unas manitas y unos piecitos muy pequeñones.",
+      "reason": "«bebé» is the noun (baby), not a vos imperative.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g544.ts",
+      "text": "Ayer ___ a la puerta, pero cuando abrí no había nadie. (llamar, 3.ª plural, indefinido)",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g544.ts",
+      "text": "Ayer llamaron a la puerta, pero cuando abrí no había nadie.",
+      "reason": "First-person preterite (yo) in a new practice sentence (Peter feedback, 23/12): changing the accent would change the tense.",
+      "category": "neutral-context"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "¿Esta taza es para ___, Nico? Vos decís que sí.",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "Nico, me voy al súper. ¿Venís ___?",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
+    },
+    {
+      "path": "app/grammar-classroom/live/lessons/g550.ts",
+      "text": "¿Los vasos? ___, por favor, que ya llegan los amigos. (limpiar, vos, afirmativo)",
+      "reason": "This lesson teaches voseo and contrasts vos with tú and usted; the new practice item uses vos on purpose (Peter feedback, 23/12).",
+      "category": "regional-pedagogy"
     }
   ]
 }

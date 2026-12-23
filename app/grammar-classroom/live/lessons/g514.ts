@@ -244,6 +244,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno escribe una frase de su propia habla que la norma culta no recomienda y la reformula para un correo formal.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Cada contexto pide un juicio distinto.', blocks: [
+          { kind: 'choice', title: '¿Error, variante, norma o registro?', items: [
+            { prompt: 'Informe de lectura: «En la segunda parte ___ varias incoherencias de fechas».', options: ['habían', 'hubieron', 'hay'], answer: 2, why: 'El verbo de existencia es impersonal y lo que va detrás no es su sujeto.' },
+            { prompt: 'Remedios, en el diálogo de la novela: «¡Muchacho, que ___ va a quemar el guiso!».', options: ['me se', 'me lo', 'se le'], answer: 0, why: 'Es la voz popular del personaje: busca el orden de pronombres que la norma no recomienda.' },
+            { prompt: 'Correo formal de la editorial: «Le informamos ___ su manuscrito está en fase de corrección».', options: ['de que', 'que', 'a que'], answer: 1, why: 'Con la persona como «le», lo informado es el complemento directo: piensa en si lleva preposición.' },
+            { prompt: 'Contracubierta: «Una casa donde todo vuelve a pasar delante ___».', options: ['nuestro', 'de nosotros', 'nuestra'], answer: 1, why: 'Texto cuidado: tras un adverbio locativo sobra el posesivo; hace falta una preposición.' },
+            { prompt: 'Nota del autor: «Mi abuela ___ siempre sin mirar el reloj».', options: ['andó', 'andaba', 'andase'], answer: 1, why: 'Se habla de una costumbre en el pasado; no hace falta ningún perfecto simple irregular.' },
+            { prompt: 'Iván duda de si «dudo que venga» y «dudo de que venga» son válidas. Beatriz contesta: «___».', options: ['Las dos se admiten en la norma culta', 'Solo la primera es correcta', 'Solo la segunda es correcta'], answer: 0, why: 'Este verbo es uno de los que alternan con y sin preposición sin que haya error.' },
+            { prompt: '«A la correctora ___ entregaron las galeradas el jueves.»', options: ['la', 'lo', 'le'], answer: 2, why: 'Lo entregado son las galeradas; la persona es quien las recibe.' },
+            { prompt: 'Un lector escribe «bacalado» por miedo a parecer descuidado. Ese error es una ___.', options: ['ultracorrección', 'variante geográfica', 'marca de registro'], answer: 0, why: 'Se añade algo que no existe por intentar evitar un rasgo que se considera vulgar.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Ahora en frases largas.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'En la plaza ___ (haber, imperfecto) tantas cigüeñas que los vecinos dejaron de contarlas.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['En la plaza había tantas cigüeñas que los vecinos dejaron de contarlas'] },
+            { prompt: 'Iván está seguro ___ (preposición + que) el autor aceptará los cambios cuando lea el informe.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Iván está seguro de que el autor aceptará los cambios cuando lea el informe'] },
+            { prompt: 'Cuando abrimos la caja, ___ (se / me / caer, indefinido) las pruebas al suelo y tuve que ordenarlas otra vez.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Cuando abrimos la caja, se me cayeron las pruebas al suelo y tuve que ordenarlas otra vez', 'Cuando abrimos la caja, se me cayeron las pruebas al suelo y tuve que volver a ordenarlas'] },
+            { prompt: 'A las traductoras ___ (pronombre directo o indirecto + decir, indefinido: yo) que no hubieran cambiado el título sin avisar.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['A las traductoras les dije que no hubieran cambiado el título sin avisar'] },
+            { prompt: 'Ayer Ramiro ___ (andar, indefinido) toda la tarde por el archivo porque no se acordaba ___ (preposición) la fecha exacta.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Ayer Ramiro anduvo toda la tarde por el archivo porque no se acordaba de la fecha exacta', 'Ayer Ramiro anduvo por el archivo toda la tarde porque no se acordaba de la fecha exacta'] },
+            { prompt: 'Aunque ___ (haber, pretérito pluscuamperfecto de subjuntivo) más ejemplares, no habrían bastado para todos los lectores.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Aunque hubiera habido más ejemplares, no habrían bastado para todos los lectores', 'Aunque hubiese habido más ejemplares, no habrían bastado para todos los lectores'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'El narrador no habla como Remedios.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'A Ramiro le saludaron muchos lectores en la presentación.', ok: true, why: 'Leísmo de persona masculino singular: la norma lo admite, aunque «lo saludaron» es más general.' },
+            { sentence: 'Me olvidé de que el plazo terminaba el lunes.', ok: true, why: 'El verbo pronominal «olvidarse» rige la preposición: aquí no hay ni queísmo ni dequeísmo.' },
+            { sentence: 'Pienso de que la nota del autor debería ser más corta.', ok: false, options: ['Pienso en que la nota del autor debería ser más corta.', 'Pienso que la nota del autor debería ser más corta.', 'Pienso a que la nota del autor debería ser más corta.'], answer: 1, why: 'Lo que se piensa es complemento directo: no lleva preposición.' },
+            { sentence: 'Habrán muchas reseñas cuando salga la novela.', ok: false, options: ['Habrá muchas reseñas cuando salga la novela.', 'Habrían muchas reseñas cuando salga la novela.', 'Habremos muchas reseñas cuando salga la novela.'], answer: 0, why: 'El verbo impersonal de existencia no concuerda con lo que va detrás, tampoco en futuro.' },
+            { sentence: 'A la agente literaria la mandamos el contrato firmado.', ok: false, options: ['A la agente literaria lo mandamos el contrato firmado.', 'A la agente literaria las mandamos el contrato firmado.', 'A la agente literaria le mandamos el contrato firmado.'], answer: 2, why: 'Lo mandado es el contrato; la persona que lo recibe pide otro pronombre, sea hombre o mujer.' },
+            { sentence: 'Este capítulo es más mejor que el anterior.', ok: false, options: ['Este capítulo es mucho más mejor que el anterior.', 'Este capítulo es más bueno que el anterior, más mejor.', 'Este capítulo es mejor que el anterior.'], answer: 2, why: 'El adjetivo ya es comparativo por sí solo y no admite otro cuantificador de grado delante.' },
+          ] },
+        ] },
       ],
     },
     {

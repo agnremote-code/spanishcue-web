@@ -262,6 +262,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno cuenta un día reciente con tres inicios: uno neutro (empecé a), uno de golpe (me puse a / me eché a) y uno que casi pasa (estuve a punto de).' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mezcla todo lo que sabes.', blocks: [
+          { kind: 'choice', title: 'Ensayos, sustos y estreno', items: [
+            { prompt: 'De repente, Marcos ___ buscar las linternas por todo el teatro.', options: ['estuvo a punto de', 'se echó', 'se puso a'], answer: 2, why: 'Es un comienzo decidido y repentino de una actividad.' },
+            { prompt: 'Cuando oyó el primer aplauso, Elena ___ llorar.', options: ['se echó', 'se echó a', 'estuvo a'], answer: 1, why: 'El llanto empieza de golpe y la expresión pide una preposición.' },
+            { prompt: 'En enero, Natalia ___ dirigir el grupo.', options: ['se echó a', 'empezó a', 'se puso'], answer: 1, why: 'Es un comienzo neutro de una etapa larga.' },
+            { prompt: 'Cuidado: la escalera ___ caerse.', options: ['está a punto de', 'empieza de', 'se pone de'], answer: 0, why: 'Algo puede pasar en un instante.' },
+            { prompt: 'El ensayo ___ por una escena divertida.', options: ['se puso', 'se echó', 'empezó'], answer: 2, why: 'Se dice qué fue lo primero, con «por».' },
+            { prompt: 'Rodrigo ___ estudiar el texto a las diez y no paró hasta la una.', options: ['se echó a', 'se puso a', 'estaba a punto de'], answer: 1, why: 'Es una actividad que alguien decide empezar.' },
+            { prompt: 'Yo ___ ir al teatro, pero me llamó mi jefe.', options: ['me eché a', 'empecé de', 'iba a'], answer: 2, why: 'Había un plan que no llegó a cumplirse.' },
+            { prompt: 'Luisa no sabe todos los nombres, pero ya ha ___ aprenderlos.', options: ['empezado a', 'puesto de', 'echado'], answer: 0, why: 'Es un proceso que comienza, con la preposición de siempre.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Frases largas: mira bien cada parte.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Cuando se apagó la luz, el público ___ (empezar) a protestar.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Cuando se apagó la luz, el público empezó a protestar', 'Cuando se apagó la luz, el público comenzó a protestar'] },
+            { prompt: 'En mitad de la escena triste, Rodrigo ___ (echarse) a reír.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['En mitad de la escena triste, Rodrigo se echó a reír'] },
+            { prompt: 'El guion es largo: esta noche voy a ___ (ponerse, yo) a leerlo después de cenar.', instruction: 'Escribe la frase completa. Cuida el pronombre.', accept: ['El guion es largo: esta noche voy a ponerme a leerlo después de cenar', 'El guion es largo: esta noche me voy a poner a leerlo después de cenar'] },
+            { prompt: 'Natalia ___ (estar) a punto de cancelar el ensayo cuando volvió la electricidad.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Natalia estaba a punto de cancelar el ensayo cuando volvió la electricidad'] },
+            { prompt: 'Ayer ___ (estar, yo) a punto de olvidar el vestuario en el autobús.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Ayer estuve a punto de olvidar el vestuario en el autobús', 'Ayer yo estuve a punto de olvidar el vestuario en el autobús'] },
+            { prompt: 'Los actores ___ (ponerse) a repetir la última escena cuando se fue el técnico.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Los actores se pusieron a repetir la última escena cuando se fue el técnico'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'No todo está mal: piensa antes de corregir.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Elena se puso a cantar mientras esperaba.', ok: true, why: 'Comienzo decidido de una actividad.' },
+            { sentence: 'Está empezando a hacer frío en el teatro.', ok: true, why: 'Comienzo neutro de un proceso.' },
+            { sentence: 'De pronto se puso llover a cántaros.', ok: false, options: ['De pronto se puso a llover a cántaros.', 'De pronto se puso de llover a cántaros.', 'De pronto echó llover a cántaros.'], answer: 0, why: 'A esta perífrasis le falta una preposición.' },
+            { sentence: 'Luisa se echó a saber la noticia el viernes.', ok: false, options: ['Luisa se puso a saber la noticia el viernes.', 'Luisa se echó saber la noticia el viernes.', 'Luisa empezó a saber la noticia el viernes.'], answer: 2, why: 'Saber no es una reacción repentina ni una actividad.' },
+            { sentence: 'El bebé se echó a llorarse en la última fila.', ok: false, options: ['El bebé echó a llorarse en la última fila.', 'El bebé se echó a llorar en la última fila.', 'El bebé se echó llorar en la última fila.'], answer: 1, why: 'El verbo que va al final no necesita pronombre.' },
+            { sentence: 'Empezamos de montar el escenario a las tres.', ok: false, options: ['Empezamos montar el escenario a las tres.', 'Empezamos en montar el escenario a las tres.', 'Empezamos a montar el escenario a las tres.'], answer: 2, why: 'Revisa la preposición que exige este verbo.' },
+          ] },
+        ] },
       ],
     },
     {

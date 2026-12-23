@@ -276,6 +276,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno escribe dos mensajes reales al móvil de un compañero de clase o de trabajo (inventado): uno que cuenta un retraso y otro que pide un favor con «¿Podrías…?».' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Contar y pedir.', blocks: [
+          { kind: 'choice', title: 'Un día con mensajes', items: [
+            { prompt: 'Cuando Elisa abrió el correo, ya ___ las nueve.', options: ['fueron', 'son', 'eran'], answer: 2, why: 'La hora en una narración es una descripción.' },
+            { prompt: 'Ayer Noelia ___ tres llamadas de la clienta.', options: ['recibió', 'recibía', 'ha recibido'], answer: 0, why: 'Es un hecho contado y el día ya terminó.' },
+            { prompt: 'El cliente no contestaba, ___ Elisa le dejó un mensaje.', options: ['porque', 'como', 'así que'], answer: 2, why: 'Detrás va el resultado.' },
+            { prompt: 'Esta mañana todavía no ___ el presupuesto.', options: ['mandé ayer', 'he mandado', 'mandaba'], answer: 1, why: 'El período «esta mañana» sigue abierto.' },
+            { prompt: 'Ramón, ¿___ enviar las fotos antes de las seis?', options: ['puede', 'puedes', 'pueden'], answer: 1, why: 'A Ramón se le habla de tú.' },
+            { prompt: '¿El contrato? ___ envío ahora mismo, Ramón.', options: ['Le lo', 'Lo te', 'Te lo'], answer: 2, why: 'Primero la persona a quien hablas y después la cosa.' },
+            { prompt: 'La reunión se canceló ___ la huelga.', options: ['para', 'por', 'porque'], answer: 1, why: 'Es la causa y detrás va un nombre.' },
+            { prompt: 'De repente, ___ la luz y todos salimos al pasillo.', options: ['se fue', 'se iba', 'se va'], answer: 0, why: 'Es un hecho repentino en la historia.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Cuenta y pide.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Ayer ___ tarde porque ___ mucho tráfico. (yo, llegar; haber)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Ayer llegué tarde porque había mucho tráfico', 'Ayer llegué tarde porque hubo mucho tráfico'] },
+            { prompt: 'Cuando Ramón entró, Elisa ___ con la clienta por teléfono. (estar hablando)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Cuando Ramón entró, Elisa estaba hablando con la clienta por teléfono'] },
+            { prompt: 'Antes ___ al estudio en bici, pero ahora voy en metro. (yo, soler ir)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Antes solía ir al estudio en bici, pero ahora voy en metro', 'Antes yo solía ir al estudio en bici, pero ahora voy en metro'] },
+            { prompt: '¿___ las notas antes del viernes? Gracias. (poder, tú; enviar + me)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['¿Puedes enviarme las notas antes del viernes? Gracias', '¿Me puedes enviar las notas antes del viernes? Gracias'] },
+            { prompt: 'Esta semana Noelia ___ dos presupuestos y todavía no ___ ninguna respuesta. (preparar; recibir)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Esta semana Noelia ha preparado dos presupuestos y todavía no ha recibido ninguna respuesta', 'Esta semana Noelia preparó dos presupuestos y todavía no recibió ninguna respuesta'] },
+            { prompt: 'Las llaves ___ en recepción, así que ___ allí antes de irte. (dejarse; dejar + las, tú)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Las llaves se dejan en recepción, así que déjalas allí antes de irte'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'El mensaje, bien escrito.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Cuando llegué a la estación, el tren ya salía hace una hora.', ok: false, options: ['Cuando llegué a la estación, el tren había salido hacía una hora.', 'Cuando llegué a la estación, el tren ya sale hace una hora.', 'Cuando llegué a la estación, el tren ha salido hacía una hora.'], answer: 0, why: 'La salida es anterior a otra acción pasada.' },
+            { sentence: 'Hizo mucho calor todo el fin de semana, así que no salimos.', ok: true, why: 'Correcto: período terminado y consecuencia.' },
+            { sentence: 'Ramón, ¿puedes me llamar cuando salgas?', ok: false, options: ['Ramón, ¿puedes llamar me cuando salgas?', 'Ramón, ¿me puedes llamarme cuando salgas?', 'Ramón, ¿puedes llamarme cuando salgas?'], answer: 2, why: 'El pronombre va delante de los dos verbos o pegado al segundo.' },
+            { sentence: 'Muchas gracias para el café, Noelia.', ok: false, options: ['Muchas gracias de para el café, Noelia.', 'Muchas gracias por el café, Noelia.', 'Muchas gracias porque el café, Noelia.'], answer: 1, why: 'El motivo del agradecimiento lleva otra preposición.' },
+            { sentence: 'Las muestras ya están en recepción; pásalas a buscar cuando quieras.', ok: true, why: 'Correcto: pronombre pegado a la orden afirmativa.' },
+            { sentence: 'El martes hemos tenido una reunión muy larga.', ok: false, options: ['El martes teníamos una reunión muy larga.', 'El martes tenemos una reunión muy larga ayer.', 'El martes tuvimos una reunión muy larga.'], answer: 2, why: 'Un día pasado y cerrado pide otro tiempo.' },
+          ] },
+        ] },
       ],
     },
     {

@@ -292,6 +292,38 @@ export const lesson: LiveLesson = {
             { prompt: 'Emilio y yo decidimos juntos vernos en julio.', instruction: 'Usa «quedar en». Empieza con «Emilio y yo quedamos».', accept: ['Emilio y yo quedamos en vernos en julio'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mezcla todo lo que sabes.', blocks: [
+          { kind: 'choice', title: 'La vida de Valeria en Valparaíso', items: [
+            { prompt: 'Valeria todavía no se ha acostumbrado ___ las cuestas de los cerros.', options: ['de', 'en', 'a'], answer: 2, why: 'Con este verbo de adaptación la preposición es siempre la misma.' },
+            { prompt: 'Catalina siempre se queja ___ ruido de las obras.', options: ['en el', 'del', 'con el'], answer: 1, why: 'El verbo de protesta pide una preposición que se une con el artículo.' },
+            { prompt: 'Emilio insiste ___ visitarla en marzo.', options: ['de', 'con', 'en'], answer: 2, why: 'Es el verbo de no rendirse: mira su preposición.' },
+            { prompt: 'No me atrevo ___ subir por esas escaleras tan viejas.', options: ['a', 'de', 'en'], answer: 0, why: 'Expresa miedo o valor ante una acción.' },
+            { prompt: 'Me di cuenta ___ que la pared tenía humedad.', options: ['en', 'a', 'de'], answer: 2, why: 'El verbo de percatarse lleva preposición aunque detrás haya una frase.' },
+            { prompt: '¿___ quién sueñas cuando estás lejos de casa?', options: ['De', 'Con', 'En'], answer: 1, why: 'La preposición del verbo va delante de la pregunta.' },
+            { prompt: 'Mariana está pensando ___ mudarse a Lima en abril.', options: ['de', 'en', 'a'], answer: 1, why: 'Se trata de un plan que ocupa la mente, no de una opinión.' },
+            { prompt: 'El cliente recordó ___ la factura estaba sin pagar.', options: ['que', 'de que', 'en que'], answer: 0, why: 'Este verbo, sin pronombre, no lleva preposición.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Frases largas: mira bien cada parte.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Catalina me ayudó ___ (buscar) un apartamento cerca del estudio.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Catalina me ayudó a buscar un apartamento cerca del estudio'] },
+            { prompt: 'Valeria se acordó ___ (que) hoy es el cumpleaños de su madre.', instruction: 'Escribe la frase completa con la preposición que falta.', accept: ['Valeria se acordó de que hoy es el cumpleaños de su madre', 'Valeria se acordó de que hoy era el cumpleaños de su madre'] },
+            { prompt: 'Los obreros tardaron tres días ___ (cambiar) las ventanas antiguas.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Los obreros tardaron tres días en cambiar las ventanas antiguas'] },
+            { prompt: 'Siempre cuento ___ (tú) cuando tengo dudas sobre los planos.', instruction: 'Escribe la frase completa. Cuida el pronombre.', accept: ['Siempre cuento contigo cuando tengo dudas sobre los planos'] },
+            { prompt: 'Mi prima no quiere casarse ___ nadie hasta que termine la carrera.', instruction: 'Completa con la preposición correcta.', accept: ['Mi prima no quiere casarse con nadie hasta que termine la carrera'] },
+            { prompt: 'Estoy aprendiendo ___ (pintar) paredes antiguas sin dañar la cal.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Estoy aprendiendo a pintar paredes antiguas sin dañar la cal'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'No todo está mal: piensa antes de corregir.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Me olvidé de traer el metro para medir la habitación.', ok: true, why: 'Olvidarse de + infinitivo: correcta.' },
+            { sentence: 'Catalina confía mucho en el equipo del estudio.', ok: true, why: 'Confiar en: correcta.' },
+            { sentence: 'Trato a llegar temprano al estudio cada lunes.', ok: false, options: ['Trato de llegar temprano al estudio cada lunes.', 'Trato en llegar temprano al estudio cada lunes.', 'Trato llegar temprano al estudio cada lunes.'], answer: 0, why: 'Con el sentido de intentar, la preposición es otra.' },
+            { sentence: 'El cliente se negó pagar la segunda factura.', ok: false, options: ['El cliente se negó de pagar la segunda factura.', 'El cliente se negó en pagar la segunda factura.', 'El cliente se negó a pagar la segunda factura.'], answer: 2, why: 'Falta una preposición tras este verbo de rechazo.' },
+            { sentence: 'Fíjate a los detalles de la puerta antigua.', ok: false, options: ['Fíjate de los detalles de la puerta antigua.', 'Fíjate en los detalles de la puerta antigua.', 'Fíjate los detalles de la puerta antigua.'], answer: 1, why: 'El verbo de observar con atención pide una preposición concreta.' },
+            { sentence: '¿Qué piensas en mi diseño?', ok: false, options: ['¿Qué piensas con mi diseño?', '¿Qué piensas a mi diseño?', '¿Qué piensas de mi diseño?'], answer: 2, why: 'Se pide una opinión, no en qué estás pensando.' },
+          ] },
+        ] },
       ],
     },
     {

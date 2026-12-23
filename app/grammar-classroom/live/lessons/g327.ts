@@ -267,6 +267,38 @@ export const lesson: LiveLesson = {
             { prompt: 'It is Lucía’s package.', instruction: 'Escribe la frase en español. (package = paquete)', accept: ['Es el paquete de Lucía', 'Es un paquete de Lucía'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Destino, lugar, origen o compañía?', blocks: [
+          { kind: 'choice', title: 'A, de, en, con o sin', items: [
+            { prompt: 'El sábado vamos ___ la playa.', options: ['en', 'a', 'de'], answer: 1, why: 'Es el destino del viaje.' },
+            { prompt: 'Mis llaves están ___ el cajón.', options: ['a', 'en', 'con'], answer: 1, why: 'Indica dónde están, sin movimiento.' },
+            { prompt: 'Este tren sale ___ Sevilla a las ocho.', options: ['de', 'en', 'sin'], answer: 0, why: 'Indica el punto inicial del viaje.' },
+            { prompt: 'Prefiero el café ___ azúcar: no me gusta dulce.', options: ['con', 'de', 'sin'], answer: 2, why: 'La persona no quiere el sabor dulce.' },
+            { prompt: 'Viajo ___ mi perro en el coche.', options: ['con', 'sin de', 'en'], answer: 0, why: 'Dice quién me acompaña.' },
+            { prompt: 'Es la bicicleta ___ mi prima.', options: ['a', 'de', 'en'], answer: 1, why: 'Expresa posesión: a quién pertenece algo.' },
+            { prompt: 'Vamos al trabajo ___ metro.', options: ['de', 'con', 'en'], answer: 2, why: 'Indica el medio de transporte.' },
+            { prompt: '¿Llegas ___ casa antes de las diez?', options: ['a', 'de en', 'con'], answer: 0, why: 'Es el final de un recorrido.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Un recorrido en frases completas.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Yo llego ___ la estación ___ las nueve. (destino, hora)', instruction: 'Escribe la frase completa.', accept: ['Yo llego a la estación a las nueve', 'Llego a la estación a las nueve'] },
+            { prompt: 'Mi madre trabaja ___ un hospital ___ Bogotá. (lugar, lugar)', instruction: 'Escribe la frase completa.', accept: ['Mi madre trabaja en un hospital de Bogotá', 'Mi madre trabaja en un hospital en Bogotá'] },
+            { prompt: 'El avión va ___ Madrid ___ Lima. (origen, destino)', instruction: 'Escribe la frase completa.', accept: ['El avión va de Madrid a Lima'] },
+            { prompt: 'Voy ___ cine ___ mis compañeros. (destino, compañía)', instruction: 'Escribe la frase completa.', accept: ['Voy al cine con mis compañeros', 'Yo voy al cine con mis compañeros'] },
+            { prompt: 'No salgo ___ casa ___ las llaves. (origen, ausencia)', instruction: 'Escribe la frase completa.', accept: ['No salgo de casa sin las llaves'] },
+            { prompt: 'La maleta ___ Ana está ___ el coche. (posesión, lugar)', instruction: 'Escribe la frase completa.', accept: ['La maleta de Ana está en el coche'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Cambia una preposición y cambia todo.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'El domingo voy en la casa de mis padres.', ok: false, options: ['El domingo voy a la casa de mis padres.', 'El domingo voy con la casa de mis padres.', 'El domingo voy sin la casa de mis padres.'], answer: 0, why: 'Hay movimiento hacia un sitio.' },
+            { sentence: 'Vivimos en un piso sin ascensor.', ok: true, why: 'Correcta: lugar con «en» y ausencia con «sin».' },
+            { sentence: 'Los niños están a el parque.', ok: false, options: ['Los niños están al parque.', 'Los niños están en el parque.', 'Los niños están de el parque.'], answer: 1, why: 'No hay viaje: indica dónde están.' },
+            { sentence: 'Salgo en la oficina a las siete todos los días.', ok: false, options: ['Salgo a la oficina de las siete todos los días.', 'Salgo con la oficina a las siete todos los días.', 'Salgo de la oficina a las siete todos los días.'], answer: 2, why: 'Indica el lugar desde donde te vas.' },
+            { sentence: 'Mi abuela viene de Galicia.', ok: true, why: 'Correcta: origen con «de».' },
+            { sentence: 'Como el bocadillo con no tomate.', ok: false, options: ['Como el bocadillo sin tomate.', 'Como el bocadillo de no tomate.', 'Como el bocadillo no con tomate.'], answer: 0, why: 'Hay una sola palabra para decir que algo falta.' },
+          ] },
+        ] },
       ],
     },
     {

@@ -262,6 +262,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno describe su habitación o su lugar de trabajo ahora: dos cosas con «está / están» + participio (abierto, ordenado, encendido…) y una cosa que «sigue» + gerundio.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Infinitivo, gerundio o participio.', blocks: [
+          { kind: 'choice', title: 'Obras y libros', items: [
+            { prompt: 'Al ___ a la librería, Rubén nota el olor a pintura.', options: ['llegando', 'llegado', 'llegar'], answer: 2, why: 'Detrás de «al» va el nombre de la acción.' },
+            { prompt: 'Marina sigue ___ libros aunque ya es tarde.', options: ['ordenar', 'ordenando', 'ordenados'], answer: 1, why: 'La acción continúa y no ha terminado.' },
+            { prompt: 'La pared del fondo ya está ___.', options: ['pintado', 'pintada', 'pintando'], answer: 1, why: 'Es un estado y concuerda con «pared».' },
+            { prompt: '___ los pedidos a tiempo es difícil en diciembre.', options: ['Recibiendo', 'Recibido', 'Recibir'], answer: 2, why: 'Es el sujeto de la frase.' },
+            { prompt: 'Gabriel se fue sin ___ adiós.', options: ['diciendo', 'decir', 'dicho'], answer: 1, why: 'Detrás de una preposición.' },
+            { prompt: 'Rubén acaba de ___ la escalera al almacén.', options: ['llevar', 'llevando', 'llevado'], answer: 0, why: 'Algo muy reciente: la forma que va detrás es el nombre de la acción.' },
+            { prompt: 'La niña miraba los cuentos ___ en el suelo.', options: ['sentando', 'sentado', 'sentada'], answer: 2, why: 'Es una postura y concuerda con «niña».' },
+            { prompt: 'Marina lleva dos horas ___ con el proveedor.', options: ['hablando', 'hablar', 'hablado'], answer: 0, why: 'Hay un tiempo que ya dura.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Transforma la idea.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Marina acaba de salir y la tienda ya está ___ . (cerrar)', instruction: 'Escribe la frase completa.', accept: ['Marina acaba de salir y la tienda ya está cerrada'] },
+            { prompt: 'Antes de ___ las cajas, Rubén se pone los guantes. (mover)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Antes de mover las cajas, Rubén se pone los guantes'] },
+            { prompt: 'Gabriel empezó a las ocho y todavía no ha terminado: ___ . (seguir, limpiar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Gabriel empezó a las ocho y todavía no ha terminado: sigue limpiando'] },
+            { prompt: 'El cliente ___ pedir el mismo libro que ayer. (volver a, presente)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El cliente vuelve a pedir el mismo libro que ayer'] },
+            { prompt: 'Al ___ la puerta, vimos que las ventanas estaban ___ . (abrir; romper)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Al abrir la puerta, vimos que las ventanas estaban rotas'] },
+            { prompt: 'Para ___ tranquila, Marina entra por la puerta de atrás, ___ sin hacer ruido. (trabajar; caminar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Para trabajar tranquila, Marina entra por la puerta de atrás, caminando sin hacer ruido'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: '¿Qué forma va aquí?', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Sin mirando el reloj, Rubén trabajó toda la tarde.', ok: false, options: ['Sin mirado el reloj, Rubén trabajó toda la tarde.', 'Sin mirar el reloj, Rubén trabajó toda la tarde.', 'Sin que mirando el reloj, Rubén trabajó toda la tarde.'], answer: 1, why: 'Detrás de una preposición no va la forma que termina en -ndo.' },
+            { sentence: 'Los libros nuevos ya están colocados en las mesas.', ok: true, why: 'Correcto: estado con participio en masculino plural.' },
+            { sentence: 'Vender libros es bonito, pero cargando cajas cansa mucho.', ok: false, options: ['Vender libros es bonito, pero cargado cajas cansa mucho.', 'Vender libros es bonito, pero cargar cajas cansan mucho.', 'Vender libros es bonito, pero cargar cajas cansa mucho.'], answer: 2, why: 'Como sujeto de la frase se usa el nombre de la acción.' },
+            { sentence: 'Marina está sentando detrás del mostrador.', ok: false, options: ['Marina está sentada detrás del mostrador.', 'Marina está sentado detrás del mostrador.', 'Marina es sentada detrás del mostrador.'], answer: 0, why: 'Para una postura se usa una forma que concuerda con la persona.' },
+            { sentence: 'Acabamos de recibir un pedido de cómics.', ok: true, why: 'Correcto: algo muy reciente con infinitivo.' },
+            { sentence: 'La puerta de atrás está abierto desde esta mañana.', ok: false, options: ['La puerta de atrás está abriendo desde esta mañana.', 'La puerta de atrás está abiertas desde esta mañana.', 'La puerta de atrás está abierta desde esta mañana.'], answer: 2, why: 'El estado concuerda con «puerta».' },
+          ] },
+        ] },
       ],
     },
     {

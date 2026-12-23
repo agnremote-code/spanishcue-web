@@ -59,7 +59,9 @@ export type VisualKey = 'time-compare' | 'barrio-mission' | 'noun-workbench' | '
 export type ArtKey = 'calendar-start' | 'duration-clock' | 'past-trip';
 
 /** A step may change the mascot's pose and line; otherwise the section's are used. */
-export type LiveStep = { title: string; blocks: Block[]; mascot?: string; coach?: string };
+/** How hard a practice step is; practice goes from easy to hard. */
+export type StepLevel = 'easy' | 'medium' | 'hard';
+export type LiveStep = { title: string; blocks: Block[]; mascot?: string; coach?: string; level?: StepLevel };
 export type LiveStage = { id: string; label: string; icon: string; title: string; coach: string; mascot: string; steps: LiveStep[] };
 export type LiveLesson = {
   id: number;

@@ -265,6 +265,38 @@ export const lesson: LiveLesson = {
             { prompt: 'Había mucha niebla. Cancelaron el vuelo.', instruction: 'Usa «tanta… que».', accept: ['Había tanta niebla que cancelaron el vuelo'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mira la palabra que viene justo al lado.', blocks: [
+          { kind: 'choice', title: '¿Tan, tanto o así que? · Tan, tanto or así que?', items: [
+            { prompt: 'La charla fue ___ interesante que nadie miró el móvil.', options: ['tanto', 'tan', 'tanta'], answer: 1, why: 'La palabra siguiente es un adjetivo: la forma no cambia.', en: 'The talk was so interesting that nobody looked at their phone.' },
+            { prompt: 'Hacía ___ calor que cerramos el taller a mediodía.', options: ['tan', 'tanta', 'tanto'], answer: 2, why: '«Calor» es un nombre masculino en singular.', en: 'It was so hot that we closed the workshop at midday.' },
+            { prompt: 'Mi jefa habló ___ que la reunión acabó a las ocho.', options: ['tanto', 'tan', 'tantas'], answer: 0, why: 'La intensidad está en el verbo: la forma no cambia.', en: 'My boss talked so much that the meeting ended at eight.' },
+            { prompt: 'El tren se retrasó, ___ perdimos el enlace.', options: ['porque', 'así que', 'para que'], answer: 1, why: 'Tras la coma aparece el resultado de un hecho.', en: 'The train was delayed, so we missed the connection.' },
+            { prompt: 'Había ___ cola en el banco que volví otro día.', options: ['tanto', 'tan', 'tanta'], answer: 2, why: '«Cola» es femenino singular y aquí indica cantidad.', en: 'There was such a queue at the bank that I came back another day.' },
+            { prompt: 'Recibió ___ regalos que no sabía dónde ponerlos.', options: ['tantos', 'tantas', 'tan'], answer: 0, why: 'Delante de un nombre masculino plural hay concordancia.', en: 'She got so many presents that she didn\'t know where to put them.' },
+            { prompt: 'Cocinaste ___ bien que todos pidieron la receta.', options: ['tanto', 'tan', 'tantos'], answer: 1, why: '«Bien» es un adverbio: indica una manera.', en: 'You cooked so well that everyone asked for the recipe.' },
+            { prompt: 'Apagaron la calefacción ___ hacía demasiado calor.', options: ['así que', 'tan que', 'porque'], answer: 2, why: 'Lo que sigue explica la razón, no el resultado.', en: 'They turned off the heating because it was too hot.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Dos ideas, una sola frase.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'El piso era ___ oscuro ___ encendíamos la luz a mediodía. (tan… que)', instruction: 'Escribe la frase completa.', accept: ['El piso era tan oscuro que encendíamos la luz a mediodía'] },
+            { prompt: 'Mis vecinos hacen ___ ruido ___ no puedo concentrarme. (tanto… que)', instruction: 'Escribe la frase completa con la forma correcta de «tanto».', accept: ['Mis vecinos hacen tanto ruido que no puedo concentrarme'] },
+            { prompt: 'La app tenía ___ errores ___ la borré el mismo día. (tanto… que)', instruction: 'Escribe la frase completa con la forma correcta de «tanto».', accept: ['La app tenía tantos errores que la borré el mismo día'] },
+            { prompt: 'Nos reímos ___ ___ nos pidieron silencio en la biblioteca. (tanto… que)', instruction: 'Escribe la frase completa.', accept: ['Nos reímos tanto que nos pidieron silencio en la biblioteca'] },
+            { prompt: 'El proveedor no contestó, ___ tuvimos que buscar otro cuando ya era tarde. (consecuencia)', instruction: 'Escribe la frase completa.', accept: ['El proveedor no contestó así que tuvimos que buscar otro cuando ya era tarde', 'El proveedor no contestó de modo que tuvimos que buscar otro cuando ya era tarde'] },
+            { prompt: 'Trabajó ___ horas seguidas ___ se quedó dormida en el autobús. (tanto… que)', instruction: 'Escribe la frase completa con la forma correcta de «tanto».', accept: ['Trabajó tantas horas seguidas que se quedó dormida en el autobús'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Algunas frases están bien. Lee con calma.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Explicó el problema tan claramente que todos lo entendimos.', ok: true, why: 'Correcta: «tan» delante de un adverbio.' },
+            { sentence: 'El examen era tanto difícil que dejé dos preguntas en blanco.', ok: false, options: ['El examen era tan difícil que dejé dos preguntas en blanco.', 'El examen era tanta difícil que dejé dos preguntas en blanco.', 'El examen era así difícil que dejé dos preguntas en blanco.'], answer: 0, why: '«Difícil» es un adjetivo: se intensifica con la forma corta.' },
+            { sentence: 'Teníamos tantos hambre que pedimos dos pizzas.', ok: false, options: ['Teníamos tan hambre que pedimos dos pizzas.', 'Teníamos tanta hambre que pedimos dos pizzas.', 'Teníamos tantas hambre que pedimos dos pizzas.'], answer: 1, why: '«Hambre» es femenino, aunque en singular lleve «el».' },
+            { sentence: 'Se me rompió el despertador, porque llegué tarde a la entrevista.', ok: false, options: ['Se me rompió el despertador, para que llegué tarde a la entrevista.', 'Se me rompió el despertador, tanto que llegué tarde a la entrevista.', 'Se me rompió el despertador, así que llegué tarde a la entrevista.'], answer: 2, why: 'La segunda parte es el resultado, no la razón.' },
+            { sentence: 'Estas maletas pesan tantas que no puedo subirlas.', ok: false, options: ['Estas maletas pesan tanto que no puedo subirlas.', 'Estas maletas pesan tan que no puedo subirlas.', 'Estas maletas pesan tantos que no puedo subirlas.'], answer: 0, why: 'Después de un verbo la forma no concuerda con el sujeto.' },
+            { sentence: 'Había tan poca luz que no pudimos leer el menú.', ok: true, why: 'Correcta: «tan» acompaña a «poca», que describe cuánta luz había.' },
+          ] },
+        ] },
       ],
     },
     {

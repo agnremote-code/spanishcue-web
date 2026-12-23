@@ -395,6 +395,38 @@ export const lesson: LiveLesson = {
             { text: 'ustedes', answer: 'plural', why: 'Ustedes = you all.' },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Piensa: ¿quién es o cómo está?', blocks: [
+          { kind: 'choice', title: '¿Soy, estoy o es?', items: [
+            { prompt: 'Yo ___ la nieta de Rosa.', options: ['soy', 'estoy', 'es'], answer: 0, why: 'Con «yo»: hablas de tu identidad.' },
+            { prompt: 'Hoy mi abuelo ___ cansado.', options: ['es', 'está', 'estoy'], answer: 1, why: 'Es él, y habla de un estado de hoy.' },
+            { prompt: '¿Tú ___ de Sídney?', options: ['estás', 'soy', 'eres'], answer: 2, why: 'Con «tú»: preguntas de dónde.' },
+            { prompt: 'Nosotros ___ en el parque.', options: ['somos', 'estamos', 'están'], answer: 1, why: 'Es un lugar, con «nosotros».' },
+            { prompt: 'Mi mamá ___ médica.', options: ['está', 'soy', 'es'], answer: 2, why: 'Habla de una profesión, con «ella».' },
+            { prompt: 'Abuela, ¿___ feliz hoy?', options: ['estás', 'eres', 'estoy'], answer: 0, why: 'Preguntas cómo se siente tu abuela hoy.' },
+            { prompt: 'Mis primos ___ en Córdoba.', options: ['son', 'están', 'está'], answer: 1, why: 'Es un lugar y son ellos.' },
+            { prompt: 'Vos ___ muy simpático, abuelo.', options: ['estoy', 'es', 'sos'], answer: 2, why: 'La forma de Argentina para «tú»: habla de cómo es él siempre.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe toda la oración.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Yo ___ estudiante. (ser)', instruction: 'Escribe la oración completa.', accept: ['Soy estudiante', 'Yo soy estudiante'] },
+            { prompt: 'Mi abuela ___ en el jardín. (estar)', instruction: 'Escribe la oración completa.', accept: ['Mi abuela está en el jardín'] },
+            { prompt: 'Mis abuelos ___ muy felices. (estar)', instruction: 'Escribe la oración completa.', accept: ['Mis abuelos están muy felices'] },
+            { prompt: 'Hola, ___ Max y ___ de Australia. (ser, yo)', instruction: 'Escribe la oración completa.', accept: ['Hola soy Max y soy de Australia', 'Hola yo soy Max y soy de Australia', 'Hola soy Max y yo soy de Australia', 'Hola yo soy Max y yo soy de Australia'] },
+            { prompt: 'Hoy ___ en casa porque ___ cansada. (estar, yo)', instruction: 'Escribe la oración completa.', accept: ['Hoy estoy en casa porque estoy cansada', 'Hoy yo estoy en casa porque estoy cansada'] },
+            { prompt: 'Tú ___ de la familia y ___ en casa. (ser, estar)', instruction: 'Escribe la oración completa.', accept: ['Tú eres de la familia y estás en casa', 'Eres de la familia y estás en casa'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Algunas están bien. Lee despacio.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Yo es Alex.', ok: false, options: ['Yo estoy Alex.', 'Yo soy Alex.', 'Yo eres Alex.'], answer: 1, why: 'Con «yo» y tu nombre hay otra forma.' },
+            { sentence: 'El abuelo está en el sofá.', ok: true, why: 'Correcta: un lugar.' },
+            { sentence: 'Mi papá y yo somos en la cocina.', ok: false, options: ['Mi papá y yo estamos en la cocina.', 'Mi papá y yo están en la cocina.', 'Mi papá y yo estoy en la cocina.'], answer: 0, why: 'Habla de un lugar, con «nosotros».' },
+            { sentence: 'Ustedes están de Argentina, ¿no?', ok: false, options: ['Ustedes eres de Argentina, ¿no?', 'Ustedes somos de Argentina, ¿no?', 'Ustedes son de Argentina, ¿no?'], answer: 2, why: 'Origen: se usa el otro verbo, con «ustedes».' },
+            { sentence: 'Abuela, hoy estoy muy feliz.', ok: true, why: 'Correcta: un estado de hoy.' },
+            { sentence: 'Mi abuelo es bien, gracias.', ok: false, options: ['Mi abuelo está bien, gracias.', 'Mi abuelo estás bien, gracias.', 'Mi abuelo soy bien, gracias.'], answer: 0, why: 'Con «bien» hablas de cómo se siente él.' },
+          ] },
+        ] },
       ],
     },
     {

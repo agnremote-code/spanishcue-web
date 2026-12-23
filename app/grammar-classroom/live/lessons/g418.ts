@@ -258,6 +258,38 @@ export const lesson: LiveLesson = {
             { prompt: 'Elena a Daniel: «Llámame a las cinco».', instruction: 'Daniel lo cuenta: «Elena me pidió que…». (Daniel reports it.)', accept: ['Elena me pidió que la llamara a las cinco.', 'Elena me pidió que a las cinco la llamara.'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Dijo, preguntó o pidió?', blocks: [
+          { kind: 'choice', title: 'Contar lo que otros dijeron', items: [
+            { prompt: 'Ayer una clienta escribió: «Tengo alergia al marisco». Dijo que ___ alergia al marisco.', options: ['tendría', 'tuviera', 'tenía'], answer: 2, why: 'Era una información en presente y la cuentas después, desde el pasado.' },
+            { prompt: 'El taxista avisó: «He dejado las maletas en recepción». Avisó de que las ___ allí.', options: ['había dejado', 'dejaría', 'dejara'], answer: 0, why: 'Dejar las maletas fue anterior al momento del aviso.' },
+            { prompt: 'La aerolínea anunció: «El vuelo saldrá a las nueve». Anunció que ___ a las nueve.', options: ['salía ya', 'había salido', 'saldría'], answer: 2, why: 'En el momento del anuncio, la salida era futura.' },
+            { prompt: 'Javier: «¿Hay farmacia cerca del hotel?». Javier preguntó ___ había una farmacia cerca.', options: ['qué', 'si', 'cuál'], answer: 1, why: 'La pregunta original es cerrada: se contesta afirmando o negando.' },
+            { prompt: 'Clara: «Mándeme la factura». Clara me pidió que le ___ la factura.', options: ['mandaba', 'mandaría', 'mandara'], answer: 2, why: 'Es una petición pasada: detrás va la forma para peticiones.' },
+            { prompt: 'Hugo: «¿Cuántas personas son?». Hugo quiso saber ___ personas éramos.', options: ['cuántas', 'si', 'que cuántos'], answer: 0, why: 'La pregunta original tiene una palabra interrogativa que concuerda con «personas».' },
+            { prompt: 'Rocío, en Lima, cuenta una llamada desde Cusco. Clara: «Aquí llueve mucho». Dijo que ___ llovía mucho.', options: ['aquí mismo', 'allí', 'acá conmigo'], answer: 1, why: 'El lugar de quien habló no es el lugar donde ahora se cuenta.' },
+            { prompt: 'Elena, el lunes: «Voy a llamar al hotel». Elena dijo que ___ llamar al hotel.', options: ['fuera a', 'iba a', 'va ir a'], answer: 1, why: 'Es un plan contado en pasado: cambia solo el verbo de movimiento.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Cambia tiempo, persona y lugar.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Dijo que no ___ (encontrar) ___ pasaporte.', instruction: 'Un turista dijo: «No encuentro mi pasaporte». Escribe la frase completa.', accept: ['Dijo que no encontraba su pasaporte.'] },
+            { prompt: 'La guía aseguró que ya ___ (avisar) al conductor.', instruction: 'La guía dijo: «Ya he avisado al conductor». Escribe la frase completa.', accept: ['La guía aseguró que ya había avisado al conductor.'] },
+            { prompt: 'Javier nos contó que ___ (volver) a Lima el domingo.', instruction: 'Javier dijo: «Volveremos a Lima el domingo». Escribe la frase completa.', accept: ['Javier nos contó que volverían a Lima el domingo.', 'Javier nos contó que ellos volverían a Lima el domingo.'] },
+            { prompt: 'Clara preguntó ___ (hora) salía el tren.', instruction: 'Clara preguntó: «¿A qué hora sale el tren a Machu Picchu?». Escribe la frase completa.', accept: ['Clara preguntó a qué hora salía el tren a Machu Picchu.', 'Clara preguntó a qué hora salía el tren.'] },
+            { prompt: 'Elena le pidió a Rocío que ___ (venir) temprano el jueves.', instruction: 'Elena dijo a Rocío: «Ven temprano el jueves». Escribe la frase completa.', accept: ['Elena le pidió a Rocío que viniera temprano el jueves.', 'Elena le pidió a Rocío que viniese temprano el jueves.'] },
+            { prompt: 'Me dijo que ___ (hacer) el cambio ese día porque ___ (viajar) pronto.', instruction: 'Un cliente me dijo: «Haga el cambio hoy, porque viajo pronto». Escribe la frase completa.', accept: ['Me dijo que hiciera el cambio ese día porque viajaba pronto.', 'Me dijo que hiciese el cambio ese día porque viajaba pronto.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Mira el verbo después de «que».', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'La pareja dijo que el hotel les había encantado.', ok: true, why: 'Correcto: la experiencia es anterior al momento en que hablaron.' },
+            { sentence: 'El señor Ramos preguntó que si podemos devolverle el dinero ayer.', ok: false, options: ['El señor Ramos preguntó ayer qué podíamos devolverle el dinero.', 'El señor Ramos preguntó ayer si podíamos devolverle el dinero.', 'El señor Ramos preguntó ayer si podremos devolverle el dinero.'], answer: 1, why: 'El verbo de la pregunta tiene que retroceder en el tiempo, igual que la introducción.' },
+            { sentence: 'Clara me pidió que le busco otro vuelo.', ok: false, options: ['Clara me pidió que le buscaba otro vuelo.', 'Clara me pidió que le buscaré otro vuelo.', 'Clara me pidió que le buscara otro vuelo.'], answer: 2, why: 'Detrás de una petición pasada no puede ir un presente de indicativo.' },
+            { sentence: 'Una clienta quiso saber dónde estaba la parada del autobús.', ok: true, why: 'Correcto: pregunta indirecta con tilde y verbo en pasado.' },
+            { sentence: 'Javier dijo que mi mujer se sentía mal.', ok: false, options: ['Javier dijo que tu mujer me sentía mal.', 'Javier dijo que su mujer se sentía mal.', 'Javier dijo que mi mujer me sentía mal.'], answer: 1, why: 'Al contar las palabras de otra persona, cambia el posesivo.' },
+            { sentence: 'La oficina de turismo informó de que el museo cerraría los lunes.', ok: true, why: 'Correcto: el cierre se anunciaba para más adelante.' },
+          ] },
+        ] },
       ],
     },
     {

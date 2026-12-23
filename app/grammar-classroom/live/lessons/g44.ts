@@ -237,6 +237,38 @@ export const lesson: LiveLesson = {
             { prompt: 'Ana habla con Luis sobre su casa. (La casa es de Luis.)', instruction: 'Aclara el dueño con «de + persona».', accept: ['Ana habla con Luis sobre la casa de Luis', 'Ana habla con Luis sobre la casa de él'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Quién es el dueño?', blocks: [
+          { kind: 'choice', title: '¿De quién es?', items: [
+            { prompt: 'Soy Julia. ___ hermano vive en Lima.', options: ['Mi', 'Mis', 'Tu'], answer: 0, why: 'Habla de una persona de su familia y es una sola.' },
+            { prompt: 'Pablo, ¿son estas ___ gafas?', options: ['tu', 'su', 'tus'], answer: 2, why: 'Hablas con un amigo y la cosa es plural.' },
+            { prompt: 'Elena y yo tenemos una hija. ___ hija tiene tres años.', options: ['Nuestra', 'Nuestro', 'Nuestras'], answer: 0, why: 'Los dueños somos dos y la persona es femenina, una sola.' },
+            { prompt: 'Luis vive con ___ padres.', options: ['su', 'mis', 'sus'], answer: 2, why: 'El dueño es él y la cosa es plural.' },
+            { prompt: 'Señora López, ¿es este ___ bolso?', options: ['tu', 'su', 'mi'], answer: 1, why: 'La tratas de usted.' },
+            { prompt: 'Tenemos dos coches. ___ coches son viejos.', options: ['Nuestro', 'Nuestras', 'Nuestros'], answer: 2, why: 'La cosa es masculina y plural.' },
+            { prompt: 'Yo trabajo en casa. ___ oficina es pequeña.', options: ['Mi', 'Mis', 'Su'], answer: 0, why: 'La dueña es quien habla y hay una sola cosa.' },
+            { prompt: 'Tienes un perro precioso. ¿Cómo se llama ___ perro?', options: ['tus', 'tu', 'mi'], answer: 1, why: 'Preguntas por la mascota de la persona con quien conversas, sin usted.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Persona primero, cosa después.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Yo tengo una maleta. ___ (de mí) maleta es negra.', instruction: 'Escribe las dos frases.', accept: ['Yo tengo una maleta. Mi maleta es negra', 'Tengo una maleta. Mi maleta es negra'] },
+            { prompt: '___ (de nosotros) plantas están en el balcón.', instruction: 'Contexto: Ana y yo tenemos unas plantas. Escribe la frase completa.', accept: ['Nuestras plantas están en el balcón'] },
+            { prompt: '___ (de ella) hijos estudian en Madrid.', instruction: 'Contexto: Marta tiene dos hijos. Escribe la frase completa.', accept: ['Sus hijos estudian en Madrid'] },
+            { prompt: '¿Dónde están ___ (de ti) llaves y ___ (de ti) teléfono?', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['¿Dónde están tus llaves y tu teléfono?'] },
+            { prompt: 'Es el coche ___ (de + Elena).', instruction: 'Escribe la frase completa con «de + persona».', accept: ['Es el coche de Elena'] },
+            { prompt: 'Nosotros vivimos aquí y ___ (de nosotros) vecinos son muy simpáticos.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Nosotros vivimos aquí y nuestros vecinos son muy simpáticos', 'Vivimos aquí y nuestros vecinos son muy simpáticos'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Mira el número y el género de la cosa.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Mi abuela y mi abuelo viven en su casa.', ok: true, why: 'Correcto: dos personas y una casa.' },
+            { sentence: 'Tus hermana se llama Rosa.', ok: false, options: ['Tu hermana se llama Rosa.', 'Ti hermana se llama Rosa.', 'Tus hermanas se llama Rosa.'], answer: 0, why: 'Hay una sola persona en la frase: mira el número.' },
+            { sentence: 'Nuestro profesora es de Chile.', ok: false, options: ['Nuestros profesora es de Chile.', 'Nuestra profesora es de Chile.', 'Nuestras profesora es de Chile.'], answer: 1, why: 'Este posesivo cambia con el género de la persona.' },
+            { sentence: 'Sergio tiene sus documentos en la mesa.', ok: true, why: 'Correcto: la cosa es plural.' },
+            { sentence: 'Mis amigos viven con sus madre.', ok: false, options: ['Mis amigos viven con mi madres.', 'Mis amigos viven con suyo madre.', 'Mis amigos viven con su madre.'], answer: 2, why: 'El número depende de la cosa, no de los dueños.' },
+            { sentence: 'Julia, ¿es esta su carpeta? (la carpeta de Julia, que es tu amiga)', ok: false, options: ['Julia, ¿es esta tus carpeta?', 'Julia, ¿es esta tu carpeta?', 'Julia, ¿es esta ti carpeta?'], answer: 1, why: 'Con una amiga se usa el trato informal, también en el posesivo.' },
+          ] },
+        ] },
       ],
     },
     {

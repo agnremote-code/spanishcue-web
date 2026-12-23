@@ -440,6 +440,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno hace de vendedor: pone precio a tres objetos de la mesa (uno con céntimos) y tú preguntas «¿Cuánto cuesta?» y pagas con un billete; tu alumno dice el cambio.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mira si el nombre es masculino o femenino.', blocks: [
+          { kind: 'choice', title: 'Números y precios', items: [
+            { prompt: 'En la biblioteca del colegio hay ___ sillas. (300)', options: ['trescientas', 'trescientos', 'tres cientas'], answer: 0, why: 'El nombre es femenino.' },
+            { prompt: 'Marta pide ___ cafés para la oficina. (16)', options: ['diez y seis', 'dieciséis', 'diez seis'], answer: 1, why: 'Entre 16 y 19 va en una palabra y con tilde.' },
+            { prompt: 'Javier vende ___ libros en una mañana. (41)', options: ['cuarenta y uno', 'cuarenta y una', 'cuarenta y un'], answer: 2, why: 'El nombre es masculino y va detrás.' },
+            { prompt: 'El colegio está en la calle Mayor, número ___. (100)', options: ['cien', 'ciento', 'cienta'], answer: 0, why: 'No sigue ningún otro número.' },
+            { prompt: 'La pulsera cuesta ___ euro. (1)', options: ['uno', 'un', 'una'], answer: 1, why: 'El nombre que sigue es masculino.' },
+            { prompt: 'En el mercado hay ___ camisetas. (700)', options: ['sietecientas', 'setecientos', 'setecientas'], answer: 2, why: 'Esta centena es irregular y el nombre es femenino.' },
+            { prompt: 'La campaña quiere juntar ___ euros. (2.000)', options: ['dos mil', 'dos miles', 'dos millones'], answer: 0, why: 'Esta unidad no tiene plural.' },
+            { prompt: 'El lápiz de la feria cuesta ___. (0,35 €)', options: ['treinta y cinco céntimos', 'treinta y cinco euros', 'trescientos céntimos'], answer: 0, why: 'Es menos de un euro.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase entera con el número en letras.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'En la fiesta del colegio hay ___ sillas y faltan diez. (26, en letras)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['En la fiesta del colegio hay veintiséis sillas y faltan diez.'] },
+            { prompt: 'Marta paga ___ euros por el desayuno de la oficina. (31)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Marta paga treinta y un euros por el desayuno de la oficina.'] },
+            { prompt: 'Para la biblioteca necesitamos ___ páginas nuevas. (501)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Para la biblioteca necesitamos quinientas una páginas nuevas.'] },
+            { prompt: 'Mi ciudad tiene ___ habitantes y sigue creciendo. (3.000.000)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Mi ciudad tiene tres millones de habitantes y sigue creciendo.'] },
+            { prompt: 'El mercado abre ___ días al año, cada sábado y algún festivo. (59)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El mercado abre cincuenta y nueve días al año, cada sábado y algún festivo.'] },
+            { prompt: 'Javier cuenta el dinero: hay ___ euros en la caja. (915)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Javier cuenta el dinero: hay novecientos quince euros en la caja.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Cuidado con «cien», «ciento» y «un».', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'El bocadillo cuesta tres euros con cincuenta.', ok: true, why: 'Primero los euros y después la parte decimal con «con».' },
+            { sentence: 'En la mesa hay veintiún pulseras.', ok: false, options: ['En la mesa hay veintiuna pulseras.', 'En la mesa hay veintiuno pulseras.', 'En la mesa hay veinte una pulseras.'], answer: 0, why: 'El nombre que sigue es femenino.' },
+            { sentence: 'La entrada cuesta ciento euros.', ok: false, options: ['La entrada cuesta un ciento euros.', 'La entrada cuesta cien euros.', 'La entrada cuesta cienta euros.'], answer: 1, why: 'Justo delante del nombre se acorta.' },
+            { sentence: 'Tenemos doscientas entradas para la rifa.', ok: true, why: 'La centena concuerda con «entradas», femenino.' },
+            { sentence: 'El premio es un viaje de un mil euros.', ok: false, options: ['El premio es un viaje de mil euros.', 'El premio es un viaje de uno mil euros.', 'El premio es un viaje de unos miles euros.'], answer: 0, why: 'Delante de esta palabra no va ningún artículo numeral.' },
+            { sentence: 'Hay quinientos y veinte alumnos en el colegio.', ok: false, options: ['Hay cinco cientos veinte alumnos en el colegio.', 'Hay quinientos veinte alumnos en el colegio.', 'Hay quinientas veinte alumnos en el colegio.'], answer: 1, why: 'Entre las centenas y las decenas no se pone conjunción.' },
+          ] },
+        ] },
       ],
     },
     {

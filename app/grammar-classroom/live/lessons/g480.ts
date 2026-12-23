@@ -271,6 +271,38 @@ export const lesson: LiveLesson = {
             { prompt: 'Me olvidé de que hoy era festivo.', instruction: 'Usa «se me olvidó». (Use «se me olvidó».)', accept: ['Se me olvidó que hoy era festivo.'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Haz la prueba de «eso».', blocks: [
+          { kind: 'choice', title: '¿«De» o sin «de»? · With or without “de”?', items: [
+            { prompt: 'La directora informó ___ la sala cerrará por obras en agosto.', options: ['a que', 'de que', 'que si'], answer: 1, why: 'Con «informar» la oración no va sola: piensa en informar sobre algo.', en: 'The director reported that the room will close for works in August.' },
+            { prompt: 'Los vecinos opinan ___ la biblioteca debería abrir los domingos.', options: ['que', 'de que', 'en que'], answer: 0, why: 'Opinar eso: no hace falta nada delante del nexo.', en: 'The neighbours think the library should open on Sundays.' },
+            { prompt: 'Teresa insistió ___ los libros se devolvieran a tiempo.', options: ['de que', 'que', 'en que'], answer: 2, why: '«Insistir» pide su propia preposición: prueba con «eso».', en: 'Teresa insisted that books be returned on time.' },
+            { prompt: 'Tengo la impresión ___ este año han venido más niños.', options: ['que', 'de que', 'en que'], answer: 1, why: 'El sustantivo pide su preposición ante la oración.', en: 'I have the impression that more children have come this year.' },
+            { prompt: 'No es cierto ___ la alcaldía haya retirado el apoyo.', options: ['de que', 'en que', 'que'], answer: 2, why: 'La oración es el sujeto de «es cierto».', en: 'It isn’t true that the town hall has withdrawn its support.' },
+            { prompt: 'Óscar confía ___ la entrevista tendrá muchos lectores.', options: ['en que', 'de que', 'a que'], answer: 0, why: '«Confiar» pide su propia preposición: prueba con «eso».', en: 'Óscar trusts that the interview will have many readers.' },
+            { prompt: 'Me di cuenta ___ había citado mal la cifra.', options: ['que', 'en que', 'de que'], answer: 2, why: '«Darse cuenta» exige preposición: prueba con «eso».', en: 'I realised I had quoted the figure wrongly.' },
+            { prompt: 'Antes ___ se publique, quiero revisar el pie de foto.', options: ['que', 'de que', 'a que'], answer: 1, why: 'La locución temporal conserva su preposición.', en: 'Before it is published, I want to check the photo caption.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Decide si el verbo pide preposición.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Daniela se acordó ___ (nexo) había prometido enviar el texto antes de las seis.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Daniela se acordó de que había prometido enviar el texto antes de las seis'] },
+            { prompt: 'Lucía considera ___ (nexo) el titular debe cambiar, aunque no está segura ___ (nexo) sea urgente.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Lucía considera que el titular debe cambiar, aunque no está segura de que sea urgente'] },
+            { prompt: 'La noticia ___ (nexo) el local podría cerrar ha hecho ___ (nexo) los voluntarios se organicen.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La noticia de que el local podría cerrar ha hecho que los voluntarios se organicen'] },
+            { prompt: 'Me preocupa ___ (nexo) nadie se haya dado cuenta ___ (nexo) falta una firma.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Me preocupa que nadie se haya dado cuenta de que falta una firma'] },
+            { prompt: 'Teresa está convencida ___ (nexo) los niños leerán más si nadie les obliga ___ (preposición) hacerlo.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Teresa está convencida de que los niños leerán más si nadie les obliga a hacerlo'] },
+            { prompt: 'No me cabe la menor duda ___ (nexo) Óscar pensó ___ (nexo) el artículo ya estaba corregido.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No me cabe la menor duda de que Óscar pensó que el artículo ya estaba corregido'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Revisa la voz del medio, no las citas.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'El problema es que nadie guarda las actas.', ok: true, why: 'Correcta: detrás de «ser» la oración no lleva preposición.' },
+            { sentence: 'La redacción teme de que el archivo se haya perdido.', ok: false, options: ['La redacción teme de que el archivo se ha perdido.', 'La redacción teme que el archivo se haya perdido.', 'La redacción teme a que el archivo se haya perdido.'], answer: 1, why: 'Prueba con «eso»: se teme eso.' },
+            { sentence: 'Teresa se queja que los fondos llegan tarde.', ok: false, options: ['Teresa se queja en que los fondos llegan tarde.', 'Teresa se queja a que los fondos llegan tarde.', 'Teresa se queja de que los fondos llegan tarde.'], answer: 2, why: '«Quejarse» exige preposición: prueba con «eso».' },
+            { sentence: 'Me alegro de que la entrevista haya salido bien.', ok: true, why: 'Correcta: alegrarse de algo.' },
+            { sentence: 'Lo más probable es de que la junta se reúna el jueves.', ok: false, options: ['Lo más probable es que la junta se reúna el jueves.', 'Lo más probable es que la junta se reúne el jueves.', 'Lo más probable es en que la junta se reúna el jueves.'], answer: 0, why: 'El atributo no necesita preposición delante del nexo.' },
+            { sentence: 'Los voluntarios no se han percatado que la puerta quedó abierta.', ok: false, options: ['Los voluntarios no se han percatado en que la puerta quedó abierta.', 'Los voluntarios no se han percatado a que la puerta quedó abierta.', 'Los voluntarios no se han percatado de que la puerta quedó abierta.'], answer: 2, why: 'Es un verbo pronominal con su propio régimen: «percatarse» exige preposición.' },
+          ] },
+        ] },
       ],
     },
     {

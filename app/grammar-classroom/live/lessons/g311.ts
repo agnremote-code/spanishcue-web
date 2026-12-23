@@ -252,6 +252,38 @@ export const lesson: LiveLesson = {
             { prompt: 'I am a nurse. I am from Spain.', instruction: 'Escribe en español. Eres una mujer. (nurse = enfermera)', accept: ['Soy enfermera. Soy de España', 'Yo soy enfermera. Soy de España', 'Soy enfermera y soy de España', 'Yo soy enfermera y soy de España', 'Soy enfermera. Soy española', 'Soy enfermera y soy española', 'Yo soy enfermera. Soy española'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Quién es el sujeto?', blocks: [
+          { kind: 'choice', title: '¿Soy, eres, es, somos o son?', items: [
+            { prompt: 'Mis vecinos ___ de Perú.', options: ['es', 'son', 'somos'], answer: 1, why: 'Hablas de varias personas y no estás tú.' },
+            { prompt: 'Laura y tú ___ arquitectos, ¿verdad?', options: ['son de', 'somos', 'sois'], answer: 2, why: 'Vosotros: hablas con dos personas en España.' },
+            { prompt: 'Señor Vidal, ¿___ usted el nuevo director?', options: ['eres', 'es', 'son'], answer: 1, why: 'Con «usted» se usa la forma de él.' },
+            { prompt: 'Mi mejor amigo y yo ___ muy tranquilos.', options: ['son', 'soy', 'somos'], answer: 2, why: 'El grupo me incluye a mí.' },
+            { prompt: 'Yo ___ camarero en un hotel.', options: ['soy', 'es', 'estoy'], answer: 0, why: 'Es mi profesión y el sujeto: yo.' },
+            { prompt: 'La fotógrafa es ___.', options: ['alemán', 'alemana', 'alemanes'], answer: 1, why: 'Es una mujer: la nacionalidad concuerda y pierde la tilde.' },
+            { prompt: 'Rosa ___ enfermera y su marido es cocinero.', options: ['eres', 'es', 'son'], answer: 1, why: 'Una persona de la que hablas.' },
+            { prompt: 'Tus primos, ¿___ canadienses?', options: ['son', 'es', 'eres'], answer: 0, why: 'Preguntas por varias personas.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Presenta a la persona completa.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Yo ___ estudiante de enfermería. (ser)', instruction: 'Escribe la frase completa.', accept: ['Soy estudiante de enfermería', 'Yo soy estudiante de enfermería'] },
+            { prompt: 'Nosotras ___ de Argentina. (ser)', instruction: 'Escribe la frase completa.', accept: ['Nosotras somos de Argentina', 'Somos de Argentina'] },
+            { prompt: 'Mi profesora ___. (ser, español)', instruction: 'Escribe la frase completa con la nacionalidad.', accept: ['Mi profesora es española'] },
+            { prompt: 'Carlos ___ un cocinero muy bueno. (ser)', instruction: 'Escribe la frase completa.', accept: ['Carlos es un cocinero muy bueno'] },
+            { prompt: 'Ellas ___ abogadas y ___ de Brasil. (ser, ser)', instruction: 'Escribe la frase completa.', accept: ['Ellas son abogadas y son de Brasil', 'Son abogadas y son de Brasil'] },
+            { prompt: '¿Tú ___ profesor o ___ estudiante? (ser, ser)', instruction: 'Escribe la pregunta completa.', accept: ['Tú eres profesor o eres estudiante', 'Eres profesor o eres estudiante', 'Tú eres profesor o estudiante', 'Eres profesor o estudiante'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Atención: país, profesión y género.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Mi padre es un taxista.', ok: false, options: ['Mi padre es una taxista.', 'Mi padre es el taxista un.', 'Mi padre es taxista.'], answer: 2, why: 'La profesión sola no lleva artículo.' },
+            { sentence: 'Somos ingenieros de Alemania.', ok: true, why: 'Correcta: nosotros + profesión y origen.' },
+            { sentence: 'La doctora Gómez y su marido es de Chile.', ok: false, options: ['La doctora Gómez y su marido son de Chile.', 'La doctora Gómez y su marido somos de Chile.', 'La doctora Gómez y su marido está de Chile.'], answer: 0, why: 'El sujeto incluye dos personas.' },
+            { sentence: 'Ana y yo son compañeras de piso.', ok: false, options: ['Ana y yo es compañeras de piso.', 'Ana y yo somos compañeras de piso.', 'Ana y yo sois compañeras de piso.'], answer: 1, why: 'Si el grupo me incluye, la forma es de nosotros.' },
+            { sentence: 'Javier está periodista en la radio.', ok: false, options: ['Javier es un periodista en la radio de.', 'Javier es periodista en la radio.', 'Javier eres periodista en la radio.'], answer: 1, why: 'La profesión forma parte de la identidad: se usa otro verbo.' },
+            { sentence: '¿Eres tú la hermana de Lucas?', ok: true, why: 'Correcta: tú + eres.' },
+          ] },
+        ] },
       ],
     },
     {

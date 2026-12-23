@@ -260,6 +260,38 @@ export const lesson: LiveLesson = {
             { prompt: 'Paquete para el universidad de Lima.', instruction: 'Una palabra tiene el artículo incorrecto. Escribe la frase bien. (One article is wrong.)', accept: ['Paquete para la universidad de Lima.'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mira el final de la palabra.', blocks: [
+          { kind: 'choice', title: '¿Qué artículo va?', items: [
+            { prompt: '___ televisión del hotel no funciona.', options: ['El', 'La', 'Los'], answer: 1, why: 'Las palabras en -sión tienen un género fijo, y es singular.' },
+            { prompt: 'Necesito ___ mapa del metro.', options: ['una', 'unas', 'un'], answer: 2, why: 'Termina en -a, pero es una palabra trampa masculina.' },
+            { prompt: 'Lávate ___ manos antes de cenar.', options: ['el', 'las', 'los'], answer: 1, why: 'Es femenino aunque termina en -o, y está en plural.' },
+            { prompt: '___ universidad está cerca de mi casa.', options: ['La', 'El', 'Un'], answer: 0, why: 'Fíjate en el final -dad.' },
+            { prompt: 'El perro bebe ___ agua fría.', options: ['la', 'el', 'los'], answer: 1, why: 'Palabra femenina que empieza con una a fuerte, en singular.' },
+            { prompt: 'Carlos tiene ___ problema con su tarjeta.', options: ['una', 'la', 'un'], answer: 2, why: 'Es de origen griego: termina en -a, pero no es femenina.' },
+            { prompt: '¿Dónde está ___ llave de la habitación?', options: ['la', 'el', 'los'], answer: 0, why: 'Termina en -e: hay que aprenderla con su género femenino.' },
+            { prompt: 'Me gusta ___ color de tu bufanda.', options: ['la', 'el', 'las'], answer: 1, why: 'Las palabras en -or suelen ser masculinas.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase con el artículo correcto.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: '___ ciudad de Valencia es muy bonita. (the)', instruction: 'Escribe la frase completa con el artículo.', accept: ['La ciudad de Valencia es muy bonita'] },
+            { prompt: 'Hoy es ___ día perfecto para caminar. (a)', instruction: 'Escribe la frase completa con el artículo.', accept: ['Hoy es un día perfecto para caminar'] },
+            { prompt: '___ moto de Ana es nueva y ___ casco también. (the)', instruction: 'Escribe la frase completa con los artículos.', accept: ['La moto de Ana es nueva y el casco también'] },
+            { prompt: '___ agua del río está fría, pero ___ playa es preciosa. (the)', instruction: 'Escribe la frase completa con los artículos.', accept: ['El agua del río está fría pero la playa es preciosa'] },
+            { prompt: 'Tengo ___ reunión en ___ aula dos. (a, the)', instruction: 'Escribe la frase completa con los artículos.', accept: ['Tengo una reunión en el aula dos'] },
+            { prompt: '___ idioma de Brasil es el portugués y ___ capital es Brasilia. (the)', instruction: 'Escribe la frase completa con los artículos.', accept: ['El idioma de Brasil es el portugués y la capital es Brasilia'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Ojo con las palabras trampa.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Vivo en el calle Mayor.', ok: false, options: ['Vivo en la calle Mayor.', 'Vivo en un calle Mayor.', 'Vivo en los calle Mayor.'], answer: 0, why: 'Esta palabra termina en -e y es femenina.' },
+            { sentence: 'La foto de mis hijos está en el salón.', ok: true, why: 'Correcta: «foto» es femenina y «salón» es masculino.' },
+            { sentence: 'Mi hermano estudia una idioma nuevo.', ok: false, options: ['Mi hermano estudia la idioma nuevo.', 'Mi hermano estudia un idioma nuevo.', 'Mi hermano estudia unas idioma nuevo.'], answer: 1, why: 'Termina en -a, pero está en la lista de palabras masculinas.' },
+            { sentence: 'Este aula es muy pequeño.', ok: false, options: ['Este aula es muy pequeña.', 'Estos aula es muy pequeño.', 'Este aula son muy pequeña.'], answer: 0, why: 'La palabra sigue siendo femenina: mira el adjetivo.' },
+            { sentence: 'El flor del jardín es amarilla.', ok: false, options: ['Un flor del jardín es amarilla.', 'Los flor del jardín es amarilla.', 'La flor del jardín es amarilla.'], answer: 2, why: 'Termina en -or, pero es una excepción femenina.' },
+            { sentence: 'El sistema de calefacción es muy bueno.', ok: true, why: 'Correcta: «sistema» es masculino.' },
+          ] },
+        ] },
       ],
     },
     {

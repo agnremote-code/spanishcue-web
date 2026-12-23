@@ -208,6 +208,38 @@ export const lesson: LiveLesson = {
             { prompt: '¿Vienes? → Respondes que sí, con la condición «tengo tiempo».', instruction: 'Escribe la respuesta: «Sí, voy…».', accept: ['Sí, voy si tengo tiempo', 'Sí voy si tengo tiempo'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Qué haces si pasa?', blocks: [
+          { kind: 'choice', title: 'Planes con condiciones', items: [
+            { prompt: 'Si el museo ___ cerrado, vamos al parque.', options: ['estará', 'está', 'estar'], answer: 1, why: 'La condición va en presente.' },
+            { prompt: 'Si mis amigos vienen, ___ la cena en casa.', options: ['preparamos', 'preparar', 'preparado'], answer: 0, why: 'La decisión lleva un verbo conjugado en presente, en la primera persona del plural.' },
+            { prompt: 'Pedimos un taxi ___ el autobús no llega a tiempo.', options: ['que', 'cuando de', 'si'], answer: 2, why: 'Se abre una condición, sin tilde.' },
+            { prompt: '—¿Me ayudas con las cajas? —___, si es por la tarde.', options: ['No', 'Sí', 'Se'], answer: 1, why: 'Es la respuesta afirmativa.' },
+            { prompt: 'Si no ___ sueño, leo un rato.', options: ['tendré', 'tener', 'tengo'], answer: 2, why: 'Después de la condición no va el futuro.' },
+            { prompt: '___ vamos a la montaña, llevo botas.', options: ['Si', 'Que', 'De'], answer: 0, why: 'Es una condición que puede pasar o no.' },
+            { prompt: 'Si tu madre ___ tiempo, puede comer con nosotros.', options: ['tiene que ser', 'tiene', 'tendrá'], answer: 1, why: 'La condición va con el presente simple.' },
+            { prompt: 'Te mando las fotos si tú me ___ tu correo.', options: ['das a', 'darás', 'das'], answer: 2, why: 'Aunque vaya al final, la condición va en presente.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Condición y decisión en presente.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Si ___ cansados, cogemos el metro. (nosotros: estar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si estamos cansados, cogemos el metro.'] },
+            { prompt: 'Si el vuelo ___ tarde, mi padre nos espera en la cafetería. (llegar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si el vuelo llega tarde, mi padre nos espera en la cafetería.'] },
+            { prompt: 'Yo ___ una ensalada si tú traes el pan y la bebida. (hacer)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Yo hago una ensalada si tú traes el pan y la bebida.', 'Hago una ensalada si tú traes el pan y la bebida.'] },
+            { prompt: '___, si no es muy caro, y después damos un paseo. (aceptas la invitación «¿Cenamos fuera?»)', instruction: 'Escribe la respuesta completa.', accept: ['Sí, si no es muy caro, y después damos un paseo.'] },
+            { prompt: 'Si no ___ entradas en la web, las compramos en la puerta del teatro. (haber)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si no hay entradas en la web, las compramos en la puerta del teatro.'] },
+            { prompt: 'Si tú ___ pronto, puedes recoger a los niños y yo preparo la cena. (salir)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si tú sales pronto, puedes recoger a los niños y yo preparo la cena.', 'Si sales pronto, puedes recoger a los niños y yo preparo la cena.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Cuidado con si y sí.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Sí, te acompaño si salgo antes de las siete.', ok: true, why: 'Correcta: respuesta con tilde y condición sin tilde.' },
+            { sentence: 'Si nevará, no usamos el coche.', ok: false, options: ['Si nevando, no usamos el coche.', 'Si nieva, no usamos el coche.', 'Sí nieva, no usamos el coche.'], answer: 1, why: 'La condición va en presente.' },
+            { sentence: 'Si querrás, pedimos comida a domicilio.', ok: false, options: ['Si quieres, pedimos comida a domicilio.', 'Si querrías, pedimos comida a domicilio.', 'Si querer, pedimos comida a domicilio.'], answer: 0, why: 'La condición va en presente.' },
+            { sentence: 'Vamos andando si no hace demasiado calor.', ok: true, why: 'Correcta: la condición puede ir al final.' },
+            { sentence: 'Si tengo dinero, comprar ese sofá.', ok: false, options: ['Si tengo dinero, comprando ese sofá.', 'Si tendré dinero, compro ese sofá.', 'Si tengo dinero, compro ese sofá.'], answer: 2, why: 'La segunda parte necesita un verbo conjugado.' },
+            { sentence: '—¿Vienes al cine? —Sí, voy si terminaré pronto.', ok: false, options: ['—¿Vienes al cine? —Sí, voy si terminando pronto.', '—¿Vienes al cine? —Sí, voy si terminar pronto.', '—¿Vienes al cine? —Sí, voy si termino pronto.'], answer: 2, why: 'La condición no lleva futuro.' },
+          ] },
+        ] },
       ],
     },
     {

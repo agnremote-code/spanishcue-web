@@ -226,6 +226,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno dicta la lista de la compra para una cena de seis personas, con cantidades exactas.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Se puede contar? Decide antes de elegir.', blocks: [
+          { kind: 'choice', title: '¿Contable o no contable?', items: [
+            { prompt: 'Para la paella necesitamos ___ azafrán.', options: ['unos pocos', 'un poco de', 'varios'], answer: 1, why: 'La especia se mide, no se cuenta.' },
+            { prompt: 'Julián ha comprado ___ cervezas para los invitados.', options: ['bastantes', 'bastante', 'mucho'], answer: 0, why: 'El nombre es femenino plural.' },
+            { prompt: 'No queda ___ aceite; hay que bajar a la tienda.', options: ['muchos', 'mucha', 'mucho'], answer: 2, why: 'Es un líquido y el nombre es masculino singular.' },
+            { prompt: 'Sara pide ___ de queso para la tabla.', options: ['unas lonchas', 'un poco lonchas', 'mucha loncha'], answer: 0, why: 'Lo que se cuenta son las porciones, en plural.' },
+            { prompt: '¿___ invitados confirmaron?', options: ['Cuánto', 'Cuántos', 'Cuánta'], answer: 1, why: 'El nombre es masculino plural y contable.' },
+            { prompt: 'La gente del barrio ___ muy simpática.', options: ['son', 'están', 'es'], answer: 2, why: 'El sujeto, aunque nombra a muchas personas, va en singular.' },
+            { prompt: 'Necesito ___ información sobre el menú vegetariano.', options: ['muchas', 'un poco de', 'unas'], answer: 1, why: 'En español este nombre no se suele contar.' },
+            { prompt: 'De postre hay ___ fresas; no alcanzan para todos.', options: ['poca', 'poco', 'pocas'], answer: 2, why: 'Las frutas se cuentan y el nombre es femenino plural.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Frases de la cena: cantidad y concordancia.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'En la nevera no hay ___ para hacer la tortilla. (huevo, suficiente, plural)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['En la nevera no hay suficientes huevos para hacer la tortilla.'] },
+            { prompt: 'Si queda ___, hacemos un arroz con leche. (un poco de, leche)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si queda un poco de leche, hacemos un arroz con leche.'] },
+            { prompt: 'Sara me dio ___ para que la salsa quede perfecta. (dos, consejo)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Sara me dio dos consejos para que la salsa quede perfecta.'] },
+            { prompt: 'Aunque compramos ___, al final sobró la mitad. (mucho, pan)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Aunque compramos mucho pan, al final sobró la mitad.'] },
+            { prompt: '¿___ necesitas para preparar la sangría que pidió Carla? (cuánto, fruta)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['¿Cuánta fruta necesitas para preparar la sangría que pidió Carla?'] },
+            { prompt: 'Julián tiene ___ para la cena, así que compra barato. (poco, dinero)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Julián tiene poco dinero para la cena, así que compra barato.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Busca la concordancia y el artículo.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Hemos abierto tres botellas de vino y queda una.', ok: true, why: '«Tres botellas de» permite contar un líquido.' },
+            { sentence: 'Sara ha comprado muchos arroz para la cena.', ok: false, options: ['Sara ha comprado mucho arroz para la cena.', 'Sara ha comprado muchos arroces de para la cena.', 'Sara ha comprado mucha arroz para la cena.'], answer: 0, why: 'Lo que se compra no se cuenta y su nombre es masculino.' },
+            { sentence: 'La gente que viene a cenar son vegetariana.', ok: false, options: ['La gente que viene a cenar están vegetariana.', 'La gente que viene a cenar es vegetariana.', 'La gente que viene a cenar es vegetarianos.'], answer: 1, why: 'El sujeto, aunque nombra a muchas personas, va en singular.' },
+            { sentence: '¿Hay hielo en el congelador?', ok: true, why: 'No se precisa la cantidad: no hace falta artículo.' },
+            { sentence: 'Quiero un poco de galletas para el café.', ok: false, options: ['Quiero unas pocas galletas para el café.', 'Quiero un poco galletas para el café.', 'Quiero poca galletas para el café.'], answer: 0, why: 'Estas sí se pueden contar.' },
+            { sentence: 'Carla trajo un mueble nuevo y muchos informaciones sobre la tienda.', ok: false, options: ['Carla trajo un mueble nuevo y mucha información sobre la tienda.', 'Carla trajo un mueble nuevo y muchas informaciones sobre la tienda.', 'Carla trajo un mueble nuevo y mucho información sobre la tienda.'], answer: 0, why: 'Revisa el número y el género del último nombre.' },
+          ] },
+        ] },
       ],
     },
     {

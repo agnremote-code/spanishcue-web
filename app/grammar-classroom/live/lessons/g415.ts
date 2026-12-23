@@ -257,6 +257,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno da una causa real de su semana dos veces: a un amigo (con «es que» o «porque») y en un correo a su jefe o profesor (con «ya que» o «debido a»).' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mezcla todo lo que sabes.', blocks: [
+          { kind: 'choice', title: 'Causas y avisos en La Lámpara', items: [
+            { prompt: '___ las entradas ya están vendidas, mandaremos un correo a todos.', options: ['Porque', 'Como', 'A causa de'], answer: 1, why: 'La causa va al principio y lleva un verbo.' },
+            { prompt: '—¿Por qué se aplaza el estreno? —___ se ha quemado un cable.', options: ['Como', 'Porque', 'Puesto'], answer: 1, why: 'Es la respuesta directa a una pregunta con «por qué».' },
+            { prompt: 'El público esperó fuera ___ la avería.', options: ['a causa de', 'porque', 'ya que'], answer: 0, why: 'Después solo viene un nombre.' },
+            { prompt: 'Gracias ___ ayuda de Nuria, el problema de las luces ya está claro.', options: ['de la', 'por la', 'a la'], answer: 2, why: 'La expresión de causa positiva tiene una preposición fija.' },
+            { prompt: 'El ensayo acabó tarde ___ Hugo llegó a las nueve y media.', options: ['por', 'porque', 'debido a'], answer: 1, why: 'Sigue una frase completa y la causa va detrás del resultado.' },
+            { prompt: 'Hugo pide disculpas ___ interrumpir el ensayo.', options: ['porque', 'como', 'por'], answer: 2, why: 'Va seguido de un verbo sin conjugar.' },
+            { prompt: '___ usted tiene entrada para el primer día, le reservamos la misma butaca.', options: ['Puesto que', 'Por culpa de', 'Debido a'], answer: 0, why: 'Se presenta una causa conocida, de forma formal, con verbo conjugado.' },
+            { prompt: 'No ensayamos ayer ___ la tormenta: el agua entró en la sala.', options: ['gracias a', 'ya que', 'por culpa de'], answer: 2, why: 'El resultado es negativo y detrás hay un nombre.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Frases largas: mira bien cada parte.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Como el cable está viejo, ___ (tener, nosotros) que llamar al electricista.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Como el cable está viejo, tenemos que llamar al electricista'] },
+            { prompt: 'Elena canceló el ensayo general ___ (causa formal + nombre) la falta de luz.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Elena canceló el ensayo general debido a la falta de luz', 'Elena canceló el ensayo general a causa de la falta de luz', 'Elena canceló el ensayo general por la falta de luz'] },
+            { prompt: 'Perdonen el retraso; es que ___ (yo, perder) el autobús de las siete.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Perdonen el retraso; es que perdí el autobús de las siete', 'Perdonen el retraso; es que yo perdí el autobús de las siete', 'Perdonen el retraso; es que he perdido el autobús de las siete'] },
+            { prompt: 'Ya que Nuria ___ (estar) aquí, puede explicar la avería a la directora.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Ya que Nuria está aquí, puede explicar la avería a la directora'] },
+            { prompt: 'El señor Ibarra está contento ___ (causa + frase) le han cambiado la entrada sin pagar más.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El señor Ibarra está contento porque le han cambiado la entrada sin pagar más', 'El señor Ibarra está contento ya que le han cambiado la entrada sin pagar más', 'El señor Ibarra está contento, puesto que le han cambiado la entrada sin pagar más'] },
+            { prompt: '___ (causa positiva) los vecinos, el teatro consiguió dos focos nuevos.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Gracias a los vecinos, el teatro consiguió dos focos nuevos'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'No todo está mal: piensa antes de corregir.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Como no hay luz en la sala, ensayamos en el patio.', ok: true, why: 'Causa al principio con «como».' },
+            { sentence: 'El electricista no viene porque tiene otra obra.', ok: true, why: 'Causa después del resultado con «porque».' },
+            { sentence: 'Llegué tarde como el metro estaba parado.', ok: false, options: ['Llegué tarde debido el metro estaba parado.', 'Llegué tarde por el metro estaba parado.', 'Llegué tarde porque el metro estaba parado.'], answer: 2, why: 'La causa está detrás y lleva un verbo conjugado.' },
+            { sentence: 'La función empieza tarde debido a el apagón.', ok: false, options: ['La función empieza tarde debido de el apagón.', 'La función empieza tarde debido al apagón.', 'La función empieza tarde debido el apagón.'], answer: 1, why: 'Hay que unir preposición y artículo.' },
+            { sentence: 'El ensayo se suspendió porque de la avería.', ok: false, options: ['El ensayo se suspendió porque la avería.', 'El ensayo se suspendió por de la avería.', 'El ensayo se suspendió por la avería.'], answer: 2, why: 'Delante de un nombre solo, ese conector no sirve.' },
+            { sentence: 'Perdón por llegué sin avisar.', ok: false, options: ['Perdón por llegar sin avisar.', 'Perdón por llego sin avisar.', 'Perdón para llegué sin avisar.'], answer: 0, why: 'Detrás de la preposición no va un verbo conjugado.' },
+          ] },
+        ] },
       ],
     },
     {

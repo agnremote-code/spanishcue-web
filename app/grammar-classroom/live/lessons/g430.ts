@@ -245,6 +245,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno cuenta una petición real que le hicieron hace tiempo («Mi jefa me pidió que…») y una que tiene ahora («Mi jefa quiere que…»).' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Desde cuándo miras la acción?', blocks: [
+          { kind: 'choice', title: 'Marco y momento', items: [
+            { prompt: 'Nuria quiere que Paula ___ las invitaciones hoy mismo.', options: ['enviara', 'envíe', 'envía'], answer: 1, why: 'El verbo principal está en presente y la acción es posterior.' },
+            { prompt: 'El librero había pedido que Héctor ___ media hora antes.', options: ['llegue', 'llegaría', 'llegara'], answer: 2, why: 'El verbo principal está en pluscuamperfecto: marco pasado.' },
+            { prompt: 'Ojalá Héctor ya ___ el discurso; la presentación es esta tarde.', options: ['haya terminado', 'terminara ayer', 'ha terminado'], answer: 0, why: 'Es un deseo sobre algo anterior a ahora, visto desde el presente.' },
+            { prompt: 'Me gustaría que tú ___ el primer párrafo en voz alta.', options: ['leas', 'leyeras', 'leerías'], answer: 1, why: 'El condicional del verbo principal arrastra el modo al pasado.' },
+            { prompt: 'Cuando ___ el periodista, avísame, por favor.', options: ['llega', 'llegue', 'llegara'], answer: 1, why: 'Es una acción futura dentro de una frase temporal, con imperativo.' },
+            { prompt: 'Paula dejó la puerta abierta para que los invitados ___ entrar.', options: ['pudieran', 'puedan haber', 'podían'], answer: 0, why: 'La finalidad depende de un pretérito indefinido.' },
+            { prompt: 'Me extraña que anoche Carmen no ___ a la cena del equipo.', options: ['venga', 'vino', 'viniera'], answer: 2, why: 'La sorpresa es de ahora, pero el hecho es un pasado cerrado.' },
+            { prompt: 'Héctor me ha pedido que ___ su nombre en el cartel.', options: ['corrija', 'corrigiera haber', 'corrijo'], answer: 0, why: 'Con el perfecto de indicativo, el marco sigue conectado al presente.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Verbo principal primero, subjuntivo después.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'La editorial exigió que todos los autores ___ (firmar) el contrato antes de enero.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La editorial exigió que todos los autores firmaran el contrato antes de enero.', 'La editorial exigió que todos los autores firmasen el contrato antes de enero.'] },
+            { prompt: 'Te escribiré cuando ___ (yo, saber) la hora de la entrevista, para que te ___ (organizar).', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Te escribiré cuando sepa la hora de la entrevista, para que te organices.'] },
+            { prompt: 'Espero que esta mañana ___ (tú, dormir) bien, porque te espera un día largo.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Espero que esta mañana hayas dormido bien, porque te espera un día largo.', 'Espero que esta mañana hayas dormido bien porque te espera un día largo.'] },
+            { prompt: 'Carmen quería que las sillas ___ (estar) colocadas antes de que ___ (llegar) el público.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Carmen quería que las sillas estuvieran colocadas antes de que llegara el público.', 'Carmen quería que las sillas estuviesen colocadas antes de que llegase el público.', 'Carmen quería que las sillas estuvieran colocadas antes de que llegase el público.', 'Carmen quería que las sillas estuviesen colocadas antes de que llegara el público.'] },
+            { prompt: 'Dile a Héctor que ___ (traer) sus gafas y que no ___ (preocuparse).', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Dile a Héctor que traiga sus gafas y que no se preocupe.'] },
+            { prompt: 'Sería bueno que la radio ___ (repetir) el anuncio para que más gente ___ (enterarse).', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Sería bueno que la radio repitiera el anuncio para que más gente se enterara.', 'Sería bueno que la radio repitiese el anuncio para que más gente se enterase.', 'Sería bueno que la radio repitiera el anuncio para que se enterara más gente.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Tiempo, modo y excepciones.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Me alegra que ayer todo saliera tan bien.', ok: true, why: 'Correcto: valoración presente de un pasado cerrado.' },
+            { sentence: 'Nuria me pidió que revise el texto en 2019, cuando todavía trabajábamos juntas.', ok: false, options: ['Nuria me pidió que revise el texto cuando todavía trabajábamos juntas.', 'Nuria me pidió que revisara el texto cuando todavía trabajábamos juntas.', 'Nuria me pidió que revisaría el texto cuando todavía trabajábamos juntas.'], answer: 1, why: 'La petición pertenece a una etapa terminada y ya no está pendiente.' },
+            { sentence: 'Quiero que me decías la verdad sobre las ventas.', ok: false, options: ['Quiero que me dijeras la verdad sobre las ventas.', 'Quiero que me dices la verdad sobre las ventas.', 'Quiero que me digas la verdad sobre las ventas.'], answer: 2, why: 'Deseo presente sobre una acción que todavía no ocurre.' },
+            { sentence: 'Le he dicho a la imprenta que nos mande una prueba.', ok: true, why: 'Correcto: perfecto de indicativo y petición en presente de subjuntivo.' },
+            { sentence: 'Cuando llegará la caja, la abrimos juntas.', ok: false, options: ['Cuando llegara la caja, la abrimos juntas.', 'Cuando llegue la caja, la abrimos juntas.', 'Cuando llegaría la caja, la abrimos juntas.'], answer: 1, why: 'En una temporal sobre el futuro no se usa el futuro de indicativo.' },
+            { sentence: 'Antes de la feria, nadie creía que el libro tiene éxito.', ok: false, options: ['Antes de la feria, nadie creía que el libro tuviera éxito.', 'Antes de la feria, nadie creía que el libro tenga éxito.', 'Antes de la feria, nadie creía que el libro haya tenido éxito.'], answer: 0, why: 'La duda se sitúa en el pasado y arrastra el tiempo de la subordinada.' },
+          ] },
+        ] },
       ],
     },
     {

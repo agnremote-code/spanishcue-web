@@ -313,6 +313,38 @@ export const lesson: LiveLesson = {
             { prompt: 'Ayer: caminar por el centro y comprar un libro.', instruction: 'Cuenta los dos hechos en indefinido (yo).', accept: ['Ayer caminé por el centro y compré un libro', 'Ayer caminé por el centro y después compré un libro'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Escena, hecho o balance?', blocks: [
+          { kind: 'choice', title: 'Contar una experiencia', items: [
+            { prompt: 'Cuando llegué al taller, todos ___ fotos en silencio.', options: ['revisaron', 'revisaban', 'han revisado'], answer: 1, why: 'Era una acción en desarrollo en el momento de mi llegada.' },
+            { prompt: 'El sábado mi hermana ___ una cámara de segunda mano.', options: ['compraba', 'ha comprado', 'compró'], answer: 2, why: 'Es un hecho completo en un día ya terminado.' },
+            { prompt: 'Todavía no ___ el resultado del concurso.', options: ['he recibido', 'recibía', 'recibí'], answer: 0, why: 'Es un balance que llega hasta hoy.' },
+            { prompt: 'De niño, mi abuelo ___ en un pueblo sin electricidad.', options: ['vivió', 'vivía', 'ha vivido'], answer: 1, why: 'Es la descripción de una etapa, sin principio ni final marcados.' },
+            { prompt: 'Mientras caminábamos por el puerto, de repente ___ a llover.', options: ['empezaba', 'ha empezado', 'empezó'], answer: 2, why: 'Es el hecho nuevo que cambia la escena.' },
+            { prompt: 'En 2021 mis padres ___ una casa en la costa.', options: ['alquilaron', 'alquilan', 'han alquilado'], answer: 0, why: 'El marco es un año cerrado.' },
+            { prompt: 'La estación ___ llena de gente y hacía muchísimo calor.', options: ['estuvo', 'estaba', 'ha estado'], answer: 1, why: 'Es el decorado de la historia.' },
+            { prompt: 'Este mes ___ mucho sobre luz y color.', options: ['aprendía', 'aprendió', 'he aprendido'], answer: 2, why: 'El periodo todavía no ha terminado y el sujeto es la primera persona.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Mira qué quieres contar.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Yo ___ la cena cuando mis vecinos ___ a la puerta. (preparar, llamar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Yo preparaba la cena cuando mis vecinos llamaron a la puerta.', 'Preparaba la cena cuando mis vecinos llamaron a la puerta.', 'Yo estaba preparando la cena cuando mis vecinos llamaron a la puerta.', 'Estaba preparando la cena cuando mis vecinos llamaron a la puerta.'] },
+            { prompt: 'Antes nosotros ___ al trabajo en bici, pero el año pasado ___ un coche. (ir, comprar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Antes nosotros íbamos al trabajo en bici, pero el año pasado compramos un coche.', 'Antes íbamos al trabajo en bici, pero el año pasado compramos un coche.'] },
+            { prompt: 'Ayer ___ en el mercado a mi profesora de fotografía; ___ muy contenta. (yo: ver; estar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Ayer vi en el mercado a mi profesora de fotografía; estaba muy contenta.'] },
+            { prompt: 'Desde que empecé el curso, ___ más de doscientas fotos y ___ a mirar la calle de otra manera. (hacer, aprender)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Desde que empecé el curso, he hecho más de doscientas fotos y he aprendido a mirar la calle de otra manera.'] },
+            { prompt: 'El hotel ___ pequeño y no ___ ascensor, así que subimos las maletas por la escalera. (ser, tener)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El hotel era pequeño y no tenía ascensor, así que subimos las maletas por la escalera.'] },
+            { prompt: 'Mientras tú ___, Pablo ___ la maleta y se fue sin hacer ruido. (dormir, hacer)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Mientras tú dormías, Pablo hizo la maleta y se fue sin hacer ruido.', 'Mientras dormías, Pablo hizo la maleta y se fue sin hacer ruido.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Cuidado con el verbo de cada parte.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Hacía sol y no había nadie, así que sacamos muchas fotos.', ok: true, why: 'Correcta: el decorado en imperfecto y el hecho en indefinido.' },
+            { sentence: 'Ayer conocía a un fotógrafo y me invitó a su estudio.', ok: false, options: ['Ayer conocí a un fotógrafo y me invitó a su estudio.', 'Ayer he conocía a un fotógrafo y me invitó a su estudio.', 'Ayer conocía a un fotógrafo y me invitaba a su estudio.'], answer: 0, why: 'Son dos hechos completos de un día cerrado.' },
+            { sentence: 'Cuando era pequeña, cada verano fui al mismo lago y nadé durante horas.', ok: false, options: ['Cuando fui pequeña, cada verano iba al mismo lago y nadaba durante horas.', 'Cuando era pequeña, cada verano iba al mismo lago y nadaba durante horas.', 'Cuando era pequeña, cada verano he ido al mismo lago y he nadado durante horas.'], answer: 1, why: 'Se cuenta una costumbre del pasado.' },
+            { sentence: 'Esta semana he dormido poco porque he trabajado de noche.', ok: true, why: 'Correcta: un balance de un periodo que llega hasta hoy.' },
+            { sentence: 'Mi primer jefe fue un hombre alto que siempre llevó sombrero.', ok: false, options: ['Mi primer jefe ha sido un hombre alto que siempre llevaba sombrero.', 'Mi primer jefe era un hombre alto que siempre llevó sombrero ayer.', 'Mi primer jefe era un hombre alto que siempre llevaba sombrero.'], answer: 2, why: 'Es una descripción con una costumbre.' },
+            { sentence: 'El año pasado mi hermano ha hecho un curso y ha puesto sus fotos en una web.', ok: false, options: ['El año pasado mi hermano hacía un curso y ponía sus fotos en una web un día.', 'El año pasado mi hermano hizo un curso y ha ponido sus fotos en una web.', 'El año pasado mi hermano hizo un curso y puso sus fotos en una web.'], answer: 2, why: 'El periodo ya está cerrado y son hechos completos.' },
+          ] },
+        ] },
       ],
     },
     {

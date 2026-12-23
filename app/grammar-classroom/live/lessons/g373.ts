@@ -258,6 +258,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno dibuja (o imagina) su calle y dice dónde están tres cosas con delante de, al lado de, enfrente de o entre. Tú haces preguntas: «¿Y la farmacia?».' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Por dónde y hacia dónde?', blocks: [
+          { kind: 'choice', title: 'Ruta del sábado', items: [
+            { prompt: 'El tren sale ___ Valdeluz, mi pueblo, a las siete y llega a la capital a las nueve.', options: ['en', 'hasta', 'de'], answer: 2, why: 'Es el punto de salida.' },
+            { prompt: 'No conozco bien el camino: pedaleo ___ el norte y luego pregunto.', options: ['hacia', 'hasta', 'desde'], answer: 0, why: 'Solo dices la dirección, sin saber si llegas.' },
+            { prompt: 'La tienda de bicis está ___ de la estación, al otro lado de la plaza.', options: ['delante', 'entre', 'enfrente'], answer: 2, why: 'Las dos fachadas se miran, cara a cara.' },
+            { prompt: 'Vamos ___ pie porque el puente está cerrado a las bicis.', options: ['en', 'a', 'por'], answer: 1, why: 'Es la única forma de transporte que no usa «en».' },
+            { prompt: 'El mapa está ___ de la mochila, no lo ves porque está cerrada.', options: ['fuera', 'dentro', 'encima'], answer: 1, why: 'El mapa está en el interior.' },
+            { prompt: 'El sábado pedaleamos ___ el lago: allí comemos y no seguimos.', options: ['hacia', 'desde', 'hasta'], answer: 2, why: 'Marca el final del recorrido.' },
+            { prompt: 'Irene deja la bici ___ la fuente y el banco.', options: ['en medio a', 'entre', 'por'], answer: 1, why: 'Dices que está en medio de dos cosas y no lleva «de».' },
+            { prompt: 'El perro duerme ___ de la mesa, a la sombra.', options: ['debajo', 'encima', 'enfrente'], answer: 0, why: 'Para estar a la sombra, ¿dónde se pone?' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Describe la ruta.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Pasamos ___ el pueblo y después seguimos ___ el lago. (camino; punto final)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Pasamos por el pueblo y después seguimos hasta el lago'] },
+            { prompt: 'La furgoneta de Gabriel nos espera ___ de la iglesia. (atrás)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La furgoneta de Gabriel nos espera detrás de la iglesia'] },
+            { prompt: 'Si sales ___ la estación a las ocho, llegas ___ San Miguel antes de las diez. (salida; destino)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si sales de la estación a las ocho, llegas a San Miguel antes de las diez', 'Si sales desde la estación a las ocho, llegas a San Miguel antes de las diez'] },
+            { prompt: 'Raúl guarda las luces ___ de la mochila y el casco ___ la mesa. (interior; sobre)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Raúl guarda las luces dentro de la mochila y el casco encima de la mesa', 'Raúl guarda las luces dentro de la mochila y el casco sobre la mesa', 'Raúl guarda las luces dentro de la mochila y el casco en la mesa'] },
+            { prompt: 'Hay niebla, pero el grupo sigue ___ el puente sin parar. (dirección)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Hay niebla, pero el grupo sigue hacia el puente sin parar'] },
+            { prompt: 'Hay un bar ___ la farmacia ___ la panadería. (en medio de dos)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Hay un bar entre la farmacia y la panadería'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Revisa la preposición.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'El grupo entra por fin en el bar, pero Raúl se queda fuera la puerta.', ok: false, options: ['El grupo entra por fin en el bar, pero Raúl se queda fuera de la puerta.', 'El grupo entra por fin en el bar, pero Raúl se queda fuera a la puerta.', 'El grupo entra por fin en el bar, pero Raúl se queda fuera en la puerta.'], answer: 0, why: 'Las expresiones de lugar de este tipo llevan una preposición antes del nombre.' },
+            { sentence: 'Desde la torre hasta la playa hay media hora a pie.', ok: true, why: 'Correcto: punto de inicio, punto final y el transporte.' },
+            { sentence: 'Para ir al castillo tienes que pasar para el mercado.', ok: false, options: ['Para ir al castillo tienes que pasar en el mercado.', 'Para ir al castillo tienes que pasar hacia el mercado.', 'Para ir al castillo tienes que pasar por el mercado.'], answer: 2, why: 'El lugar que atraviesas se indica con otra preposición.' },
+            { sentence: 'Irene llega en el mirador a mediodía.', ok: false, options: ['Irene llega en el mirador de mediodía.', 'Irene llega al mirador a mediodía.', 'Irene llega a el mirador a mediodía.'], answer: 1, why: 'El destino de «llegar» no lleva «en»; recuerda la contracción.' },
+            { sentence: 'Volvemos a casa en tren porque está lloviendo.', ok: true, why: 'Correcto: destino con «a» y transporte con «en».' },
+            { sentence: 'La camioneta está entre de la iglesia y el bar.', ok: false, options: ['La camioneta está en medio la iglesia y el bar.', 'La camioneta está entre a la iglesia y el bar.', 'La camioneta está entre la iglesia y el bar.'], answer: 2, why: 'La expresión para «en medio de dos» va sin preposición detrás.' },
+          ] },
+        ] },
       ],
     },
     {

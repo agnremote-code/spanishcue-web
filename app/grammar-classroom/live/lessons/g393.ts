@@ -265,6 +265,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno da tres opiniones reales sobre su ciudad: una con «creo que», una con «no creo que» y una con «no estoy seguro/a de que».' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mezcla todo lo que sabes.', blocks: [
+          { kind: 'choice', title: 'Opiniones sobre la calle del Mercado', items: [
+            { prompt: 'No me parece que cerrar la calle ___ todos los problemas.', options: ['solucione', 'soluciona', 'solucionar'], answer: 0, why: 'La opinión está negada: no se afirma nada.' },
+            { prompt: 'Creo que Inés ___ muy bien las reuniones.', options: ['organice', 'organizar', 'organiza'], answer: 2, why: 'La persona afirma su opinión sin ninguna negación.' },
+            { prompt: 'Creo que no ___ buena idea votar hoy.', options: ['sea', 'es', 'ser'], answer: 1, why: 'El «no» está después de «creo que», no antes de «creo».' },
+            { prompt: 'No pienso que los clientes ___ a desaparecer.', options: ['van', 'ir', 'vayan'], answer: 2, why: 'Con «no pienso que» se niega la idea.' },
+            { prompt: '¿Crees que la plaza ___ más segura sin coches?', options: ['va a ser', 'ir a ser', 'yendo a ser'], answer: 0, why: 'Es una pregunta normal de opinión: el modo habitual es el indicativo.' },
+            { prompt: 'No es que me ___ los coches, es que quiero poder pasear.', options: ['molestan', 'molestar', 'molesten'], answer: 2, why: '«No es que» rechaza una explicación.' },
+            { prompt: 'No es que esté en contra, es que ___ más información.', options: ['necesite', 'necesito', 'necesitar'], answer: 1, why: 'La segunda parte da la explicación verdadera.' },
+            { prompt: 'Estoy de acuerdo ___ que hacen falta árboles.', options: ['de', 'en', 'a'], answer: 1, why: 'Fíjate en la expresión que une el acuerdo con una idea: tiene una preposición fija.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Frases largas: mira bien cada parte.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'No creo que el ruido ___ (bajar) solo con un cartel.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No creo que el ruido baje solo con un cartel'] },
+            { prompt: 'Me parece que los comerciantes ___ (tener) miedo de perder ventas.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Me parece que los comerciantes tienen miedo de perder ventas'] },
+            { prompt: 'Paula no está segura de que el autobús ___ (poder) pasar por la otra calle.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Paula no está segura de que el autobús pueda pasar por la otra calle', 'Paula no está segura de que pueda pasar el autobús por la otra calle'] },
+            { prompt: 'Ramiro opina que primero ___ (haber) que probar el cambio durante un mes.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Ramiro opina que primero hay que probar el cambio durante un mes'] },
+            { prompt: 'No pienso que tú ___ (estar) equivocado, pero yo no lo veo así.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No pienso que tú estés equivocado, pero yo no lo veo así', 'No pienso que estés equivocado, pero yo no lo veo así', 'No pienso que estés tú equivocado, pero yo no lo veo así'] },
+            { prompt: 'No es que las terrazas ___ (ser) malas; es que ocupan toda la acera.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No es que las terrazas sean malas; es que ocupan toda la acera'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'No todo está mal: piensa antes de corregir.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'No creo que la reunión termine antes de las nueve.', ok: true, why: 'Opinión negada: subjuntivo.' },
+            { sentence: 'Estoy segura de que vamos a encontrar una solución.', ok: true, why: 'Afirmación con «de que» e indicativo: correcta.' },
+            { sentence: 'No me parece que los vecinos están informados.', ok: false, options: ['No me parece que los vecinos estar informados.', 'No me parece de que los vecinos estén informados.', 'No me parece que los vecinos estén informados.'], answer: 2, why: 'La negación delante del verbo de opinión cambia el modo.' },
+            { sentence: 'Creo que la propuesta de Paula sea razonable.', ok: false, options: ['Creo que la propuesta de Paula es razonable.', 'Creo de que la propuesta de Paula es razonable.', 'Creo que la propuesta de Paula ser razonable.'], answer: 0, why: 'No hay negación ni duda: la persona afirma.' },
+            { sentence: 'Pienso de que el mercado va a ganar clientes.', ok: false, options: ['Pienso de que el mercado vaya a ganar clientes.', 'Pienso en que el mercado va a ganar clientes.', 'Pienso que el mercado va a ganar clientes.'], answer: 2, why: 'Este verbo de opinión se une a la frase sin preposición.' },
+            { sentence: 'No es que no quiero cambios, es que tengo dudas.', ok: false, options: ['No es que no querer cambios, es que tengo dudas.', 'No es que no quiera cambios, es que tengo dudas.', 'No es que no quiera cambios, es que tenga dudas.'], answer: 1, why: 'Mira las dos partes: la rechazada y la verdadera no llevan el mismo modo.' },
+          ] },
+        ] },
       ],
     },
     {

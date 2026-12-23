@@ -270,6 +270,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno describe su lugar de trabajo o de estudio con cuatro frases: algún/ningún, mucho/poco + sustantivo, un verbo + mucho y muy + adjetivo.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Cuánto hay.', blocks: [
+          { kind: 'choice', title: 'La cena de despedida', items: [
+            { prompt: '¿Hay ___ plato sin gluten en el menú?', options: ['alguno', 'algún', 'alguna'], answer: 1, why: 'Delante de un nombre masculino singular la palabra se acorta.' },
+            { prompt: 'Quedan pocos días y no tengo ___ idea para el discurso.', options: ['ninguna', 'ningún', 'ninguno'], answer: 0, why: 'Es cero, con un nombre femenino singular.' },
+            { prompt: 'El salón tiene ___ sillas: sobran cuatro.', options: ['demasiado', 'demasiados', 'demasiadas'], answer: 2, why: 'Hay más de las necesarias y la palabra concuerda con «sillas».' },
+            { prompt: 'Nuria come ___: solo una ensalada.', options: ['poco', 'poca', 'pocos'], answer: 0, why: 'Acompaña a un verbo, así que no cambia.' },
+            { prompt: '¿Los regalos? No me gusta ___ de la lista.', options: ['ningún', 'ningunos', 'ninguno'], answer: 2, why: 'No va ningún nombre después y es masculino singular.' },
+            { prompt: 'Óscar está ___ contento con la tarjeta.', options: ['mucho', 'muy', 'mucha'], answer: 1, why: 'La palabra va delante de un adjetivo.' },
+            { prompt: 'La terraza está llena y hace ___ calor.', options: ['muy', 'mucho', 'mucha'], answer: 1, why: 'Va delante de un nombre masculino: no sirve la forma de los adjetivos.' },
+            { prompt: 'Pilar quiere ___ copa de vino.', options: ['una otra', 'otro', 'otra'], answer: 2, why: 'Significa «una más» y nunca lleva artículo indefinido delante.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Cantidades en contexto.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'No podemos sentarnos fuera porque no queda ___ mesa libre. (cero)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No podemos sentarnos fuera porque no queda ninguna mesa libre'] },
+            { prompt: 'Si tienes ___ problema, llama a Ramiro antes de las ocho. (some, uno cualquiera)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si tienes algún problema, llama a Ramiro antes de las ocho'] },
+            { prompt: 'En la oficina hay ___ personas que no comen carne. (una cantidad grande)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['En la oficina hay muchas personas que no comen carne'] },
+            { prompt: 'El postre está ___ dulce y no puedo terminarlo. (más de lo que quiero)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El postre está demasiado dulce y no puedo terminarlo'] },
+            { prompt: '___ compañero paga su bebida, pero entre todos pagamos la tarta. (uno por uno)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Cada compañero paga su bebida, pero entre todos pagamos la tarta'] },
+            { prompt: 'Trabajamos ___ esta semana, así que dormimos ___ . (gran cantidad; poca cantidad)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Trabajamos mucho esta semana, así que dormimos poco'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Concordancia y forma.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'No tenemos ningún reserva a nombre de Herrera.', ok: false, options: ['No tenemos ninguno reserva a nombre de Herrera.', 'No tenemos ninguna reserva a nombre de Herrera.', 'No tenemos ningunas reserva a nombre de Herrera.'], answer: 1, why: 'La forma concuerda con «reserva», que es femenina.' },
+            { sentence: 'Algunos de mis compañeros llegan en metro.', ok: true, why: 'Correcto: plural masculino para una cantidad pequeña sin número.' },
+            { sentence: 'El restaurante está mucho lejos de la oficina.', ok: false, options: ['El restaurante está mucha lejos de la oficina.', 'El restaurante está muy de lejos la oficina.', 'El restaurante está muy lejos de la oficina.'], answer: 2, why: 'Delante de un adverbio como este se usa la forma corta.' },
+            { sentence: 'Hay poco gente en el salón esta noche.', ok: false, options: ['Hay poca gente en el salón esta noche.', 'Hay pocos gente en el salón esta noche.', 'Hay pocas gente en el salón esta noche.'], answer: 0, why: 'El nombre es femenino singular aunque hable de varias personas.' },
+            { sentence: 'Ningún compañero quiere irse temprano.', ok: true, why: 'Correcto: delante del verbo no hace falta «no».' },
+            { sentence: '¿Quieres un otro café antes de la cuenta?', ok: false, options: ['¿Quieres un otra café antes de la cuenta?', '¿Quieres otra café antes de la cuenta?', '¿Quieres otro café antes de la cuenta?'], answer: 2, why: 'Esta palabra no admite artículo indefinido y concuerda con «café».' },
+          ] },
+        ] },
       ],
     },
     {

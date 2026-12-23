@@ -273,6 +273,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno elige una noticia de ciencia o de salud que haya leído hace poco, la resume en dos frases y, línea por línea, comprueba en voz alta el verbo de atribución, el modalizador y el cuantificador.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Ni más seguro ni menos.', blocks: [
+          { kind: 'choice', title: 'El mismo escalón con otras palabras', items: [
+            { prompt: 'Original: «Quizá el tráfico influya». Paráfrasis fiel: «___ que el tráfico influya».', options: ['Es seguro', 'Es posible', 'Está demostrado'], answer: 1, why: 'Se busca la expresión del mismo escalón de duda que la original.' },
+            { prompt: '«Los resultados ___ que se amplíe el estudio.» (Los autores lo recomiendan.)', options: ['demuestran', 'establecen', 'sugieren'], answer: 2, why: 'El verbo que sigue va en subjuntivo y el sentido es de propuesta.' },
+            { prompt: 'Original: «No todos los vecinos duermen mal». Fiel: «___ duermen mal».', options: ['Algunos vecinos no', 'Ningún vecino', 'Los vecinos no'], answer: 0, why: 'Se niega la totalidad: una parte sí duerme mal.' },
+            { prompt: '«Todo apunta a que el ruido ___ a la calidad del sueño.»', options: ['afecte', 'afecta', 'afectaría de'], answer: 1, why: 'La expresión de indicios concluyentes afirma, y el modo lo refleja.' },
+            { prompt: 'Ochoa dijo ayer: «Revisaremos los datos mañana». Hoy: «Dijo que revisarían los datos ___».', options: ['mañana mismo de ayer', 'el día anterior', 'hoy'], answer: 2, why: 'Al contarlo desde un día después, hay que recalcular la referencia temporal.' },
+            { prompt: 'Original: «presunta relación». Una paráfrasis que NO añade desconfianza para «posible relación»: «una relación ___».', options: ['que quizá exista', 'falsa', 'supuestamente inventada'], answer: 0, why: 'Lo importante: dejar abierta la posibilidad, sin añadir sospecha.' },
+            { prompt: '«El informe ___ que la muestra es pequeña.» (Admite una limitación propia.)', options: ['demuestra', 'reconoce', 'denuncia'], answer: 1, why: 'Es un verbo de actitud para quien señala una debilidad de su trabajo.' },
+            { prompt: 'Original: «Los niños deben dormir nueve horas» (recomendación). Fiel: «Los niños ___ dormir nueve horas».', options: ['deben de', 'seguramente van a', 'han de'], answer: 2, why: 'El original recomienda; no hace ninguna suposición sobre lo que pasa.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Atribución, modo y alcance.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Ochoa advirtió que los resultados no ___ (poder, imperfecto) aplicarse a otros barrios sin nuevos datos.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Ochoa advirtió que los resultados no podían aplicarse a otros barrios sin nuevos datos', 'Ochoa advirtió que los resultados no se podían aplicar a otros barrios sin nuevos datos'] },
+            { prompt: 'Según el estudio, si las ventanas ___ (estar, imperfecto de subjuntivo) mejor aisladas, los vecinos quizá ___ (dormir, condicional) más.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Según el estudio, si las ventanas estuvieran mejor aisladas, los vecinos quizá dormirían más', 'Según el estudio, si las ventanas estuviesen mejor aisladas, los vecinos quizá dormirían más'] },
+            { prompt: 'No cabe descartar que la temperatura también ___ (haber, pretérito perfecto de subjuntivo: influir) en los resultados.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No cabe descartar que la temperatura también haya influido en los resultados'] },
+            { prompt: 'Elena preguntó a Ramiro si ___ (ellos, medir, pluscuamperfecto) el ruido dentro de las casas o solo en la calle.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Elena preguntó a Ramiro si habían medido el ruido dentro de las casas o solo en la calle'] },
+            { prompt: 'A lo mejor los vecinos ya ___ (haber, presente: acostumbrarse) al ruido, aunque el estudio no lo ___ (comprobar, presente).', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['A lo mejor los vecinos ya se han acostumbrado al ruido, aunque el estudio no lo comprueba'] },
+            { prompt: '___ (la + aparente + descenso) del tráfico nocturno todavía no se puede atribuir a la nueva norma. Empieza: «El».', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El aparente descenso del tráfico nocturno todavía no se puede atribuir a la nueva norma', 'El aparente descenso del tráfico nocturno todavía no puede atribuirse a la nueva norma'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Comprueba línea por línea.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: '«Algunos participantes se despertaron más veces» se resume: «Parte de los participantes se despertó más veces».', ok: true, why: 'El cuantificador parcial se mantiene con otra expresión equivalente.' },
+            { sentence: '«Puede que el efecto sea temporal» se resume: «Es posible que el efecto sea temporal».', ok: true, why: 'Las dos fórmulas están en el mismo escalón y ambas llevan subjuntivo.' },
+            { sentence: '«La mayoría de los vecinos apoya la medida» se resume: «Los vecinos apoyan la medida».', ok: false, options: ['«Muchísimos vecinos, todos, apoyan la medida.»', '«La mayor parte de los vecinos respalda la medida.»', '«Algunos vecinos apoyan la medida.»'], answer: 1, why: 'Revisa cuántos: la paráfrasis no puede ampliar ni reducir el grupo.' },
+            { sentence: '«El estudio sugiere que el ruido altera el sueño» se resume: «El estudio sugiere que el ruido altere el sueño».', ok: false, options: ['«El estudio apunta a que el ruido altera el sueño.»', '«El estudio recomienda que el ruido altere el sueño.»', '«El estudio prueba que el ruido altera el sueño.»'], answer: 0, why: 'El original informa de un indicio: el modo y la fuerza tienen que seguir igual.' },
+            { sentence: '«Si se confirman los datos, habrá que actuar» se resume: «Habrá que actuar porque los datos se han confirmado».', ok: false, options: ['«Como los datos están confirmados, hay que actuar.»', '«Aunque se confirmen los datos, no habrá que actuar.»', '«Habrá que actuar en caso de que los datos se confirmen.»'], answer: 2, why: 'El original pone una condición: todavía no es un hecho.' },
+            { sentence: 'Ochoa: «No vimos diferencias» se cuenta: «Ochoa demostró que no hay diferencias».', ok: false, options: ['«Ochoa afirmó que no hay ninguna diferencia posible.»', '«Ochoa señaló que su equipo no las había observado.»', '«Ochoa negó haber buscado diferencias.»'], answer: 1, why: 'Una cosa es la falta de observación y otra, probar la inexistencia.' },
+          ] },
+        ] },
       ],
     },
     {

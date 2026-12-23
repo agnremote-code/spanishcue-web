@@ -257,6 +257,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tú dices cinco frases con nombres («Le doy el regalo a Clara», «Voy a mandarles las fotos a mis tíos»…) y tu alumno las repite rápido con dos pronombres, de las dos formas cuando se puede.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Qué orden? ¿Qué sitio?', blocks: [
+          { kind: 'choice', title: 'Dos pronombres en su sitio', items: [
+            { prompt: '—¿Le has enviado las fotos a tu tía? —Sí, ___ he enviado esta mañana.', options: ['se las', 'le las', 'las se'], answer: 0, why: 'La persona es tu tía y la cosa son las fotos: piensa en la combinación prohibida.' },
+            { prompt: 'El fotógrafo tiene mi cámara. Voy a ___ ahora mismo.', options: ['pedírselo', 'pedírsela', 'la se pedir'], answer: 1, why: 'Van pegados al infinitivo y eso cambia la acentuación.' },
+            { prompt: 'Ese secreto no es tuyo: no ___ cuentes a Daniel.', options: ['le lo', 'se lo', 'cuéntaselo'], answer: 1, why: 'Orden negativa: los pronombres van delante del verbo.' },
+            { prompt: 'Las flores ya están aquí. ___ ha traído un vecino a Clara.', options: ['Se las', 'Las se', 'Le las'], answer: 0, why: 'Van antes del auxiliar y la persona va en primer lugar.' },
+            { prompt: 'Óscar, ese álbum es precioso. ___, por favor.', options: ['Me lo enseña', 'Enséñalome', 'Enséñamelo'], answer: 2, why: 'Pides algo en afirmativo y de tú: fíjate en el lugar y el orden.' },
+            { prompt: 'Necesito el coche de Bruno y él ___ presta sin problemas.', options: ['me lo', 'lo me', 'mi lo'], answer: 0, why: 'Yo recibo y el coche es masculino.' },
+            { prompt: 'A mí ___ olvidaron las llaves dentro de la casa rural.', options: ['me se', 'me las se', 'se me'], answer: 2, why: 'Algo pasó sin querer: hay un orden fijo que no cambia nunca.' },
+            { prompt: 'La niña no quiere la chaqueta, así que su padre está ___.', options: ['poniéndoselo', 'poniéndosela', 'la poniéndose'], answer: 1, why: 'Se unen al gerundio y aparece una marca gráfica.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Cambia los nombres por pronombres.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Noelia tiene el velo. Clara quiere que ___ (Noelia, poner el velo a Clara) antes de salir.', instruction: 'Usa dos pronombres: «Clara quiere que… ponga».', accept: ['Noelia tiene el velo. Clara quiere que se lo ponga antes de salir.'] },
+            { prompt: 'Si Daniel te pregunta por el regalo, no ___ (tú, decir el regalo a Daniel).', instruction: 'Orden negativa con dos pronombres.', accept: ['Si Daniel te pregunta por el regalo, no se lo digas.'] },
+            { prompt: 'Mis primos no tienen el menú; ___ (yo, mandar el menú a mis primos) esta noche.', instruction: 'Usa el futuro o «voy a» con dos pronombres.', accept: ['Mis primos no tienen el menú; se lo mandaré esta noche.', 'Mis primos no tienen el menú; se lo voy a mandar esta noche.', 'Mis primos no tienen el menú; voy a mandárselo esta noche.', 'Mis primos no tienen el menú; yo se lo mandaré esta noche.'] },
+            { prompt: 'La florista pregunta por las rosas: ___ (tú a mí, traer las rosas, imperativo) cuando puedas.', instruction: 'Usa el imperativo de tú con dos pronombres.', accept: ['La florista pregunta por las rosas: tráemelas cuando puedas.'] },
+            { prompt: 'Tengo la canción de la boda y ___ (yo a ti, cantar la canción, condicional), pero me da vergüenza.', instruction: 'Usa el condicional con dos pronombres.', accept: ['Tengo la canción de la boda y te la cantaría, pero me da vergüenza.'] },
+            { prompt: 'El discurso de Bruno es secreto: todavía no ___ (él, leer el discurso a nosotros, perfecto).', instruction: 'Usa el pretérito perfecto con dos pronombres.', accept: ['El discurso de Bruno es secreto: todavía no nos lo ha leído.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Orden, sitio y tilde.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Los billetes del viaje de novios, ¿quién se los ha guardado a Clara?', ok: true, why: 'Correcto: persona antes de cosa y delante del auxiliar.' },
+            { sentence: 'El pastel ya llegó, pero no lo se enseñes a la abuela.', ok: false, options: ['El pastel ya llegó, pero no se lo enseñes a la abuela.', 'El pastel ya llegó, pero no le lo enseñes a la abuela.', 'El pastel ya llegó, pero no enséñaselo a la abuela.'], answer: 0, why: 'El orden de los dos pronombres es fijo.' },
+            { sentence: 'El contrato de la finca, se lo he ya firmado a Noelia.', ok: false, options: ['El contrato de la finca, he ya se lo firmado a Noelia.', 'El contrato de la finca, ya se lo he firmado a Noelia.', 'El contrato de la finca, ya he se lo firmado a Noelia.'], answer: 1, why: 'Entre el auxiliar y el participio no puede colarse nada.' },
+            { sentence: 'La corbata verde le queda bien a Daniel: que se la ponga.', ok: true, why: 'Correcto: dos pronombres delante del verbo.' },
+            { sentence: 'Tu vestido está aquí; voy a lo te planchar.', ok: false, options: ['Tu vestido está aquí; voy a te lo planchar.', 'Tu vestido está aquí; lo te voy a planchar.', 'Tu vestido está aquí; voy a planchártelo.'], answer: 2, why: 'Con infinitivo hay dos posiciones posibles, pero nunca en medio.' },
+            { sentence: 'Bruno quiere las maletas: dasela en el aparcamiento.', ok: false, options: ['Bruno quiere las maletas: se las da en el aparcamiento tú.', 'Bruno quiere las maletas: dáselas en el aparcamiento.', 'Bruno quiere las maletas: le las da en el aparcamiento.'], answer: 1, why: 'Revisa el número de la cosa y la tilde.' },
+          ] },
+        ] },
       ],
     },
     {

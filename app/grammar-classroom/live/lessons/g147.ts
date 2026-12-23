@@ -279,6 +279,38 @@ export const lesson: LiveLesson = {
             { prompt: 'Vi la nieve por primera vez en 2022.', instruction: 'Empieza con «Hasta 2022…» y usa «nunca».', accept: ['Hasta 2022 nunca había visto la nieve', 'Hasta 2022, nunca había visto la nieve', 'Hasta 2022 no había visto nunca la nieve'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Pregunta: ¿qué pasó primero?', blocks: [
+          { kind: 'choice', title: 'Antes de aquel momento: causas y sorpresas', items: [
+            { prompt: 'Cuando abrí la nevera, no quedaba leche: alguien la ___.', options: ['ha terminado', 'había terminado', 'había terminada'], answer: 1, why: 'Pasó antes de abrir y el participio no cambia.' },
+            { prompt: 'Mi abuela no probó el sushi hasta los ochenta: nunca antes lo ___.', options: ['había comido', 'ha comido', 'comería'], answer: 0, why: 'Experiencia anterior a otro momento del pasado.' },
+            { prompt: 'Llegamos al cine tarde y la película ya ___.', options: ['habrá empezado', 'ha empezado', 'había empezado'], answer: 2, why: 'Comenzó antes de nuestra llegada.' },
+            { prompt: 'Supe que mis primos ___ a Canadá el año anterior.', options: ['se han mudado', 'se habían mudado', 'se habían mudados'], answer: 1, why: 'Se descubre algo anterior y el participio no cambia.' },
+            { prompt: 'No pude pagar porque me ___ la cartera en el coche.', options: ['he dejado', 'habrá dejado', 'había dejado'], answer: 2, why: 'Es la causa anterior de un problema del pasado.' },
+            { prompt: 'A las nueve todavía no ___ ni una sola invitación.', options: ['habíamos abierto', 'habíamos abrido', 'hemos abierto'], answer: 0, why: 'Antes de una hora pasada y con participio irregular.' },
+            { prompt: '¿Ya ___ tú el mensaje cuando te llamé?', options: ['habías veído', 'has visto', 'habías visto'], answer: 2, why: 'La referencia es la llamada, y el participio es irregular.' },
+            { prompt: 'El jardín estaba precioso porque el vecino lo ___ por la mañana.', options: ['ha regado', 'había regado', 'va a regar'], answer: 1, why: 'La causa ocurrió antes que la situación descrita.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase completa ordenando los dos pasados.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Cuando mis padres llegaron, yo ya ___ la cena. (preparar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Cuando mis padres llegaron, yo ya había preparado la cena', 'Cuando mis padres llegaron, ya había preparado la cena'] },
+            { prompt: 'Marta estaba nerviosa porque nunca ___ en público. (hablar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Marta estaba nerviosa porque nunca había hablado en público'] },
+            { prompt: 'No reconocimos la plaza: la ___ y ___ una fuente nueva. (ellos: cambiar; poner)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No reconocimos la plaza: la habían cambiado y habían puesto una fuente nueva'] },
+            { prompt: 'Cuando quise comprar las entradas, ya ___ todas, así que no ___ nada. (venderse; conseguir, indefinido)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Cuando quise comprar las entradas, ya se habían vendido todas, así que no conseguí nada'] },
+            { prompt: 'Aunque ___ el correo tres veces, mi jefa dijo que no lo ___. (nosotros: escribir; ella: ver)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Aunque habíamos escrito el correo tres veces, mi jefa dijo que no lo había visto'] },
+            { prompt: 'Hasta aquel verano, mis hijos nunca ___ solos ni ___ un billete de tren. (viajar, comprar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Hasta aquel verano, mis hijos nunca habían viajado solos ni habían comprado un billete de tren', 'Hasta aquel verano, mis hijos nunca habían viajado solos ni comprado un billete de tren'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Revisa el auxiliar, el participio y el orden de los hechos.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Cuando volví, mi compañero ya se había ido.', ok: true, why: 'Correcta: «había ido» con el pronombre antes de «haber».' },
+            { sentence: 'La tienda estaba cerrada porque los dueños se han ido de vacaciones la semana anterior.', ok: false, options: ['La tienda estaba cerrada porque los dueños se habrán ido de vacaciones la semana anterior.', 'La tienda estaba cerrada porque los dueños se habían ido de vacaciones la semana anterior.', 'La tienda estaba cerrada porque los dueños se habían idos de vacaciones la semana anterior.'], answer: 1, why: 'La causa es anterior a una situación que ya es pasada.' },
+            { sentence: 'Nadie me había decido la hora de la cita.', ok: false, options: ['Nadie me había dicha la hora de la cita.', 'Nadie me ha decido la hora de la cita.', 'Nadie me había dicho la hora de la cita.'], answer: 2, why: 'El participio de este verbo es irregular.' },
+            { sentence: 'Me di cuenta de que había olvidado el paraguas.', ok: true, why: 'Correcta: el olvido es anterior al descubrimiento.' },
+            { sentence: 'A las diez el fontanero había todavía no llegado.', ok: false, options: ['A las diez el fontanero todavía no había llegado.', 'A las diez el fontanero había no todavía llegado.', 'A las diez el fontanero no todavía había llegado.'], answer: 0, why: 'Nada puede separar el auxiliar y el participio.' },
+            { sentence: 'Cuando llegué al concierto, ya terminó y no oí ni una canción.', ok: false, options: ['Cuando llegué al concierto, ya terminaba y no oí ni una canción.', 'Cuando llegué al concierto, ya ha terminado y no oí ni una canción.', 'Cuando llegué al concierto, ya había terminado y no oí ni una canción.'], answer: 2, why: 'El final ocurrió antes de la llegada: hay que marcarlo.' },
+          ] },
+        ] },
       ],
     },
     {

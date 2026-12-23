@@ -258,6 +258,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno toma una noticia de su ciudad y la dice tres veces con distinto compromiso: como dato («Parece que…»), como posibilidad lejana («Tal vez…» + subjuntivo) y como tema que comenta («Que… no significa que…»).' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Lo afirmas o no?', blocks: [
+          { kind: 'choice', title: 'Más subtítulos pendientes', items: [
+            { prompt: 'Me parece que el doblaje ___ mejor que los subtítulos en esta escena.', options: ['funciona', 'funcione', 'funcionara'], answer: 0, why: 'El hablante da su opinión como algo que afirma.' },
+            { prompt: 'No me parece que Darío ___ razón sobre el orden de los créditos.', options: ['tiene', 'tenga', 'tendrá'], answer: 1, why: 'La opinión se niega, así que no se afirma el contenido.' },
+            { prompt: 'El hecho de que Ruth ___ tarde no quiere decir que haya problemas.', options: ['responda', 'responde', 'responderá'], answer: 0, why: 'El dato ya se conoce y se comenta como tema.' },
+            { prompt: 'Como no ___ el archivo antes de las cinco, perderemos el turno de revisión.', options: ['enviamos', 'enviaremos', 'enviemos'], answer: 2, why: 'Expresa una condición con valor de advertencia.' },
+            { prompt: 'Como ___ tarde, no pude revisar el audio.', options: ['llegara', 'llegué', 'llegase'], answer: 1, why: 'Aquí se da la causa de algo que ocurrió.' },
+            { prompt: 'Quizá ___ mejor cambiar la palabra; no estoy seguro.', options: ['es de', 'siendo', 'sea'], answer: 2, why: 'La duda se marca con un modo que no afirma.' },
+            { prompt: 'A lo mejor el director ___ la versión corta.', options: ['prefiere', 'prefiera', 'prefiriera'], answer: 0, why: 'Esta locución expresa duda, pero se construye con el modo de las afirmaciones.' },
+            { prompt: 'Lo que ___ Owen en esa frase sigue sin estar claro.', options: ['querrá de', 'queriendo decir', 'quiera decir'], answer: 2, why: 'Se presenta una información que el hablante no conoce.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase completa. Piensa si afirmas o no.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Sé que el texto en inglés ___ un juego de palabras que no podemos traducir. (tener)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Sé que el texto en inglés tiene un juego de palabras que no podemos traducir.'] },
+            { prompt: 'No creo que la escena del muelle ___ tanta explicación. (necesitar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No creo que la escena del muelle necesite tanta explicación.'] },
+            { prompt: 'Siento que ___ que rehacer tres horas de trabajo por un error mío. (tener, tú)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Siento que tengas que rehacer tres horas de trabajo por un error mío.', 'Siento que hayas tenido que rehacer tres horas de trabajo por un error mío.'] },
+            { prompt: 'Margaret insiste en que los subtítulos ___ en dos líneas como máximo. (caber; petición)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Margaret insiste en que los subtítulos quepan en dos líneas como máximo.'] },
+            { prompt: 'Que Owen ___ callado no significa que esté de acuerdo. (quedarse, imperfecto)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Que Owen se quedara callado no significa que esté de acuerdo.', 'Que Owen se quedase callado no significa que esté de acuerdo.'] },
+            { prompt: 'Ruth entendió que el problema ___ el ritmo, no el vocabulario. (ser, imperfecto; constatación)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Ruth entendió que el problema era el ritmo, no el vocabulario.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Dos están bien.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Quizás nos llamen esta tarde, pero no cuento con ello.', ok: true, why: 'Tras «quizás» el subjuntivo marca poca seguridad: correcta.' },
+            { sentence: 'Comprendo que prefieras no salir en los créditos.', ok: true, why: 'Aquí se valora la actitud de otro: el subjuntivo es adecuado.' },
+            { sentence: 'Es verdad que la voz original sea irremplazable.', ok: false, options: ['Es verdad que la voz original fuera irremplazable.', 'Es verdad que la voz original es irremplazable.', 'Es verdad que la voz original esté irremplazable.'], answer: 1, why: 'La fórmula presenta un hecho como cierto.' },
+            { sentence: 'No es que no me gusta la traducción, es que es demasiado literal.', ok: false, options: ['No es que no me guste la traducción, es que es demasiado literal.', 'No es que no me gusta la traducción, es que sea demasiado literal.', 'No es que no me gustará la traducción, es que será demasiado literal.'], answer: 0, why: 'La explicación que se rechaza va en un modo y la que se afirma en otro.' },
+            { sentence: 'Ruth me pidió que le mando el guion esta noche.', ok: false, options: ['Ruth me pidió de mandar el guion esta noche.', 'Ruth me pidió que le mandaba el guion esta noche.', 'Ruth me pidió que le mandara el guion esta noche.'], answer: 2, why: 'Una petición contada en pasado necesita el modo de las peticiones.' },
+            { sentence: 'El hecho de que el episodio dura cincuenta minutos complica el montaje, aunque todavía no lo sabíamos.', ok: false, options: ['El hecho de que el episodio durara cincuenta minutos complicaba el montaje, aunque todavía no lo sabíamos.', 'El hecho de que el episodio dure cincuenta minutos complica el montaje, aunque todavía no lo sabíamos.', 'El hecho de que el episodio dura cincuenta minutos complicara el montaje, aunque todavía no lo sabíamos.'], answer: 0, why: 'El dato se trata como tema conocido y todo el conjunto está situado en el pasado.' },
+          ] },
+        ] },
       ],
     },
     {

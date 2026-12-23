@@ -284,6 +284,38 @@ export const lesson: LiveLesson = {
             { prompt: '¿Cuándo dejó usted de financiar las bibliotecas?', instruction: 'Desactiva la pregunta cargada: hazla de sí o no, empezando por «¿Ha reducido usted» y con «la financiación de las bibliotecas».', accept: ['¿Ha reducido usted la financiación de las bibliotecas?'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mira qué queda en pie aunque niegues.', blocks: [
+          { kind: 'choice', title: 'Presuposición y foco', items: [
+            { prompt: 'Cartel de una academia: «Deja de estudiar sin resultados». El anuncio da por hecho que ___.', options: ['ahora estudias y no te cunde', 'nunca has abierto un libro', 'la academia cierra pronto'], answer: 0, why: 'El verbo de fase da por supuesto el estado anterior a la interrupción.' },
+            { prompt: '«La portavoz ignora que las obras ___ paradas desde mayo.»', options: ['estuvieran', 'estarían', 'están'], answer: 2, why: 'Ese verbo significa «no saber», es factivo y lo que sigue se presenta como un hecho.' },
+            { prompt: '«Fueron los comerciantes ___ pidieron aparcamiento.»', options: ['quien', 'quienes', 'lo que'], answer: 1, why: 'El foco es de persona y está en plural.' },
+            { prompt: '«Fue así ___ se aprobó el presupuesto, casi de madrugada.»', options: ['como', 'donde', 'quien'], answer: 0, why: 'Lo destacado expresa la manera.' },
+            { prompt: '«Lo que me preocupa ___ las facturas del último trimestre.»', options: ['es en', 'son', 'está'], answer: 1, why: 'El elemento que sigue está en plural y el verbo concuerda con él.' },
+            { prompt: '«No han publicado las cuentas; ___ han convocado la asamblea.»', options: ['incluso no', 'tampoco no', 'ni siquiera'], answer: 2, why: 'Se busca el elemento de una escala que, delante del verbo, niega por sí solo.' },
+            { prompt: '«¿Por qué habéis vuelto a subir la cuota?» La pregunta presupone que ___.', options: ['nunca había cambiado', 'ya la habíais subido antes', 'vais a bajarla'], answer: 1, why: 'Fíjate en «volver a»: ¿qué tuvo que pasar anteriormente para que tenga sentido?' },
+            { prompt: 'Hugo quiere un dato neutro, sin dar por hecho nada: «La oposición ___ que hubo irregularidades».', options: ['se ha dado cuenta de', 'lamenta', 'sostiene'], answer: 2, why: 'Hace falta un verbo de opinión que no comprometa a quien informa con la verdad del contenido.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Modo, preposición y concordancia.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Fue en la segunda reunión ___ (relativo de tiempo) la consejera admitió que el plazo no se había cumplido.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Fue en la segunda reunión cuando la consejera admitió que el plazo no se había cumplido'] },
+            { prompt: 'Lo que más ___ (molestar, presente) a los vecinos son las obras nocturnas que nadie anunció.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Lo que más molesta a los vecinos son las obras nocturnas que nadie anunció', 'Lo que más les molesta a los vecinos son las obras nocturnas que nadie anunció'] },
+            { prompt: 'Es a la directora de la biblioteca ___ (preposición + relativo de persona) debe usted reclamar el dinero.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Es a la directora de la biblioteca a quien debe usted reclamar el dinero', 'Es a la directora de la biblioteca a la que debe usted reclamar el dinero'] },
+            { prompt: 'Me alegra que el ayuntamiento ___ (rectificar, pretérito perfecto de subjuntivo) antes de que empiece la campaña.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Me alegra que el ayuntamiento haya rectificado antes de que empiece la campaña'] },
+            { prompt: 'Ni siquiera el concejal de Hacienda ___ (saber, imperfecto) cuánto había costado la obra.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Ni siquiera el concejal de Hacienda sabía cuánto había costado la obra'] },
+            { prompt: 'No fue el precio ___ (relativo de cosa) nos hizo cambiar de opinión, sino la letra pequeña del folleto.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No fue el precio lo que nos hizo cambiar de opinión, sino la letra pequeña del folleto', 'No fue el precio el que nos hizo cambiar de opinión, sino la letra pequeña del folleto'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Corrige solo lo que falla.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'El concejal tampoco ha explicado por qué dimitió la tesorera.', ok: true, why: 'Delante del verbo niega solo; la interrogativa indirecta presupone la dimisión y la forma es correcta.' },
+            { sentence: 'Fueron los socios fundadores quienes redactaron los estatutos.', ok: true, why: 'Foco de persona en plural: el verbo «ser» y el relativo concuerdan.' },
+            { sentence: 'Fue en abril quien se votó la subida.', ok: false, options: ['Fue en abril donde se votó la subida.', 'Fue en abril lo que se votó la subida.', 'Fue en abril cuando se votó la subida.'], answer: 2, why: 'El elemento destacado expresa tiempo y el relativo tiene que expresarlo también.' },
+            { sentence: 'Me sorprende que nadie ha leído el contrato.', ok: false, options: ['Me sorprende que nadie haya leído el contrato.', 'Me sorprende que nadie habrá leído el contrato.', 'Me sorprende de que nadie ha leído el contrato.'], answer: 0, why: 'La expresión de valoración pide un modo determinado aunque el hecho sea cierto.' },
+            { sentence: 'Lo que necesitamos son una explicación clara.', ok: false, options: ['Los que necesitamos es una explicación clara.', 'Lo que necesitamos es una explicación clara.', 'Lo que necesita son una explicación clara.'], answer: 1, why: 'El número del verbo «ser» depende del elemento destacado.' },
+            { sentence: 'No ni siquiera me han devuelto la llamada.', ok: false, options: ['Ni siquiera no me han devuelto la llamada.', 'No siquiera no me han devuelto la llamada.', 'Ni siquiera me han devuelto la llamada.'], answer: 2, why: 'Antepuesto al verbo, el elemento de escala ya contiene la negación.' },
+          ] },
+        ] },
       ],
     },
     {

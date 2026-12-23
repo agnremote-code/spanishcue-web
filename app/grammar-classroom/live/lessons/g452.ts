@@ -281,6 +281,38 @@ export const lesson: LiveLesson = {
             { prompt: 'Revisamos los números y después rechazamos la oferta.', instruction: 'Registro formal: «Habiendo…». (Formal register.)', accept: ['Habiendo revisado los números, rechazamos la oferta.'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Decide si la frase comenta un hecho o lo da como información.', blocks: [
+          { kind: 'choice', title: 'Comentar, afirmar y nombrar hechos', items: [
+            { prompt: '«Que Irene no ___ entrevistas después de anunciarlo resulta sospechoso».', options: ['concede', 'haya concedido', 'ha concedido'], answer: 1, why: 'La frase empieza comentando algo que ya ocurrió, y se juzga desde hoy.' },
+            { prompt: '«Tengo la certeza de que la biblioteca ___ un éxito».', options: ['será', 'sea', 'fuera'], answer: 0, why: 'El sustantivo presenta algo que se da por seguro.' },
+            { prompt: '«La necesidad de que alguien ___ las cuentas era evidente».', options: ['revisa', 'revisaría', 'revisara'], answer: 2, why: 'Este sustantivo pide el modo de lo no afirmado, y el marco es pasado.' },
+            { prompt: '«Me sorprendió la noticia ___ leí anoche en el portal».', options: ['de que', 'que', 'en que'], answer: 1, why: 'El verbo «leer» ya tiene aquí su objeto: es una relativa.' },
+            { prompt: '«No hay duda ___ el lago es un lugar precioso».', options: ['que de', 'que', 'de que'], answer: 2, why: 'Prueba a sustituir la oración por «eso» y mira qué preposición aparece.' },
+            { prompt: '«Que la obra del hotel iba a ser enorme, ya ___ imaginábamos todos».', options: ['la', 'lo', 'le'], answer: 1, why: 'Se retoma una idea entera colocada al principio, con la forma neutra.' },
+            { prompt: '«Samuel lamenta ___ a la reunión del viernes».', options: ['no haber llegado', 'que no llegara él', 'no habiendo llegado'], answer: 0, why: 'La misma persona lamenta y falta, y la ausencia es anterior.' },
+            { prompt: '«Irene insiste en que todos ___ a la presentación del lunes; es una orden».', options: ['van', 'irán', 'vayan'], answer: 2, why: 'No informa de un dato: está exigiendo algo ahora.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase completa. Fíjate en el modo y en la preposición.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'El hecho de que la oferta ___ (venir) de un antiguo socio complicó mucho la decisión.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El hecho de que la oferta viniera de un antiguo socio complicó mucho la decisión.', 'El hecho de que la oferta viniese de un antiguo socio complicó mucho la decisión.'] },
+            { prompt: 'Me extraña que Paula no ___ (decir, perfecto) nada, porque suele opinar de todo.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Me extraña que Paula no haya dicho nada, porque suele opinar de todo.'] },
+            { prompt: 'Nadie se dio cuenta ___ (que, con o sin preposición) faltaba la firma hasta el último momento.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Nadie se dio cuenta de que faltaba la firma hasta el último momento.'] },
+            { prompt: 'Existe el riesgo de que el ayuntamiento ___ (cancelar) el concurso antes de junio.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Existe el riesgo de que el ayuntamiento cancele el concurso antes de junio.'] },
+            { prompt: 'Siento no ___ (poder, infinitivo compuesto) acompañarte ayer cuando presentaste los planos.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Siento no haber podido acompañarte ayer cuando presentaste los planos.'] },
+            { prompt: 'Que el estudio haya ganado el concurso, eso ya ___ (saber, lo + presente) toda la ciudad.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Que el estudio haya ganado el concurso, eso ya lo sabe toda la ciudad.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Comprueba el «de», el modo y los tiempos compuestos.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'El que no contestes los mensajes empieza a preocuparme.', ok: true, why: 'Correcta: «el que» inicial equivale a «el hecho de que» y va con subjuntivo.' },
+            { sentence: 'Me di cuenta que había enviado el plano equivocado.', ok: false, options: ['Me di cuenta en que había enviado el plano equivocado.', 'Me di cuenta de que había enviado el plano equivocado.', 'Me di cuenta que de había enviado el plano equivocado.'], answer: 1, why: '«Darse cuenta» necesita su preposición: prueba «darse cuenta… eso».' },
+            { sentence: 'El hecho de que no hay presupuesto nos obligaría a esperar.', ok: false, options: ['El hecho de que no habrá presupuesto nos obligaría a esperar.', 'El hecho que no hubiera presupuesto nos obligaría a esperar.', 'El hecho de que no hubiera presupuesto nos obligaría a esperar.'], answer: 2, why: 'El verbo principal es condicional: la suposición pide otro modo y otro tiempo.' },
+            { sentence: 'Tengo la impresión de que Samuel va a quedarse en el estudio.', ok: true, why: 'Correcta: el sustantivo transmite una opinión afirmada, con indicativo.' },
+            { sentence: 'Me alegro de que haber visto la maqueta antes de la entrega.', ok: false, options: ['Me alegro que haber visto la maqueta antes de la entrega.', 'Me alegro de haya visto la maqueta antes de la entrega.', 'Me alegro de haber visto la maqueta antes de la entrega.'], answer: 2, why: 'Quien se alegra y quien mira son la misma persona.' },
+            { sentence: 'Lo de que Irene se jubile ya es un rumor sin base, ¿verdad? Todos dicen de que sí.', ok: false, options: ['Lo de que Irene se jubile ya es un rumor sin base, ¿verdad? Todos dicen que sí.', 'Lo que Irene se jubile ya es un rumor sin base, ¿verdad? Todos dicen que sí.', 'Lo de que Irene se jubile ya es un rumor sin base, ¿verdad? Todos dicen en que sí.'], answer: 0, why: 'Fíjate en «todos dicen»: sobra una preposición, haz la prueba con «eso».' },
+          ] },
+        ] },
       ],
     },
     {

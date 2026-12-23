@@ -254,6 +254,38 @@ export const lesson: LiveLesson = {
             { prompt: 'Clara washes her hands.', instruction: 'Escribe la frase en español. (hands = las manos)', accept: ['Clara se lava las manos', 'Se lava las manos', 'Ella se lava las manos'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mira quién y cuántos.', blocks: [
+          { kind: 'choice', title: '¿Duele, duelen, artículo o posesivo?', items: [
+            { prompt: 'Después de cargar cajas toda la mañana, a Pablo le ___ los brazos.', options: ['duele', 'duelen', 'dueles'], answer: 1, why: 'Los brazos son más de uno: el verbo va en plural.' },
+            { prompt: 'En la oficina hace calor y me quito ___ chaqueta.', options: ['mi', 'el', 'la'], answer: 2, why: 'El pronombre ya dice de quién es. Chaqueta es femenino singular.' },
+            { prompt: 'Doctora, ___ duele el oído desde el lunes.', options: ['me', 'mi', 'yo'], answer: 0, why: 'Antes del verbo va el pronombre de la persona, no un posesivo.' },
+            { prompt: 'Perdona, creo que ___ guantes están en mi coche.', options: ['te', 'tus', 'tu'], answer: 1, why: 'Dices dónde están las cosas de otra persona, y son dos guantes.' },
+            { prompt: 'A mi madre ___ duelen las rodillas cuando llueve.', options: ['le', 'se', 'su'], answer: 0, why: 'Antes de «duelen» va la palabra que repite a la persona.' },
+            { prompt: 'Antes de cocinar, Sergio y yo ___ lavamos las manos.', options: ['se', 'les', 'nos'], answer: 2, why: 'Sergio y yo somos nosotros: busca el pronombre de ese grupo.' },
+            { prompt: 'Laura, ¿por qué no ___ pones el gorro? Hace mucho frío.', options: ['tu', 'te', 'se'], answer: 1, why: 'Hablas con Laura de tú y la palabra va antes de un verbo.' },
+            { prompt: 'Los niños tienen fiebre y les duele ___ cabeza.', options: ['su', 'sus', 'la'], answer: 2, why: 'El pronombre «les» ya dice a quién le duele.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe toda la frase. Piensa en el artículo.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Cuando llego a casa, me ___ los zapatos porque me duelen los pies. (quitar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Cuando llego a casa me quito los zapatos porque me duelen los pies', 'Cuando llego a casa, yo me quito los zapatos porque me duelen los pies'] },
+            { prompt: 'Mi hermano trabaja sentado y le ___ la espalda todas las noches. (doler)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Mi hermano trabaja sentado y le duele la espalda todas las noches'] },
+            { prompt: 'Hoy no puedo leer: me ___ los ojos. (doler)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Hoy no puedo leer: me duelen los ojos', 'Hoy yo no puedo leer: me duelen los ojos'] },
+            { prompt: 'Nieva mucho y los niños se ___ los guantes antes de salir. (poner)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Nieva mucho y los niños se ponen los guantes antes de salir'] },
+            { prompt: 'Sergio, ¿___ bufanda es la roja o la negra? (bufanda de Sergio)', instruction: 'Escribe la pregunta completa con un posesivo.', accept: ['Sergio, ¿tu bufanda es la roja o la negra?'] },
+            { prompt: 'Después de cenar, mi pareja y yo nos ___ los dientes juntos. (lavar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Después de cenar, mi pareja y yo nos lavamos los dientes juntos'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Algunas frases están bien. Lee despacio.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Me pongo tu chaqueta porque la mía está mojada.', ok: true, why: 'Correcta: la prenda es de otra persona, por eso lleva posesivo.' },
+            { sentence: 'A Pablo le duele sus pies después del partido.', ok: false, options: ['A Pablo le duelen los pies después del partido.', 'A Pablo le duele los pies después del partido.', 'A Pablo le dueles los pies después del partido.'], answer: 0, why: 'Lo que duele son dos cosas, y el pronombre ya dice de quién son.' },
+            { sentence: 'Clara, ¿dónde están los tus zapatos?', ok: false, options: ['Clara, ¿dónde están te zapatos?', 'Clara, ¿dónde están tus zapatos?', 'Clara, ¿dónde están tu zapatos?'], answer: 1, why: 'Delante de un posesivo no va otra palabra, y el nombre es plural.' },
+            { sentence: 'Sus manos están muy frías y se pone los guantes.', ok: true, why: 'Correcta: posesivo para decir cómo están y artículo después de «se pone».' },
+            { sentence: 'Yo se lavo la cara con agua fría.', ok: false, options: ['Yo te lavo la cara con agua fría.', 'Yo mi lavo la cara con agua fría.', 'Yo me lavo la cara con agua fría.'], answer: 2, why: 'El pronombre tiene que ser de la misma persona que el verbo.' },
+            { sentence: 'Nos duele mucho los oídos en el avión.', ok: false, options: ['Nos duelen mucho los oídos en el avión.', 'Nos dolemos mucho los oídos en el avión.', 'Nos duelo mucho los oídos en el avión.'], answer: 0, why: 'El verbo concuerda con lo que duele, no con nosotros.' },
+          ] },
+        ] },
       ],
     },
     {

@@ -244,6 +244,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno describe dos cosas de la sala donde está con «el / la … que…»: una que hace algo («la lámpara que está encima de la mesa») y una que compró o recibió («la taza que me regaló mi hermana»).' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Cuál de todos?', blocks: [
+          { kind: 'choice', title: 'Vecinos, paquetes y llaves', items: [
+            { prompt: 'La chica ___ trabaja en la farmacia vive en el ático.', options: ['quien', 'donde', 'que'], answer: 2, why: 'Une un nombre con un dato necesario, sin comas y sin pregunta.' },
+            { prompt: 'El sofá que ___ el sábado no cabe en el ascensor.', options: ['compramos', 'lo compramos', 'compramos a él'], answer: 0, why: 'El relativo ya representa al sofá: no hace falta repetirlo.' },
+            { prompt: 'Los niños que ___ en el patio son del primero.', options: ['juega', 'juegas', 'juegan'], answer: 2, why: 'El verbo concuerda con el nombre que va antes del relativo.' },
+            { prompt: 'Busco ___ fontanero que arregló tu cocina.', options: ['el', 'al', 'que el'], answer: 1, why: 'Es una persona concreta y es lo que buscas: fíjate en la preposición.' },
+            { prompt: 'La llave que ___ Amparo abre la azotea.', options: ['la tiene', 'tiene', 'tienen'], answer: 1, why: 'Otra persona hace la acción; no repitas la llave con un pronombre.' },
+            { prompt: '¿Dónde está el recibo ___ me dio el repartidor?', options: ['cual', 'quien', 'que'], answer: 2, why: 'La pregunta es por el lugar; la palabra del hueco solo une y no lleva tilde.' },
+            { prompt: 'En el portal hay un cartel ___ explica las normas.', options: ['lo que', 'que', 'donde'], answer: 1, why: 'Hay un nombre justo antes y ese nombre hace la acción.' },
+            { prompt: 'Las fotos que ___ Raúl están en la mesa.', options: ['imprimió', 'las imprimió', 'imprimieron'], answer: 0, why: 'Quien actúa es una sola persona y las fotos ya están representadas.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Une las dos ideas.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'El vecino ___ es profesor de piano. (vivir en el primero)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El vecino que vive en el primero es profesor de piano'] },
+            { prompt: 'La nevera ___ hace un ruido muy raro. (comprar, yo, el año pasado)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La nevera que compré el año pasado hace un ruido muy raro', 'La nevera que yo compré el año pasado hace un ruido muy raro', 'La nevera que compré yo el año pasado hace un ruido muy raro'] },
+            { prompt: 'Los amigos ___ llegan el viernes. (venir a cenar, presente)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Los amigos que vienen a cenar llegan el viernes'] },
+            { prompt: 'La película ___ me gustó mucho. (recomendar, tú, pretérito)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La película que me recomendaste me gustó mucho', 'La película que tú me recomendaste me gustó mucho', 'La película que me recomendaste tú me gustó mucho'] },
+            { prompt: 'No conozco a la señora ___ . (hablar con el conserje, presente continuo)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No conozco a la señora que está hablando con el conserje'] },
+            { prompt: 'El piso que ___ tiene un balcón que ___ a un parque. (alquilar, Elena, pretérito; dar)', instruction: 'Escribe la frase completa con los dos verbos.', accept: ['El piso que alquiló Elena tiene un balcón que da a un parque', 'El piso que Elena alquiló tiene un balcón que da a un parque'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Una palabra sobra o falta.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'El regalo que lo escondí está detrás de las cajas.', ok: false, options: ['El regalo que escondí está detrás de las cajas.', 'El regalo escondí está detrás de las cajas.', 'El regalo quien escondí está detrás de las cajas.'], answer: 0, why: 'No se repite el nombre con un pronombre, pero la unión es obligatoria.' },
+            { sentence: 'La bicicleta que está en el pasillo es de Raúl.', ok: true, why: 'Correcto: nombre, relativo y verbo, sin comas.' },
+            { sentence: 'Las personas que viene a la reunión firman aquí.', ok: false, options: ['Las personas quien viene a la reunión firman aquí.', 'Las personas que vengo a la reunión firman aquí.', 'Las personas que vienen a la reunión firman aquí.'], answer: 2, why: 'El verbo de la frase relativa concuerda con un nombre plural.' },
+            { sentence: 'La cafetería abrió en la esquina tiene una terraza muy bonita.', ok: false, options: ['La cafetería qué abrió en la esquina tiene una terraza muy bonita.', 'La cafetería que abrió en la esquina tiene una terraza muy bonita.', 'La cafetería quien abrió en la esquina tiene una terraza muy bonita.'], answer: 1, why: 'Faltan las dos ideas unidas: en español este enlace no se puede omitir.' },
+            { sentence: 'Necesito una persona que cuide a mi perro los fines de semana.', ok: true, why: 'Correcto: todavía no conoces a la persona, por eso el verbo va en subjuntivo.' },
+            { sentence: '¿Cómo se llama el hombre quien arregla el ascensor?', ok: false, options: ['¿Cómo se llama el hombre qué arregla el ascensor?', '¿Cómo se llama el hombre que lo arregla el ascensor?', '¿Cómo se llama el hombre que arregla el ascensor?'], answer: 2, why: 'Sin comas, para personas se usa el mismo enlace que para cosas, sin tilde.' },
+          ] },
+        ] },
       ],
     },
     {

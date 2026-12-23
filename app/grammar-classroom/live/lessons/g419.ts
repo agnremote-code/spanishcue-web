@@ -257,6 +257,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Si sobra tiempo: tu alumno escribe dos anuncios para el tablón de su propio edificio o trabajo, uno con se pasivo plural y otro con se + a + personas.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Hay cosa, persona o nada?', blocks: [
+          { kind: 'choice', title: 'Con «se» y sin decir quién', items: [
+            { prompt: 'En la asociación ___ clases de español para vecinos nuevos.', options: ['se dan', 'se da', 'dan se'], answer: 0, why: 'El verbo concuerda con la cosa, que aquí es plural.' },
+            { prompt: 'En este barrio ___ muy bien sin coche.', options: ['se viven', 'viven se', 'se vive'], answer: 2, why: 'No hay ninguna cosa que mande en el verbo.' },
+            { prompt: 'Antes de las fiestas ___ a todos los voluntarios por correo.', options: ['se avisan', 'se avisa', 'avisan se'], answer: 1, why: 'Delante de las personas hay una preposición: el verbo no concuerda con ellas.' },
+            { prompt: 'El año pasado ___ dos árboles nuevos en la plaza.', options: ['se plantó', 'se plantaban a', 'se plantaron'], answer: 2, why: 'Acción terminada, y la cosa que manda es plural.' },
+            { prompt: 'En el portal ___ fumar.', options: ['se prohíbe', 'se prohíben', 'prohíbe se'], answer: 0, why: 'Detrás del hueco hay un infinitivo.' },
+            { prompt: 'Cuando ___ acostumbra al ruido del mar, duerme de maravilla.', options: ['se se', 'uno se', 'se'], answer: 1, why: 'El verbo ya lleva su propio pronombre: hace falta un sujeto general.' },
+            { prompt: 'En la panadería ___ que van a cerrar la calle en agosto.', options: ['se dicen', 'dicen', 'dice se'], answer: 1, why: 'Hablamos de rumores de la gente, sin decir quién.' },
+            { prompt: 'Carmen ___ de piso en marzo y ahora vive frente a la playa.', options: ['se mudó', 'se mudaron', 'mudó se'], answer: 0, why: 'Aquí sí hay un sujeto concreto: es un verbo pronominal.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Busca con qué concuerda el verbo.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'En el mercado ___ (vender) flores los sábados por la mañana.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['En el mercado se venden flores los sábados por la mañana.'] },
+            { prompt: 'Para la fiesta ___ (buscar) a las personas que tienen sillas plegables.', instruction: 'Usa «se» y escribe la frase completa.', accept: ['Para la fiesta se busca a las personas que tienen sillas plegables.'] },
+            { prompt: 'En la oficina de correos ___ (tardar, ellos sin decir quién) mucho en entregar los paquetes.', instruction: 'Usa la tercera persona del plural.', accept: ['En la oficina de correos tardan mucho en entregar los paquetes.'] },
+            { prompt: 'El centro cívico ___ (inaugurar, pasado) en 2004 y las pistas de tenis ___ (construir) más tarde.', instruction: 'Usa «se» en los dos verbos.', accept: ['El centro cívico se inauguró en 2004 y las pistas de tenis se construyeron más tarde.'] },
+            { prompt: 'Si ___ (llegar, «uno») tarde a la reunión, no queda sitio.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si uno llega tarde a la reunión, no queda sitio.', 'Si llega uno tarde a la reunión, no queda sitio.'] },
+            { prompt: '___ (rogar) silencio porque en el segundo piso ___ (cuidar) a dos bebés.', instruction: 'Usa «se» en los dos verbos.', accept: ['Se ruega silencio porque en el segundo piso se cuida a dos bebés.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Cuidado con «a» y con el plural.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Se arregla bicicletas en el local de la esquina.', ok: false, options: ['Se arreglan a bicicletas en el local de la esquina.', 'Arreglan se bicicletas en el local de la esquina.', 'Se arreglan bicicletas en el local de la esquina.'], answer: 2, why: 'Mira cuántas cosas reciben la acción.' },
+            { sentence: 'En agosto se come más tarde porque hace calor.', ok: true, why: 'Correcto: no hay cosa que concuerde, así que va en singular.' },
+            { sentence: 'Se esperan a los nuevos vecinos el domingo.', ok: false, options: ['Se esperan los a nuevos vecinos el domingo.', 'Se espera a los nuevos vecinos el domingo.', 'Esperan se a los nuevos vecinos el domingo.'], answer: 1, why: 'Con personas y preposición, el número del verbo no cambia.' },
+            { sentence: 'Se necesita dos voluntarias y un fotógrafo.', ok: false, options: ['Se necesitan dos voluntarias y un fotógrafo.', 'Se necesitan a dos voluntarias y un fotógrafo.', 'Necesita se dos voluntarias y un fotógrafo.'], answer: 0, why: 'El sujeto son varias personas cualesquiera, sin preposición: hay concordancia.' },
+            { sentence: 'Las llaves del local se guardan en la conserjería.', ok: true, why: 'Correcto: el verbo concuerda con «las llaves».' },
+            { sentence: 'En verano se se acuesta muy tarde.', ok: false, options: ['En verano se acuestan uno muy tarde.', 'En verano acuesta se muy tarde.', 'En verano uno se acuesta muy tarde.'], answer: 2, why: 'No pueden ir dos pronombres iguales seguidos.' },
+          ] },
+        ] },
       ],
     },
     {

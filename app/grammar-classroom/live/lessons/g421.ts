@@ -243,6 +243,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno elige un objeto de la clase o de casa y dice dos frases: una de estado con estar («La ventana está abierta») y una de historia en conversación («La compré el año pasado»).' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Acción o estado?', blocks: [
+          { kind: 'choice', title: 'Lo que pasó y cómo está', items: [
+            { prompt: 'El acueducto de Valdemora ___ por los ingenieros de la ciudad en 1902.', options: ['estaba diseñado', 'está diseñado', 'fue diseñado'], answer: 2, why: 'Hay agente y fecha: se cuenta un hecho.' },
+            { prompt: 'No podemos pasar: el patio ___ por obras.', options: ['está cerrado', 'es cerrado', 'fue cerrando'], answer: 0, why: 'Describe la situación de ahora mismo.' },
+            { prompt: 'Las primeras entradas ___ ayer a las nueve.', options: ['están vendidas', 'fueron vendidas', 'son vendidas'], answer: 1, why: 'Es un suceso de un momento concreto del pasado.' },
+            { prompt: 'Cuando llegaron los periodistas, todo ___ preparado.', options: ['fue', 'estaba', 'era'], answer: 1, why: 'Es el resultado que ya encontraron al llegar.' },
+            { prompt: 'El museo ___ cerrado dos semanas en enero y después volvió a abrir.', options: ['estuvo', 'fue', 'está'], answer: 0, why: 'Un estado con una duración cerrada en el pasado.' },
+            { prompt: 'La primera piedra ___ por el alcalde en 1889.', options: ['estaba colocada', 'está colocada', 'fue colocada'], answer: 2, why: 'Aparece quién lo hizo, así que es una acción.' },
+            { prompt: 'Mira la maqueta: ___ de madera y cartón.', options: ['está hecha', 'fue hacida', 'es hecho'], answer: 0, why: 'La tenemos delante; fíjate en el género y en el participio irregular.' },
+            { prompt: 'Nuria, ¿las guías en inglés ya ___?', options: ['son traducidas', 'están traducidos', 'están traducidas'], answer: 2, why: 'Se pregunta por el resultado; el sustantivo es femenino plural.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Transforma sin cambiar la información.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'El archivo municipal ___ (trasladar, acción pasada) al nuevo edificio en 2011.', instruction: 'Cuéntalo con «se».', accept: ['El archivo municipal se trasladó al nuevo edificio en 2011.'] },
+            { prompt: 'Han limpiado las vitrinas, así que ahora las vitrinas ___ (limpiar).', instruction: 'Describe el estado con «estar».', accept: ['Han limpiado las vitrinas, así que ahora las vitrinas están limpias.'] },
+            { prompt: 'Una vecina ___ (donar) el cuadro.', instruction: 'Di en activa, como en una conversación: «El cuadro fue donado por una vecina».', accept: ['Una vecina donó el cuadro.'] },
+            { prompt: 'Raúl quería grabar en la torre, pero la puerta ___ (cerrar, pasado) con llave.', instruction: 'Describe el estado con «estar».', accept: ['Raúl quería grabar en la torre, pero la puerta estaba cerrada con llave.'] },
+            { prompt: 'La biblioteca ___ (estar, indefinido) abierta toda la noche y hoy ya ___ (estar) cerrada.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La biblioteca estuvo abierta toda la noche y hoy ya está cerrada.'] },
+            { prompt: 'Nuria colgó los paneles el lunes; desde entonces los paneles ___ (colgar) en la entrada.', instruction: 'Describe el estado con «estar».', accept: ['Nuria colgó los paneles el lunes; desde entonces los paneles están colgados en la entrada.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Lee la fecha y el agente.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'La locomotora fue fabricada en Alemania y hoy está expuesta en el patio.', ok: true, why: 'Correcto: un hecho con ser y un estado con estar.' },
+            { sentence: 'Las taquillas son abiertas desde las diez, ya puedes comprar.', ok: false, options: ['Las taquillas fueron abiertos desde las diez, ya puedes comprar.', 'Las taquillas están abierto desde las diez, ya puedes comprar.', 'Las taquillas están abiertas desde las diez, ya puedes comprar.'], answer: 2, why: 'Se habla de cómo se encuentran ahora.' },
+            { sentence: 'El parque estaba diseñado por un jardinero francés en 1920.', ok: false, options: ['El parque fue diseñado por un jardinero francés en 1920.', 'El parque está diseñado por un jardinero francés en 1920.', 'El parque fue diseñada por un jardinero francés en 1920.'], answer: 0, why: 'El agente y el año indican un suceso, no una situación.' },
+            { sentence: 'Cuando entramos, las luces de la sala ya estaban apagadas.', ok: true, why: 'Correcto: estado en el pasado.' },
+            { sentence: 'La nueva exposición fue inaugurado el sábado.', ok: false, options: ['La nueva exposición está inaugurado el sábado.', 'La nueva exposición fue inaugurada el sábado.', 'La nueva exposición estaba inaugurado el sábado.'], answer: 1, why: 'Fíjate en la concordancia con el sujeto.' },
+            { sentence: 'Todavía no puedes entrar: la sala no está preparar.', ok: false, options: ['Todavía no puedes entrar: la sala no es preparada.', 'Todavía no puedes entrar: la sala no está preparado.', 'Todavía no puedes entrar: la sala no está preparada.'], answer: 2, why: 'Después del verbo hace falta un participio que concuerde.' },
+          ] },
+        ] },
       ],
     },
     {

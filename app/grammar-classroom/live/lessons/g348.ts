@@ -259,6 +259,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno cuenta su último fin de semana en tres frases, con tres verbos distintos de hoy (fui, hice, tuve, estuve, pude, dije).' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mira la persona y el verbo.', blocks: [
+          { kind: 'choice', title: 'Indefinido irregular y cambios', items: [
+            { prompt: 'Anoche ___ tan cansada que me dormí vestida. (estar, yo)', options: ['estuvo', 'estuve', 'estuviste'], answer: 1, why: 'La persona es «yo» y el momento ya terminó.' },
+            { prompt: 'El mes pasado mi hermana ___ un curso de francés. (hacer)', options: ['hice', 'hació', 'hizo'], answer: 2, why: 'Ella es la que actúa; la forma no lleva tilde.' },
+            { prompt: 'Mis padres ___ que la película fue muy larga. (decir)', options: ['dijeron', 'dijieron', 'dijo'], answer: 0, why: 'Son dos personas y la terminación no lleva i.' },
+            { prompt: 'El sábado pasado nosotros no ___ salir por la lluvia. (poder)', options: ['podimos', 'pudimos', 'pudieron'], answer: 1, why: 'El grupo te incluye y la raíz cambia.' },
+            { prompt: 'En el restaurante, Pedro ___ una sopa de tomate. (pedir)', options: ['pedió', 'pidió', 'pedí'], answer: 1, why: 'Con él cambia la vocal de la raíz.' },
+            { prompt: 'Ayer ___ tarde al trabajo y el jefe no estaba contento. (llegar, yo)', options: ['llegé', 'llegó', 'llegué'], answer: 2, why: 'Para mantener el sonido, se añade una letra.' },
+            { prompt: 'El bebé ___ toda la noche sin despertarse. (dormir)', options: ['dormió', 'durmió', 'dormí'], answer: 1, why: 'Con él, la o cambia.' },
+            { prompt: 'Ese viaje ___ muy bueno para todos. (ser)', options: ['fue', 'fui', 'fueron'], answer: 0, why: 'Es una valoración de una sola cosa terminada.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase completa en pasado.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'El domingo yo ___ una sopa para mi vecino porque ___ fiebre. (hacer, tener él)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El domingo yo hice una sopa para mi vecino porque tuvo fiebre', 'El domingo hice una sopa para mi vecino porque tuvo fiebre'] },
+            { prompt: 'Ayer Marta y yo ___ al cine, pero no ___ entrar. (ir, poder)', instruction: 'Escribe la frase completa.', accept: ['Ayer Marta y yo fuimos al cine, pero no pudimos entrar'] },
+            { prompt: 'Ayer yo ___ el paraguas en la oficina y no lo encontré. (buscar)', instruction: 'Escribe la frase completa con la forma de «yo».', accept: ['Ayer yo busqué el paraguas en la oficina y no lo encontré', 'Ayer busqué el paraguas en la oficina y no lo encontré'] },
+            { prompt: '¿Qué ___ tú cuando tu jefe ___ eso? (hacer tú, decir él)', instruction: 'Escribe la pregunta completa.', accept: ['¿Qué hiciste tú cuando tu jefe dijo eso?', '¿Qué hiciste cuando tu jefe dijo eso?'] },
+            { prompt: 'Los clientes ___ dos cafés y ___ en la terraza toda la tarde. (pedir, estar)', instruction: 'Escribe la frase completa.', accept: ['Los clientes pidieron dos cafés y estuvieron en la terraza toda la tarde'] },
+            { prompt: 'El lunes yo ___ a trabajar a las ocho y ___ todo el informe. (empezar, hacer)', instruction: 'Escribe la frase completa.', accept: ['El lunes yo empecé a trabajar a las ocho y hice todo el informe', 'El lunes empecé a trabajar a las ocho y hice todo el informe'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Revisa raíz, terminación y tilde.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'La semana pasada Clara estubo en Oaxaca.', ok: false, options: ['La semana pasada Clara estuvo en Oaxaca.', 'La semana pasada Clara estuvó en Oaxaca.', 'La semana pasada Clara estó en Oaxaca.'], answer: 0, why: 'La raíz de este verbo se escribe con otra letra y la forma no lleva tilde.' },
+            { sentence: 'Mi abuelo tuvo un taller durante veinte años y allí hizo muchos muebles.', ok: true, why: 'Correcta: dos irregulares, sin tilde.' },
+            { sentence: 'Ellos dijieron que no pudieron venir.', ok: false, options: ['Ellos dijeron que no pudieron venir.', 'Ellos dijó que no pudieron venir.', 'Ellos decieron que no pudieron venir.'], answer: 0, why: 'Con las raíces en j, la terminación de ellos pierde una vocal.' },
+            { sentence: 'Ayer yo almorzé en casa de mi madre.', ok: false, options: ['Ayer yo almorzó en casa de mi madre.', 'Ayer yo almorcé en casa de mi madre.', 'Ayer yo almuerzé en casa de mi madre.'], answer: 1, why: 'Delante de e, la z se escribe de otra manera.' },
+            { sentence: 'Marta se sintió mal en la oficina y pidió permiso para salir.', ok: true, why: 'Correcta: con ella cambia la vocal en los dos verbos.' },
+            { sentence: 'El autobús no pudió pasar por el puente.', ok: false, options: ['El autobús no podió pasar por el puente.', 'El autobús no pude pasar por el puente.', 'El autobús no pudo pasar por el puente.'], answer: 2, why: 'La terminación de estos irregulares es la de los verbos en -o, sin i.' },
+          ] },
+        ] },
       ],
     },
     {

@@ -242,6 +242,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Atención en esta actividad: «no» no siempre significa «el plan no funciona». «No tengo reuniones» es una buena noticia. Tu alumno lee cada frase y explica por qué.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Primero «no», después el verbo.', blocks: [
+          { kind: 'choice', title: '¿Dónde va «no»?', items: [
+            { prompt: 'Mi coche ___ hoy: está en el taller.', options: ['funciona no', 'no funciona', 'funciona sin no'], answer: 1, why: 'La negación va justo delante del verbo.' },
+            { prompt: '—¿Vienes al cine? —___, tengo que estudiar.', options: ['No, no puedo', 'No puedo no', 'No, puedo'], answer: 0, why: 'Primero respondes y después niegas el verbo.' },
+            { prompt: 'Nosotros ___ salir esta noche.', options: ['queremos no', 'no queremos', 'no queremos no'], answer: 1, why: 'Con dos verbos, la negación va antes del primero.' },
+            { prompt: 'Mis vecinos ___ perro.', options: ['tienen no', 'sin no tienen', 'no tienen'], answer: 2, why: 'Solo se añade una palabra antes del verbo.' },
+            { prompt: 'En este edificio ___ ascensor.', options: ['no es de hay', 'no hay', 'hay no'], answer: 1, why: 'Negamos que algo exista aquí.' },
+            { prompt: 'Yo ___ por las tardes.', options: ['no de trabajo', 'trabajo no', 'no trabajo'], answer: 2, why: 'No hace falta ninguna palabra auxiliar como en inglés.' },
+            { prompt: 'Laura ___ venir el domingo.', options: ['no puede', 'puede no', 'no puede no'], answer: 0, why: 'Una sola negación, antes del verbo conjugado.' },
+            { prompt: '—¿Tienes hambre? —___.', options: ['No tengo no', 'No, no tengo', 'No, tengo'], answer: 1, why: 'La respuesta negativa completa lleva dos partes.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Frases negativas completas.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Yo ___ coche. (yo tengo coche, en negativo)', instruction: 'Escribe la frase negativa.', accept: ['Yo no tengo coche', 'No tengo coche'] },
+            { prompt: 'Mi hermano ___. (trabaja los domingos, en negativo)', instruction: 'Escribe la frase negativa completa.', accept: ['Mi hermano no trabaja los domingos'] },
+            { prompt: '—¿Quieres salir? —___, ___ salir: estoy cansado.', instruction: 'Escribe la respuesta negativa completa.', accept: ['No no quiero salir estoy cansado'] },
+            { prompt: 'En la nevera ___ leche. (hay, en negativo)', instruction: 'Escribe la frase negativa.', accept: ['En la nevera no hay leche'] },
+            { prompt: 'Aquí ___. (podemos aparcar, en negativo)', instruction: 'Escribe la frase negativa completa.', accept: ['Aquí no podemos aparcar', 'Aquí no podemos aparcar el coche'] },
+            { prompt: 'Lucía ___ en casa y ___ abrir. (está y puede, en negativo)', instruction: 'Escribe las dos negaciones en una frase.', accept: ['Lucía no está en casa y no puede abrir'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Uno, dos o ningún «no».', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Mi jefa habla no francés.', ok: false, options: ['Mi jefa no habla francés.', 'Mi jefa no habla no francés.', 'Mi jefa habla francés no de.'], answer: 0, why: 'La negación va antes del verbo.' },
+            { sentence: 'Hoy no puedo quedar contigo.', ok: true, why: 'Correcta: «no» antes del primer verbo.' },
+            { sentence: 'Yo no queremos no esperar.', ok: false, options: ['No yo quiero esperar no.', 'Yo no quiero esperar.', 'Yo quiero no esperar no.'], answer: 1, why: 'Revisa la persona del verbo y cuántas veces se niega.' },
+            { sentence: '—¿Está abierta la farmacia? —No, está.', ok: false, options: ['—¿Está abierta la farmacia? —No, está no.', '—¿Está abierta la farmacia? —Está, no.', '—¿Está abierta la farmacia? —No, no está.'], answer: 2, why: 'Falta la segunda negación, la del verbo.' },
+            { sentence: 'El restaurante no abre los lunes.', ok: true, why: 'Correcta: «no» + verbo.' },
+            { sentence: 'No yo tengo la dirección.', ok: false, options: ['Yo no tengo la dirección.', 'Yo tengo no la dirección.', 'No yo no tengo la dirección.'], answer: 0, why: 'El sujeto va antes de la negación.' },
+          ] },
+        ] },
       ],
     },
     {

@@ -266,6 +266,38 @@ export const lesson: LiveLesson = {
             { prompt: 'Nosotros escribimos un correo.', instruction: 'Cambia el sujeto a «yo».', accept: ['Yo escribo un correo', 'Escribo un correo'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mira la terminación y las palabras de tiempo.', blocks: [
+          { kind: 'choice', title: 'Quién, cuándo y con qué intención', items: [
+            { prompt: 'Los viernes mi marido y yo ___ pizza en casa.', options: ['cenamos', 'cenan', 'cena'], answer: 0, why: '«Mi marido y yo» es lo mismo que «nosotros».' },
+            { prompt: 'Tú ___ muy rápido y no te entiendo.', options: ['habla', 'hablan', 'hablas'], answer: 2, why: 'La persona es «tú»: mira qué terminación le corresponde.' },
+            { prompt: 'Mis padres ___ en un pueblo pequeño.', options: ['vive', 'viven', 'vivimos'], answer: 1, why: 'El sujeto son dos personas y tú no estás en el grupo.' },
+            { prompt: 'Yo siempre ___ un mensaje antes de llamar.', options: ['escribo', 'escribes', 'escribe'], answer: 0, why: 'La persona es «yo».' },
+            { prompt: 'La doctora ___ los correos por la tarde.', options: ['leo', 'lee', 'leen'], answer: 1, why: 'Es una sola persona y hablas de ella.' },
+            { prompt: '___ la ventana, por favor. Hace calor.', options: ['Abres', 'Abrimos', 'Abre'], answer: 2, why: 'La frase pide algo a otra persona; mira «por favor».' },
+            { prompt: 'Luis mira su móvil y dice: «Ahora ___ el mensaje».', options: ['lees', 'leo', 'lee'], answer: 1, why: 'Luis habla de sí mismo.' },
+            { prompt: 'Marta escribe: «Espero que tu viaje sea tranquilo». La frase ___.', options: ['desea algo', 'pide algo', 'informa de un horario'], answer: 0, why: 'Mira cómo empieza: expresa una esperanza.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase completa con la persona correcta.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Mi compañero y yo ___ el informe ahora. (preparar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Mi compañero y yo preparamos el informe ahora'] },
+            { prompt: 'Tú ___ en casa, pero tu hermana ___ en una oficina. (trabajar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Tú trabajas en casa, pero tu hermana trabaja en una oficina', 'Trabajas en casa, pero tu hermana trabaja en una oficina'] },
+            { prompt: 'Cada noche yo ___ un poco antes de dormir. (leer)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Cada noche yo leo un poco antes de dormir', 'Cada noche leo un poco antes de dormir'] },
+            { prompt: 'Ahora los alumnos ___ y el profesor ___. (escribir, leer)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Ahora los alumnos escriben y el profesor lee'] },
+            { prompt: 'Los lunes nosotros ___ tarde porque ___ muchas reuniones. (salir, tener)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Los lunes nosotros salimos tarde porque tenemos muchas reuniones', 'Los lunes salimos tarde porque tenemos muchas reuniones'] },
+            { prompt: 'Normalmente tú ___ solo, pero hoy ___ con Rosa. (comer, comer)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Normalmente tú comes solo, pero hoy comes con Rosa', 'Normalmente comes solo, pero hoy comes con Rosa'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: '¿La terminación del verbo dice la misma persona que la frase?', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Ahora preparo la cena.', ok: true, why: 'Correcta: «preparo» dice «yo» y «ahora» marca este momento.' },
+            { sentence: 'Mi amiga y yo estudian los sábados.', ok: false, options: ['Mi amiga y yo estudiamos los sábados.', 'Mi amiga y yo estudia los sábados.', 'Mi amiga y yo estudias los sábados.'], answer: 0, why: 'El grupo te incluye: la terminación tiene que ser de «nosotros».' },
+            { sentence: 'Tú escribe a tu madre cada semana.', ok: false, options: ['Tú escribo a tu madre cada semana.', 'Tú escribes a tu madre cada semana.', 'Tú escribir a tu madre cada semana.'], answer: 1, why: 'Con «tú», el verbo necesita su propia terminación.' },
+            { sentence: 'Sus hijos comen en el colegio.', ok: true, why: 'Correcta: «sus hijos» son «ellos» y «comen» coincide.' },
+            { sentence: 'Cada mañana yo tomar un café.', ok: false, options: ['Cada mañana yo toma un café.', 'Cada mañana yo tomas un café.', 'Cada mañana yo tomo un café.'], answer: 2, why: 'El verbo está en infinitivo y no dice quién hace la acción.' },
+            { sentence: 'La gente del curso son simpática.', ok: false, options: ['La gente del curso somos simpática.', 'La gente del curso es simpática.', 'La gente del curso eres simpática.'], answer: 1, why: '«La gente» es una palabra singular.' },
+          ] },
+        ] },
       ],
     },
     {

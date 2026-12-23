@@ -273,6 +273,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno elige una de las cinco frases y propone dos versiones: una para España y otra para América. Comentan qué cambia y qué no.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Actualiza el texto sin cambiar el sentido.', blocks: [
+          { kind: 'choice', title: 'Más documentos del archivo', items: [
+            { prompt: 'Bando: «Quien no ___ la cuota antes del día diez perderá el derecho a voto». (versión actual de «pagare»)', options: ['pagará', 'pagase', 'pague'], answer: 2, why: 'En las leyes actuales, el futuro de subjuntivo se sustituye por el presente de subjuntivo en las relativas.' },
+            { prompt: 'Contrato: «Si el inquilino ___ el local antes de tiempo, deberá avisar». (versión actual de «abandonare»)', options: ['abandona', 'abandone', 'abandonará'], answer: 0, why: 'Después de «si» condicional no va presente de subjuntivo.' },
+            { prompt: 'Novela: «No bien ___ llegado, preguntó por su hermano». (forma del pretérito anterior)', options: ['había', 'hubo', 'haya'], answer: 1, why: 'Es la forma literaria que marca un hecho inmediatamente anterior a otro pasado.' },
+            { prompt: 'Versión actual de «Contóselo todo al párroco»: ___ todo al párroco.', options: ['Se lo contó', 'Se le contó', 'Lo se contó'], answer: 0, why: 'Hoy los pronombres van delante del verbo conjugado, con el orden habitual de dos pronombres.' },
+            { prompt: 'Versión para América de «Vosotros tendréis noticias»: ___ noticias.', options: ['Ustedes tendréis', 'Vosotros tendrán', 'Ustedes tendrán'], answer: 2, why: 'En América, el plural de confianza y de respeto usan la misma forma verbal de tercera persona.' },
+            { prompt: 'Crónica: «El alcalde, que ___ el puente en 1920, murió olvidado». (equivale a «había inaugurado»)', options: ['inaugure', 'inaugurara', 'inaugurare'], answer: 1, why: 'En la prensa literaria, una forma en -ra puede funcionar como pluscuamperfecto.' },
+            { prompt: 'Fórmula viva: «___ lo que fuere, no cambiaremos de opinión».', options: ['Fuera', 'Será', 'Sea'], answer: 2, why: 'La expresión fija conserva la forma antigua solo en la segunda parte; la primera es un presente.' },
+            { prompt: 'Ordenanza actual: «Cuando el solicitante ___ el formulario, se abrirá el expediente».', options: ['haya entregado', 'habrá entregado', 'entregó'], answer: 0, why: 'Acción futura anterior a otra: tras «cuando» no va futuro.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la versión en español actual.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'El que ___ una prueba falsa será sancionado. (presentar; versión actual de «presentare»)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El que presente una prueba falsa será sancionado.'] },
+            { prompt: 'Si el comprador no ___ el dinero a tiempo, se anulará la venta. (entregar; «si» condicional)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si el comprador no entrega el dinero a tiempo, se anulará la venta.'] },
+            { prompt: 'Cuando el testigo ___ declarado, podrá marcharse. (haber; acción futura anterior)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Cuando el testigo haya declarado, podrá marcharse.'] },
+            { prompt: 'Apenas ___ el discurso, la gente abandonó la plaza. (terminar, alcalde; versión actual de «hubo terminado»)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Apenas terminó el discurso, la gente abandonó la plaza.', 'Apenas el alcalde terminó el discurso, la gente abandonó la plaza.'] },
+            { prompt: '___ la noticia y se echó a llorar. (dar, ellos, a ella; versión actual de «Diéronle»)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Le dieron la noticia y se echó a llorar.'] },
+            { prompt: 'La iglesia que ___ los vecinos hace un siglo sigue en pie. (levantar; versión actual de «levantaran»)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La iglesia que levantaron los vecinos hace un siglo sigue en pie.', 'La iglesia que habían levantado los vecinos hace un siglo sigue en pie.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Dos son correctas en español actual.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Quien desee participar deberá inscribirse antes del viernes.', ok: true, why: 'La relativa usa presente de subjuntivo: es la versión actual habitual.' },
+            { sentence: 'Érase una vez una ciudad sin reloj.', ok: true, why: 'La fórmula de cuento sigue viva hoy: correcta.' },
+            { sentence: 'Si alguien tuviere dudas, que pregunta en la oficina.', ok: false, options: ['Si alguien tiene dudas, que pregunte en la oficina.', 'Si alguien tenga dudas, que pregunte en la oficina.', 'Si alguien tendrá dudas, que pregunte en la oficina.'], answer: 0, why: 'La forma antigua no se usa hoy y, además, el imperativo indirecto pide otro modo.' },
+            { sentence: 'En cuanto habrá firmado el acta, nos avisará.', ok: false, options: ['En cuanto hubiere firmado el acta, nos avisará.', 'En cuanto haya firmado el acta, nos avisará.', 'En cuanto habría firmado el acta, nos avisará.'], answer: 1, why: 'Acción futura anterior: tras este nexo no cabe el futuro.' },
+            { sentence: 'El juez, después que hubo oído a las partes, dictara sentencia ayer.', ok: false, options: ['El juez, después de oír a las partes, dictó sentencia ayer.', 'El juez, después que oiga a las partes, dictó sentencia ayer.', 'El juez, después de que oirá a las partes, dictó sentencia ayer.'], answer: 0, why: 'Un hecho único de ayer no puede expresarse con una forma en -ra en la oración principal.' },
+            { sentence: 'El funcionario mirábala y no decía nada, como contó ayer en la radio.', ok: false, options: ['El funcionario miraba la y no decía nada, como contó ayer en la radio.', 'El funcionario le miraba a ella la y no decía nada, como contó ayer en la radio.', 'El funcionario la miraba y no decía nada, como contó ayer en la radio.'], answer: 2, why: 'En la lengua actual el pronombre no se pega detrás de un verbo conjugado.' },
+          ] },
+        ] },
       ],
     },
     {

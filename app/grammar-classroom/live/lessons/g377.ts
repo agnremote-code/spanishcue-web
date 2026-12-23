@@ -267,6 +267,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno cuenta su última semana en cuatro frases: «Primero…», «Luego…», una causa con «como» y un resultado con «así que».' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'En orden y con su porqué.', blocks: [
+          { kind: 'choice', title: 'Cosas de la mudanza', items: [
+            { prompt: '___ no conocía el barrio, Inés preguntó dónde estaba la farmacia.', options: ['Como', 'Porque', 'Por eso'], answer: 0, why: 'La razón va al principio de la frase.' },
+            { prompt: 'Inés no durmió bien ___ había cajas en la cama.', options: ['como', 'así que', 'porque'], answer: 2, why: 'Primero el resultado y después la razón.' },
+            { prompt: 'El mueble no entraba por la puerta, ___ lo dejaron en el pasillo.', options: ['así que', 'porque', 'como'], answer: 0, why: 'Primero la causa y después lo que pasó por ella.' },
+            { prompt: 'Desayunaron, limpiaron la cocina y, ___, por la tarde, colgaron las cortinas.', options: ['porque', 'es decir', 'luego'], answer: 2, why: 'Ordenas acciones: esta va después de las otras.' },
+            { prompt: 'La mudanza costó cien euros, ___, veinte más de lo previsto.', options: ['así que', 'o sea', 'como'], answer: 1, why: 'Dices la misma idea de otra forma, con un dato concreto.' },
+            { prompt: 'Buscaron el cargador por toda la casa y, ___, apareció en la nevera.', options: ['en el final', 'al fin que', 'al final'], answer: 2, why: 'Dices cómo termina la búsqueda, con la contracción de «a» y «el».' },
+            { prompt: 'Inés estaba sin internet. ___ fue a trabajar a un café.', options: ['Porque', 'Como', 'Por eso'], answer: 2, why: 'Empiezas una frase nueva con el resultado.' },
+            { prompt: '___ de cenar, Inés abrió la última caja.', options: ['Luego', 'Después', 'Entonces'], answer: 1, why: 'Detrás viene «de» con un infinitivo.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Une las ideas.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: '___ la furgoneta era pequeña, hicieron dos viajes. (causa al principio)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Como la furgoneta era pequeña, hicieron dos viajes'] },
+            { prompt: 'Inés llamó al técnico ___ no tenía agua caliente. (razón)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Inés llamó al técnico porque no tenía agua caliente'] },
+            { prompt: 'Hacía calor, ___ abrieron el balcón. (resultado)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Hacía calor, así que abrieron el balcón', 'Hacía calor, por eso abrieron el balcón'] },
+            { prompt: '___ montamos la cama y, ___, colocamos la ropa. (primero; después)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Primero montamos la cama y, después, colocamos la ropa', 'Primero montamos la cama y, luego, colocamos la ropa', 'Primero montamos la cama y, después, colocamos la ropa'] },
+            { prompt: 'Trabaja desde casa, ___, no tiene que tomar el metro. (aclarar, coloquial)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Trabaja desde casa, o sea, no tiene que tomar el metro', 'Trabaja desde casa, es decir, no tiene que tomar el metro'] },
+            { prompt: '___ de subir la última caja, Mateo se sentó en el suelo y ___ pidió una pizza. (orden; después)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Después de subir la última caja, Mateo se sentó en el suelo y luego pidió una pizza', 'Después de subir la última caja, Mateo se sentó en el suelo y después pidió una pizza', 'Después de subir la última caja, Mateo se sentó en el suelo y entonces pidió una pizza'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Causa, consecuencia y orden.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Porque estaba lloviendo, Inés tapó las cajas.', ok: false, options: ['Por eso estaba lloviendo, Inés tapó las cajas.', 'Así que estaba lloviendo, Inés tapó las cajas.', 'Como estaba lloviendo, Inés tapó las cajas.'], answer: 2, why: 'La razón colocada al principio pide otra palabra.' },
+            { sentence: 'No encontraba las tijeras, así que abrió la caja con una llave.', ok: true, why: 'Correcto: causa primero y resultado después.' },
+            { sentence: 'El armario era muy grande, porque no entraba en el ascensor.', ok: false, options: ['El armario era muy grande, por eso no entraba en el ascensor.', 'El armario era muy grande, como no entraba en el ascensor.', 'El armario era muy grande, es porque no entraba en el ascensor.'], answer: 0, why: 'El ascensor es la consecuencia, no la causa.' },
+            { sentence: 'Después de, cenaron en el balcón.', ok: false, options: ['Después de que, cenaron en el balcón.', 'Luego de, cenaron en el balcón.', 'Después, cenaron en el balcón.'], answer: 2, why: 'Sin un verbo o nombre detrás, no hace falta la preposición.' },
+            { sentence: 'Como era domingo, las tiendas estaban cerradas.', ok: true, why: 'Correcto: la causa va delante con la palabra adecuada.' },
+            { sentence: 'En el final, Raúl se quedó a dormir en el sofá.', ok: false, options: ['En final, Raúl se quedó a dormir en el sofá.', 'Al final, Raúl se quedó a dormir en el sofá.', 'Por el final, Raúl se quedó a dormir en el sofá.'], answer: 1, why: 'La expresión usa la contracción de «a» y «el».' },
+          ] },
+        ] },
       ],
     },
     {

@@ -207,6 +207,38 @@ export const lesson: LiveLesson = {
             { prompt: 'Marta conoce bien a los grupos. Marta trabaja aquí desde hace cinco años.', instruction: 'Empieza con «Marta, quien…».', accept: ['Marta, quien trabaja aquí desde hace cinco años, conoce bien a los grupos'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Identificas o añades un dato?', blocks: [
+          { kind: 'choice', title: 'Identificar y añadir información', items: [
+            { prompt: 'El técnico ___ reparó la calefacción vuelve el lunes.', options: ['que', 'quien', 'cuyo'], answer: 0, why: 'El dato sirve para identificar a la persona y no hay comas.' },
+            { prompt: 'El piso ___ alquilamos en verano no tenía balcón.', options: ['quien', 'que', 'donde'], answer: 1, why: 'Se habla de una cosa que ya está mencionada delante.' },
+            { prompt: 'Rosa, ___ lleva las cuentas del club, se jubila en junio.', options: ['quien', 'donde', 'cual'], answer: 0, why: 'La persona ya está identificada por su nombre y el dato va entre comas.' },
+            { prompt: 'Todavía no sabemos ___ va a conducir la furgoneta.', options: ['cual', 'que', 'quién'], answer: 2, why: 'Es una pregunta indirecta sobre una persona.' },
+            { prompt: 'La vecina ___ me presta la escalera trabaja de noche.', options: ['quien', 'que', 'cuyo'], answer: 1, why: 'Sin comas, el dato selecciona a una persona entre varias.' },
+            { prompt: 'El restaurante ___ está junto al puerto cierra los martes.', options: ['quien', 'donde', 'que'], answer: 2, why: 'El antecedente es un lugar.' },
+            { prompt: 'Mi dentista, ___ es muy paciente, me explicó todo con calma.', options: ['quien', 'cual', 'donde'], answer: 0, why: 'La persona ya está identificada y la información solo se añade.' },
+            { prompt: 'Las fotos ___ hiciste en la boda han quedado preciosas.', options: ['quienes', 'que', 'quién'], answer: 1, why: 'El antecedente son cosas y reciben la acción.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Mira si hay comas.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Necesito hablar con la enfermera ___ atendió a mi padre anoche.', instruction: 'Escribe la frase completa con la forma correcta. Frase original: Necesito hablar con la enfermera. Ella atendió a mi padre anoche.', accept: ['Necesito hablar con la enfermera que atendió a mi padre anoche.'] },
+            { prompt: 'Vendimos el sofá ___ compramos hace diez años.', instruction: 'Escribe la frase completa con la forma correcta. Frase original: Vendimos el sofá. Lo compramos hace diez años.', accept: ['Vendimos el sofá que compramos hace diez años.'] },
+            { prompt: 'Sergio, ___, organiza la excursión. (quien + conocer)', instruction: 'Escribe la frase completa con la forma correcta. Frase original: Sergio organiza la excursión. Sergio conoce bien la montaña.', accept: ['Sergio, quien conoce bien la montaña, organiza la excursión.'] },
+            { prompt: 'La agencia todavía no ha dicho ___ nos va a recoger en el aeropuerto ni el coche ___ vamos a usar. (pregunta; cosa)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La agencia todavía no ha dicho quién nos va a recoger en el aeropuerto ni el coche que vamos a usar.'] },
+            { prompt: 'El programa ___ usamos en la oficina falla mucho, y el compañero ___ sabe arreglarlo está de vacaciones.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El programa que usamos en la oficina falla mucho, y el compañero que sabe arreglarlo está de vacaciones.'] },
+            { prompt: 'Mi tía Carmen, ___ vivió veinte años en Chile, prepara unas empanadas ___ nadie puede resistir. (persona; cosa)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Mi tía Carmen, quien vivió veinte años en Chile, prepara unas empanadas que nadie puede resistir.', 'Mi tía Carmen, que vivió veinte años en Chile, prepara unas empanadas que nadie puede resistir.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Caza el relativo equivocado.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'El médico que me recomendaste no atiende los viernes.', ok: true, why: 'Correcta: el dato identifica al médico, sin comas.' },
+            { sentence: 'La persona quien firma el contrato debe ser mayor de edad.', ok: false, options: ['La persona quién firma el contrato debe ser mayor de edad.', 'La persona que firma el contrato debe ser mayor de edad.', 'La persona quienes firma el contrato debe ser mayor de edad.'], answer: 1, why: 'Sin comas, para identificar se usa otro relativo.' },
+            { sentence: 'El bolso que lo perdí en el metro era de mi madre.', ok: false, options: ['El bolso quien perdí en el metro era de mi madre.', 'El bolso que la perdí en el metro era de mi madre.', 'El bolso que perdí en el metro era de mi madre.'], answer: 2, why: 'El relativo ya representa la cosa y no se repite.' },
+            { sentence: 'Pablo, quien nunca llega tarde, hoy no ha aparecido.', ok: true, why: 'Correcta: dato añadido sobre una persona ya identificada.' },
+            { sentence: '¿Sabes que ha dejado este paquete?', ok: false, options: ['¿Sabes cual ha dejado este paquete?', '¿Sabes quién ha dejado este paquete?', '¿Sabes quienes ha dejado este paquete?'], answer: 1, why: 'Es una pregunta sobre una persona y la palabra lleva tilde.' },
+            { sentence: 'Que alquila las bicicletas está al final de la calle.', ok: false, options: ['Quién alquila las bicicletas está al final de la calle.', 'Persona que alquila las bicicletas la está al final de la calle.', 'La persona que alquila las bicicletas está al final de la calle.'], answer: 2, why: 'Falta el antecedente y el oyente no sabe de cuál se habla.' },
+          ] },
+        ] },
       ],
     },
     {

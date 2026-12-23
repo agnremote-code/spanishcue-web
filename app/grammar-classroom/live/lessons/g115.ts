@@ -267,6 +267,38 @@ export const lesson: LiveLesson = {
             { prompt: 'Antes, normalmente íbamos al cine los viernes.', instruction: 'Usa «soler» en imperfecto.', accept: ['Antes solíamos ir al cine los viernes', 'Solíamos ir al cine los viernes', 'Antes, los viernes solíamos ir al cine'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Pregunta: ¿es costumbre, continúa, vuelve o termina?', blocks: [
+          { kind: 'choice', title: 'Hábitos, pausas y regresos', items: [
+            { prompt: 'Mi vecino toca la trompeta desde las ocho de la mañana y todavía no para: ___ tocando.', options: ['suele', 'vuelve', 'sigue'], answer: 2, why: 'La acción empezó antes y no se interrumpió.' },
+            { prompt: 'Después de tres años en silencio, la banda ha ___ a grabar un disco.', options: ['seguido', 'vuelto', 'dejado'], answer: 1, why: 'Retoman algo que habían abandonado.' },
+            { prompt: 'El médico me pidió que dejara ___ tomar tanta sal.', options: ['de', 'a', 'en'], answer: 0, why: 'La preposición depende del verbo que expresa abandono.' },
+            { prompt: 'Los domingos ___ desayunar tarde; es casi una tradición.', options: ['seguimos', 'dejamos', 'solemos'], answer: 2, why: 'Se describe una costumbre y el verbo siguiente va en infinitivo sin preposición.' },
+            { prompt: 'Marta se mudó hace un año, pero sigue ___ con sus antiguos vecinos.', options: ['hablando', 'hablar', 'a hablar'], answer: 0, why: 'Mira qué forma pide el verbo de continuidad.' },
+            { prompt: 'Apagué el ordenador, cené y después ___ a trabajar un rato más.', options: ['solía', 'volví', 'seguí'], answer: 1, why: 'Se repite una actividad y después hay una preposición.' },
+            { prompt: 'De joven, mi tío ___ viajar en moto; ahora prefiere el tren.', options: ['solía', 'suele', 'ha vuelto a'], answer: 0, why: 'Es un hábito de una etapa pasada.' },
+            { prompt: 'Llevo meses intentándolo, pero sigo sin ___ dormir bien.', options: ['pudiendo', 'a poder', 'poder'], answer: 2, why: 'Después de «sin» va una forma concreta del verbo.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase completa con la perífrasis correcta.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Aunque tiene setenta años, mi abuela ___ en el huerto cada mañana. (seguir, trabajar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Aunque tiene setenta años, mi abuela sigue trabajando en el huerto cada mañana'] },
+            { prompt: 'Cuando nació su hija, Pablo ___ por las noches. (dejar de, salir)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Cuando nació su hija, Pablo dejó de salir por las noches'] },
+            { prompt: 'Antes ___ en coche al trabajo, pero ahora voy en bici. (soler, imperfecto, yo, ir)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Antes solía ir en coche al trabajo, pero ahora voy en bici', 'Antes yo solía ir en coche al trabajo, pero ahora voy en bici'] },
+            { prompt: 'Después de dos años sin pintar, este invierno ___. (volver a, pretérito perfecto, yo)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Después de dos años sin pintar, este invierno he vuelto a pintar', 'Después de dos años sin pintar, este invierno yo he vuelto a pintar'] },
+            { prompt: 'Te he pedido tres veces que ___ el teléfono mientras cenamos. (dejar de, mirar, tú, subjuntivo)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Te he pedido tres veces que dejes de mirar el teléfono mientras cenamos'] },
+            { prompt: 'Mis padres ___ los sábados, y yo todavía ___ sin entender por qué. (soler, limpiar; seguir)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Mis padres suelen limpiar los sábados, y yo todavía sigo sin entender por qué', 'Mis padres suelen limpiar los sábados, y todavía sigo sin entender por qué'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Mira la preposición y la forma del segundo verbo.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Seguimos sin recibir respuesta del banco.', ok: true, why: 'Correcta: «seguir sin» + infinitivo dice que algo todavía no ha pasado.' },
+            { sentence: 'Desde que cambió de turno, Irene ha dejado desayunar en casa.', ok: false, options: ['Desde que cambió de turno, Irene ha dejado a desayunar en casa.', 'Desde que cambió de turno, Irene ha dejado desayunando en casa.', 'Desde que cambió de turno, Irene ha dejado de desayunar en casa.'], answer: 2, why: 'La perífrasis de abandono necesita su preposición.' },
+            { sentence: 'El año pasado volví a escribir mi tío después de mucho tiempo.', ok: false, options: ['El año pasado volví a escribir a mi tío después de mucho tiempo.', 'El año pasado volví escribir a mi tío después de mucho tiempo.', 'El año pasado volví escribiendo a mi tío después de mucho tiempo.'], answer: 0, why: 'Hay dos preposiciones distintas: una del verbo de regreso y otra para la persona.' },
+            { sentence: '¿Sigues a vivir en el mismo barrio?', ok: false, options: ['¿Sigues vivir en el mismo barrio?', '¿Sigues viviendo en el mismo barrio?', '¿Sigues de vivir en el mismo barrio?'], answer: 1, why: 'El verbo de continuidad se combina con el gerundio, sin preposición.' },
+            { sentence: 'Antes solíamos quedar los jueves, pero hemos dejado de hacerlo.', ok: true, why: 'Correcta: hábito pasado con «soler» y abandono con «dejar de».' },
+            { sentence: 'Cuando era estudiante, suelo estudiar de noche.', ok: false, options: ['Cuando era estudiante, solía estudiar de noche.', 'Cuando era estudiante, he solido estudiar de noche.', 'Cuando era estudiante, soleré estudiar de noche.'], answer: 0, why: 'La frase sitúa el hábito en una etapa pasada.' },
+          ] },
+        ] },
       ],
     },
     {

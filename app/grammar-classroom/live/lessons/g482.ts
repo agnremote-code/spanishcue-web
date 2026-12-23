@@ -277,6 +277,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno dice una frase propia con cada valor y tú respondes solo con la prueba: «¿a sí mismo?», «¿sola?», «¿a mí?». Tu alumno decide si la prueba funciona.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Pregúntate qué añade cada «se».', blocks: [
+          { kind: 'choice', title: '¿Qué aporta el pronombre? · What does the pronoun add?', items: [
+            { prompt: 'Lorena ___ de todo el reparto antes de salir del estudio.', options: ['se despidió', 'despidió', 'le despidió'], answer: 0, why: 'El verbo, con ese sentido de decir adiós, lleva siempre pronombre.', en: 'Lorena said goodbye to the whole cast before leaving the studio.' },
+            { prompt: 'Con tanta lluvia, el techo del decorado ___ solo.', options: ['hundió', 'lo hundió', 'se hundió'], answer: 2, why: 'Ocurre sin que nadie lo haga a propósito.', en: 'With so much rain, the set’s roof caved in on its own.' },
+            { prompt: 'Julián ___ a la madrugada porque el vecino tenía la música altísima.', options: ['despertó', 'se despertó', 'se despertaron'], answer: 1, why: 'El cambio le pasa al propio sujeto, que está en singular.', en: 'Julián woke up in the small hours because the neighbour’s music was so loud.' },
+            { prompt: 'El niño no ___ nada en todo el viaje, así que llegó muerto de hambre.', options: ['se me comió', 'lo comió', 'me comió'], answer: 2, why: 'Es una madre quien lo cuenta, implicada afectivamente; hay negación y una cantidad indefinida.', en: 'My boy didn’t eat a thing the whole trip, so he arrived starving.' },
+            { prompt: 'Sara y Gabriel ___ a la cara y se echaron a reír.', options: ['se miraron', 'miraron', 'se miró'], answer: 0, why: 'La acción va de una persona a la otra y viceversa.', en: 'Sara and Gabriel looked at each other and burst out laughing.' },
+            { prompt: 'De repente, Rosario ___ cuenta de que había dejado el horno prendido.', options: ['dio', 'le dio', 'se dio'], answer: 2, why: 'La locución que significa «notar» exige pronombre.', en: 'Suddenly Rosario realised she had left the oven on.' },
+            { prompt: 'El actor ___ la cara antes de la última escena.', options: ['lavó', 'se lavó', 'le lavó'], answer: 1, why: 'La acción recae sobre una parte del cuerpo del propio sujeto.', en: 'The actor washed his face before the last scene.' },
+            { prompt: 'Gabriel ___ tan bien a su padre que a veces confunden las voces.', options: ['parece', 'se parece', 'le parece'], answer: 1, why: 'Con el sentido de ser semejante, el verbo cambia respecto a su forma simple.', en: 'Gabriel looks so much like his father that people sometimes mix up their voices.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Fíjate en el tiempo y en la persona.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Si no le pones la tapa, la salsa ___ (quemarse) y la cocina ___ (llenarse) de humo. (futuro)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si no le pones la tapa, la salsa se quemará y la cocina se llenará de humo'] },
+            { prompt: 'A Sara ___ (ocurrirse) otro final cuando ya ___ (irse, nosotros) a dormir. (pretérito indefinido y pluscuamperfecto)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['A Sara se le ocurrió otro final cuando ya nos habíamos ido a dormir'] },
+            { prompt: 'No ___ (tú: ponerse, imperativo negativo, con «me») triste, que ___ (yo: quedarse, futuro) contigo.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No te me pongas triste, que me quedaré contigo', 'No te me pongas triste, que yo me quedaré contigo'] },
+            { prompt: 'Los dos hermanos ___ (no hablarse) desde la boda, aunque ___ (verse) cada domingo en casa de su madre.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Los dos hermanos no se hablan desde la boda, aunque se ven cada domingo en casa de su madre'] },
+            { prompt: 'Anoche Julián ___ (tomarse) tres cafés y no ___ (dormirse) hasta las cuatro. (pretérito indefinido)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Anoche Julián se tomó tres cafés y no se durmió hasta las cuatro'] },
+            { prompt: '___ (a mí: caerse, accidental, indefinido) las llaves al río y ___ (yo: tener que) volver en autobús.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Se me cayeron las llaves al río y tuve que volver en autobús'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'No todo «se» sobra ni falta.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Se me olvidó el cargador en el set, así que ahora no puedo llamar a nadie.', ok: true, why: 'Correcta: accidente con pronombre de la persona afectada; el verbo concuerda con «el cargador».' },
+            { sentence: 'Julián negó a repetir la toma por cuarta vez.', ok: false, options: ['Julián le negó a repetir la toma por cuarta vez.', 'Julián negaba a repetir la toma por cuarta vez.', 'Julián se negó a repetir la toma por cuarta vez.'], answer: 2, why: 'Con el sentido de «no querer», el verbo cambia de forma.' },
+            { sentence: 'La puerta del camerino se abrió por el viento sola a propósito.', ok: false, options: ['La puerta del camerino se abrió sola por el viento.', 'La puerta del camerino se abrió a propósito por el viento.', 'La puerta del camerino fue abierta sola por el viento.'], answer: 0, why: 'Un cambio sin autor no puede ser intencionado.' },
+            { sentence: 'Rosario se sabe de memoria las recetas de su madre.', ok: true, why: 'Correcta: el pronombre añade intensidad e implicación del sujeto.' },
+            { sentence: 'Sara se caminó por el parque sin rumbo fijo.', ok: false, options: ['Sara le caminó por el parque sin rumbo fijo.', 'Sara caminóse por el parque sin rumbo fijo.', 'Sara caminó por el parque sin rumbo fijo.'], answer: 2, why: 'Sin un complemento que delimite la acción, ese pronombre no aporta nada.' },
+            { sentence: 'Lorena durmió enseguida en cuanto apagaron la luz.', ok: false, options: ['Lorena le durmió enseguida en cuanto apagaron la luz.', 'Lorena se durmió enseguida en cuanto apagaron la luz.', 'Lorena se dormía enseguida en cuanto apagaron la luz.'], answer: 1, why: 'Importa el comienzo del sueño, no su duración.' },
+          ] },
+        ] },
       ],
     },
     {

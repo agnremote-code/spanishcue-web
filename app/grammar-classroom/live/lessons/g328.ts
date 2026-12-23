@@ -249,6 +249,38 @@ export const lesson: LiveLesson = {
             { prompt: 'I come back from the market at six.', instruction: 'Escribe la frase en español. (to come back = volver: vuelvo)', accept: ['Vuelvo del mercado a las seis', 'A las seis vuelvo del mercado', 'Yo vuelvo del mercado a las seis'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mira qué artículo sigue.', blocks: [
+          { kind: 'choice', title: '¿Se une o no se une?', items: [
+            { prompt: 'El sábado subimos ___ castillo.', options: ['a el', 'al', 'a la'], answer: 1, why: 'Preposición de destino más artículo masculino singular.' },
+            { prompt: 'La ventana ___ dormitorio da al mar.', options: ['de el', 'del', 'de la'], answer: 1, why: 'Posesión con un nombre masculino singular.' },
+            { prompt: 'Volvemos ___ playa antes de la cena.', options: ['del', 'al', 'de la'], answer: 2, why: 'El nombre es femenino: las dos palabras van separadas.' },
+            { prompt: 'Le doy las entradas ___ conductor.', options: ['al', 'a la', 'a el'], answer: 0, why: 'Destinatario masculino singular.' },
+            { prompt: 'El precio ___ billetes ha subido.', options: ['del', 'de los', 'de las'], answer: 1, why: 'El nombre es masculino plural.' },
+            { prompt: 'Vamos ___ tiendas del centro.', options: ['al', 'a los', 'a las'], answer: 2, why: 'El nombre es femenino plural.' },
+            { prompt: 'Este autobús sale ___ aeropuerto cada hora.', options: ['del', 'de el', 'de la'], answer: 0, why: 'Origen y nombre masculino singular.' },
+            { prompt: '¿Caminamos ___ casa o tomamos un taxi?', options: ['al', 'a la', 'a'], answer: 2, why: 'Esta palabra va sin artículo.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Un trayecto entero, con sus contracciones.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Voy ___ banco y luego ___ farmacia. (a)', instruction: 'Escribe la frase completa.', accept: ['Voy al banco y luego a la farmacia'] },
+            { prompt: 'Salimos ___ museo a las cinco. (de)', instruction: 'Escribe la frase completa.', accept: ['Salimos del museo a las cinco'] },
+            { prompt: 'La llave ___ habitación está en la recepción. (de)', instruction: 'Escribe la frase completa.', accept: ['La llave de la habitación está en la recepción'] },
+            { prompt: 'El horario ___ tren está en la puerta ___ estación. (de, de)', instruction: 'Escribe la frase completa.', accept: ['El horario del tren está en la puerta de la estación'] },
+            { prompt: 'Del puerto ___ cerro hay un ascensor. (a)', instruction: 'Escribe la frase completa.', accept: ['Del puerto al cerro hay un ascensor'] },
+            { prompt: 'Las fotos ___ niños son para ___ abuelo. (de, para)', instruction: 'Escribe la frase completa.', accept: ['Las fotos de los niños son para el abuelo'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Solo se unen con un artículo.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Los turistas van a el mirador a pie.', ok: false, options: ['Los turistas van al mirador a pie.', 'Los turistas van a al mirador a pie.', 'Los turistas van a la mirador a pie.'], answer: 0, why: 'Las dos palabras pequeñas se unen.' },
+            { sentence: 'Vengo del supermercado con dos bolsas.', ok: true, why: 'Correcta: «de» y «el» forman una palabra.' },
+            { sentence: 'El dueño de el restaurante es muy amable.', ok: false, options: ['El dueño de al restaurante es muy amable.', 'El dueño del restaurante es muy amable.', 'El dueño de la restaurante es muy amable.'], answer: 1, why: 'Falta unir la preposición con el artículo.' },
+            { sentence: 'Por la tarde vamos al estación.', ok: false, options: ['Por la tarde vamos a el estación.', 'Por la tarde vamos a estación el.', 'Por la tarde vamos a la estación.'], answer: 2, why: 'El nombre es femenino.' },
+            { sentence: 'Las calles de los cerros son estrechas.', ok: true, why: 'Correcta: con «los» no se une.' },
+            { sentence: 'Volvemos del islas el domingo.', ok: false, options: ['Volvemos de las islas el domingo.', 'Volvemos de los islas el domingo.', 'Volvemos de el islas el domingo.'], answer: 0, why: 'El nombre es femenino plural.' },
+          ] },
+        ] },
       ],
     },
     {

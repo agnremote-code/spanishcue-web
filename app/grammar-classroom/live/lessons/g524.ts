@@ -274,6 +274,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Si sobra tiempo: tu alumno toma una de las frases tajantes y la dice en voz alta en tres versiones, cada vez más suave; tú dices cuál usarías con un cliente y cuál con un compañero.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Escucha la intención.', blocks: [
+          { kind: 'choice', title: 'El marcador según la jugada', items: [
+            { prompt: 'Valeria quiere aceptar en parte antes de poner una pega: «___, la idea me gusta, pero el calendario no me cierra».', options: ['Bueno', 'Ya, ya', 'Vamos'], answer: 0, why: 'Busca el marcador que concede a medias y anuncia una objeción.' },
+            { prompt: 'Ignacio le pide atención a Pilar, a quien tutea, antes de dar su postura: «___, yo en abril no llego».', options: ['Oiga', 'Mira', 'Ya'], answer: 1, why: 'Se necesita la forma de tratamiento informal para preparar una opinión propia.' },
+            { prompt: '—«El cuento de los ríos es demasiado largo, hay que cortarlo entero». —«___, entero tampoco».', options: ['Vale', 'De acuerdo', 'Hombre'], answer: 2, why: 'El desacuerdo se suaviza con una apelación muy frecuente en España.' },
+            { prompt: 'Joaquín reformula lo que ha oído para comprobarlo, sin pelea: «___ que preferís lanzar después del verano, ¿es así?».', options: ['O sea', 'Eso sí', 'Dale'], answer: 0, why: 'Hace falta una expresión que traduzca las palabras del otro antes de pedir confirmación.' },
+            { prompt: 'Pilar, hablando de usted a la impresora: «___, necesitamos la prueba de color antes del lunes».', options: ['Mira', 'Mire', 'Oye'], answer: 1, why: 'El marcador de atención concuerda con el trato de respeto.' },
+            { prompt: '«Si me ___, quiero añadir un dato sobre las librerías.»', options: ['permitirías', 'permitas', 'permites'], answer: 2, why: 'La fórmula para pedir el turno es una condición real en presente.' },
+            { prompt: '—«¿La portada en azul?» —«___, yo la veo mejor en verde».', options: ['Pues', 'Claro', 'Por supuesto'], answer: 0, why: 'La respuesta va en contra de lo propuesto y empieza marcándolo.' },
+            { prompt: 'Negociación formal: «Aceptamos el plazo; ___, no podemos asumir los gastos de envío».', options: ['o sea', 'ahora bien', 'dale'], answer: 1, why: 'Después de aceptar se introduce una restricción en registro cuidado.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Marcador, tratamiento y modo.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Perdona que te ___ (interrumpir, yo), pero creo que estamos hablando de dos presupuestos distintos.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Perdona que te interrumpa, pero creo que estamos hablando de dos presupuestos distintos'] },
+            { prompt: 'Bueno, podemos adelantar la fecha; eso ___ (partícula de condición), siempre que las ilustradoras estén de acuerdo.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Bueno, podemos adelantar la fecha; eso sí, siempre que las ilustradoras estén de acuerdo'] },
+            { prompt: '___ (atención, usted: mirar), señor Barreiro, si nos garantiza la distribución, nosotros ___ (poder) ajustar el precio.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Mire, señor Barreiro, si nos garantiza la distribución, nosotros podemos ajustar el precio', 'Mire, señor Barreiro, si nos garantiza la distribución, nosotros podríamos ajustar el precio'] },
+            { prompt: '___ (recibir el argumento con una sola palabra), pero el problema es que las librerías cierran pedidos en enero.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Ya, pero el problema es que las librerías cierran pedidos en enero'] },
+            { prompt: 'Dicho eso, no deja de ___ (ser) cierto que sin la feria de abril perderíamos visibilidad.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Dicho eso, no deja de ser cierto que sin la feria de abril perderíamos visibilidad'] },
+            { prompt: 'Déjame ___ (terminar), que luego me ___ (tú, contar, presente) lo de las librerías.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Déjame terminar, que luego me cuentas lo de las librerías', 'Déjame terminar que luego me cuentas lo de las librerías'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Suave no es lo mismo que confuso.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Vale, lo dejamos en mayo; eso sí, con la portada cerrada en marzo.', ok: true, why: 'Acepta y añade a continuación la condición: uso correcto.' },
+            { sentence: 'Sigue, sigue, que te estoy escuchando.', ok: true, why: 'La repetición cede el turno de forma cordial y con trato de tú coherente.' },
+            { sentence: 'Oiga, Valeria, tú qué opinas de la portada.', ok: false, options: ['Mira que Valeria, tú qué opinas de la portada.', 'Oye, Valeria, ¿tú qué opinas de la portada?', 'Oigan, Valeria, ¿tú qué opinas de la portada?'], answer: 1, why: 'El marcador de atención tiene que ir en el mismo trato que el pronombre.' },
+            { sentence: 'Perdona que te interrumpo un segundo, Ignacio.', ok: false, options: ['Perdona que te interrumpiré un segundo, Ignacio.', 'Perdona que te he de interrumpir un segundo, Ignacio.', 'Perdona que te interrumpa un segundo, Ignacio.'], answer: 2, why: 'La fórmula de disculpa pide un modo concreto en la subordinada.' },
+            { sentence: 'Ya, ya, me parece una propuesta magnífica y se lo digo de corazón.', ok: false, options: ['Vamos, que me parece una propuesta magnífica y se lo digo de corazón.', 'De verdad, me parece una propuesta magnífica y se lo digo de corazón.', 'Ya, pero me parece una propuesta magnífica y se lo digo de corazón.'], answer: 1, why: 'Un elogio sincero no puede abrirse con una fórmula que suena a incredulidad.' },
+            { sentence: 'Pilar, si me permitirías una observación sobre el precio.', ok: false, options: ['Pilar, si me permitas una observación sobre el precio.', 'Pilar, si me permites una observación sobre el precio.', 'Pilar, si me permitirás una observación sobre el precio.'], answer: 1, why: 'Tras la conjunción condicional no van ni el condicional ni el futuro, y la fórmula no usa el subjuntivo presente.' },
+          ] },
+        ] },
       ],
     },
     {

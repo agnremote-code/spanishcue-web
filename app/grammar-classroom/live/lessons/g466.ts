@@ -250,6 +250,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno cuenta en tres frases una decisión polémica de su trabajo o de su barrio: una con pasiva, una con concesión y una con «si».' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Antes de mirar las opciones, decide qué quiere hacer el hablante.', blocks: [
+          { kind: 'choice', title: 'Elige la herramienta del debate', items: [
+            { prompt: 'No creo que un hotel ___ los problemas de ocio de los jóvenes.', options: ['resolverá', 'resuelve', 'resuelva'], answer: 2, why: 'La opinión está negada.' },
+            { prompt: 'A pesar de que el ayuntamiento ___ el edificio hace años, todavía sigue cerrado.', options: ['compró', 'comprara', 'compraría'], answer: 0, why: 'Es un hecho conocido y real del pasado.' },
+            { prompt: 'La estación, ___ reloj se paró hace años, es el símbolo del pueblo.', options: ['que su', 'cuyo', 'cuya'], answer: 1, why: 'Une la estación con algo suyo, masculino y singular.' },
+            { prompt: 'Aunque me ___ el doble, no cambiaría mi voto.', options: ['ofrecen', 'ofrecerán', 'ofrecieran'], answer: 2, why: 'La suposición es muy poco probable y el resultado va en condicional.' },
+            { prompt: 'El pliego exige dos salas de estudio, ___ obliga a ampliar la primera planta.', options: ['el que', 'lo cual', 'que'], answer: 1, why: 'Retoma toda la afirmación anterior.' },
+            { prompt: 'Si no hubieran cerrado la línea de tren, el pueblo ___ más habitantes ahora.', options: ['habrá tenido', 'tuviera', 'tendría'], answer: 2, why: 'La condición es pasada y la consecuencia se nota hoy.' },
+            { prompt: 'Según el periódico, anoche ___ a los dos representantes por separado.', options: ['se entrevistaron', 'se entrevistó', 'fue entrevistado'], answer: 1, why: 'Delante de las personas hay preposición.' },
+            { prompt: 'La concejala explicó que la decisión se tomaría la semana ___.', options: ['siguiente', 'que viene', 'pasada'], answer: 0, why: 'Lo cuenta meses más tarde.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Recombina lo aprendido y escribe la frase completa.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Por mucho que Sergio ___ (insistir) en las ventajas, muchos vecinos seguirán prefiriendo la biblioteca.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Por mucho que Sergio insista en las ventajas, muchos vecinos seguirán prefiriendo la biblioteca.'] },
+            { prompt: 'Elena es la profesora ___ (con + artículo + que) preparamos el informe para la comisión.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Elena es la profesora con la que preparamos el informe para la comisión.', 'Elena es la profesora con quien preparamos el informe para la comisión.'] },
+            { prompt: 'Si en 2009 no hubieran tapiado las ventanas, los suelos no ___ (estropearse, resultado pasado).', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si en 2009 no hubieran tapiado las ventanas, los suelos no se habrían estropeado.'] },
+            { prompt: 'Daniela nos comentó que el consejo juvenil ___ (reunirse) al día siguiente para redactar la carta.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Daniela nos comentó que el consejo juvenil se reuniría al día siguiente para redactar la carta.', 'Daniela nos comentó que el consejo juvenil se iba a reunir al día siguiente para redactar la carta.', 'Daniela nos comentó que el consejo juvenil iba a reunirse al día siguiente para redactar la carta.', 'Daniela nos comentó que el consejo juvenil se reunía al día siguiente para redactar la carta.'] },
+            { prompt: 'Las obras del tejado ___ (ser + pagar, futuro) con fondos regionales.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Las obras del tejado serán pagadas con fondos regionales.'] },
+            { prompt: 'El proyecto es ambicioso; ___ (ahora bien), su mantenimiento saldrá caro.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El proyecto es ambicioso; ahora bien, su mantenimiento saldrá caro.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Repasa todo el nivel: modo, concordancia, preposición y registro.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Se necesitan voluntarios para ordenar el archivo de la estación.', ok: true, why: 'Correcta: el verbo concuerda con el sujeto plural.' },
+            { sentence: 'No es verdad que la biblioteca costará más que el hotel.', ok: false, options: ['No es verdad que la biblioteca cuesta más que el hotel.', 'No es verdad que la biblioteca vaya a costar más que el hotel.', 'No es verdad de que la biblioteca costara más que el hotel.'], answer: 1, why: 'Lo que se niega no se presenta como un hecho.' },
+            { sentence: 'La comisión, de cuyas los miembros desconfiaban algunos, publicó el acta.', ok: false, options: ['La comisión, de cuyo miembros desconfiaban algunos, publicó el acta.', 'La comisión, cuyos miembros desconfiaban algunos, publicó el acta.', 'La comisión, de cuyos miembros desconfiaban algunos, publicó el acta.'], answer: 2, why: 'El relativo posesivo concuerda con lo que va detrás y no admite artículo.' },
+            { sentence: 'Puede que el hotel traiga empleo; aun así, prefiero la biblioteca.', ok: true, why: 'Correcta: concede una posibilidad y mantiene la opinión.' },
+            { sentence: 'Elena dijo que ayer habrá enviado la carta, pero nadie la recibió.', ok: false, options: ['Elena dijo que ayer enviaría la carta, pero nadie la habrá recibido.', 'Elena dijo que el día anterior había enviado la carta, pero nadie la había recibido.', 'Elena dijo que mañana había enviado la carta, pero nadie la recibió.'], answer: 1, why: 'Palabras pasadas contadas después: hay que recalcular la referencia temporal y la forma verbal.' },
+            { sentence: 'El motivo por lo que me opongo es el ruido nocturno.', ok: false, options: ['El motivo por el cual que me opongo es el ruido nocturno.', 'El motivo por cual me opongo es el ruido nocturno.', 'El motivo por el que me opongo es el ruido nocturno.'], answer: 2, why: 'El antecedente es un nombre masculino, no una idea entera.' },
+          ] },
+        ] },
       ],
     },
     {

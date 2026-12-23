@@ -286,6 +286,38 @@ export const lesson: LiveLesson = {
             { prompt: 'No me avisaste. (Me habría gustado.)', instruction: 'Empieza con «Me habría gustado que…».', accept: ['Me habría gustado que me hubieras avisado', 'Me habría gustado que me hubieses avisado'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Qué habría cambiado?', blocks: [
+          { kind: 'choice', title: 'El pasado que pudo ser', items: [
+            { prompt: 'Si la panadería ___ abierta, habríamos comprado una tarta.', options: ['habría estado', 'hubiera estado', 'estuvo'], answer: 1, why: 'La condición no se cumplió y va después de «si».' },
+            { prompt: 'A mi padre le molestó mucho que no lo ___ antes de vender la casa.', options: ['habíamos consultado', 'habríamos consultado', 'hubiéramos consultado'], answer: 2, why: 'Es una reacción pasada ante algo anterior.' },
+            { prompt: 'Si hubieras guardado el recibo, la tienda te ___ el dinero.', options: ['habría devuelto', 'devolvía', 'habrá devuelto'], answer: 0, why: 'Es la consecuencia imaginada de una condición pasada.' },
+            { prompt: 'Ojalá yo no ___ ese correo sin leerlo dos veces.', options: ['habría enviado', 'hubiera enviado', 'he enviado'], answer: 1, why: 'Es un arrepentimiento por algo que ya no se cambia.' },
+            { prompt: 'No creía que los niños ___ toda la cena solos.', options: ['hayan preparado', 'habrían preparado', 'hubieran preparado'], answer: 2, why: 'La duda está en pasado y la acción es anterior.' },
+            { prompt: 'Si nos ___ del atasco, habríamos salido por otra carretera.', options: ['hubieran avisado', 'habrían avisado', 'avisan'], answer: 0, why: 'La condición pasada usa el auxiliar de subjuntivo.' },
+            { prompt: 'Habríamos llegado a la boda a tiempo si el vuelo no ___ tanto retraso.', options: ['habría tenido', 'tiene', 'hubiera tenido'], answer: 2, why: 'Aunque va al final, es la parte de la condición.' },
+            { prompt: 'Me dio mucha pena que mi vecina ya se ___ cuando fui a despedirme.', options: ['habrá mudado', 'hubiera mudado', 'haya mudado'], answer: 1, why: 'La pena es pasada y lo ocurrido es todavía anterior.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Si hubiera…, habría…', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Si yo ___ que venías, habría preparado la habitación de invitados. (saber)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si yo hubiera sabido que venías, habría preparado la habitación de invitados.', 'Si hubiera sabido que venías, habría preparado la habitación de invitados.', 'Si yo hubiese sabido que venías, habría preparado la habitación de invitados.', 'Si hubiese sabido que venías, habría preparado la habitación de invitados.', 'Si yo hubiera sabido que venías, hubiera preparado la habitación de invitados.', 'Si hubiera sabido que venías, hubiera preparado la habitación de invitados.', 'Si yo hubiese sabido que venías, hubiera preparado la habitación de invitados.', 'Si hubiese sabido que venías, hubiera preparado la habitación de invitados.'] },
+            { prompt: 'Nos sorprendió que el director ___ el problema antes de que se lo contáramos. (resolver)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Nos sorprendió que el director hubiera resuelto el problema antes de que se lo contáramos.', 'Nos sorprendió que el director hubiese resuelto el problema antes de que se lo contáramos.'] },
+            { prompt: 'Si no ___ el móvil en el taxi, habríamos podido llamarte. (nosotros: dejar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si no hubiéramos dejado el móvil en el taxi, habríamos podido llamarte.', 'Si no hubiésemos dejado el móvil en el taxi, habríamos podido llamarte.', 'Si no hubiéramos dejado el móvil en el taxi, hubiéramos podido llamarte.', 'Si no hubiésemos dejado el móvil en el taxi, hubiéramos podido llamarte.'] },
+            { prompt: 'Ojalá tú ___ a mi abuela, porque te habría encantado hablar con ella. (conocer)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Ojalá tú hubieras conocido a mi abuela, porque te habría encantado hablar con ella.', 'Ojalá hubieras conocido a mi abuela, porque te habría encantado hablar con ella.', 'Ojalá tú hubieses conocido a mi abuela, porque te habría encantado hablar con ella.', 'Ojalá hubieses conocido a mi abuela, porque te habría encantado hablar con ella.'] },
+            { prompt: 'Si hubieras leído el contrato, no ___ sin preguntar y ahora no tendrías este problema. (tú: firmar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si hubieras leído el contrato, no habrías firmado sin preguntar y ahora no tendrías este problema.', 'Si hubieras leído el contrato, no hubieras firmado sin preguntar y ahora no tendrías este problema.'] },
+            { prompt: 'Me habría gustado que mis compañeros me ___ lo que ___ en la reunión. (decir, decidir)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Me habría gustado que mis compañeros me hubieran dicho lo que habían decidido en la reunión.', 'Me habría gustado que mis compañeros me hubiesen dicho lo que habían decidido en la reunión.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Cuidado con el condicional en la condición.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Si no hubiera estudiado idiomas, ahora no trabajaría en este hotel.', ok: true, why: 'Correcta: condición pasada con consecuencia presente.' },
+            { sentence: 'Si habrías puesto la alarma, no te habrías dormido.', ok: false, options: ['Si hubieras puesto la alarma, no te habrías dormido.', 'Si hubieras ponido la alarma, no te habrías dormido.', 'Si pondrías la alarma, no te habrías dormido.'], answer: 0, why: 'Después de «si» no va el condicional.' },
+            { sentence: 'Ojalá mis amigos habrían visto el concierto.', ok: false, options: ['Ojalá mis amigos han visto el concierto.', 'Ojalá mis amigos hubieran visto el concierto.', 'Ojalá mis amigos hubieran vido el concierto.'], answer: 1, why: 'El deseo sobre el pasado pide subjuntivo.' },
+            { sentence: 'Me extrañó que nadie me hubiera dicho nada del cambio.', ok: true, why: 'Correcta: reacción pasada ante algo anterior.' },
+            { sentence: 'Si hubiéramos reservado antes, habremos pagado menos con la oferta.', ok: false, options: ['Si habríamos reservado antes, habríamos pagado menos con la oferta.', 'Si hubiéramos reservado antes, habíamos pagado menos con la oferta.', 'Si hubiéramos reservado antes, habríamos pagado menos con la oferta.'], answer: 2, why: 'La condición pide subjuntivo y el resultado imaginado, condicional compuesto.' },
+            { sentence: 'Le sorprendió que su hijo ha cocinado para todos.', ok: false, options: ['Le sorprendió que su hijo hubiera cocinado para todos.', 'Le sorprendió que su hijo habría cocinado para todos.', 'Le sorprendió que su hijo hubiera cocinada para todos.'], answer: 0, why: 'La sorpresa es pasada y la acción, anterior a ella.' },
+          ] },
+        ] },
       ],
     },
     {

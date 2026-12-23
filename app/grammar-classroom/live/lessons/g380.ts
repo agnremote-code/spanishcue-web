@@ -241,6 +241,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno explica tres normas de un lugar que conoce bien (su trabajo, su edificio, su gimnasio): una con «hay que», una con «no hay que» y una con «no debes».' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Quién tiene la obligación?', blocks: [
+          { kind: 'choice', title: 'Normas del parque y del trabajo', items: [
+            { prompt: 'En la reserva natural ___ llevar la basura en la mochila: es para todos.', options: ['hay que', 'tiene que', 'hay de'], answer: 0, why: 'La norma no dice quién: vale para cualquiera.' },
+            { prompt: 'Ignacio ___ preparar el mapa antes de las nueve.', options: ['hay que', 'tiene de', 'tiene que'], answer: 2, why: 'Hay una persona concreta y el verbo concuerda con ella.' },
+            { prompt: 'Los guías ___ conocer las salidas de emergencia.', options: ['deben que', 'deben', 'debe'], answer: 1, why: 'Es una norma escrita, con sujeto plural y sin nada entre los verbos.' },
+            { prompt: 'La entrada es gratis los domingos: no ___ pagar.', options: ['debes', 'tienes que', 'puedes que'], answer: 1, why: 'No es necesario; no se trata de algo prohibido.' },
+            { prompt: 'En el mirador está prohibido: ___ pasar la valla.', options: ['no tienes que', 'no hay de', 'no debes'], answer: 2, why: 'Se trata de algo que no está bien, no de algo innecesario.' },
+            { prompt: 'Si quieren ver los flamencos, ustedes ___ madrugar.', options: ['hay que', 'tienen que', 'tienes que'], answer: 1, why: 'El sujeto es «ustedes».' },
+            { prompt: 'Para ser guía, no ___ ser biólogo, pero ayuda.', options: ['hay que', 'hay de', 'debes que'], answer: 0, why: 'Hablas en general, sin nombrar a nadie.' },
+            { prompt: 'Nosotras ___ avisar si alguien se pierde.', options: ['debemos que', 'debéis', 'debemos'], answer: 2, why: 'La persona es «nosotras» y el verbo de consejo no lleva nada detrás.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Expresa la obligación.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Para entrar al parque de noche ___ pedir un permiso especial. (norma general, «haber»)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Para entrar al parque de noche hay que pedir un permiso especial'] },
+            { prompt: 'Mañana nosotros ___ llegar antes, porque viene un grupo grande. (tener que)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Mañana nosotros tenemos que llegar antes, porque viene un grupo grande'] },
+            { prompt: 'No ___ traer prismáticos: se prestan en la entrada. (tú, no es necesario)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No tienes que traer prismáticos: se prestan en la entrada'] },
+            { prompt: 'Los visitantes no ___ salir del sendero, porque hay nidos en el suelo. (deber)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Los visitantes no deben salir del sendero, porque hay nidos en el suelo'] },
+            { prompt: 'Si llueve mucho, ___ cancelar la ruta y avisar al grupo. (tener que, yo)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si llueve mucho, tengo que cancelar la ruta y avisar al grupo', 'Si llueve mucho, yo tengo que cancelar la ruta y avisar al grupo'] },
+            { prompt: 'Rosa, ___ descansar: llevas diez horas aquí. (consejo, deber, tú)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Rosa, debes descansar: llevas diez horas aquí'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Revisa la obligación.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Rosa hay que llamar al veterinario hoy.', ok: false, options: ['Rosa hay de llamar al veterinario hoy.', 'Rosa tiene llamar al veterinario hoy.', 'Rosa tiene que llamar al veterinario hoy.'], answer: 2, why: 'Si dices quién, la forma impersonal no sirve.' },
+            { sentence: 'No hay que correr: el autobús sale dentro de media hora.', ok: true, why: 'Correcto: no es necesario, sin sujeto concreto.' },
+            { sentence: 'Debes de que respetar el silencio en la zona de aves.', ok: false, options: ['Debes que respetar el silencio en la zona de aves.', 'Debes respetar el silencio en la zona de aves.', 'Debes a respetar el silencio en la zona de aves.'], answer: 1, why: 'Este verbo va directamente con el infinitivo.' },
+            { sentence: 'El lago es frágil: no tienes que echar nada al agua.', ok: false, options: ['El lago es frágil: no tienes de echar nada al agua.', 'El lago es frágil: debes no que echar nada al agua.', 'El lago es frágil: no debes echar nada al agua.'], answer: 2, why: 'Aquí no se trata de algo innecesario, sino de algo que no está bien hacer.' },
+            { sentence: 'Para acampar hay que reservar con antelación.', ok: true, why: 'Correcto: norma general con infinitivo.' },
+            { sentence: 'Las familias tienen reservar antes del viernes.', ok: false, options: ['Las familias tienen que reservar antes del viernes.', 'Las familias hay que reservar antes del viernes.', 'Las familias tienen de reservar antes del viernes.'], answer: 0, why: 'Falta la palabra que une «tener» con el infinitivo.' },
+          ] },
+        ] },
       ],
     },
     {

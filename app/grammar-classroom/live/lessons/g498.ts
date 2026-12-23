@@ -266,6 +266,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Si sobra tiempo: tu alumno escribe en un chat informal una petición real (a un compañero) y la convierte en un correo formal de tres líneas a alguien que no conoce.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Ni muy frío ni muy familiar.', blocks: [
+          { kind: 'choice', title: 'Más correos de la corporación', items: [
+            { prompt: '«Estimados señores: ___ escribimos para confirmar la reserva del salón.»', options: ['Os', 'Te', 'Les'], answer: 2, why: 'Los destinatarios son varios y se les trata con distancia formal.' },
+            { prompt: '«___ que los participantes firmen el consentimiento antes del sábado.»', options: ['Es necesario', 'Es obligatorio de', 'Se ruega de'], answer: 0, why: 'La fórmula impersonal que pide subjuntivo no lleva preposición.' },
+            { prompt: '«El plazo de entrega ___ el treinta de abril.»', options: ['procede a vencer', 'vence', 'está venciendo de'], answer: 1, why: 'Se informa de una fecha con el verbo simple, sin rodeos.' },
+            { prompt: '«Le agradeceríamos que ___ una copia del contrato.»', options: ['adjuntara', 'adjunta', 'adjuntaría'], answer: 0, why: 'La cortesía en condicional se combina con un tiempo del subjuntivo.' },
+            { prompt: '«Los precios se han fijado ___ los costes del año anterior.»', options: ['en base a', 'a nivel de', 'con base en'], answer: 2, why: 'Entre estas fórmulas, la recomendada en estilo cuidado usa las preposiciones «con» y «en».' },
+            { prompt: '«Se informa a los asistentes ___ la sala cambiará.»', options: ['que', 'de que', 'a que'], answer: 1, why: 'El verbo que informa a alguien rige una preposición delante de la subordinada.' },
+            { prompt: '«Lamentamos comunicarle que su solicitud no ___ ser aceptada.»', options: ['hayan podido', 'puede de', 'ha podido'], answer: 2, why: 'Tras un verbo de información va indicativo, concordado con «solicitud».' },
+            { prompt: '«___ conveniente que la junta revise el presupuesto.»', options: ['Consideramos', 'Somos de', 'Consideramos de'], answer: 0, why: 'La primera persona plural institucional presenta una valoración sin preposición.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase formal completa.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Le ___ que nos confirme su asistencia antes del viernes. (rogar, nosotros)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Le rogamos que nos confirme su asistencia antes del viernes.'] },
+            { prompt: 'Se recomienda que los asistentes ___ su documento de identidad. (llevar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Se recomienda que los asistentes lleven su documento de identidad.'] },
+            { prompt: 'Cabe señalar que la asistencia ___ un quince por ciento este año. (aumentar, pretérito perfecto)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Cabe señalar que la asistencia ha aumentado un quince por ciento este año.'] },
+            { prompt: 'Le agradecería que me ___ saber si el salón está disponible. (hacer, usted)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Le agradecería que me hiciera saber si el salón está disponible.', 'Le agradecería que me hiciese saber si el salón está disponible.'] },
+            { prompt: 'Con el fin de que todos ___ participar, la inscripción será gratuita. (poder)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Con el fin de que todos puedan participar, la inscripción será gratuita.'] },
+            { prompt: 'Les ___ a consultar el programa en nuestra página. (invitar, nosotros; a ustedes)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Les invitamos a consultar el programa en nuestra página.', 'Los invitamos a consultar el programa en nuestra página.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Dos frases son correctas y formales.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Le comunicamos que hemos recibido su documentación.', ok: true, why: 'El pronombre, el verbo y el posesivo concuerdan con usted: correcta.' },
+            { sentence: 'Conviene que se revisen los altavoces antes del acto.', ok: true, why: 'La impersonal de recomendación lleva subjuntivo: correcta.' },
+            { sentence: 'Estimada directora: te agradecemos su colaboración.', ok: false, options: ['Estimada directora: le agradecemos tu colaboración.', 'Estimada directora: le agradecemos su colaboración.', 'Estimada directora: os agradecemos su colaboración.'], answer: 1, why: 'El tratamiento debe ser el mismo en todo el mensaje.' },
+            { sentence: 'Se ruega a los padres que recogen a sus hijos puntualmente.', ok: false, options: ['Se ruega a los padres que recojan a sus hijos puntualmente.', 'Se ruega a los padres de que recogen a sus hijos puntualmente.', 'Se ruega a los padres que recogerán a sus hijos puntualmente.'], answer: 0, why: 'Una petición no se expresa con indicativo.' },
+            { sentence: 'El tema de la seguridad será tratado a nivel de la junta.', ok: false, options: ['El tema de la seguridad se tratará a nivel de la junta.', 'La seguridad se tratará a nivel de la junta.', 'La junta tratará las medidas de seguridad.'], answer: 2, why: 'Sobran los comodines y la pasiva: nombra quién hace la acción.' },
+            { sentence: 'El salón se reformó, permitiendo después acoger conciertos.', ok: false, options: ['El salón se reformó y después pudo acoger conciertos.', 'El salón se reformó, después permitiendo acoger conciertos.', 'El salón se reformó, lo permitiendo después conciertos.'], answer: 0, why: 'El gerundio no debe expresar algo posterior a la acción principal.' },
+          ] },
+        ] },
       ],
     },
     {

@@ -262,6 +262,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno da su opinión sincera sobre algo de esta clase (el diseño, el ritmo, los ejercicios) con la dosis justa: una crítica concreta y dos atenuadores.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Di lo que piensas sin golpear.', blocks: [
+          { kind: 'choice', title: 'Más mensajes del estudio', items: [
+            { prompt: 'El logo nuevo funciona ___, pero en tamaño pequeño se pierde.', options: ['de ningún modo', 'sin duda', 'hasta cierto punto'], answer: 2, why: 'La segunda parte pone un límite, así que la primera afirmación no puede ser total.' },
+            { prompt: 'No es que no me ___ la paleta, es que la veo un poco fría.', options: ['guste', 'gusta', 'gustará'], answer: 0, why: 'La construcción que niega una interpretación para corregirla pide subjuntivo.' },
+            { prompt: 'La reunión fue ___ larga; la próxima podríamos acortarla.', options: ['poco', 'un poco de', 'un poco'], answer: 2, why: 'Delante de un adjetivo y con una cualidad negativa que se suaviza hacen falta dos palabras, sin preposición.' },
+            { prompt: '___ que la clienta todavía no está convencida del todo.', options: ['Da la impresión de', 'Está clarísimo de', 'Seguro de'], answer: 0, why: 'Presenta una percepción personal sin darla por un hecho seguro.' },
+            { prompt: 'Igual ___ mejor enviar solo dos propuestas.', options: ['sea', 'es', 'fuera'], answer: 1, why: '«Igual» con valor de «quizá» se construye con indicativo.' },
+            { prompt: 'Carmen, yo ___ que el segundo diseño transmite más confianza.', options: ['diría', 'diga', 'digo de'], answer: 0, why: 'El condicional hace que la opinión suene menos tajante.' },
+            { prompt: 'El color es, ___, demasiado serio para una panadería.', options: ['de todo modo', 'a modo de que', 'en cierto modo'], answer: 2, why: 'Se busca una expresión que limite la afirmación: en una manera, no en todas.' },
+            { prompt: 'El texto está bastante bien, ___', options: ['¿no es?', '¿verdad?', '¿sí no?'], answer: 1, why: 'Es la coletilla habitual para pedir acuerdo después de una opinión.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase entera con la forma atenuada.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'No es que el equipo ___ lento, pero el calendario es muy ajustado. (ser)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No es que el equipo sea lento, pero el calendario es muy ajustado.'] },
+            { prompt: 'Carmen, quería ___ que las fotos del menú se ven algo oscuras. (comentar, a ti)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Carmen, quería comentarte que las fotos del menú se ven algo oscuras.'] },
+            { prompt: 'No es que no ___ confiar en tu criterio, es que me gustaría ver otra opción. (querer, yo)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No es que no quiera confiar en tu criterio, es que me gustaría ver otra opción.'] },
+            { prompt: 'Si te soy sincero, da la impresión de que la página ___ demasiado cargada. (estar; lo ves ahora)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si te soy sincero, da la impresión de que la página está demasiado cargada.'] },
+            { prompt: 'Hasta ___ punto, tienes razón, pero el cliente nunca pidió una animación. (cierto)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Hasta cierto punto, tienes razón, pero el cliente nunca pidió una animación.'] },
+            { prompt: 'Yo ___ que quizá convenga posponer la entrega una semana. (decir; suave)', instruction: 'Escribe la frase completa con el verbo en la forma más suave.', accept: ['Yo diría que quizá convenga posponer la entrega una semana.', 'Diría que quizá convenga posponer la entrega una semana.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Algunas suenan bien, otras no.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'No es que el folleto esté mal, pero le sobran dos párrafos.', ok: true, why: 'La construcción lleva subjuntivo y después matiza con «pero»: es correcta.' },
+            { sentence: 'Igual tienes razón y deberíamos empezar de cero.', ok: true, why: 'Con este valor de posibilidad, el verbo va en indicativo: correcto.' },
+            { sentence: 'El presupuesto me parece poco alto, así que lo revisaría.', ok: false, options: ['El presupuesto me parece un poco alto, así que lo revisaría.', 'El presupuesto me parece un poco de alto, así que lo revisaría.', 'El presupuesto me parece poquito de alto, así que lo revisaría.'], answer: 0, why: 'Sin el artículo, el cuantificador significa casi lo contrario: «no suficientemente».' },
+            { sentence: 'Hasta un cierto punto que entiendo tu prisa.', ok: false, options: ['Hasta un cierto punto de entiendo tu prisa.', 'Hasta cierto punto, entiendo tu prisa.', 'Hasta que cierto punto entiendo tu prisa.'], answer: 1, why: 'La locución que limita va sola, seguida de coma: no lleva nada que la una al verbo.' },
+            { sentence: 'No es que me molesta el cambio, pero avisadme antes.', ok: false, options: ['No es que me moleste el cambio, pero avisadme antes.', 'No es que me molestará el cambio, pero avisadme antes.', 'No es que me molestaría el cambio, pero avisadme antes.'], answer: 0, why: 'La negación de la causa o de la interpretación pide otro modo verbal.' },
+            { sentence: 'Da la impresión que la clienta prefiere algo más clásico.', ok: false, options: ['Da la impresión a que la clienta prefiere algo más clásico.', 'Da la impresión en que la clienta prefiere algo más clásico.', 'Da la impresión de que la clienta prefiere algo más clásico.'], answer: 2, why: 'Al sustantivo le falta la preposición que lo une con la oración.' },
+          ] },
+        ] },
       ],
     },
     {

@@ -270,6 +270,38 @@ export const lesson: LiveLesson = {
             { text: 'Habría sido más justo repartir las tareas.', answer: 'reproche', why: 'Valoración suave de una alternativa que no se eligió.' },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Qué habría pasado?', blocks: [
+          { kind: 'choice', title: 'Resultados imaginados, planes y reproches', items: [
+            { prompt: 'Con un poco más de sal, la sopa ___ mucho mejor.', options: ['habría quedado', 'habrá quedado', 'haya quedado'], answer: 0, why: 'Es un resultado imaginado a partir de una condición que no se dio.' },
+            { prompt: 'Mi jefe creía que antes del viernes ya ___ el catálogo.', options: ['habremos impreso', 'habríamos impreso', 'habríamos imprimidos'], answer: 1, why: 'Desde un momento pasado se mira algo terminado antes de un punto posterior.' },
+            { prompt: 'Si me hubieras pedido ayuda, te ___ encantado.', options: ['había', 'habré', 'habría ayudado'], answer: 2, why: 'Es la consecuencia de una condición que no se cumplió.' },
+            { prompt: '___ avisarnos de que venías con tres amigos, ¿no crees?', options: ['Habrías podido', 'Habrás podido', 'Habrías podidos'], answer: 0, why: 'Es un reproche suave sobre algo que no se hizo.' },
+            { prompt: 'Sin el mapa del portero, nunca ___ la oficina.', options: ['habremos encontrado', 'hemos encontrado', 'habríamos encontrado'], answer: 2, why: 'La condición está en el complemento con «sin».' },
+            { prompt: 'Los obreros pensaban que para marzo ___ el tejado, pero llovió sin parar.', options: ['habrán terminado', 'habrían terminado', 'terminan'], answer: 1, why: 'La previsión se hizo en el pasado.' },
+            { prompt: '¿Tú qué ___ en mi lugar después de una respuesta así?', options: ['habrás dicho', 'habrías decido', 'habrías dicho'], answer: 2, why: 'Se pide una alternativa imaginada, con participio irregular.' },
+            { prompt: 'Habría sido mejor ___ a la vecina antes de empezar las obras.', options: ['avisar', 'avisado', 'haber avisando'], answer: 0, why: 'Después de esa expresión valorativa va la forma no personal simple.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Haber en condicional + participio.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Con más paciencia, yo no ___ ese correo tan seco a la oficina. (escribir)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Con más paciencia, yo no habría escrito ese correo tan seco a la oficina.', 'Con más paciencia, no habría escrito ese correo tan seco a la oficina.', 'Con más paciencia, yo no hubiera escrito ese correo tan seco a la oficina.', 'Con más paciencia, no hubiera escrito ese correo tan seco a la oficina.'] },
+            { prompt: 'Si hubiéramos consultado el pronóstico, no ___ la comida en la terraza. (nosotros: poner)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si hubiéramos consultado el pronóstico, no habríamos puesto la comida en la terraza.', 'Si hubiéramos consultado el pronóstico, no hubiéramos puesto la comida en la terraza.'] },
+            { prompt: 'La clínica nos aseguró que antes del verano ___ la sala nueva. (abrir: ellos)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La clínica nos aseguró que antes del verano habrían abierto la sala nueva.'] },
+            { prompt: 'No te culpo, pero ___ al médico cuando empezó el dolor. (tú: deber llamar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No te culpo, pero habrías debido llamar al médico cuando empezó el dolor.', 'No te culpo, pero hubieras debido llamar al médico cuando empezó el dolor.'] },
+            { prompt: 'Si mis padres no me hubieran animado, nunca ___ de ciudad y hoy no tendría este trabajo. (yo: cambiar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si mis padres no me hubieran animado, nunca habría cambiado de ciudad y hoy no tendría este trabajo.', 'Si mis padres no me hubieran animado, nunca hubiera cambiado de ciudad y hoy no tendría este trabajo.'] },
+            { prompt: 'Sin el aviso del conserje, los alumnos no ___ la fuga de agua hasta el lunes. (descubrir)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Sin el aviso del conserje, los alumnos no habrían descubierto la fuga de agua hasta el lunes.', 'Sin el aviso del conserje, los alumnos no hubieran descubierto la fuga de agua hasta el lunes.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Mira bien la condición y el participio.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Yo no habría aceptado ese precio sin preguntar antes.', ok: true, why: 'Correcta: una alternativa imaginada en condicional compuesto.' },
+            { sentence: 'Si habríamos salido antes, habríamos visto el principio.', ok: false, options: ['Si habíamos salido antes, habríamos visto el principio.', 'Si hubiéramos salido antes, habríamos visto el principio.', 'Si hubiéramos salido antes, habremos visto el principio.'], answer: 1, why: 'La condición no lleva condicional.' },
+            { sentence: 'Sin la beca, mis hermanas no habrían estudiadas fuera.', ok: false, options: ['Sin la beca, mis hermanas no habrían estudiado fuera.', 'Sin la beca, mis hermanas no habrán estudiado fuera.', 'Sin la beca, mis hermanas no habían estudiados fuera.'], answer: 0, why: 'El participio con «haber» no cambia.' },
+            { sentence: 'Me dijeron que a las seis ya habrían recogido las sillas.', ok: true, why: 'Correcta: previsión hecha en el pasado.' },
+            { sentence: 'Con otra ruta, habríamos volvido antes de la cena.', ok: false, options: ['Con otra ruta, habremos vuelto antes de la cena.', 'Con otra ruta, habríamos vuelto antes de la cena.', 'Con otra ruta, habríamos vueltos antes de la cena.'], answer: 1, why: 'Este verbo tiene un participio irregular y el resultado es imaginado.' },
+            { sentence: 'Pensé que para hoy habré recibido tu respuesta.', ok: false, options: ['Pensé que para hoy he recibido tu respuesta.', 'Pensé que para hoy habría recibida tu respuesta.', 'Pensé que para hoy habría recibido tu respuesta.'], answer: 2, why: 'El pensamiento está en pasado y eso cambia el auxiliar.' },
+          ] },
+        ] },
       ],
     },
     {

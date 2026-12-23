@@ -283,6 +283,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno explica cómo se prepara su bebida favorita con tres instrucciones con tú; después las repite con usted para una persona mayor.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mira a quién se habla.', blocks: [
+          { kind: 'choice', title: 'Tú, vos o usted', items: [
+            { prompt: 'Lucas, ___ la mesa antes de comer, por favor. (tú)', options: ['pon', 'pone', 'ponga'], answer: 0, why: 'Es la forma corta de un verbo irregular.' },
+            { prompt: 'Señora Vidal, ___ aquí su nombre y la fecha.', options: ['escribe', 'escriba', 'escribí'], answer: 1, why: 'Hay distancia y respeto: vocal contraria.' },
+            { prompt: 'Che, Martín, ___ a mi casa esta noche. (vos)', options: ['ven', 'venga', 'vení'], answer: 2, why: 'Con esta forma el acento va al final.' },
+            { prompt: 'Hijo, ___ los deberes antes de ver la tele.', options: ['hace', 'haga', 'haz'], answer: 2, why: 'Es un familiar y el verbo es muy corto.' },
+            { prompt: 'Doctor, ___ un momento, por favor: tengo una pregunta.', options: ['venga', 'ven', 'viene'], answer: 0, why: 'Trato formal con una raíz que viene de «yo».' },
+            { prompt: 'Amiga, ___ paciencia: el autobús ya llega.', options: ['tiene', 'tengas', 'ten'], answer: 2, why: 'Trato de confianza y verbo irregular.' },
+            { prompt: 'Caballero, ___ el ticket y guárdelo.', options: ['toma', 'tome', 'tomo'], answer: 1, why: 'Hablas a un cliente.' },
+            { prompt: 'Sofi, ___ la puerta cuando salgas. (tú)', options: ['cerra', 'cierre', 'cierra'], answer: 2, why: 'La raíz cambia como en el presente.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la orden completa.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Pablo, ___ las verduras y ___ agua en la olla. (lavar, poner; tú)', instruction: 'Escribe la frase completa con dos imperativos de tú.', accept: ['Pablo, lava las verduras y pon agua en la olla'] },
+            { prompt: 'Don Ernesto, ___ despacio y ___ cuidado con el cuchillo. (cortar, tener; usted)', instruction: 'Escribe la frase completa con usted.', accept: ['Don Ernesto, corte despacio y tenga cuidado con el cuchillo'] },
+            { prompt: 'Valeria, ___ la receta y ___ las cantidades. (leer, decir; vos)', instruction: 'Escribe la frase completa con vos.', accept: ['Valeria, leé la receta y decí las cantidades'] },
+            { prompt: 'Señora Luisa, ___ por la puerta de atrás y ___ a la sala. (salir, ir; usted)', instruction: 'Escribe la frase completa con usted.', accept: ['Señora Luisa, salga por la puerta de atrás y vaya a la sala'] },
+            { prompt: 'Nico, ___ aquí y ___ el nombre en la lista. (venir, escribir; tú)', instruction: 'Escribe la frase completa con tú.', accept: ['Nico, ven aquí y escribe el nombre en la lista'] },
+            { prompt: 'Señor Ruiz, si tiene frío, ___ la ventana, por favor. (cerrar; usted)', instruction: 'Escribe la frase completa con usted.', accept: ['Señor Ruiz, si tiene frío, cierre la ventana, por favor'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Revisa la persona y la forma.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Lucía, sale a la terraza y ven con las sillas. (tú)', ok: false, options: ['Lucía, salga a la terraza y ven con las sillas.', 'Lucía, sal a la terraza y ven con las sillas.', 'Lucía, salí a la terraza y ven con las sillas.'], answer: 1, why: 'Con tú, este verbo tiene un imperativo corto e irregular.' },
+            { sentence: 'Señor Ortiz, siéntese aquí y diga su nombre.', ok: true, why: 'Correcta: usted en los dos verbos.' },
+            { sentence: 'Señora, haz la fila a la derecha, por favor.', ok: false, options: ['Señora, hace la fila a la derecha, por favor.', 'Señora, hacé la fila a la derecha, por favor.', 'Señora, haga la fila a la derecha, por favor.'], answer: 2, why: 'El trato es formal y la forma sale de «yo» en presente.' },
+            { sentence: 'Vení temprano y traé el postre. (vos)', ok: true, why: 'Correcta: vos con acento al final.' },
+            { sentence: 'Carlos, pide la cuenta y pague, por favor. (tú)', ok: false, options: ['Carlos, pide la cuenta y paga, por favor.', 'Carlos, pide la cuenta y pagá, por favor.', 'Carlos, pide la cuenta y pagues, por favor.'], answer: 0, why: 'Las dos órdenes deben tener el mismo trato.' },
+            { sentence: 'Ana, cerra el grifo cuando termines. (tú)', ok: false, options: ['Ana, cerre el grifo cuando termines.', 'Ana, cierra el grifo cuando termines.', 'Ana, cerre tú el grifo cuando termines.'], answer: 1, why: 'Este verbo cambia la vocal de la raíz con tú.' },
+          ] },
+        ] },
       ],
     },
     {

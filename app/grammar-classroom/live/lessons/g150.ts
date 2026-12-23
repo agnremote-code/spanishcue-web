@@ -298,6 +298,38 @@ export const lesson: LiveLesson = {
             { prompt: 'Me gusta que me llames.', instruction: 'Hazlo más suave con «Me gustaría que…».', accept: ['Me gustaría que me llamaras', 'Me gustaría que me llamases'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Petición, hipótesis o deseo?', blocks: [
+          { kind: 'choice', title: 'Peticiones, hipótesis y deseos', items: [
+            { prompt: 'El médico me recomendó que ___ menos café durante un mes.', options: ['tome', 'tomara', 'tomaría'], answer: 1, why: 'El consejo se dio en el pasado.' },
+            { prompt: 'Si mis padres ___ cerca, cenaríamos juntos todos los viernes.', options: ['vivirían', 'viven', 'vivieran'], answer: 2, why: 'Es una situación contraria a la realidad, después de «si».' },
+            { prompt: 'El casero nos pidió que no ___ ruido después de las once.', options: ['hiciéramos', 'hacíamos', 'haríamos'], answer: 0, why: 'Es una petición pasada; parte del indefinido irregular.' },
+            { prompt: 'Ojalá mi jefa me ___ trabajar desde casa, pero es muy improbable.', options: ['deja', 'dejara', 'dejaría'], answer: 1, why: 'Es un deseo que se ve muy difícil.' },
+            { prompt: 'Me gustaría que tú y tu pareja ___ a pasar el fin de semana con nosotros.', options: ['vienen', 'vendrían', 'vinieran'], answer: 2, why: 'El verbo principal está en condicional.' },
+            { prompt: 'Pintaría el salón de verde si el piso ___ mío.', options: ['fuera', 'sería', 'será'], answer: 0, why: 'La condición describe algo que no es real ahora.' },
+            { prompt: 'La agencia quería que los viajeros ___ al aeropuerto tres horas antes.', options: ['van', 'fueran', 'irían'], answer: 1, why: 'El deseo está contado en pasado.' },
+            { prompt: 'Si ___ más tiempo libre, Lorena se apuntaría a clases de cerámica.', options: ['tendría', 'tiene', 'tuviera'], answer: 2, why: 'En la parte de la condición nunca va el condicional.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Parte siempre del indefinido.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Cuando empecé a trabajar aquí, me sorprendió que todos ___ tan temprano, así que yo también cambié mi horario. (llegar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Cuando empecé a trabajar aquí, me sorprendió que todos llegaran tan temprano, así que yo también cambié mi horario.', 'Cuando empecé a trabajar aquí, me sorprendió que todos llegasen tan temprano, así que yo también cambié mi horario.'] },
+            { prompt: 'Si nosotros ___ el coche, podríamos llevar los muebles que nos regaló tu tía. (tener)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si nosotros tuviéramos el coche, podríamos llevar los muebles que nos regaló tu tía.', 'Si tuviéramos el coche, podríamos llevar los muebles que nos regaló tu tía.', 'Si nosotros tuviésemos el coche, podríamos llevar los muebles que nos regaló tu tía.', 'Si tuviésemos el coche, podríamos llevar los muebles que nos regaló tu tía.'] },
+            { prompt: 'La entrenadora nos pidió que ___ ocho horas antes de la carrera. (dormir)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La entrenadora nos pidió que durmiéramos ocho horas antes de la carrera.', 'La entrenadora nos pidió que durmiésemos ocho horas antes de la carrera.'] },
+            { prompt: 'Ojalá no ___ que trabajar este domingo, porque mi hermano viene de visita. (yo: tener)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Ojalá no tuviera que trabajar este domingo, porque mi hermano viene de visita.', 'Ojalá no tuviese que trabajar este domingo, porque mi hermano viene de visita.'] },
+            { prompt: 'El banco exigió que mi socio ___ los documentos originales para que el préstamo ___ a tiempo. (traer, salir)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El banco exigió que mi socio trajera los documentos originales para que el préstamo saliera a tiempo.', 'El banco exigió que mi socio trajese los documentos originales para que el préstamo saliese a tiempo.'] },
+            { prompt: 'Si ___ a la alcaldesa en persona, le ___ que arreglara nuestra calle. (tú: ver, decir)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si vieras a la alcaldesa en persona, le dirías que arreglara nuestra calle.', 'Si vieses a la alcaldesa en persona, le dirías que arreglara nuestra calle.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Revisa cada verbo antes de decidir.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Antes de la boda, mi madre insistió en que probáramos el menú.', ok: true, why: 'Correcta: tras un verbo en pasado va el imperfecto de subjuntivo.' },
+            { sentence: 'Si no lloviera tanto, el huerto estuviera precioso.', ok: false, options: ['Si no lloviera tanto, el huerto estaría precioso.', 'Si no llovería tanto, el huerto estaría precioso.', 'Si no llueve tanto, el huerto estuviera precioso.'], answer: 0, why: 'La consecuencia de una hipótesis va en condicional.' },
+            { sentence: 'Nos pidieron que trayéramos algo de beber.', ok: false, options: ['Nos pidieron que traeríamos algo de beber.', 'Nos pidieron que trajéramos algo de beber.', 'Nos pidieron que traigamos algo de beber ayer.'], answer: 1, why: 'El verbo tiene un indefinido irregular y de ahí sale esta forma.' },
+            { sentence: 'Ojalá pudiéramos quedarnos una semana más en la playa.', ok: true, why: 'Correcta: deseo difícil en imperfecto de subjuntivo.' },
+            { sentence: 'El profesor quería que repetemos la presentación.', ok: false, options: ['El profesor quería que repitamos la presentación.', 'El profesor quería que repetiéramos la presentación.', 'El profesor quería que repitiéramos la presentación.'], answer: 2, why: 'Deseo en pasado con un verbo que cambia la vocal en el indefinido.' },
+            { sentence: 'Me gustaría que me llames más a menudo.', ok: false, options: ['Me gustaría que me llamaras más a menudo.', 'Me gustaría que me llamarías más a menudo.', 'Me gustaría que me llamabas más a menudo.'], answer: 0, why: 'El verbo principal está en condicional y pide la concordancia correspondiente.' },
+          ] },
+        ] },
       ],
     },
     {

@@ -225,6 +225,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno dice tres hábitos suyos con «soler» y los proyecta al futuro sin usar ese verbo.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Existe esa forma? Si no, busca otra.', blocks: [
+          { kind: 'choice', title: 'La forma que falta', items: [
+            { prompt: 'Antes de la reforma, los autores ___ entregar los textos en papel.', options: ['solían', 'soleron', 'solerían'], answer: 0, why: 'Hábito en el pasado: solo el aspecto imperfectivo existe.' },
+            { prompt: 'Las correcciones tipográficas ___ al equipo de maquetación.', options: ['competen', 'compiten', 'compete'], answer: 0, why: 'El sujeto es plural y el verbo no significa «rivalizar».' },
+            { prompt: 'El año pasado ___ publicar en primavera, pero este año no.', options: ['solimos', 'acostumbramos a', 'soleremos'], answer: 1, why: 'Necesitas un pretérito perfecto simple, que el verbo de hábito no tiene.' },
+            { prompt: 'A la directora no le ___ decidir los márgenes.', options: ['atañen', 'atañemos', 'atañe'], answer: 2, why: 'El sujeto es un infinitivo, que cuenta como singular.' },
+            { prompt: 'En pleno agosto ___ en la sierra, algo nunca visto.', options: ['nevó', 'nevaron', 'nevamos'], answer: 0, why: 'Fenómeno meteorológico sin sujeto.' },
+            { prompt: 'Después del cierre ___ los reproches entre departamentos.', options: ['llovió', 'llovieron', 'llovemos'], answer: 1, why: 'Uso figurado: aquí sí hay un sujeto y es plural.' },
+            { prompt: 'La junta quiso ___ la norma, y al final lo hizo.', options: ['abolir', 'abuelir', 'abolecer'], answer: 0, why: 'El infinitivo del verbo que significa «derogar».' },
+            { prompt: 'Los hechos que ___ aquel año figuran en el apéndice.', options: ['aconteció', 'acontecieron', 'acontecimos'], answer: 1, why: 'El antecedente del relativo es plural.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la oración entera con el verbo que cabe.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'En lo que ___ a las fotografías, el autor tiene la última palabra. (atañer, presente)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['En lo que atañe a las fotografías, el autor tiene la última palabra.'] },
+            { prompt: 'Cuando Iván empezó, ___ haber tres correctores por manuscrito. (soler, imperfecto)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Cuando Iván empezó, solía haber tres correctores por manuscrito.'] },
+            { prompt: 'Las nuevas normas ___ a todos los colaboradores externos. (concernir, presente)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Las nuevas normas conciernen a todos los colaboradores externos.'] },
+            { prompt: 'El parlamento ___ la censura previa hace décadas y nadie la ha recuperado. (abolir, indefinido)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El parlamento abolió la censura previa hace décadas y nadie la ha recuperado.'] },
+            { prompt: 'El mes que viene ___ entregar los informes el día cinco. (acostumbrar, futuro, nosotros, con «a»)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El mes que viene acostumbraremos a entregar los informes el día cinco.', 'El mes que viene nosotros acostumbraremos a entregar los informes el día cinco.'] },
+            { prompt: 'Desde que se publicó el informe, a Matilde le ___ las llamadas. (llover, pretérito perfecto)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Desde que se publicó el informe, a Matilde le han llovido las llamadas.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Sujeto plural, verbo plural; hueco del paradigma, alternativa.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Amanecimos cansados después de cerrar el número.', ok: true, why: 'Con sujeto personal, «amanecer» admite todas las personas.' },
+            { sentence: 'Esas competencias no nos incumbe.', ok: false, options: ['Esas competencias no nos incumben.', 'Esas competencias no nos incumbimos.', 'Esas competencias no nos incumbo.'], answer: 0, why: 'Localiza el sujeto: no es el pronombre.' },
+            { sentence: 'Si la editorial creciera, solería contratar becarios.', ok: false, options: ['Si la editorial creciera, solerá contratar becarios.', 'Si la editorial creciera, normalmente contrataría becarios.', 'Si la editorial creciera, suele contratar becarios.'], answer: 1, why: 'Ese verbo no tiene condicional: usa un adverbio con el verbo principal.' },
+            { sentence: 'Me suele llegar el borrador los lunes.', ok: true, why: '«Soler» en presente con el sujeto pospuesto.' },
+            { sentence: 'Han llovido críticas, pero a nosotros no nos atañen esas cuestión.', ok: false, options: ['Han llovido críticas, pero a nosotros no nos atañen esas cuestiones.', 'Ha llovido críticas, pero a nosotros no nos atañe esas cuestiones.', 'Han llovido críticas, pero a nosotros no nos atañemos esas cuestiones.'], answer: 0, why: 'Revisa el número del nombre final y los sujetos de ambos verbos.' },
+            { sentence: 'La asamblea abole hoy el reglamento antiguo.', ok: false, options: ['La asamblea deroga hoy el reglamento antiguo.', 'La asamblea abuele hoy el reglamento antiguo.', 'La asamblea abolece hoy el reglamento antiguo.'], answer: 0, why: 'Esa forma se evita en prosa cuidada: conviene un sinónimo.' },
+          ] },
+        ] },
       ],
     },
     {

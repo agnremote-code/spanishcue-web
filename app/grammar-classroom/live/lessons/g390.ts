@@ -271,6 +271,38 @@ export const lesson: LiveLesson = {
             { prompt: 'Rafael a Carolina: «¿Me ayudas con el contrato, por favor?».', instruction: 'Cuéntalo con «Rafael le pide a Carolina que…». (Report the request.)', accept: ['Rafael le pide a Carolina que lo ayude con el contrato.', 'Rafael le pide a Carolina que le ayude con el contrato.'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mezcla todo lo que sabes.', blocks: [
+          { kind: 'choice', title: 'Consejos para la mudanza de Rafael', items: [
+            { prompt: 'Antes de firmar, te aconsejo que ___ bien todas las condiciones.', options: ['lees', 'leer', 'leas'], answer: 2, why: 'Después de «te aconsejo que» la otra persona necesita subjuntivo.' },
+            { prompt: 'El casero nos pide que ___ dos meses por adelantado.', options: ['pagamos', 'paguemos', 'pagar'], answer: 1, why: 'Es una petición a «nosotros»: mira «nos pide que» y elige subjuntivo.' },
+            { prompt: 'Lucía, mi jefa dice que la oficina ___ en el piso doce.', options: ['esté', 'está', 'estar'], answer: 1, why: 'Aquí «dice que» solo informa de dónde queda algo: no es una orden.' },
+            { prompt: 'Carolina nos recomienda ___ el cerro un día despejado.', options: ['subir', 'que subir', 'de subir'], answer: 0, why: 'Con «recomendar» y sin «que», la acción va sin preposición y sin conjugar.' },
+            { prompt: 'Si no conoces la línea del metro, te sugiero que ___ a un guardia.', options: ['preguntas', 'pedir', 'preguntes'], answer: 2, why: 'Sugerencia a otra persona con «que»: el verbo va en subjuntivo.' },
+            { prompt: 'Te ___ que me mandes la dirección exacta cuando llegues.', options: ['pregunto', 'pido', 'hablo'], answer: 1, why: 'Quieres que la otra persona haga algo: no es una pregunta.' },
+            { prompt: 'Mi vecina siempre me recomienda ___ de la esquina.', options: ['que la panadería', 'a la panadería', 'la panadería'], answer: 2, why: 'Se puede recomendar una cosa o un lugar directamente, sin nada delante.' },
+            { prompt: 'La casera les dice a los inquilinos que ___ la basura antes de las diez.', options: ['saquen', 'sacan', 'sacar'], answer: 0, why: 'Es una norma que deben cumplir: aquí «dice que» funciona como orden.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Frases largas: mira bien cada parte.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Carolina me recomienda que ___ (abrir) una cuenta en un banco chileno.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Carolina me recomienda que abra una cuenta en un banco chileno'] },
+            { prompt: 'Si vas a Valparaíso, te aconsejo que no ___ (dejar) la mochila en el coche.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si vas a Valparaíso, te aconsejo que no dejes la mochila en el coche'] },
+            { prompt: 'La jefa nos pide que ___ (apagar) el teléfono durante la reunión.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La jefa nos pide que apaguemos el teléfono durante la reunión'] },
+            { prompt: 'Mi hermana dice que ___ (hacer, yo) las maletas con tiempo porque siempre olvido algo.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Mi hermana dice que haga las maletas con tiempo porque siempre olvido algo', 'Mi hermana dice que yo haga las maletas con tiempo porque siempre olvido algo', 'Mi hermana dice que haga las maletas con tiempo porque yo siempre olvido algo'] },
+            { prompt: 'Como llegas de noche, te sugiero que ___ (pedir) un taxi oficial en el aeropuerto.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Como llegas de noche, te sugiero que pidas un taxi oficial en el aeropuerto'] },
+            { prompt: 'A Rafael le recomiendan que ___ (buscar) casa cerca de la oficina, pero él quiere vivir en el centro.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['A Rafael le recomiendan que busque casa cerca de la oficina, pero él quiere vivir en el centro'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'No todo está mal: piensa antes de corregir.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Te aconsejo que lleves una chaqueta para las noches.', ok: true, why: 'Petición correcta: consejo + que + subjuntivo.' },
+            { sentence: 'Carolina dice que el invierno en Santiago es frío.', ok: true, why: 'Es una información, así que el indicativo está bien.' },
+            { sentence: 'El banco me pide que traigo el contrato de trabajo.', ok: false, options: ['El banco me pide que traiga el contrato de trabajo.', 'El banco me pide que traer el contrato de trabajo.', 'El banco me pide de traer el contrato de trabajo.'], answer: 0, why: 'Es una petición: después de «me pide que» hace falta subjuntivo.' },
+            { sentence: 'Te recomiendo de probar el jugo de chirimoya.', ok: false, options: ['Te recomiendo a probar el jugo de chirimoya.', 'Te recomiendo que probar el jugo de chirimoya.', 'Te recomiendo probar el jugo de chirimoya.'], answer: 2, why: 'Entre «recomiendo» y el infinitivo no va ninguna preposición.' },
+            { sentence: 'Voy a preguntarle a la jefa que me cambie el horario.', ok: false, options: ['Voy a preguntarle a la jefa que me cambia el horario.', 'Voy a pedirle a la jefa que me cambie el horario.', 'Voy a preguntarle a la jefa de cambiarme el horario.'], answer: 1, why: 'Quieres que ella haga algo: el verbo de hacer preguntas no sirve.' },
+            { sentence: 'Mi casera me dice que no hago ruido después de las once.', ok: false, options: ['Mi casera me dice que no hacer ruido después de las once.', 'Mi casera me dice de no hago ruido después de las once.', 'Mi casera me dice que no haga ruido después de las once.'], answer: 2, why: 'La casera da una orden, no cuenta lo que tú haces.' },
+          ] },
+        ] },
       ],
     },
     {

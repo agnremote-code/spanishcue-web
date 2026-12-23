@@ -272,6 +272,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno toma un mensaje suyo real y lo condensa a la mitad de palabras sin que se pierda nada que el destinatario no pueda recuperar.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Qué falta y cómo se recupera?', blocks: [
+          { kind: 'choice', title: 'Más mensajes del equipo', items: [
+            { prompt: 'Elena revisa los títulos y Joaquín, ___ créditos.', options: ['los', 'de', 'que'], answer: 0, why: 'Se omite el verbo y queda el complemento, con su artículo.' },
+            { prompt: '—¿Han llegado las voces en off? —La de Carmen, sí; la de Pilar, ___.', options: ['tampoco de', 'no', 'nunca de'], answer: 1, why: 'Se contrasta una respuesta afirmativa con su contraria.' },
+            { prompt: 'A Joaquín no le convence el final y a Elena ___.', options: ['tampoco', 'también', 'sí no'], answer: 0, why: 'Se suma una segunda persona a una negación.' },
+            { prompt: 'Alguien ha dejado un sobre en la mesa de montaje, pero nadie sabe ___.', options: ['cuál de', 'que', 'quién'], answer: 2, why: 'Falta toda la oración y solo queda la palabra interrogativa sobre una persona.' },
+            { prompt: 'Hablaron con alguien de la distribuidora, pero no recuerdo con ___.', options: ['qué de', 'quién', 'cuyo'], answer: 1, why: 'La preposición se mantiene delante de la palabra interrogativa.' },
+            { prompt: 'Titular: «___ el estreno por la huelga de técnicos».', options: ['Suspendida', 'Suspendidos', 'Suspendido'], answer: 2, why: 'El participio concuerda con el nombre que va detrás, masculino singular.' },
+            { prompt: '—¿Lo de siempre? —Sí, ___.', options: ['por favor', 'lo de', 'de siempre lo'], answer: 0, why: 'La situación ya completa el sentido: basta una fórmula cortés.' },
+            { prompt: '—¿Qué tal la nueva versión? —La música es preciosa. (da a entender que ___)', options: ['todo es perfecto', 'no la ha oído', 'el resto no tanto'], answer: 2, why: 'Elogiar solo una parte sugiere reservas sobre las demás.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Condensa o completa la frase.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Carmen quiere cambiar el título y Joaquín ___. (también quiere)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Carmen quiere cambiar el título y Joaquín también.'] },
+            { prompt: 'Pilar no vio el estreno, pero su madre ___. (lo vio)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Pilar no vio el estreno, pero su madre sí.'] },
+            { prompt: 'Elena se encarga de los subtítulos y Joaquín, ___ sonido. (mismo verbo omitido)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Elena se encarga de los subtítulos y Joaquín, del sonido.'] },
+            { prompt: 'Han cambiado dos escenas, pero no me han dicho ___. (pregunta sobre las escenas)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Han cambiado dos escenas, pero no me han dicho cuáles.'] },
+            { prompt: '___ las obras del cine hasta el lunes. (suspender; titular)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Suspendidas las obras del cine hasta el lunes.'] },
+            { prompt: 'El primer capítulo dura una hora y el segundo, ___. (cuarenta minutos; verbo omitido)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El primer capítulo dura una hora y el segundo, cuarenta minutos.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Dos están bien elididas.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Carmen prefiere el doblaje; Joaquín, los subtítulos.', ok: true, why: 'El verbo omitido se recupera sin problema y la coma marca el hueco.' },
+            { sentence: '—¿Quién ha subido el archivo? —Elena, creo.', ok: true, why: 'La pregunta deja claro el verbo que falta: correcta.' },
+            { sentence: 'Joaquín no ha terminado y Elena también.', ok: false, options: ['Joaquín no ha terminado y Elena tampoco.', 'Joaquín no ha terminado y Elena también no.', 'Joaquín no ha terminado y Elena sí tampoco.'], answer: 0, why: 'Tras una negación, la suma se expresa con otro adverbio.' },
+            { sentence: 'Ampliado las inscripciones hasta el viernes.', ok: false, options: ['Ampliada las inscripciones hasta el viernes.', 'Ampliadas las inscripciones hasta el viernes.', 'Ampliados las inscripciones hasta el viernes.'], answer: 1, why: 'El participio de un titular concuerda con su nombre.' },
+            { sentence: 'Ramón llamó a la productora antes de que Pilar la llamara y Elena también a ella.', ok: false, options: ['Ramón llamó a la productora antes que Pilar, y Elena también.', 'Ramón llamó a la productora antes que Pilar, y Elena tampoco.', 'Ramón llamó a la productora antes de Pilar la llamara, y Elena también a ella.'], answer: 0, why: 'La frase repite demasiado: el verbo y el complemento se recuperan solos.' },
+            { sentence: 'Alguien ha llegado tarde al estreno, pero no sé cuál.', ok: false, options: ['Alguien ha llegado tarde al estreno, pero no sé quién.', 'Alguien ha llegado tarde al estreno, pero no sé qué.', 'Alguien ha llegado tarde al estreno, pero no sé cuyo.'], answer: 0, why: 'Se pregunta por una persona no identificada, sin un grupo mencionado entre el que elegir.' },
+          ] },
+        ] },
       ],
     },
     {

@@ -1,5 +1,5 @@
 'use client';
-import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import AudioDeck from '../../listening-studio/AudioDeck';
 import type { Block, ChoiceItem, TalkCard } from './types';
 import { English, plain, Rich, useEnglish, useLive, useModeText } from './Rich';
@@ -7,6 +7,8 @@ import { useStore, useStored, type Result } from './store';
 import { LiveVisual } from './visuals';
 import { ConceptArt } from './visuals/art';
 import { reviewWithRules, reviewWriting } from './writing';
+import { hintFor, normalize, sentenceHint } from './hints';
+import { optionOrders, tileOrder } from './order';
 
 /** Where a block lives, so results can link back to it. */
 export type Where = { id: string; stage: number; step: number };
@@ -16,8 +18,12 @@ function react(ok: boolean) {
   window.dispatchEvent(new window.CustomEvent('gl-react', { detail: { ok } }));
 }
 
-/** Compares typed or built answers without case, accents, punctuation or extra spaces. */
-export const normalize = (text: string) => text.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[¿?¡!.,;:«»"]/g, '').replace(/\s+/g, ' ').trim();
+/** Wrong tries of each item in a block, so the second one gets the explanation. */
+function useMisses(where: Where) {
+  const [misses, setMisses] = useStored<Record<number, number>>(`${where.id}:misses`, {});
+  // An answer saved before tries were counted is a first miss.
+  return { missesOf: (item: number) => misses[item] ?? 1, miss: (item: number) => setMisses(prev => ({ ...prev, [item]: (prev[item] ?? 0) + 1 })) };
+}
 
 function useRecord(where: Where) {
   const { record } = useStore();
@@ -58,13 +64,15 @@ function Guide({ text }: { text: Extract<Block, { kind: 'guide' }>['text'] }) {
 const allEnglish = (en: ReturnType<typeof useEnglish>, options?: readonly string[]) => !!options?.length && options.every(option => !!en(option));
 
 /** Choose the right option; a wrong one explains itself and can be retried. */
-function ChoiceList({ items, where, title }: { items: ChoiceItem[]; where: Where; title?: string }) {
+function ChoiceList({ items, where, title, retry = 'Vuelve a leer la frase y prueba otra opción.' }: { items: ChoiceItem[]; where: Where; title?: string; retry?: string }) {
   const { optionNotes } = useLive();
   const [picked, setPicked] = useStored<Record<number, number>>(`${where.id}:picked`, {});
   const [shown, setShown] = useState(false);
   const save = useRecord(where);
   const en = useEnglish();
   const optionEnglish = items.map(item => allEnglish(en, item.options));
+  const { missesOf, miss } = useMisses(where);
+  const orders = useMemo(() => optionOrders(items.map(item => ({ text: item.prompt, options: item.options, answer: item.answer }))), [items]);
   return <Card kind="choice" title={title} actions={<TeacherReveal open={shown} set={setShown} />}>
     <ol className="gl-exercise-list">{items.map((item, i) => {
       const choice = shown ? item.answer : picked[i];
@@ -77,12 +85,13 @@ function ChoiceList({ items, where, title }: { items: ChoiceItem[]; where: Where
         <p className="gl-prompt"><Rich text={parts[0]} />{parts.length > 1 && <span className="gl-blank">{choice === undefined ? '_____' : item.options[choice]}</span>}<Rich text={parts.slice(1).join('___')} /></p>
         <English of={item.prompt} text={item.en} />
         <div className="gl-options" role="group" aria-label={`Opciones ${i + 1}`}>
-          {item.options.map((option, o) => <button type="button" key={o} data-option={o} aria-pressed={choice === o} className={choice === o ? (right ? 'is-right' : 'is-wrong') : ''} onClick={() => {
+          {orders[i].map(o => ({ o, option: item.options[o] })).map(({ o, option }) => <button type="button" key={o} data-option={o} aria-pressed={choice === o} className={choice === o ? (right ? 'is-right' : 'is-wrong') : ''} onClick={() => {
             setShown(false); setPicked(prev => ({ ...prev, [i]: o }));
+            if (o !== item.answer && o !== picked[i]) miss(i);
             save(i, o === item.answer, plain(item.prompt).replace('___', '…'), item.options[item.answer]);
           }}>{option}{optionsEn && <English of={option} tight />}</button>)}
         </div>
-        {choice !== undefined && (right ? <Feedback ok>{item.why}</Feedback> : <Feedback ok={false}>{wrongNote ?? 'Vuelve a leer la frase y prueba otra opción.'}</Feedback>)}
+        {choice !== undefined && (right ? <Feedback ok>{item.why}</Feedback> : <Feedback ok={false}>{hintFor(item, missesOf(i), retry, wrongNote)}</Feedback>)}
       </li>;
     })}</ol>
   </Card>;
@@ -92,6 +101,8 @@ function Classify({ block, where }: { block: Extract<Block, { kind: 'classify' }
   const [picked, setPicked] = useStored<Record<number, string>>(`${where.id}:picked`, {});
   const [shown, setShown] = useState(false);
   const save = useRecord(where);
+  const { missesOf, miss } = useMisses(where);
+  const labels = block.categories.map(category => category.label);
   return <Card kind="classify" title={block.title} actions={<TeacherReveal open={shown} set={setShown} />}>
     <ol className="gl-exercise-list">{block.items.map((item, i) => {
       const choice = shown ? item.answer : picked[i];
@@ -101,9 +112,10 @@ function Classify({ block, where }: { block: Extract<Block, { kind: 'classify' }
         <English of={item.text} />
         <div className="gl-options" role="group" aria-label={plain(item.text)}>{block.categories.map((category, k) => <button type="button" key={k} data-category={category.id} aria-pressed={choice === category.id} className={`gl-tone-${category.tone} ${choice === category.id ? (right ? 'is-right' : 'is-wrong') : ''}`} onClick={() => {
           setShown(false); setPicked(prev => ({ ...prev, [i]: category.id }));
+          if (category.id !== item.answer && category.id !== picked[i]) miss(i);
           save(i, category.id === item.answer, plain(item.text), block.categories.find(c => c.id === item.answer)?.label ?? '');
         }}>{category.label}<English of={category.label} tight /></button>)}</div>
-        {choice !== undefined && <Feedback ok={right}>{right ? item.why : 'Pregúntate: ¿la situación sigue hoy o ya terminó?'}</Feedback>}
+        {choice !== undefined && <Feedback ok={right}>{right ? item.why : hintFor({ options: labels, answer: block.categories.findIndex(c => c.id === item.answer), why: item.why }, missesOf(i), 'Vuelve a leer la frase y piensa en lo que significa.')}</Feedback>}
       </li>;
     })}</ol>
   </Card>;
@@ -113,6 +125,8 @@ function Classify({ block, where }: { block: Extract<Block, { kind: 'classify' }
 function Fix({ block, where }: { block: Extract<Block, { kind: 'fix' }>; where: Where }) {
   const [state, setState] = useStored<Record<number, { judge?: boolean; pick?: number }>>(`${where.id}:state`, {});
   const save = useRecord(where);
+  const { missesOf, miss } = useMisses(where);
+  const orders = useMemo(() => optionOrders(block.items.map(item => item.options ? { text: item.sentence, options: item.options, answer: item.answer ?? 0 } : undefined)), [block.items]);
   return <Card kind="fix" title={block.title}>
     <ol className="gl-exercise-list">{block.items.map((item, i) => {
       const s = state[i] ?? {};
@@ -131,13 +145,13 @@ function Fix({ block, where }: { block: Extract<Block, { kind: 'fix' }>; where: 
             if (value !== item.ok) finish(false); else if (item.ok) finish(true);
           }}>{label}<English of={label} tight /></button>)}
         </div>
-        {judged && !judgedRight && <Feedback ok={false}>{item.ok ? 'Esta frase es correcta. Mira el verbo y la expresión de tiempo otra vez.' : 'Hay un error. Mira qué va después de la expresión de tiempo.'}</Feedback>}
+        {judged && !judgedRight && <Feedback ok={false}>{item.ok ? `Esta frase es correcta. ${item.why}` : 'Hay un error. Lee la frase despacio, palabra por palabra.'}</Feedback>}
         {judgedRight && item.ok && <Feedback ok>{item.why}</Feedback>}
         {needsFix && <>
           <p className="gl-step-label">¿Cómo se corrige?<English of="¿Cómo se corrige?" tight /></p>
-          <div className="gl-options gl-options-stack" role="group" aria-label={`Corrección ${i + 1}`}>{item.options?.map((option, o) => <button type="button" key={o} data-fix={o} aria-pressed={s.pick === o} className={s.pick === o ? (o === item.answer ? 'is-right' : 'is-wrong') : ''} onClick={() => { setState(prev => ({ ...prev, [i]: { judge: false, pick: o } })); finish(o === item.answer); }}>{option}</button>)}</div>
+          <div className="gl-options gl-options-stack" role="group" aria-label={`Corrección ${i + 1}`}>{item.options && orders[i].map(o => ({ o, option: item.options![o] })).map(({ o, option }) => <button type="button" key={o} data-fix={o} aria-pressed={s.pick === o} className={s.pick === o ? (o === item.answer ? 'is-right' : 'is-wrong') : ''} onClick={() => { setState(prev => ({ ...prev, [i]: { judge: false, pick: o } })); if (o !== item.answer && o !== s.pick) miss(i); finish(o === item.answer); }}>{option}</button>)}</div>
           {fixed && <English of={right} />}
-          {s.pick !== undefined && <Feedback ok={fixed}>{fixed ? item.why : 'Esa corrección no resuelve el problema. Prueba otra.'}</Feedback>}
+          {s.pick !== undefined && <Feedback ok={fixed}>{fixed || !item.options ? item.why : hintFor({ options: item.options, answer: item.answer ?? 0, why: item.why }, missesOf(i), 'Esa corrección no resuelve el problema. Prueba otra.')}</Feedback>}
         </>}
       </li>;
     })}</ol>
@@ -150,6 +164,8 @@ function ChatFill({ block, where }: { block: Extract<Block, { kind: 'chat-fill' 
   const save = useRecord(where);
   const speakers = [...new Set(block.lines.map(line => line.who))];
   const en = useEnglish();
+  const { missesOf, miss } = useMisses(where);
+  const orders = useMemo(() => optionOrders(block.lines.map(line => line.options ? { text: line.text, options: line.options, answer: line.answer ?? 0 } : undefined)), [block.lines]);
   return <Card kind="chat-fill" title={block.title}>
     <div className="gl-chat">{block.lines.map((line, i) => {
       const choice = picked[i];
@@ -159,8 +175,8 @@ function ChatFill({ block, where }: { block: Extract<Block, { kind: 'chat-fill' 
         <b>{line.who}</b>
         <p>{parts[0]}{line.options && <span className={`gl-blank ${choice === undefined ? '' : right ? 'is-right' : 'is-wrong'}`}>{choice === undefined ? '_____' : line.options[choice]}</span>}{parts.slice(1).join('')}</p>
         <English of={line.text} />
-        {line.options && <div className="gl-options gl-options-small" role="group" aria-label={`Hueco ${i + 1}`}>{line.options.map((option, o) => <button type="button" key={o} data-option={o} aria-pressed={choice === o} onClick={() => { setPicked(prev => ({ ...prev, [i]: o })); save(i, o === line.answer, line.text.replace('___', '…'), line.options![line.answer ?? 0]); }}>{option}{allEnglish(en, line.options) && <English of={option} tight />}</button>)}</div>}
-        {line.options && choice !== undefined && <Feedback ok={right}>{right ? line.why : 'Lee la respuesta completa: ¿momento, cantidad o hecho terminado?'}</Feedback>}
+        {line.options && <div className="gl-options gl-options-small" role="group" aria-label={`Hueco ${i + 1}`}>{orders[i].map(o => ({ o, option: line.options![o] })).map(({ o, option }) => <button type="button" key={o} data-option={o} aria-pressed={choice === o} onClick={() => { setPicked(prev => ({ ...prev, [i]: o })); if (o !== line.answer && o !== choice) miss(i); save(i, o === line.answer, line.text.replace('___', '…'), line.options![line.answer ?? 0]); }}>{option}{allEnglish(en, line.options) && <English of={option} tight />}</button>)}</div>}
+        {line.options && choice !== undefined && <Feedback ok={right}>{right ? line.why : hintFor({ options: line.options, answer: line.answer ?? 0, why: line.why ?? '' }, missesOf(i), 'Lee la respuesta completa y piensa en lo que quiere decir la persona.')}</Feedback>}
       </div>;
     })}</div>
   </Card>;
@@ -170,6 +186,7 @@ function ChatFill({ block, where }: { block: Extract<Block, { kind: 'chat-fill' 
 function Build({ block, where }: { block: Extract<Block, { kind: 'build' }>; where: Where }) {
   const [chosen, setChosen] = useStored<Record<number, number[]>>(`${where.id}:chosen`, {});
   const save = useRecord(where);
+  const orders = useMemo(() => block.items.map(item => tileOrder(item.tiles, sentence => item.accept.some(a => normalize(a) === normalize(sentence)))), [block.items]);
   return <Card kind="build" title={block.title}>
     <ol className="gl-exercise-list">{block.items.map((item, i) => {
       const order = chosen[i] ?? [];
@@ -178,17 +195,17 @@ function Build({ block, where }: { block: Extract<Block, { kind: 'build' }>; whe
       const right = done && item.accept.some(a => normalize(a) === normalize(sentence));
       const put = (next: number[]) => {
         setChosen(prev => ({ ...prev, [i]: next }));
-        if (next.length === item.tiles.length) save(i, item.accept.some(a => normalize(a) === normalize(next.map(t => item.tiles[t]).join(' '))), `Ordena: ${item.tiles.join(' / ')}`, item.accept[0]);
+        if (next.length === item.tiles.length) save(i, item.accept.some(a => normalize(a) === normalize(next.map(t => item.tiles[t]).join(' '))), `Ordena: ${orders[i].map(t => item.tiles[t]).join(' / ')}`, item.accept[0]);
       };
       return <li key={i} data-state={!done ? 'open' : right ? 'right' : 'wrong'}>
         <p className="gl-built" aria-live="polite">{order.length ? sentence : <span className="gl-muted">Toca las palabras en orden.<English of="Toca las palabras en orden." tight /></span>}</p>
         <English text={item.en} />
-        <div className="gl-tiles" role="group" aria-label={`Palabras ${i + 1}`}>{item.tiles.map((tile, t) => <button type="button" key={t} data-tile={t} disabled={order.includes(t)} onClick={() => put([...order, t])}>{tile}<English of={tile} tight /></button>)}</div>
+        <div className="gl-tiles" role="group" aria-label={`Palabras ${i + 1}`}>{orders[i].map(t => <button type="button" key={t} data-tile={t} disabled={order.includes(t)} onClick={() => put([...order, t])}>{item.tiles[t]}<English of={item.tiles[t]} tight /></button>)}</div>
         <div className="gl-row">
           <button type="button" className="gl-chip-button" disabled={!order.length} onClick={() => setChosen(prev => ({ ...prev, [i]: order.slice(0, -1) }))}>Deshacer<English of="Deshacer" tight /></button>
           <button type="button" className="gl-chip-button" disabled={!order.length} onClick={() => setChosen(prev => ({ ...prev, [i]: [] }))}>Empezar de nuevo<English of="Empezar de nuevo" tight /></button>
         </div>
-        {done && <Feedback ok={right}>{right ? `${item.accept[0]}` : 'El orden no funciona todavía. Empieza por el verbo o por la expresión de tiempo.'}</Feedback>}
+        {done && <Feedback ok={right}>{right ? `${item.accept[0]}` : sentenceHint(sentence, item.accept)}</Feedback>}
       </li>;
     })}</ol>
   </Card>;
@@ -238,7 +255,7 @@ function Machine({ block, where }: { block: Extract<Block, { kind: 'machine' }>;
 /** Type the new sentence. After two tries a model answer is offered. */
 function Rewrite({ block, where }: { block: Extract<Block, { kind: 'rewrite' }>; where: Where }) {
   const [typed, setTyped] = useStored<Record<number, string>>(`${where.id}:typed`, {});
-  const [checks, setChecks] = useStored<Record<number, { ok: boolean; tries: number }>>(`${where.id}:checks`, {});
+  const [checks, setChecks] = useStored<Record<number, { ok: boolean; tries: number; said?: string }>>(`${where.id}:checks`, {});
   const [open, setOpen] = useState<Record<number, boolean>>({});
   const save = useRecord(where);
   return <Card kind="rewrite" title={block.title}>
@@ -246,7 +263,7 @@ function Rewrite({ block, where }: { block: Extract<Block, { kind: 'rewrite' }>;
       const check = checks[i];
       const submit = () => {
         const ok = item.accept.some(a => normalize(a) === normalize(typed[i] ?? ''));
-        setChecks(prev => ({ ...prev, [i]: { ok, tries: (prev[i]?.tries ?? 0) + 1 } }));
+        setChecks(prev => ({ ...prev, [i]: { ok, tries: (prev[i]?.tries ?? 0) + 1, said: ok ? undefined : typed[i] } }));
         save(i, ok, `${item.prompt} → ${item.instruction}`, item.accept[0]);
       };
       return <li key={i} data-state={!check ? 'open' : check.ok ? 'right' : 'wrong'}>
@@ -257,7 +274,7 @@ function Rewrite({ block, where }: { block: Extract<Block, { kind: 'rewrite' }>;
           <input aria-label={`Respuesta ${i + 1}`} value={typed[i] ?? ''} onChange={event => setTyped(prev => ({ ...prev, [i]: event.target.value }))} autoComplete="off" spellCheck={false} lang="es" />
           <button type="submit" className="gl-chip-button" disabled={!(typed[i] ?? '').trim()}>Comprobar<English of="Comprobar" tight /></button>
         </form>
-        {check && <Feedback ok={check.ok}>{check.ok ? 'Bien escrito.' : 'Revisa la expresión de tiempo y el verbo.'}</Feedback>}
+        {check && <Feedback ok={check.ok}>{check.ok ? 'Bien escrito.' : check.said ? sentenceHint(check.said, item.accept) : 'Revisa el verbo y las palabras que lo rodean.'}</Feedback>}
         {check && !check.ok && check.tries >= 2 && (open[i] ? <p className="gl-answer">{item.accept[0]}</p> : <button type="button" className="gl-link" data-answer-toggle onClick={() => setOpen(prev => ({ ...prev, [i]: true }))}>Ver una respuesta posible<English of="Ver una respuesta posible" tight /></button>)}
       </li>;
     })}</ol>
@@ -309,8 +326,8 @@ function Listen({ block, where }: { block: Extract<Block, { kind: 'listen' }>; w
       <p>Las preguntas se abren cuando termina el audio.<English of="Las preguntas se abren cuando termina el audio." tight /></p>
       <button type="button" className="gl-link" data-open-questions onClick={() => setHeard(true)}>{mode === 'teacher' ? 'Abrir las preguntas ahora' : 'No puedo escuchar el audio: abrir las preguntas'}</button>
     </div> : <>
-      <ChoiceList title="Primera escucha: la idea general" items={[block.gist]} where={{ ...where, id: `${where.id}:gist` }} />
-      <ChoiceList title="Segunda escucha: los detalles" items={block.details} where={{ ...where, id: `${where.id}:details` }} />
+      <ChoiceList title="Primera escucha: la idea general" items={[block.gist]} where={{ ...where, id: `${where.id}:gist` }} retry="Escucha otra vez y piensa en el mensaje completo." />
+      <ChoiceList title="Segunda escucha: los detalles" items={block.details} where={{ ...where, id: `${where.id}:details` }} retry="Escucha otra vez esa parte y prueba otra opción." />
       <div className="gl-row"><button type="button" className="gl-chip-button" data-transcript aria-pressed={transcript} onClick={() => setTranscript(v => !v)}>{transcript ? 'Ocultar transcripción' : 'Ver transcripción'}<English of={transcript ? 'Ocultar transcripción' : 'Ver transcripción'} tight /></button></div>
       {transcript && <p className="gl-transcript"><Rich text={block.transcript} /><English of={block.transcript} /></p>}
       {replyText && <div className="gl-listen-reply">
