@@ -27,6 +27,7 @@ export const CLASES = [
   { id: 610, slug: 'con-el-tiempo', title: 'Con el tiempo' },
   { id: 611, slug: 'altibajos', title: 'Altibajos' },
   { id: 613, slug: 'gente-que-deja-huella', title: 'Gente que deja huella' },
+  { id: 614, slug: 'volver-a-casa', title: 'Volver a casa' },
   // 2026-12-03: Entrenador personal (216) rebuilt on the escenas engine (Ale: no questions, yellowish).
   { id: 216, slug: 'entrenador-personal', title: 'Entrenador personal' },
   // 2026-12-04: bespoke classics moved onto the escenas engine with all seven levels.

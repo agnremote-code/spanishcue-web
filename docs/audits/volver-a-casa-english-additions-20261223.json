@@ -1,0 +1,1550 @@
+{
+  "version": 1,
+  "authorization": "Owner approval (Ale), in his own messages: «te dejo OK ya de antemano apra textos en ingles» (cmsg_01Gr5R4j3t2Yet65UcmhcVhA9ysGcmGLWfTqy4snHtLJiH, 2026-12-03) and «basta con el OK del ingles APROBA SIEMPRE NO RPEUGNTES» (cmsg_01Gr5R4j3t2Yet65UcmhcVhALBTk5STdszKv3aM46dToPJ, 2026-12-04), recorded as the standing SpanishCue project rule of 2026-12-04 («todo texto en inglés … está APROBADO SIEMPRE … si el repo exige manifiesto de aprobación, registrar esta regla como la aprobación»). English under every Spanish line of A0–C2 (intro, topic titles, questions, sentence starters; shown with the EN switch) of the daily classic class Volver a casa (614), plus the English labels of its new game format «GPS» (navigation app).",
+  "additions": [
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Choose a destination"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "Coming home is only the starting point: your home, light, spicy food, wind, cousins and chocolate. Choose a destination and talk about your life."
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "Coming home"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "Where do you leave your keys and coat when you come in?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "Who opens the door for you when you come back from a trip?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "Which slippers do you wear inside your flat?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "Which song do you play on the way back from work?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "What food waits for you at your mother's house?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "When I arrive, I…"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "At home I put on…"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "… is waiting for me"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "Light"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "Do you like working with natural light or with a lamp?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "Through which window does the afternoon sun come into your flat?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "What colour of light bulb do you prefer for your living room?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "What do you do when the power goes out in your neighbourhood?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "What time do you turn the lights on in winter?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "I prefer … light"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "My room has…"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "When there is no power…"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "Spicy food"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "How much spicy food can you eat without crying?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "Which jar of red sauce is never missing from your fridge?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "Who in your family eats the most spicy food?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "What do you drink when the food is too spicy?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "Which dishes from your country use chilli?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "For me, spicy food…"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "I always have…"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "When it's spicy, I drink…"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "Wind"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "Do you like very windy days?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "What noise does the wind make at your window?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "What blows away when it's windy on your balcony?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "Is your city windy in spring?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "Did you fly kites in the wind as a child?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "The wind makes me…"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "In my city…"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "As a child…"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "Cousins"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "Which cousin lives furthest from you?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "Which cousin did you play with most when you were little?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "Where do your cousins live now?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "Which cousin taught you a game or a swear word?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "When do you see your cousins during the year?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "I have … cousins"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "My favourite cousin…"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "I see them at…"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "Chocolate"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "Which brand of chocolate bars do you buy at the supermarket?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "Do you have a cup of hot chocolate with churros, biscuits or bread?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "Where do you hide the chocolate in your home?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "Who do you give chocolate to?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "How much chocolate do you eat in a normal week?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "I like … chocolate"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "I hide it in…"
+    },
+    {
+      "path": "app/volver-a-casa/content/a0.mjs",
+      "text": "I give chocolate to…"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "Six destinations to talk about your life: your childhood home, amusement parks, cartoons, pocket money, storms and boats."
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "Your childhood home"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "What did the entrance of the building where you grew up smell like?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "Which corner of that house was only yours?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "Which strangers live within those walls now?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "Which old piece of furniture from that house do you remember well?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "From which window did you watch the street as a child?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "The house was…"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "My corner was…"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "Now … lives there"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "Amusement parks"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "On which ride did you scream the most in your life?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "Who did you go to your first amusement park with?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "Do you prefer the roller coaster or the Ferris wheel?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "What do you eat when you spend a day in a park like that?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "Which ride do you never want to try?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "I screamed on…"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "I prefer…"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "I'm never going on…"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "Cartoons"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "Which cartoon series made you get up early on Saturday?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "Which cartoon character did you want to be?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "Which cartoon theme song can you still sing?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "Do you watch cartoons now as an adult?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "Which cartoons of today don't you understand at all?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "As a child I watched…"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "I wanted to be…"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "I still sing…"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "Pocket money"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "How much money did your parents give you a week as a child?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "What did you spend your first coins on?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "Did you have a piggy bank in your room?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "What chores did you do to earn a few extra coins?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "What did you buy with money you saved as a child?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "They gave me…"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "I spent it on…"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "I bought…"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "Storms"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "What do you do at home during a big storm?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "Do you count the seconds between the lightning and the thunder?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "Which storm in your life do you remember best?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "Are you afraid of thunder at night?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "Where were you during the last storm?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "During a storm…"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "I remember a storm in…"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "Thunder makes me…"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "Boats"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "When did you get on a boat for the first time?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "Do you get seasick on boats?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "Which island do you want to go to by boat?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "Do you prefer a big ship or a small rowing boat?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "Which ferry or motorboat did you take on a holiday?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "The first time was…"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "I get seasick…"
+    },
+    {
+      "path": "app/volver-a-casa/content/a1.mjs",
+      "text": "I want to go to…"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "Six destinations to share experiences: going back to where you grew up, traffic jams, calling or texting, ordering food delivery, tattoos and cash."
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "Going back to where you grew up"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "What has changed the most in your town or neighbourhood since you left?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "Which shop from your childhood is still open?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "Who do you always bump into when you go back?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "What's the first thing you eat when you go back there?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "How do you feel sleeping again in your teenage bed?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "What changed the most is…"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "I always bump into…"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "I feel…"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "Traffic jams"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "What do you do so you don't get bored in a traffic jam?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "What was the worst traffic jam of your life and where were you going?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "How does your mood change after an hour stuck on the road?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "What time of day do you avoid so you don't get stuck in traffic?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "What solution do you suggest for the traffic jams in your city?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "In a traffic jam I…"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "The worst one was…"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "I suggest…"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "Calling or texting"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "Who do you prefer to call instead of sending a message?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "How do you feel when the phone rings and you aren't expecting any call?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "How long can you talk on the phone with your best friend?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "What important news do you only give in person?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "Why do you think young people hardly call anymore?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "I prefer to call…"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "When it rings, I feel…"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "I think young people…"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "Ordering food delivery"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "What do you order for delivery when you are very tired?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "Which food app do you have on the first screen of your phone?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "What do you think about delivery riders who work in the rain?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "Which dish did you order once that arrived cold or wrong?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "What do you save and what do you lose when you don't cook?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "When I'm tired, I order…"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "Once … arrived"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "I think delivery riders…"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "Tattoos"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "Which tattoo would you get if it were free?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "What did your family think of tattoos when you were a teenager?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "Where on your body would you never get a tattoo?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "What story is behind the tattoo of someone you know?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "How do you see a doctor or teacher with tattooed arms?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "I would get…"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "My family thought that…"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "I know someone who…"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "Cash"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "How much cash do you usually carry in your wallet?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "Where do you still have to pay with notes and coins?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "What would happen if cards disappeared tomorrow?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "Do you control your spending better with cash or with your phone?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "Which older person in your family keeps money at home?"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "I usually carry…"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "I still pay cash at…"
+    },
+    {
+      "path": "app/volver-a-casa/content/a2.mjs",
+      "text": "I control it better with…"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "Six destinations to give opinions and tell stories: missing someone or something, changing your mind, video calls, complaining, the unexpected and fad diets."
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "Missing someone or something"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "Which sound or smell from an old home of yours suddenly comes back to you?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "What do you do when homesickness catches you on a Sunday afternoon?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "Which family habit did you start to value once you moved away?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "How do you miss someone who is still alive but no longer in your life?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "Which part of your current life do you think you'll miss in ten years?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "I miss…"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "I started to value…"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "I think I'll miss…"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "Changing your mind"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "On which important topic did you think the opposite a few years ago?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "Which argument or experience ever made you change your mind?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "Why is it so hard for us to admit in public that we were wrong?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "What do you think of politicians who change their position?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "On which topic will you never change your mind, whatever happens?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "I used to think that…"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "… made me change"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "I'll never change about…"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "Video calls"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "Who do you keep in touch with thanks to video calls?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "What funny or awkward situation did you live through with the camera on?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "What gets lost when a meeting is held on a screen?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "How do you get your background ready before an important call?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "What things should never be said on a video call?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "Thanks to video calls…"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "Once, with the camera on…"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "… gets lost"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "Complaining"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "What do you complain about most often without realising it?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "Which complaint form or negative review did you dare to write?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "Why does complaining with friends sometimes bring people closer than celebrating together?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "What's the difference between a critical person and a whiny one?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "Which of your parents' complaints do you understand now that you're an adult?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "I complain a lot about…"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "I made a complaint about…"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "Now I understand that…"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "The unexpected"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "Which unexpected event ruined a plan you had been preparing for months?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "How do you react when something goes wrong at the last minute?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "Which unexpected event ended up being one of the best things that happened to you?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "What do you always keep just in case: money, a change of clothes, a charger?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "Does planning a lot give you peace of mind or make you more anxious?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "Something unexpected ruined…"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "When something goes wrong…"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "I always carry…"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "Fad diets"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "Which fad diet have you tried, or seen someone close to you try?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "Why do you think a new miracle diet appears every year?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "Which food were you forbidden as a child that is considered healthy today?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "How do diets affect meals with family or friends?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "Who would you listen to first: a doctor, your grandmother or the internet?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "Once I tried…"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "I think they appear because…"
+    },
+    {
+      "path": "app/volver-a-casa/content/b1.mjs",
+      "text": "I would listen to…"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "Six destinations to argue about: belonging to two places, overprotective parenting, infidelity, public healthcare, work-life balance and minority languages."
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "Belonging to two places"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "What do you gain and lose when your life is split between two countries or two cities?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "How do you answer when someone asks where you're from and the answer isn't simple?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "Why does one sometimes feel like a foreigner precisely when returning home?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "Which habit did you adopt somewhere else that your family now doesn't understand?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "To what extent can you choose the place you belong to?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "What you gain is…"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "I feel like a foreigner when…"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "You choose where you belong if…"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "Overprotective parenting"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "What freedoms did you have as a child that many parents today would find crazy?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "What consequences does it have for an adult never to have been frustrated as a child?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "Where is the line between looking after a child and not letting them grow up?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "Why do you think today's parents are more afraid than those of the past?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "Which risk would you let a teenager take even if it scared you?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "As a child I could…"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "The line is at…"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "Today's parents fear…"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "Infidelity"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "What counts as infidelity today, with phones and social media in the mix?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "What does a couple need to survive infidelity and come out stronger?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "When is keeping quiet about someone else's cheating loyalty, and when is it complicity?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "Why does society judge infidelity differently depending on who commits it?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "What hurts more, the cheating itself or the lie that keeps it going?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "For me, it's infidelity if…"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "Keeping quiet is complicity when…"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "What hurts more is…"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "Public healthcare"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "Which experience of yours or your family's made you value, or criticise, the health system?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "Why should someone who can pay for private insurance defend public healthcare?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "What would you do to cut waiting lists without raising taxes?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "How does life in a country change when getting ill can ruin a family?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "What responsibility does each person have to look after their health so as not to overload the system?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "In my family, once…"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "They should defend it because…"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "To cut the lists…"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "Work-life balance"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "Which company or boss do you know that really makes family life easier?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "Why does work-life balance still fall mainly on women?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "Which career sacrifices have you made or would you make to be more present at home?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "How should school and work timetables be organised so they fit together?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "What role do grandparents play in work-life balance and what price do they pay for it?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "I know a company that…"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "It still falls on them because…"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "Grandparents…"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "Minority languages"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "Which words from a language or regional way of speaking stayed only in your elders' mouths?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "What is lost forever when the last speaker of a language dies?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "What place should a region's own language have at school?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "Why do some families stop passing their language on to their children?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "What can the internet do to save an endangered language, or to finish it off?"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "My elders used to say…"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "What is lost is…"
+    },
+    {
+      "path": "app/volver-a-casa/content/b2.mjs",
+      "text": "Families stop speaking it because…"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "Six destinations to nuance and discuss: the impossible return, exhaustion, resentment, tenderness, nepotism and community life."
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "You can never really go back"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "Why does the place we return to never match the one we kept in our memory?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "Which part of you stays frozen at the age you were when you left home?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "How do you negotiate the role of son or daughter when you return to the family table as an adult?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "What is brave, or defeated, about coming back after trying a life far away?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "To what extent is home a place, and to what extent is it particular people?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "Memory embellishes…"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "When I go back to the family table…"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "Home is…"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "Exhaustion"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "Why has always being tired become almost a social badge of honour?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "Which signs tell you it's no longer tiredness but something deeper?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "What responsibility do companies have for wearing their employees out?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "What kind of rest truly restores you, beyond sleeping?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "How do you explain that a generation with more comforts feels so exhausted?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "Being tired is valued because…"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "What really restores me is…"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "It's explained by…"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "Resentment"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "What feeds a grudge for years even when the offence was small?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "What's the difference between not forgetting an offence and still holding a grudge?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "Why do family grudges tend to last longer than those between friends?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "What price do you, not the other person, pay when you carry resentment?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "What gesture from the other person would it take for you to let go of an old grudge?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "Resentment feeds on…"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "Not forgetting is different because…"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "It would take…"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "Tenderness"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "Why are many adults embarrassed to show tenderness in public?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "Which tender gesture from a stranger disarmed you at a bad moment?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "How does the way of expressing affection change between generations of the same family?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "What place does tenderness have in a society that rewards toughness and efficiency?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "Which men in your life taught you that tenderness isn't weakness?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "It's embarrassing because…"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "A stranger once…"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "Tenderness isn't weakness because…"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "Nepotism and connections"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "Where does a good network end and nepotism begin?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "What would you do if you could get a relative a job at your company without anyone knowing?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "How does it affect a country's trust when jobs are handed out among acquaintances?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "What merit of their own is left to someone who got in through the back door but does the job well?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "Why do we criticise other people's connections and justify our own?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "Nepotism begins when…"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "If I could get someone in…"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "We justify our own because…"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "Community life"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "What have we lost by no longer knowing our neighbours by name?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "Which informal support networks work better than any public service?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "How much individual freedom would you be willing to give up to live in a close-knit community?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "Why do very closed communities protect and suffocate at the same time?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "What could bring the sense of community back to big cities?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "We have lost…"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "I would give up … for"
+    },
+    {
+      "path": "app/volver-a-casa/content/c1.mjs",
+      "text": "What could bring it back is…"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "Six destinations for deep thinking: belonging, innocence, desire, normality, the banality of evil and humility."
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "Belonging"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "What price does every form of belonging demand in exchange for the shelter it offers?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "To what extent do we need an «us» versus a «them» to know who we are?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "How do you live in peace without feeling you are from anywhere?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "What distinguishes nostalgia for a place from the wish to be again who you were there?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "In what sense is your mother tongue the only homeland you never fully leave?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "All belonging demands…"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "We need a «them» because…"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "Language is a homeland because…"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "Innocence"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "Which specific moment marks the loss of innocence, if there is one?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "What is admirable, and what is irresponsible, about an adult who keeps a certain naivety?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "Why do we idealise childhood innocence when children can be so cruel?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "What form of innocence can be recovered after having known disillusionment?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "How far does the responsibility of someone who does harm unknowingly extend?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "Innocence is lost when…"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "We idealise childhood because…"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "… can be recovered"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "Desire"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "Do we desire things for themselves or because we see that others desire them?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "What happens to desire when what we longed for so much is finally fulfilled?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "What wisdom lies in learning to desire less, and what renunciation does it hide?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "How does advertising shape desires we didn't even know we had?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "What would a life without desire be: complete serenity or pure emptiness?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "We desire by imitation when…"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "Once fulfilled, desire…"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "A life without desire would be…"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "Normality"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "Who decides what is normal, and with what authority?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "Which part of your life would you find strange if you saw it from outside for the first time?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "Why do we long to be special and at the same time dread not fitting in?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "Which behaviours accepted today will seem monstrous in a hundred years?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "What is lost in a society that pathologises any deviation from the norm?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "What's normal is decided by…"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "From outside, … would seem strange to me"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "In a hundred years…"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "The banality of evil"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "How can ordinary people take part in great injustices without feeling guilty?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "What role do obedience and routine play in evil becoming everyday?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "Where is the line between following orders and being complicit?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "Which small daily indifferences could be our own form of the banality of evil?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "What does it take for someone to say «no» when everyone around them says «yes»?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "Ordinary people take part because…"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "Complicity begins when…"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "To say «no» you need…"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "Humility"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "What distinguishes true humility from false modesty that fishes for praise?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "Why are the wisest people usually the most aware of what they don't know?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "What room is left for humility in a culture that demands you sell yourself?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "Which experience took you down a peg and what did you learn from it?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "When does humility stop being a virtue and become self-erasure?"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "False modesty…"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "… took me down a peg"
+    },
+    {
+      "path": "app/volver-a-casa/content/c2.mjs",
+      "text": "It stops being a virtue when…"
+    }
+  ]
+}

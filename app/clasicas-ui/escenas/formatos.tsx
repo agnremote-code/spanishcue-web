@@ -15,7 +15,7 @@ import './formatos.css';
 
 export type FormatoNuevo =
   | 'metro' | 'polaroid' | 'puertas' | 'tragamonedas' | 'chat' | 'jenga' | 'linterna' | 'playlist' | 'bingo'
-  | 'stories' | 'rasca' | 'buzon' | 'noticias' | 'estrellas' | 'swipe' | 'pinata' | 'memoria' | 'galleta' | 'chicles' | 'globos' | 'ascensor' | 'pasaporte';
+  | 'stories' | 'rasca' | 'buzon' | 'noticias' | 'estrellas' | 'swipe' | 'pinata' | 'memoria' | 'galleta' | 'chicles' | 'globos' | 'ascensor' | 'pasaporte' | 'gps';
 
 export const FORMATOS_NUEVOS: Record<FormatoNuevo, { label: string; cta: string; ctaEn: string }> = {
   metro: { label: '🚇 Línea de metro', cta: 'Subir al metro', ctaEn: 'Get on the metro' },
@@ -40,6 +40,7 @@ export const FORMATOS_NUEVOS: Record<FormatoNuevo, { label: string; cta: string;
   globos: { label: '🎈 Globos', cta: 'Reventar un globo', ctaEn: 'Pop a balloon' },
   ascensor: { label: '🛗 Ascensor', cta: 'Llamar al ascensor', ctaEn: 'Call the lift' },
   pasaporte: { label: '🛂 Pasaporte', cta: 'Sellar el pasaporte', ctaEn: 'Stamp the passport' },
+  gps: { label: '🧭 GPS', cta: 'Elegir un destino', ctaEn: 'Choose a destination' },
 };
 
 type P = { cats: Categoria[]; deck: Deck; level: LevelId };
@@ -972,10 +973,74 @@ function Pasaporte({ cats, deck }: P) {
   </div>;
 }
 
+/* 🧭 GPS: a navigation app. Six saved destinations (one per topic) on the left; tap one and the map draws the route
+   from the blue «you are here» dot while the banner says «Recalculando…»; on arrival the pin drops and a bottom sheet
+   slides up with the question, like the arrival card of a maps app. Same destination again → another question. */
+const GPS_HOME: [number, number] = [9, 30];
+const GPS_PTS: [number, number][] = [[28, 12], [54, 26], [76, 11], [90, 24], [64, 15], [40, 24]];
+const gpsRoute = (i: number) => { const [x, y] = GPS_PTS[i]; const mid = Math.round((GPS_HOME[1] + y) / 2 + 2); return `M${GPS_HOME[0]} ${GPS_HOME[1]} V${mid} H${x} V${y}`; };
+function Gps({ cats, deck }: P) {
+  const [routing, setRouting] = useState<number | null>(null);
+  const [open, setOpen] = useState<number | null>(null);
+  const [trip, setTrip] = useState(0);
+  const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  useEffect(() => () => { if (timer.current) clearTimeout(timer.current); }, []);
+  const go = (c: number) => {
+    if (routing !== null) return;
+    if (open === c) { deck.next(c); return; }
+    if (open !== null) deck.next(open);
+    setOpen(null); setRouting(c); setTrip((n) => n + 1);
+    timer.current = setTimeout(() => { setOpen(c); setRouting(null); }, wait(1500));
+  };
+  const shown = routing ?? open;
+  return <div className="es-game fx-gps">
+    <div className="fx-gps-app">
+      <aside className="fx-gps-side">
+        <p className="fx-gps-search" aria-hidden="true"><span>🔎</span><L es="¿A dónde vamos?" en="Where to?" /></p>
+        <ol className="fx-gps-list">
+          {cats.map((cat, i) => <li key={i}>
+            <button type="button" className={`fx-gps-dest${shown === i ? ' is-on' : ''}`} onClick={() => go(i)} disabled={routing !== null}
+              style={{ '--ink': colour(i) } as CSSProperties} aria-label={`Destino ${i + 1}`}>
+              <span className="fx-gps-ico" aria-hidden="true">{cat.icon}</span>
+              <span className="fx-gps-name"><Text value={cat.title} /></span>
+              <span className="fx-gps-eta" aria-hidden="true">{4 + i * 3} min</span>
+            </button>
+          </li>)}
+        </ol>
+      </aside>
+      <div className="fx-gps-map">
+        <svg className="fx-gps-svg" viewBox="0 0 100 60" preserveAspectRatio="none" aria-hidden="true">
+          <path className="fx-gps-river" d="M-2 40 C 20 34, 34 58, 60 52 S 92 30, 104 34" />
+          {shown !== null && <g key={trip} style={{ '--ink': colour(shown) } as CSSProperties}>
+            <path className="fx-gps-casing" d={gpsRoute(shown)} pathLength={1} />
+            <path className="fx-gps-route" d={gpsRoute(shown)} pathLength={1} />
+          </g>}
+        </svg>
+        <span className="fx-gps-me" style={{ left: `${GPS_HOME[0]}%`, top: `${(GPS_HOME[1] / 60) * 100}%` }} aria-hidden="true" />
+        {GPS_PTS.slice(0, cats.length).map(([x, y], i) => <span key={i} className={`fx-gps-pin${open === i ? ' is-here' : ''}${shown === i ? ' is-target' : ''}`}
+          style={{ left: `${x}%`, top: `${(y / 60) * 100}%`, '--ink': colour(i) } as CSSProperties} aria-hidden="true"><b>{cats[i].icon}</b></span>)}
+        <div className={`fx-gps-banner${routing !== null ? ' is-routing' : open !== null ? ' is-arrived' : ''}`} aria-live="polite">
+          {routing !== null
+            ? <><span className="fx-gps-spin" aria-hidden="true" /><L es="Recalculando…" en="Recalculating…" /></>
+            : open !== null ? <><span aria-hidden="true">🏁</span><L es="Has llegado a tu destino" en="You have arrived" /></>
+            : <><span aria-hidden="true">🧭</span><L es="Estás aquí" en="You are here" /></>}
+        </div>
+        {open !== null && <div className="fx-gps-sheet" key={es(deck.question(open))} style={{ '--ink': colour(open) } as CSSProperties}>
+          <span className="fx-gps-grab" aria-hidden="true" />
+          <p className="fx-tag">{cats[open].icon} <Text value={cats[open].title} /></p>
+          <Text value={deck.question(open)} as="h2" />
+          <Starters items={cats[open].starters} />
+          <div className="fx-actions"><button type="button" className="es-btn" onClick={() => deck.next(open)}><L es="Otra pregunta en este destino" en="Another question at this destination" /></button></div>
+        </div>}
+      </div>
+    </div>
+  </div>;
+}
+
 const GAMES: Record<FormatoNuevo, (p: P) => React.ReactNode> = {
   metro: Metro, polaroid: Polaroid, puertas: Puertas, tragamonedas: Tragamonedas, chat: Chat, jenga: Jenga, linterna: Linterna,
   playlist: Playlist, bingo: Bingo, stories: Stories, rasca: Rasca, buzon: Buzon, noticias: Noticias, estrellas: Estrellas,
-  swipe: Swipe, pinata: Pinata, memoria: Memoria, galleta: Galleta, chicles: Chicles, globos: Globos, ascensor: Ascensor, pasaporte: Pasaporte,
+  swipe: Swipe, pinata: Pinata, memoria: Memoria, galleta: Galleta, chicles: Chicles, globos: Globos, ascensor: Ascensor, pasaporte: Pasaporte, gps: Gps,
 };
 
 export function NuevoFormato({ formato, ...p }: P & { formato: FormatoNuevo }) {
