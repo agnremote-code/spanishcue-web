@@ -171,3 +171,11 @@ test('the survivors get real bodies on computers; the infected and the watcher k
   assert.ok(world.indexOf('enableRealPeople(real') < world.indexOf('buildCity({'), 'switched on before the city people are built');
   assert.match(world.slice(world.lastIndexOf('return () => {')), /enableRealPeople\(false\)/, 'switched off on unmount');
 });
+
+test('a held Nitro button stops when a scene opens or the game pauses (NB5)', () => {
+  // The touch controls unmount while a scene is open or the game is paused, so the
+  // button's pointerup is lost; clear() must drop the Nitro flag itself.
+  assert.match(world, /function clear\(\) \{[^}]*touchNitro\.on = false;[^}]*\}/, 'a held Nitro button must not keep sprinting after a scene or pause');
+  assert.match(world, /if \(props\.paused \|\| props\.spotOpen\) api\.current\?\.clear\(\)/);
+  assert.match(world, /const onBlur = \(\) => clear\(\);/);
+});
