@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "authorization": "Owner request of 2026-11-24 in project thread cmsg_01Gr5R4j3t2Yet65UcmhcVhACkeC6qC2urGZ5qLa3cnUs8 (role-plays like the Argentine class for every Spanish-speaking country, graded for basic levels A1–A2), under the standing English-copy approvals cmsg_01Gr5R4j3t2Yet65UcmhcVhADwvzg9kA9GinuWu3D7FSfe and cmsg_01Gr5R4j3t2Yet65UcmhcVhAAAbp6kqDfMqxzNm3PL6f5g. The classes are bilingual support material for A1–A2: this manifest approves only the exact English halves of the [es, en] pairs listed below, in app/roleplays-hispanos/.",
+  "authorization": "Owner request of 2026-11-24 in project thread cmsg_01Gr5R4j3t2Yet65UcmhcVhACkeC6qC2urGZ5qLa3cnUs8 (role-plays like the Argentine class for every Spanish-speaking country, graded for basic levels A1–A2), under the standing English-copy approvals cmsg_01Gr5R4j3t2Yet65UcmhcVhADwvzg9kA9GinuWu3D7FSfe and cmsg_01Gr5R4j3t2Yet65UcmhcVhAAAbp6kqDfMqxzNm3PL6f5g. The classes are bilingual support material for A1–A2: this manifest approves only the exact English halves of the [es, en] pairs listed below, in app/roleplays-hispanos/. 2026-12-23 addition: Dominican Republic class extended (regions and accents, eight new scenes, open questions) at Ale's request in project thread cmsg_01Gr5R4j3t2Yet65UcmhcVhAEcTGjLCnK86FcprkYXVZMu, under his standing rule of 2026-12-04 that all English copy is always approved (project instructions).",
   "additions": [
     {
       "path": "app/roleplays-hispanos/Roleplays.tsx",
@@ -1981,6 +1981,94 @@
     {
       "path": "app/roleplays-hispanos/paises.ts",
       "text": "Usted is very common, above all with elders; tú among friends."
+    },
+    {
+      "path": "app/roleplays-hispanos/contenido/republica-dominicana.ts",
+      "text": "fun chat / banter"
+    },
+    {
+      "path": "app/roleplays-hispanos/contenido/republica-dominicana.ts",
+      "text": "hangout / group of friends"
+    },
+    {
+      "path": "app/roleplays-hispanos/contenido/republica-dominicana.ts",
+      "text": "by luck"
+    },
+    {
+      "path": "app/roleplays-hispanos/contenido/republica-dominicana.ts",
+      "text": "a big meal / feast"
+    },
+    {
+      "path": "app/roleplays-hispanos/contenido/republica-dominicana.ts",
+      "text": "awkward / uncool person"
+    },
+    {
+      "path": "app/roleplays-hispanos/contenido/republica-dominicana.ts",
+      "text": "on credit"
+    },
+    {
+      "path": "app/roleplays-hispanos/contenido/republica-dominicana.ts",
+      "text": "fill me in"
+    },
+    {
+      "path": "app/roleplays-hispanos/contenido/republica-dominicana.ts",
+      "text": "Come on! / Man!"
+    },
+    {
+      "path": "app/roleplays-hispanos/contenido/republica-dominicana.ts",
+      "text": "small farm plot"
+    },
+    {
+      "path": "app/roleplays-hispanos/contenido/republica-dominicana.ts",
+      "text": "root vegetables and plantains"
+    },
+    {
+      "path": "app/roleplays-hispanos/contenido/republica-dominicana.ts",
+      "text": "A day on the farm plot"
+    },
+    {
+      "path": "app/roleplays-hispanos/contenido/republica-dominicana.ts",
+      "text": "The La Vega Carnival"
+    },
+    {
+      "path": "app/roleplays-hispanos/contenido/republica-dominicana.ts",
+      "text": "Traditional merengue in Santiago"
+    },
+    {
+      "path": "app/roleplays-hispanos/contenido/republica-dominicana.ts",
+      "text": "At the market"
+    },
+    {
+      "path": "app/roleplays-hispanos/contenido/republica-dominicana.ts",
+      "text": "Dominoes in the neighbourhood"
+    },
+    {
+      "path": "app/roleplays-hispanos/contenido/republica-dominicana.ts",
+      "text": "Lake Enriquillo"
+    },
+    {
+      "path": "app/roleplays-hispanos/contenido/republica-dominicana.ts",
+      "text": "Bahía de las Águilas"
+    },
+    {
+      "path": "app/roleplays-hispanos/contenido/republica-dominicana.ts",
+      "text": "A beach with a guard"
+    },
+    {
+      "path": "app/roleplays-hispanos/contenido/republica-dominicana.ts",
+      "text": "Santo Domingo, the capital"
+    },
+    {
+      "path": "app/roleplays-hispanos/contenido/republica-dominicana.ts",
+      "text": "The Cibao"
+    },
+    {
+      "path": "app/roleplays-hispanos/contenido/republica-dominicana.ts",
+      "text": "The South"
+    },
+    {
+      "path": "app/roleplays-hispanos/contenido/republica-dominicana.ts",
+      "text": "Coasts and beaches"
     }
   ]
 }

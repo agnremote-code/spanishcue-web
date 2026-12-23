@@ -28,6 +28,33 @@ export type Scene = {
   d: [Who, Pair][];
   /** «Tu turno»: five steps with graded help. */
   s: Step[];
+  /** Optional region of the country (id of a Zona), used to filter the menu. */
+  zona?: string;
+  /** Optional: one line as the local really says it, with the standard form and its English. */
+  acento?: { dice: string; estandar: Pair };
+  /** Optional open questions to keep talking after the role swap, beyond the scene. */
+  charla?: Pair[];
+};
+
+/** A region of the country with its own way of speaking. */
+export type Zona = {
+  id: string;
+  name: string;
+  /** English name of the region. */
+  en: string;
+  emoji: string;
+  /** Where it is, in a few words. */
+  donde: Pair;
+  /** A voice of the region: who speaks and how. Regions without a voice only filter scenes. */
+  voz?: {
+    /** Character name and short description. */
+    quien: Pair;
+    /** Pronunciation and vocabulary features, each with an example. */
+    rasgos: Pair[];
+    /** A sentence as the character says it, with the standard form and its English. */
+    dice: string;
+    estandar: Pair;
+  };
 };
 
 export type Expression = {
@@ -43,7 +70,14 @@ export type Expression = {
   ojo?: Pair;
 };
 
-export type CountryContent = { expresiones: Expression[]; escenas: Scene[] };
+export type CountryContent = {
+  expresiones: Expression[];
+  escenas: Scene[];
+  /** Optional regions with their accents, shown before the scene menu. */
+  zonas?: Zona[];
+  /** Optional open questions about the regions and accents. */
+  zonasCharla?: Pair[];
+};
 
 export type CountryMeta = {
   slug: string;

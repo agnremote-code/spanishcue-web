@@ -151,3 +151,31 @@
 @media (prefers-reduced-motion:reduce){.rph-bubble{animation:none}}
 .rph-ui-en{display:block;font-size:.78em;font-weight:500;line-height:1.25;color:var(--cx-muted);margin-top:2px;letter-spacing:0;text-transform:none}
 .cx-btn .rph-ui-en,.cx-seg .rph-ui-en,.cx-chip .rph-ui-en{color:inherit;opacity:.78}
+
+/* Regions and accents (zonas): optional per country */
+.rph-voces{max-width:var(--cx-max);margin:0 auto;padding:24px var(--cx-pad) 8px;display:grid;gap:18px}
+.rph-voces>header{display:grid;gap:6px}
+.rph-voces>header h2{font-size:clamp(28px,3.4vw,40px)}
+.rph-voces>header p{color:var(--cx-ink-2);max-width:70ch}
+.rph-voces-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px}
+.rph-voz{display:grid;gap:10px;align-content:start;padding:20px;border-top:5px solid var(--rph-accent)}
+.rph-voz:nth-child(even){border-top-color:var(--rph-accent-2)}
+.rph-voz>header{display:flex;gap:12px;align-items:center}
+.rph-voz>header i{font-style:normal;font-size:38px;line-height:1}
+.rph-voz>header h3{font-size:24px}
+.rph-voz>header small{display:block;color:var(--cx-muted)}
+.rph-voz ul{margin:0;padding-left:18px;display:grid;gap:8px;font-size:15px}
+.rph-voz .cx-btn{justify-self:start}
+.rph-voz-quien{font-weight:650;color:color-mix(in srgb,var(--rph-accent) 80%,#000)}
+.rph-acento-dice{font-family:var(--cx-display);font-size:clamp(19px,2vw,23px);font-weight:700;line-height:1.3}
+.rph-acento-std{font-size:15px;color:var(--cx-ink-2)}
+.rph-acento-std b{font-weight:600}
+.rph-acento{display:grid;gap:8px;padding:18px 20px;border-left:6px solid var(--rph-accent-2)}
+.rph-acento h3,.rph-charla h3{font-size:18px}
+.rph-acento-tip{font-size:14.5px;color:var(--cx-muted)}
+.rph-charla{display:grid;gap:10px;padding:18px 20px;border-left:6px solid var(--rph-accent)}
+.rph-charla>p{color:var(--cx-muted);font-size:15px}
+.rph-charla ol{margin:0;padding-left:22px;display:grid;gap:10px;font-size:17px}
+.rph-zonas{display:flex;flex-wrap:wrap;gap:8px;margin:-6px 0 18px}
+.rph-zonas .cx-chip{border:1px solid var(--cx-line);cursor:pointer}
+.rph-card-zona{font-weight:700;margin-right:8px;color:var(--rph-accent);text-transform:uppercase;font-size:11.5px;letter-spacing:.04em}
