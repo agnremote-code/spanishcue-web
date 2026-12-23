@@ -30,6 +30,7 @@ import { grantDayPass } from "../../../../../db/day-pass";
 import { deliverPaddleServerConversion } from "../../../../server-conversions";
 import { processReferrals } from "../../../../referrals-server";
 import { schedulePromoReminder } from "../../../../../server/promo-reminder";
+import { schedulePassEndedMail } from "../../../../../server/pass-ended-mail";
 import { isPaddleLessonCheckout, isPaddlePackCheckout, verifiedPaddleLessonPurchase, verifiedPaddlePackPurchase } from "../../../../lesson-sale-server";
 import { recordLessonPurchase } from "../../../../../db/lesson-purchases";
 import { paidFunnelContext, recordFunnelEvent } from "../../../../../db/funnel-events";
@@ -149,6 +150,8 @@ export async function POST(request: Request) {
         }
         // Funnel count: a verified US$1 day pass (unique per transaction, so retries never double count).
         await recordFunnelEvent(env.DB, { event: "day_pass_purchase", transactionId, ...paidFunnelContext(paddleAttributionFrom(remoteTransaction)) });
+        // The year at US$88 reaches the buyer's inbox when the 24 hours are over (best effort, never throws).
+        await schedulePassEndedMail(env, { transactionId, email: remoteTransaction.customer?.email, paidThrough: dayPassPeriod(remoteTransaction, occurredAt).paidThrough });
         await finishPaddleWebhook(env.DB, eventId, "processed");
         return Response.json({ ok: true });
       }

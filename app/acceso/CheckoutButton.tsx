@@ -385,6 +385,21 @@ function CheckoutButtonInner({ exitControl, signedIn, returnTo, variant = "defau
 
   if (variant === "landing") return landingCheckout(founder);
 
+  // The year after the pass needs the pass's account: signed out (the pass mail opened on another device), the
+  // button used to sit disabled with no word. Now it says how to get it; an account that cannot have it sees the plans.
+  if (only === "annual88" && founder.annualPass?.cardAvailable && founder.annualPass.eligible !== true) {
+    const signedOut = founder.annualPass.eligible === null || founder.annualPass.eligible === undefined;
+    const here = typeof window === "undefined" ? "/pase/terminado" : window.location.pathname;
+    return <div className="checkout-action checkout-only">
+      {signedOut
+        ? <Link className="checkout-promo-button" href={`/acceso?returnTo=${encodeURIComponent(here)}`}>{locale === "es" ? "Entrar con el email del pase" : "Sign in with your pass email"}</Link>
+        : <Link className="checkout-promo-button" href="/pricing">{locale === "es" ? "Ver los planes" : "See the plans"}</Link>}
+      <small>{signedOut
+        ? locale === "es" ? "El año con el dólar descontado se activa en la cuenta que compró el pase." : "The year with the dollar off is tied to the account that bought the pass."
+        : locale === "es" ? "Esta cuenta no tiene un pase de un día, o ya tuvo una suscripción." : "This account has no day pass, or already had a subscription."}</small>
+    </div>;
+  }
+
   if (only) {
     const ready = only === "daypass" ? founder.dayPass?.cardAvailable : founder.annualPass?.cardAvailable && founder.annualPass.eligible === true;
     return <div className="checkout-action checkout-only">

@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "authorization": "Owner approval (Ale), in his own messages: «te dejo OK ya de antemano apra textos en ingles» (cmsg_01Gr5R4j3t2Yet65UcmhcVhA9ysGcmGLWfTqy4snHtLJiH, 2026-12-03) and «basta con el OK del ingles APROBA SIEMPRE NO RPEUGNTES» (cmsg_01Gr5R4j3t2Yet65UcmhcVhALBTk5STdszKv3aM46dToPJ, 2026-12-04), recorded as the standing SpanishCue project rule of 2026-12-04. English of the year-after-the-pass button when the teacher is signed out or not eligible (/pase/terminado, /pase/gracias).",
+  "additions": [
+    { "path": "app/acceso/CheckoutButton.tsx", "text": "Sign in with your pass email" },
+    { "path": "app/acceso/CheckoutButton.tsx", "text": "See the plans" },
+    { "path": "app/acceso/CheckoutButton.tsx", "text": "The year with the dollar off is tied to the account that bought the pass." },
+    { "path": "app/acceso/CheckoutButton.tsx", "text": "This account has no day pass, or already had a subscription." }
+  ]
+}

@@ -130,3 +130,42 @@ test('founder close (owner copy 2026-12-01): real counter and 15/12, no US$24,90
   assert.ok(pricing.indexOf('className="pricing-pro"') < pricing.indexOf('className="pricing-centro"'));
   assert.ok(pricing.includes('las tres clases incluidas'));
 });
+
+const mail = await load('export * from "./server/pass-ended-mail";');
+
+test('pass ended mail: offers the year at US$88 with the dollar off and links /pase/terminado', () => {
+  const message = mail.passEndedMessage();
+  assert.match(message.subject, /US\$88/);
+  assert.match(message.text, /US\$88/);
+  assert.match(message.text, /US\$89/);
+  assert.match(message.text, /30 días de garantía/);
+  assert.ok(message.html.includes('https://spanishcue.com/pase/terminado?utm_source=resend&amp;utm_medium=email&amp;utm_campaign=pase_fin'));
+});
+
+test('pass ended mail: scheduled once per transaction, 10 minutes after the pass ends, never throws', async () => {
+  const calls = [];
+  const fetcher = async (url, init) => { calls.push({ url, init }); return new Response('{"id":"x"}', { status: 200 }); };
+  const now = Math.floor(Date.now() / 1000), paidThrough = now + 86400;
+  const txn = 'txn_' + 'a'.repeat(26);
+  assert.equal(await mail.schedulePassEndedMail({ RESEND_API_KEY: 'k' }, { transactionId: txn, email: 'profe@example.com', paidThrough }, fetcher), true);
+  assert.equal(calls.length, 1);
+  assert.equal(calls[0].init.headers['idempotency-key'], `pase-fin/${txn}`);
+  const body = JSON.parse(calls[0].init.body);
+  assert.deepEqual(body.to, ['profe@example.com']);
+  assert.equal(body.scheduled_at, new Date((paidThrough + 600) * 1000).toISOString());
+  // No key, no email, a bad transaction id or an old replay: nothing is sent.
+  assert.equal(await mail.schedulePassEndedMail({}, { transactionId: txn, email: 'profe@example.com', paidThrough }, fetcher), false);
+  assert.equal(await mail.schedulePassEndedMail({ RESEND_API_KEY: 'k' }, { transactionId: txn, email: null, paidThrough }, fetcher), false);
+  assert.equal(await mail.schedulePassEndedMail({ RESEND_API_KEY: 'k' }, { transactionId: 'txn_x', email: 'profe@example.com', paidThrough }, fetcher), false);
+  assert.equal(await mail.schedulePassEndedMail({ RESEND_API_KEY: 'k' }, { transactionId: txn, email: 'profe@example.com', paidThrough: now - 3 * 86400 }, fetcher), false);
+  assert.equal(calls.length, 1);
+  // A failing fetch never throws.
+  assert.equal(await mail.schedulePassEndedMail({ RESEND_API_KEY: 'k' }, { transactionId: txn, email: 'profe@example.com', paidThrough }, async () => { throw new Error('down'); }), false);
+});
+
+test('webhook schedules the pass ended mail after a verified day pass', async () => {
+  const route = await readFile('app/api/billing/paddle/webhook/route.ts', 'utf8');
+  const pass = route.indexOf('event: "day_pass_purchase"');
+  const scheduled = route.indexOf('schedulePassEndedMail(env');
+  assert.ok(pass > 0 && scheduled > pass && scheduled < route.indexOf('finishPaddleWebhook', pass));
+});
