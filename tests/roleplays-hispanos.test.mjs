@@ -19,7 +19,7 @@ test('twenty Spanish-speaking countries, one class each, ids 265–284', () => {
 test('every country has complete, well-shaped content', async () => {
   const { problems, scenes } = await checkRoleplays();
   assert.deepEqual(problems, []);
-  assert.equal(scenes, 200);
+  assert.equal(scenes, 208);
 });
 
 test('routes, catalog entries, flags and covers exist for every country', () => {

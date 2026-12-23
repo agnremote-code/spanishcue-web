@@ -10,7 +10,7 @@ import { ClassicTopBar } from '../clasicas-ui/TopBar';
 import { useAccessibleModal } from '../useAccessibleModal';
 import { LOADERS } from './loaders';
 import { paisBySlug } from './paises';
-import type { CountryContent, Expression, Pair, Scene } from './types';
+import type { CountryContent, Expression, Pair, Scene, Zona } from './types';
 import '../clasicas-ui/clasicas.css';
 import './roleplays.css';
 
@@ -87,6 +87,7 @@ export default function Roleplays({ slug }: { slug: string }) {
   const [filled, setFilled] = useState<number | null>(null);
   const [idea, setIdea] = useState(false);
   const [english, setEnglish] = useState(false);
+  const [zona, setZona] = useState<string | null>(null);
   const [drawer, setDrawer] = useState<'expresiones' | 'ayuda' | null>(null);
   const closeDrawer = () => setDrawer(null);
   const drawerRef = useAccessibleModal(Boolean(drawer), closeDrawer);
@@ -99,6 +100,13 @@ export default function Roleplays({ slug }: { slug: string }) {
 
   const highlight = useMemo(() => makeHighlighter(content?.expresiones ?? []), [content]);
   const scenes = content?.escenas ?? [];
+  const zonas = content?.zonas ?? [];
+  const zonaOf = (id?: string) => zonas.find((z) => z.id === id);
+  const showZona = (id: string | null) => {
+    setZona(id);
+    const smooth = !window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+    document.getElementById('rph-situaciones')?.scrollIntoView({ behavior: smooth ? 'smooth' : 'auto', block: 'start' });
+  };
   const scene: Scene | null = current === null ? null : scenes[current] ?? null;
   const resetStep = () => { setChosen(null); setFilled(null); setIdea(false); };
   const open = (index: number) => { setCurrent(index); setTab('dialogo'); setStep(0); resetStep(); scrollTop(); };
@@ -134,13 +142,19 @@ export default function Roleplays({ slug }: { slug: string }) {
         </div>
       </header>
 
-      <section className="rph-menu">
+      {zonas.some((z) => z.voz) && <Voces pais={pais.name} zonas={zonas} charla={content?.zonasCharla ?? []} english={english} onZona={showZona} />}
+
+      <section className="rph-menu" id="rph-situaciones">
         <header><h2>Elige una situación</h2>{english && <p lang="en">Choose a situation</p>}</header>
+        {zonas.length > 0 && <div className="rph-zonas" role="group" aria-label="Regiones">
+          <button type="button" className={`cx-chip${zona === null ? ' is-accent' : ''}`} aria-pressed={zona === null} onClick={() => setZona(null)}>Todas · {scenes.length}{english && <small lang="en"> · All</small>}</button>
+          {zonas.map((z) => <button type="button" key={z.id} className={`cx-chip${zona === z.id ? ' is-accent' : ''}`} aria-pressed={zona === z.id} onClick={() => setZona(z.id)}>{z.emoji} {z.name} · {scenes.filter((item) => item.zona === z.id).length}{english && <small lang="en"> · {z.en}</small>}</button>)}
+        </div>}
         {failed && <p className="cx-teacher">No se pudieron cargar las escenas. Recarga la página.</p>}
         {!content && !failed && <p className="rph-loading">Cargando escenas…</p>}
         <div className="rph-grid">
-          {scenes.map((item, index) => <button type="button" key={item.title} className="rph-card cx-card" onClick={() => open(index)}>
-            <span className="rph-card-top"><i aria-hidden="true">{item.emoji}</i><small>{String(index + 1).padStart(2, '0')}</small></span>
+          {scenes.map((item, index) => (zona === null || item.zona === zona) && <button type="button" key={item.title} className="rph-card cx-card" onClick={() => open(index)}>
+            <span className="rph-card-top"><i aria-hidden="true">{item.emoji}</i><small>{zonaOf(item.zona) && <b className="rph-card-zona">{zonaOf(item.zona)!.name}</b>}{String(index + 1).padStart(2, '0')}</small></span>
             <h3>{item.title}</h3>
             {english && <em lang="en">{item.en}</em>}
             <Gloss pair={item.c} english={english} />
@@ -159,7 +173,7 @@ export default function Roleplays({ slug }: { slug: string }) {
           <h1>{scene.title}</h1>
           {english && <span className="rph-scene-en" lang="en">{scene.en}</span>}
           <Gloss pair={scene.c} english={english} />
-          <span className="rph-scene-who"><img src={flag} alt="" width="28" height="21" /> Hablas con: <b>{scene.who[0]}</b>{english && <small lang="en"> · {scene.who[1]}</small>}</span>
+          <span className="rph-scene-who"><img src={flag} alt="" width="28" height="21" /> Hablas con: <b>{scene.who[0]}</b>{english && <small lang="en"> · {scene.who[1]}</small>}{zonaOf(scene.zona) && <span className="cx-chip">{zonaOf(scene.zona)!.emoji} {zonaOf(scene.zona)!.name}</span>}</span>
         </div>
       </section>
 
@@ -197,6 +211,11 @@ export default function Roleplays({ slug }: { slug: string }) {
         <ol className="rph-roles">
           {scene.s.map((item, i) => <li key={item.q[0]} className="cx-card"><span className="rph-letter">{i + 1}</span><Gloss pair={item.q} english={english} /></li>)}
         </ol>
+        {scene.charla && scene.charla.length > 0 && <aside className="rph-charla cx-card">
+          <h3>Para conversar más<En on={english}>To keep talking</En></h3>
+          <p>Preguntas abiertas, más allá de la escena. No hay respuestas correctas.<En on={english}>Open questions that go beyond the scene. There are no right answers.</En></p>
+          <ol>{scene.charla.map((pair) => <li key={pair[0]}><Gloss pair={pair} english={english} /></li>)}</ol>
+        </aside>}
         <p className="cx-teacher"><b>Para el profe</b>Responde con una sorpresa pequeña (no hay, es muy caro, cambias de idea) para que el alumno reaccione con las expresiones de la escena.<En on={english}>Answer with a small surprise (there is none, it is very expensive, you change your mind) so that the student reacts with the expressions from the scene.</En></p>
       </section>}
 
@@ -231,11 +250,42 @@ export default function Roleplays({ slug }: { slug: string }) {
   </main>;
 }
 
+/** The regions of the country and their voices: who speaks, how, and one sentence to read aloud. */
+function Voces({ pais, zonas, charla, english, onZona }: { pais: string; zonas: Zona[]; charla: Pair[]; english: boolean; onZona: (id: string) => void }) {
+  return <section className="rph-voces">
+    <header>
+      <h2>No todos hablan igual<En on={english}>Not everyone speaks the same way</En></h2>
+      <p>Tres voces de {pais}. El profe lee cada frase con su acento; el alumno dice cómo se escribe y de qué región es.<En on={english}>Three voices from {pais}. The teacher reads each sentence with its accent; the student says how it is written and which region it comes from.</En></p>
+    </header>
+    <div className="rph-voces-grid">
+      {zonas.map((z) => z.voz && <article key={z.id} className="rph-voz cx-card">
+        <header><i aria-hidden="true">{z.emoji}</i><div><h3>{z.name}</h3>{english && <small lang="en">{z.en}</small>}</div></header>
+        <Gloss pair={z.donde} english={english} />
+        <p className="rph-voz-quien">{z.voz.quien[0]}<En on={english}>{z.voz.quien[1]}</En></p>
+        <p className="rph-acento-dice">«{z.voz.dice}»</p>
+        {z.voz.dice !== z.voz.estandar[0] ? <p className="rph-acento-std">En el libro: <b>{z.voz.estandar[0]}</b><En on={english}>{z.voz.estandar[1]}</En></p> : english && <small lang="en" className="rph-ui-en">{z.voz.estandar[1]}</small>}
+        <ul>{z.voz.rasgos.map((pair) => <li key={pair[0]}><Gloss pair={pair} english={english} /></li>)}</ul>
+        <button type="button" className="cx-btn" onClick={() => onZona(z.id)}>Ver sus situaciones →<En on={english}>See its situations</En></button>
+      </article>)}
+    </div>
+    {charla.length > 0 && <aside className="rph-charla cx-card">
+      <h3>Para conversar<En on={english}>Let’s talk</En></h3>
+      <ol>{charla.map((pair) => <li key={pair[0]}><Gloss pair={pair} english={english} /></li>)}</ol>
+    </aside>}
+  </section>;
+}
+
 function DialogueView({ scene, english, highlight, onNext }: { scene: Scene; english: boolean; highlight: (text: string) => { parts: ReactNode[]; found: Expression[] }; onNext: () => void }) {
   const lines = scene.d.map(([who, pair]) => ({ who, pair, ...highlight(pair[0]) }));
   const found = [...new Set(lines.flatMap((line) => line.found))];
   return <section className="rph-panel" role="tabpanel">
     <p className="cx-teacher"><b>Para el profe</b>Lean el diálogo dos veces: primero el profe es {scene.who[0].toLocaleLowerCase('es')} y el alumno es «Tú»; después, al revés.<En on={english}>Read the dialogue twice: first the teacher is {scene.who[1].toLocaleLowerCase('en')} and the student is “Tú”; then the other way round.</En></p>
+    {scene.acento && <aside className="rph-acento cx-card">
+      <h3>Así suena de verdad<En on={english}>How it really sounds</En></h3>
+      <p className="rph-acento-dice">«{scene.acento.dice}»</p>
+      <p className="rph-acento-std">En el libro: <b>{scene.acento.estandar[0]}</b><En on={english}>{scene.acento.estandar[1]}</En></p>
+      <p className="rph-acento-tip">El profe lo lee primero con el acento y después «como en el libro». ¿Qué cambia?<En on={english}>The teacher reads it first with the accent, then «as in the book». What changes?</En></p>
+    </aside>}
     <div className="rph-dialogue">
       {lines.map((line, i) => <article key={i} className={line.who === 'L' ? 'is-local' : 'is-tu'}>
         <span className="rph-who">{line.who === 'L' ? scene.who[0] : 'Tú'}</span>
