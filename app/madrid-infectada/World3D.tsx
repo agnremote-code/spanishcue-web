@@ -296,7 +296,7 @@ export default function World3D(props: WorldProps) {
       sun.position.set(player.x + at[0], player.y + at[1], player.z + at[2]);
       sun.target.position.set(player.x, 0, player.z);
     }
-    function clear() { held.clear(); joy.x = 0; joy.y = 0; drag = null; }
+    function clear() { held.clear(); joy.x = 0; joy.y = 0; drag = null; touchNitro.on = false; }
     function startVax(spot: string | null) {
       if (vax) return;
       vax = { t: reduced ? DETECT : 0, spot, stage: 'detect' };
