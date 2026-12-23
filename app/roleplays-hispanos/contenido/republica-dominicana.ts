@@ -395,7 +395,7 @@ const contenido: CountryContent = {
     {
       emoji: "🦎", title: "El Lago Enriquillo", en: "Lake Enriquillo", c: ["Visitas el Lago Enriquillo, en el Sur, con un biólogo.", "You visit Lake Enriquillo, in the South, with a biologist."], who: ["Rafael, biólogo de Neiba", "Rafael, a biologist from Neiba"],
       zona: "sur",
-      charla: [["¿Qué lugar natural de tu país necesita más protección?", "What natural place in your country needs more protection?"], ["¿Harías un viaje largo solo para ver un animal? ¿Cuál?", "Would you make a long trip just to see one animal? Which one?"], ["¿Qué haces tú para cuidar el planeta? ¿Es suficiente?", "What do you do to look after the planet? Is it enough?"]],
+      charla: [["¿Qué lugar natural de tu país necesita más protección?", "What natural place in your country needs more protection?"], ["¿Harías un viaje largo solo para ver un animal? ¿Cuál?", "Would you make a long trip just to see one animal? Which one?"], ["¿Qué cambiarías de tu vida para proteger la naturaleza? ¿Y qué no cambiarías nunca?", "What would you change in your life to protect nature? And what would you never change?"]],
       d: [
         ["L", ["Bienvenido al Lago Enriquillo. Estamos debajo del nivel del mar.", "Welcome to Lake Enriquillo. We are below sea level."]],
         ["T", ["¿De verdad? ¿Cuántos metros?", "Really? How many metres?"]],
@@ -477,7 +477,7 @@ const contenido: CountryContent = {
         dice: "¡Venga, que el bote ya sale! Hoy el mar está tranquilito.", estandar: ["¡Venga, que el bote ya sale! Hoy el mar está tranquilito.", "Come on, the boat is leaving now! The sea is nice and calm today."] } },
     { id: "costa", name: "Costas y playas", en: "Coasts and beaches", emoji: "🌊", donde: ["Samaná, Las Terrenas, Punta Cana: mar, naturaleza y turismo.", "Samaná, Las Terrenas, Punta Cana: sea, nature and tourism."] },
   ],
-  zonasCharla: [["¿En tu país se habla igual en todas partes? ¿Qué acentos reconoces?", "Does everyone speak the same way in your country? Which accents can you recognise?"], ["¿Hay un acento que te parece bonito? ¿Y uno que te cuesta entender?", "Is there an accent you find beautiful? And one you find hard to understand?"], ["¿Cambias tu forma de hablar con tu familia, en el trabajo o con extranjeros?", "Do you change the way you speak with your family, at work or with foreigners?"], ["¿Qué dice un acento de una persona? ¿Y qué no dice?", "What does an accent say about a person? And what does it not say?"]],
+  zonasCharla: [["¿En tu país se habla igual en todas partes? ¿Qué acentos reconoces?", "Does everyone speak the same way in your country? Which accents can you recognise?"], ["¿Qué forma de hablar te cuesta entender? ¿Qué haces cuando no entiendes a alguien?", "What way of speaking do you find hard to understand? What do you do when you don't understand someone?"], ["¿Cambias tu forma de hablar con tu familia, en el trabajo o con extranjeros?", "Do you change the way you speak with your family, at work or with foreigners?"], ["¿Qué dice un acento de una persona? ¿Y qué no dice?", "What does an accent say about a person? And what does it not say?"]],
 };
 
 export default contenido;
