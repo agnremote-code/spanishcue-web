@@ -104,9 +104,15 @@ All five run on `claude-opus-5-5`, follow [ROUTINES.md](ROUTINES.md), and each i
     - `navidad-calle-de-la-estrella` (#844, plus a non-board commit on 12-22) becomes eligible from 12-29.
     - `sabado-en-el-mercado` (non-board commits on 12-21) becomes eligible from 12-28.
   - **Checks (local, Linux):** full `npm test` (fresh `npm ci`, full history, `SPANISHCUE_TEST_WORKER_TIMEOUT_MS=180000`) at `f3d89be1`: exit 0, **2,626 pass, 0 fail, 0 todo** across 51 test runs. `git diff --check` clean. `tsc --noEmit` not run (one-line change inside an existing function).
-  - **Release:** see the PR #875 timeline. The merge and deploy facts go in a follow-up records PR.
+  - **Release of #875 (VERIFIED, runs and pulls API):**
+    - Pipeline check at 02:36Z: two non-board CI + Auto Merge runs were in progress (#874, then `claude/peter-mejoras-ejercicios`), and each held `automation/merge-lock` in turn. The board waited and did not take the lock. At 03:21Z the pipeline was idle with no lock, and main was `dc5c0cf4`; no merged change touched the Madrid files. The other open non-draft PRs (#209, #257, #275, #283, #324, #556, #756) are non-board and idle. Marked ready at 03:25:05Z (timeline API), after the full suite passed and the review was resolved.
+    - CI + Auto Merge [51237401058](https://github.com/agnremote-code/spanishcue-web/actions/runs/51237401058) succeeded. Merged at 03:50:59Z as **`d3acdd60`**; its Madrid files are identical to PR head `b3b3bff6`.
+    - Staging [51241455753](https://github.com/agnremote-code/spanishcue-web/actions/runs/51241455753) succeeded.
+    - Production [51242355631](https://github.com/agnremote-code/spanishcue-web/actions/runs/51242355631) (job 158281633254) succeeded. The Worker was deployed by 04:01:29Z, "Production smoke" passed at 04:02:02Z, and the rollback was skipped. **main = production = `d3acdd60`.**
+    - **Changed-URL smoke not done:** the proxy refuses spanishcue.com (`connect_rejected, HTTP 403`, about 04:03Z). The fix changes touch input, so a page load would not show it anyway; it needs a real touch device (HYPOTHESIS). Nothing goes in PUBLISHED.md, because this is a code repair, not a lesson or level.
+    - Records: this docs-only PR from `claude/board-wed-records-20261223`.
   - **Next action:**
-    1. If #875 or its records PR is still open at the next run, run the pipeline check and mark it ready.
+    1. If this records PR is still a draft at the next run, run the pipeline check and mark it ready (docs only).
     2. NB5 batch 2: the 19 #844 worlds, from Mon 12-28 (after the rule-3 re-check), using the same one-line fix and a fail-on-main test per world.
     3. Thu 12-24: W52 items 3 and 7. Fri 12-25: item 4 (La casa C2) and the W52 assessment.
     4. Owner list items 1–7, R5 first.
