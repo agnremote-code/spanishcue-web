@@ -250,6 +250,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno reparte tres tareas de su casa o su trabajo poniendo el tema delante: «La compra la hago yo; a tu madre la llamas tú…».' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Localiza el complemento: ¿va delante, detrás o está destacado?', blocks: [
+          { kind: 'choice', title: 'Con pronombre o sin él', items: [
+            { prompt: 'Las llaves del trastero ___ Daniel en su llavero.', options: ['tiene', 'les tiene', 'las tiene'], answer: 2, why: 'El objeto conocido va delante y es femenino plural.' },
+            { prompt: 'Algo ___ el fontanero cuando ha pedido otra pieza.', options: ['habrá visto', 'lo habrá visto', 'le habrá visto'], answer: 0, why: 'Lo destacado es un indefinido.' },
+            { prompt: '___ ayer a los dueños del local que cerraran la llave de paso.', options: ['Los pedí', 'Les pedí', 'La pedí'], answer: 1, why: 'El complemento con «a» recibe la petición, no es lo pedido.' },
+            { prompt: 'No avisaron a Daniel: ___ a mí.', options: ['avisaron', 'me avisaron', 'le avisaron'], answer: 1, why: 'El pronombre tónico necesita ir acompañado de su forma átona.' },
+            { prompt: '¡Menuda semana! Cuatro noches ___ sin dormir por la gotera.', options: ['las llevo', 'llevo', 'lo llevo'], answer: 1, why: 'La cantidad se pone delante para darle énfasis.' },
+            { prompt: 'A Fernando ___ preocupa la humedad del techo.', options: ['lo se', 'se', 'le'], answer: 2, why: 'Este verbo funciona como «gustar».' },
+            { prompt: 'Las disculpas, Luis ___ a Ana en persona.', options: ['se las pidió', 'se la pidió', 'le pidió'], answer: 0, why: 'Hay dos complementos conocidos y uno es femenino plural.' },
+            { prompt: '¿El contrato de la limpieza? ___ Marta la semana pasada.', options: ['Firmó', 'Lo firmó', 'Le firmó'], answer: 1, why: 'Se sobreentiende el tema de la pregunta, masculino.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Reescribe o completa con los pronombres necesarios.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Esta mañana ___ (llamar, yo) al seguro, pero a la constructora todavía no.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Esta mañana llamé al seguro, pero a la constructora todavía no.', 'Esta mañana he llamado al seguro, pero a la constructora todavía no.'] },
+            { prompt: 'El cuadro de luces ___ (revisar, Fernando, pretérito) después de la inundación.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El cuadro de luces lo revisó Fernando después de la inundación.'] },
+            { prompt: 'A los niños del primero ___ (encantar) ver trabajar al técnico.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['A los niños del primero les encanta ver trabajar al técnico.'] },
+            { prompt: 'Ese argumento ___ (usar, el vecino, pretérito) para no pagar la cuota.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Ese argumento lo usó el vecino para no pagar la cuota.'] },
+            { prompt: 'Las fotos de los daños ___ (enviar, a ella, yo, pretérito) por correo.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Las fotos de los daños se las envié a ella por correo.'] },
+            { prompt: 'Eso ___ (pensar, yo, imperfecto) antes de ver el techo de la cocina.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Eso pensaba yo antes de ver el techo de la cocina.', 'Eso pensaba antes de ver el techo de la cocina.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Revisa la posición del complemento antes de decidir.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Al fontanero ya le pagamos; a la pintora, no.', ok: true, why: 'Correcta: los dos temas van delante y la segunda parte omite el verbo.' },
+            { sentence: 'El informe de la avería redactó la administradora.', ok: false, options: ['El informe de la avería le redactó la administradora.', 'El informe de la avería lo redactó la administradora.', 'El informe de la avería la redactó la administradora.'], answer: 1, why: 'Un objeto definido que abre la frase debe retomarse.' },
+            { sentence: 'Yo me parece que la cuota es justa.', ok: false, options: ['A mí me parece que la cuota es justa.', 'Yo parece que la cuota es justa.', 'A mí parece que la cuota es justa.'], answer: 0, why: 'Con este verbo la persona no es el sujeto.' },
+            { sentence: 'Mucha paciencia vamos a necesitar con esta comunidad.', ok: true, why: 'Correcta: la cantidad destacada va delante sin ningún pronombre.' },
+            { sentence: 'Vi a él en el portal con una escalera.', ok: false, options: ['Le vi él en el portal con una escalera.', 'Vi lo a él en el portal con una escalera.', 'Lo vi a él en el portal con una escalera.'], answer: 2, why: 'El pronombre tónico no puede ir solo.' },
+            { sentence: 'Ya le he avisado a los propietarios de los dos áticos.', ok: false, options: ['Ya los he avisado a propietarios de los dos áticos.', 'Ya les he avisado a los propietarios de los dos áticos.', 'Ya se he avisado a los propietarios de los dos áticos.'], answer: 1, why: 'En un escrito cuidado, el número del pronombre debe coincidir.' },
+          ] },
+        ] },
       ],
     },
     {

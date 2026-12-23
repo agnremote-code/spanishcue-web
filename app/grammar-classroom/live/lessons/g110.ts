@@ -255,6 +255,38 @@ export const lesson: LiveLesson = {
             { prompt: 'la casa blanca', instruction: 'Pásalo a plural.', accept: ['las casas blancas'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mira el núcleo: todo concuerda con él.', blocks: [
+          { kind: 'choice', title: 'Objetos, lugares y detalles', items: [
+            { prompt: 'En el salón hay dos cuadros ___.', options: ['antiguos', 'antigua', 'antiguas'], answer: 0, why: 'El núcleo es «cuadros»: masculino plural.' },
+            { prompt: 'Para el viaje necesito una maleta ___ ruedas.', options: ['de', 'para', 'con'], answer: 2, why: 'Las ruedas son una parte de la maleta.' },
+            { prompt: 'Compro un cepillo ___ dientes.', options: ['con', 'de', 'en'], answer: 1, why: 'Es un tipo de cepillo: el nombre va sin artículo y dice el uso como tema.' },
+            { prompt: 'Es una habitación ___ una persona.', options: ['para', 'con', 'en'], answer: 0, why: 'La frase dice para cuánta gente sirve.' },
+            { prompt: 'La puerta ___ garaje está rota.', options: ['de el', 'del', 'de la'], answer: 1, why: '«Garaje» es masculino y dos palabras se unen.' },
+            { prompt: 'Vivimos en un barrio ___.', options: ['tranquila', 'tranquilos', 'tranquilo'], answer: 2, why: '«Barrio» es masculino y singular.' },
+            { prompt: 'En la ventana del comedor hay ___.', options: ['muy largas unas cortinas verdes', 'unas cortinas verdes muy largas', 'unas muy largas verdes cortinas'], answer: 1, why: 'Primero el determinante, después el nombre y luego la descripción.' },
+            { prompt: 'Mi abuela tiene ___ plantas preciosas.', options: ['unas', 'unos', 'una'], answer: 0, why: '«Plantas» es femenino y plural.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe el grupo y la frase completa.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Busco una chaqueta ___ para el invierno. (abrigado)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Busco una chaqueta abrigada para el invierno'] },
+            { prompt: 'En la terraza hay dos plantas ___ y una mesa ___. (bonito, blanco)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['En la terraza hay dos plantas bonitas y una mesa blanca'] },
+            { prompt: 'Quiero un piso ___ balcón y cocina ___. (preposición; grande)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Quiero un piso con balcón y cocina grande'] },
+            { prompt: 'Las ventanas ___ piso son muy ___. (de + el; pequeño)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Las ventanas del piso son muy pequeñas'] },
+            { prompt: 'Tengo unos zapatos ___ cuero muy ___. (preposición; cómodo)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Tengo unos zapatos de cuero muy cómodos'] },
+            { prompt: 'Salgo de casa y llevo ___. (un, bolso, negro, de piel)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Salgo de casa y llevo un bolso negro de piel', 'Salgo de casa y llevo un bolso de piel negro'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Revisa la concordancia, el orden y «de», «con», «para».', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Tenemos una cocina pequeña con muebles blancos.', ok: true, why: 'Correcta: cada adjetivo concuerda con su nombre y el detalle va detrás.' },
+            { sentence: 'Hay tres mesas redondo en el café.', ok: false, options: ['Hay tres mesas redondas en el café.', 'Hay tres mesas redonda en el café.', 'Hay tres mesas redondos en el café.'], answer: 0, why: 'El adjetivo tiene que ir como «mesas».' },
+            { sentence: 'Necesito un vaso de el armario.', ok: false, options: ['Necesito un vaso de la armario.', 'Necesito un vaso del armario.', 'Necesito un vaso dela armario.'], answer: 1, why: 'Antes del nombre masculino, dos palabras se convierten en una.' },
+            { sentence: 'Mi hermano tiene una guitarra nueva.', ok: true, why: 'Correcta: «guitarra» es femenino singular y todo concuerda.' },
+            { sentence: 'Es un curso de cocina para principiante adultos.', ok: false, options: ['Es un curso de cocina para adultos principiante.', 'Es un curso de cocina para adulto principiantes.', 'Es un curso de cocina para adultos principiantes.'], answer: 2, why: 'Primero va el nombre y después su adjetivo, los dos en plural.' },
+            { sentence: 'Es una mochila con grandes muy bolsillos.', ok: false, options: ['Es una mochila con bolsillos grandes muy.', 'Es una mochila con bolsillos muy grandes.', 'Es una mochila con muy bolsillos grandes.'], answer: 1, why: 'Mira el orden: «muy» va justo delante del adjetivo, y este va detrás del nombre.' },
+          ] },
+        ] },
       ],
     },
     {

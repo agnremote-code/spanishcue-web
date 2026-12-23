@@ -305,6 +305,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno cuenta una mañana real de esta semana en cuatro frases: dos de rutina (me desperté, me vestí), un cambio (me puse nervioso/a, me aburrí) y un plan (voy a acostarme…).' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mira la persona del verbo y dónde va el pronombre.', blocks: [
+          { kind: 'choice', title: 'Reflexivos: lugar y persona', items: [
+            { prompt: 'Anoche mis hijos ___ a las once y hoy están cansados.', options: ['se acostaron', 'se acostó', 'nos acostaron'], answer: 0, why: 'El sujeto es plural y el pronombre es de tercera persona.' },
+            { prompt: 'Cuando oí el ruido en la cocina, ___ mucho.', options: ['me asusta', 'se asusté', 'me asusté'], answer: 2, why: 'Hablas de ti en un momento terminado.' },
+            { prompt: 'Esta mañana ___ a las seis y ya estoy agotada.', options: ['he me levantado', 'me he levantado', 'me levantado he'], answer: 1, why: 'En el perfecto el pronombre va delante del auxiliar.' },
+            { prompt: 'Mañana tenemos el examen; vamos a ___ temprano.', options: ['acostarnos', 'acostarse', 'acostarme'], answer: 0, why: 'El sujeto es «nosotros» y el pronombre va pegado.' },
+            { prompt: 'La enfermera ___ al niño con una canción.', options: ['se tranquilizó', 'tranquilizó', 'se tranquilizaron'], answer: 1, why: 'La acción la recibe otra persona.' },
+            { prompt: 'Marta y su novio ___ todas las noches, aunque viven lejos.', options: ['se llaman', 'se llama', 'nos llaman'], answer: 0, why: 'La acción va de uno a otro y son dos personas.' },
+            { prompt: 'Ya es tarde, Iván. ¡___ ya!', options: ['Te levanta', 'Levántate', 'Levántese'], answer: 1, why: 'Es una orden afirmativa a una persona de tú.' },
+            { prompt: 'De niña yo ___ con mucha facilidad en las clases largas.', options: ['me aburrió', 'se aburría', 'me aburría'], answer: 2, why: 'Era algo habitual en el pasado y habla de ti.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase completa con el pronombre.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Ayer yo ___ tarde, ___ en diez minutos y salí corriendo. (despertarse, vestirse)', instruction: 'Escribe la frase completa con el indefinido.', accept: ['Ayer yo me desperté tarde, me vestí en diez minutos y salí corriendo', 'Ayer me desperté tarde, me vestí en diez minutos y salí corriendo'] },
+            { prompt: 'Cuando supo la noticia, mi padre ___ y no pudo dormir. (preocuparse)', instruction: 'Escribe la frase completa.', accept: ['Cuando supo la noticia, mi padre se preocupó y no pudo dormir'] },
+            { prompt: 'No puedo hablar ahora porque ___ . (ducharse, yo, estar + gerundio)', instruction: 'Escribe la frase completa; el pronombre puede ir en dos lugares.', accept: ['No puedo hablar ahora porque me estoy duchando', 'No puedo hablar ahora porque estoy duchándome'] },
+            { prompt: 'Antes mis hermanos ___ muy temprano, pero ahora ___ a las diez. (levantarse)', instruction: 'Escribe la frase completa: imperfecto y presente.', accept: ['Antes mis hermanos se levantaban muy temprano, pero ahora se levantan a las diez'] },
+            { prompt: 'Por favor, no ___ por el examen: has estudiado mucho. (preocuparse, tú)', instruction: 'Escribe la orden negativa completa.', accept: ['Por favor, no te preocupes por el examen: has estudiado mucho'] },
+            { prompt: 'Nosotros ___ en el trabajo y desde entonces ___ mucho. (conocerse, ayudarse)', instruction: 'Escribe la frase completa: indefinido y presente.', accept: ['Nosotros nos conocimos en el trabajo y desde entonces nos ayudamos mucho', 'Nos conocimos en el trabajo y desde entonces nos ayudamos mucho'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Mira la posición y la persona del pronombre.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Hoy he te visto muy nerviosa.', ok: false, options: ['Hoy he visto te muy nerviosa.', 'Hoy te he visto muy nerviosa.', 'Hoy se he visto muy nerviosa.'], answer: 1, why: 'En el perfecto la palabra corta va delante del auxiliar.' },
+            { sentence: 'Me estoy preparando para la reunión; ahora no puedo salir.', ok: true, why: 'Correcta: el pronombre puede ir antes de «estar».' },
+            { sentence: 'Vamos a levantarse a las siete.', ok: false, options: ['Vamos a levantarme a las siete.', 'Vamos a levantarte a las siete.', 'Vamos a levantarnos a las siete.'], answer: 2, why: 'El pronombre pegado tiene que ser de la misma persona que el verbo.' },
+            { sentence: 'Los niños se aburrieron en la reunión y se cansaron pronto.', ok: true, why: 'Correcta: dos cambios de estado de varias personas.' },
+            { sentence: 'Mi jefa relajó durante las vacaciones.', ok: false, options: ['Mi jefa relajé durante las vacaciones.', 'Mi jefa se relajó durante las vacaciones.', 'Mi jefa me relajó durante las vacaciones.'], answer: 1, why: 'El cambio es en la propia persona: falta la palabra corta de ella.' },
+            { sentence: 'Anoche nos dormimos ocho horas.', ok: false, options: ['Anoche se dormimos ocho horas.', 'Anoche dormimos ocho horas.', 'Anoche me dormimos ocho horas.'], answer: 1, why: 'Aquí se cuenta cuánto tiempo, no el momento de empezar.' },
+          ] },
+        ] },
       ],
     },
     {

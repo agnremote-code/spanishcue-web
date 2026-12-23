@@ -263,6 +263,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno elige tres objetos de su casa y dice qué hará con ellos si se muda, poniéndolos delante como tema («La bici, la vendo»; «De los libros, no me separo»).' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Hace falta el pronombre?', blocks: [
+          { kind: 'choice', title: 'Delante, detrás y retomado · Fronted, trailing and resumed', items: [
+            { prompt: '—¿Y el cartel de la puerta? —___ ya lo he colgado yo.', options: ['El cartel,', 'Del cartel,', 'Al cartel,'], answer: 0, why: 'Es objeto directo adelantado y es una cosa: no lleva preposición.', en: 'And the sign on the door? I’ve already hung it.' },
+            { prompt: 'De la subida del alquiler, el propietario no ___ ha dicho ni una palabra.', options: ['la', 'lo', 'nos'], answer: 2, why: 'El tema lleva preposición y no tiene pronombre; solo falta a quién se habla.', en: 'About the rent increase, the owner hasn’t said a word to us.' },
+            { prompt: 'A tu compañera de despacho ___ vi ayer cargando cajas.', options: ['le', 'la', 'lo'], answer: 1, why: 'Persona femenina adelantada que recibe directamente una mirada.', en: 'I saw your office mate carrying boxes yesterday.' },
+            { prompt: 'Respecto a las facturas, ___ se enviarán antes del viernes.', options: ['a ellas', 'de ellas', 'estas'], answer: 2, why: 'Aquí el tema es el sujeto de la oración.', en: 'As for the invoices, these will be sent before Friday.' },
+            { prompt: 'Cansados, lo ___ todos después de subir tantas escaleras.', options: ['estábamos', 'éramos', 'teníamos'], answer: 0, why: 'El pronombre neutro retoma un atributo que indica un estado.', en: 'Tired we all were after climbing so many stairs.' },
+            { prompt: 'En la sala de juntas, ___ reunimos los lunes.', options: ['la', 'las', 'nos'], answer: 2, why: 'El verbo es pronominal; el lugar delante no se retoma.', en: 'In the boardroom we meet on Mondays.' },
+            { prompt: 'Que el ascensor iba a fallar, ___ avisó el portero la semana pasada.', options: ['la', 'lo', 'le'], answer: 1, why: 'La oración adelantada se retoma con el neutro.', en: 'That the lift was going to fail, the porter warned last week.' },
+            { prompt: 'Ya ___ han traído, los archivadores nuevos.', options: ['les', 'los', 'lo'], answer: 1, why: 'El tema va al final y el pronombre lo anticipa concordando.', en: 'They’ve already brought them, the new filing cabinets.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Adelanta el tema y retómalo si hace falta.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Las sillas rotas, ___ (pronombre) ___ (tirar, nosotros: futuro) el jueves, y las mesas ___ (pronombre) regalamos.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Las sillas rotas, las tiraremos el jueves, y las mesas las regalamos'] },
+            { prompt: 'A mi jefe, ___ (pronombre) ___ (gustar) la mesa grande, pero de la pequeña no quiere ___ (saber) nada.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['A mi jefe, le gusta la mesa grande, pero de la pequeña no quiere saber nada'] },
+            { prompt: 'Con la casera ___ (hablar, yo: futuro) mañana; de la fianza, en cambio, ___ (ocuparse, tú: futuro).', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Con la casera hablaré yo mañana; de la fianza, en cambio, te ocuparás tú', 'Con la casera yo hablaré mañana; de la fianza, en cambio, tú te ocuparás', 'Con la casera hablaré mañana; de la fianza, en cambio, te ocuparás', 'Con la casera hablaré yo mañana; de la fianza, en cambio, tú te ocuparás'] },
+            { prompt: 'Que la impresora estaba estropeada, ___ (pronombre) sabíamos todos, pero nadie ___ (avisar, indefinido) al técnico.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Que la impresora estaba estropeada, lo sabíamos todos, pero nadie avisó al técnico'] },
+            { prompt: 'Cajas, ___ (tener, nosotros) de sobra; cinta adhesiva, no ___ (quedar) ninguna.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Cajas, tenemos de sobra; cinta adhesiva, no queda ninguna', 'Cajas tenemos de sobra; cinta adhesiva no queda ninguna'] },
+            { prompt: '___ (ESE, foco) armario quiero yo, no el que ___ (pronombre) han ofrecido a Diego.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['ESE armario quiero yo, no el que le han ofrecido a Diego'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'El foco y el tema no llevan lo mismo.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'De esa oficina, lo que más echo de menos es la luz.', ok: true, why: 'Correcta: el tema con preposición no se retoma con pronombre.' },
+            { sentence: 'La llave del portal, tiene Rosa en su bolso.', ok: false, options: ['La llave del portal, le tiene Rosa en su bolso.', 'La llave del portal, lo tiene Rosa en su bolso.', 'La llave del portal, la tiene Rosa en su bolso.'], answer: 2, why: 'Un objeto definido adelantado, con pausa, necesita retomarse y concordar.' },
+            { sentence: 'ESE informe lo quiero yo, no el de Julián.', ok: false, options: ['ESE informe quiero yo, no el de Julián.', 'ESE informe, lo yo quiero, no el de Julián.', 'ESE informe quiero lo yo, no el de Julián.'], answer: 0, why: 'Es foco contrastivo, con mayúsculas y contraste explícito.' },
+            { sentence: 'A Diego no le han llegado todavía las cajas.', ok: true, why: 'Correcta: el destinatario adelantado se duplica con su pronombre.' },
+            { sentence: 'En cuanto al presupuesto, lo hablaremos de él en la reunión.', ok: false, options: ['En cuanto al presupuesto, lo hablaremos en él en la reunión.', 'En cuanto al presupuesto, le hablaremos de él en la reunión.', 'En cuanto al presupuesto, hablaremos de él en la reunión.'], answer: 2, why: 'El verbo ya lleva su complemento con preposición.' },
+            { sentence: 'Que se retrasaba la mudanza, ya se lo dijimos a ellos la semana pasada, lo del camión.', ok: false, options: ['Que se retrasaba la mudanza, ya se la dijimos a ellos la semana pasada.', 'Que se retrasaba la mudanza, ya se lo dijimos la semana pasada.', 'Que se retrasaba la mudanza, ya les dijimos la semana pasada.'], answer: 1, why: 'Sobran duplicaciones: basta con retomar una vez la oración adelantada.' },
+          ] },
+        ] },
       ],
     },
     {

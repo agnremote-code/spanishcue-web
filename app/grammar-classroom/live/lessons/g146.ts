@@ -290,6 +290,38 @@ export const lesson: LiveLesson = {
             { prompt: 'La coordinadora explica que tendremos cinco minutos.', instruction: 'Empieza con «La coordinadora explicó que…».', accept: ['La coordinadora explicó que tendríamos cinco minutos'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Pregunta: ¿es cortesía, consejo, recado o imaginación?', blocks: [
+          { kind: 'choice', title: 'Cortesía, consejos, recados e hipótesis', items: [
+            { prompt: 'Con un sueldo más alto, ___ a un piso con terraza.', options: ['me mudaría', 'me mudé', 'me mudaba'], answer: 0, why: 'Es una situación imaginada a partir de una condición.' },
+            { prompt: 'Perdone, ¿___ decirme dónde está la farmacia?', options: ['podería', 'pudría', 'podría'], answer: 2, why: 'Petición cortés a un desconocido, con raíz irregular.' },
+            { prompt: 'Mi casero prometió que ___ la calefacción antes de diciembre.', options: ['arreglará', 'arreglaría', 'arregle'], answer: 1, why: 'Se cuenta una promesa hecha en el pasado.' },
+            { prompt: 'Yo que tú, ___ con calma antes de firmar el contrato.', options: ['lo leería', 'lo leeré', 'lo leyó'], answer: 0, why: 'La fórmula inicial introduce un consejo.' },
+            { prompt: 'Con este calor, ___ por un helado.', options: ['daba cualquier cosa', 'daría cualquier cosa', 'di cualquier cosa'], answer: 1, why: 'Es un deseo imaginado, con la forma del infinitivo más la terminación.' },
+            { prompt: 'Los organizadores dijeron que ___ más sillas, pero no llegaron.', options: ['ponerían', 'pondrán', 'pondrían'], answer: 2, why: 'Futuro visto desde el pasado, con raíz con «d».' },
+            { prompt: 'No sé qué ___ sin mi agenda.', options: ['hacería', 'haría', 'hice'], answer: 1, why: 'Raíz irregular para algo hipotético.' },
+            { prompt: '___ comentar un detalle antes de terminar la reunión.', options: ['Me gustaría', 'Me gustaba', 'Me gustará'], answer: 0, why: 'Deseo expresado con suavidad en el trabajo.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase completa en condicional.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: '¿___ a cerrar la maleta? Sola no puedo. (tú: poder, ayudarme)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['¿Podrías ayudarme a cerrar la maleta? Sola no puedo', '¿Me podrías ayudar a cerrar la maleta? Sola no puedo'] },
+            { prompt: 'El médico me dijo que ___ mejor si ___ menos café. (dormir, yo; tomar, imperfecto)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El médico me dijo que dormiría mejor si tomaba menos café'] },
+            { prompt: 'Yo en tu lugar ___ con tu jefa y ___ un aumento. (hablar, pedir)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Yo en tu lugar hablaría con tu jefa y pediría un aumento', 'Yo en tu lugar hablaría con tu jefa y le pediría un aumento'] },
+            { prompt: 'Con más tiempo libre, mi marido y yo ___ un curso y ___ más a menudo. (hacer, salir)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Con más tiempo libre, mi marido y yo haríamos un curso y saldríamos más a menudo'] },
+            { prompt: 'Los niños prometieron que ___ temprano y que no ___ ruido. (volver, hacer)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Los niños prometieron que volverían temprano y que no harían ruido'] },
+            { prompt: '¿Te ___ cambiar el turno? Es que ___ ir a la boda de mi hermana. (importar; querer)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['¿Te importaría cambiar el turno? Es que querría ir a la boda de mi hermana', '¿Te importaría cambiar el turno? Es que me gustaría ir a la boda de mi hermana'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Revisa la raíz, la terminación y el tiempo del verbo principal.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: '¿Te importaría apagar la radio un momento?', ok: true, why: 'Correcta: petición cortés con «importar» + infinitivo.' },
+            { sentence: 'Con suerte, mañana habería plazas libres.', ok: false, options: ['Con suerte, mañana habría plazas libres.', 'Con suerte, mañana habrían plazas libres.', 'Con suerte, mañana hayría plazas libres.'], answer: 0, why: 'Este verbo acorta su raíz y va en singular.' },
+            { sentence: 'Mi hermano dijo que vendrá a cenar anoche, pero no apareció.', ok: false, options: ['Mi hermano dijo que viene a cenar anoche, pero no apareció.', 'Mi hermano dijo que vendría a cenar anoche, pero no apareció.', 'Mi hermano dijo que venirá a cenar anoche, pero no apareció.'], answer: 1, why: 'Es algo posterior a «dijo», contado desde el pasado.' },
+            { sentence: 'Deberías descansar un poco este fin de semana.', ok: true, why: 'Correcta: consejo suave con «deber» + infinitivo, sin preposición.' },
+            { sentence: 'Yo que tú, no lo digaría.', ok: false, options: ['Yo que tú, no lo deciría.', 'Yo que tú, no lo dirá.', 'Yo que tú, no lo diría.'], answer: 2, why: 'La raíz de este verbo es muy corta en este tiempo.' },
+            { sentence: 'Querería saber si sería posible pago en dos veces.', ok: false, options: ['Quería saber si será posible pago en dos veces.', 'Querría saber si sería posible pagar en dos veces.', 'Querría saber si sería posible pagando en dos veces.'], answer: 1, why: 'Hay una raíz irregular con doble consonante y después de «posible» va infinitivo.' },
+          ] },
+        ] },
       ],
     },
     {

@@ -269,6 +269,38 @@ export const lesson: LiveLesson = {
             { prompt: 'Solo algunos socios votaron. Esos socios recibirán el acta.', instruction: 'Una sola frase con una relativa restrictiva.', accept: ['Los socios que votaron recibirán el acta'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Antes de elegir, pregúntate qué entenderá quien lee.', blocks: [
+          { kind: 'choice', title: 'Precisión en actas, pies de foto y correos', items: [
+            { prompt: 'En el trastero hay cajas de fotos y cajas de cables. Trae ___ de fotos, no las otras.', options: ['las', 'los', 'lo'], answer: 0, why: 'El nombre omitido es el mismo en los dos casos y es femenino plural.' },
+            { prompt: 'Solo tengo un coche. Mi coche, ___ es muy viejo, todavía funciona.', options: ['quien', 'el que no', 'que'], answer: 2, why: 'El comentario entre comas habla de una cosa única.' },
+            { prompt: 'Los inquilinos ___ tengan mascota deberán firmar un anexo. Solo ellos.', options: ['quienes', 'que', 'los cuales'], answer: 1, why: 'Es una relativa sin comas y sin preposición.' },
+            { prompt: 'Para hablar del dinero invertido escribimos: «___ inicial fue de diez mil euros».', options: ['El capital', 'La capital', 'Las capitales'], answer: 0, why: 'El significado, no la terminación, decide el artículo.' },
+            { prompt: 'Alguien olvidó dos ___ en la sala de reuniones.', options: ['paraguases', 'paraguas', 'paragua'], answer: 1, why: 'Este compuesto no cambia de forma en plural.' },
+            { prompt: 'Ernesto salió en el cuadro; lo pintó Vera. Pie de foto: «Retrato de Ernesto ___ Vera».', options: ['sobre', 'a', 'pintado por'], answer: 2, why: 'Hay que indicar quién es el autor sin ambigüedad.' },
+            { prompt: 'Nos preocupan las quejas que recibe el gerente. Escribimos: «las quejas ___ gerente».', options: ['del', 'contra el', 'por el'], answer: 1, why: 'Debe quedar claro hacia quién van.' },
+            { prompt: 'Hay sillas y mesas nuevas en el almacén. Trae solo ___ nuevas: las otras no.', options: ['las sillas', 'las', 'los'], answer: 0, why: 'Dos nombres posibles del mismo género: la economía confunde.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la versión precisa: comas, núcleo y relación con «de».', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Los pacientes ___ pidieron cita esperarán en la sala B. (restrictiva: solo esos pacientes)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Los pacientes que pidieron cita esperarán en la sala B'] },
+            { prompt: 'Mi jefa, ___, aprobó el presupuesto. (explicativa: ella vive en Bogotá)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Mi jefa, que vive en Bogotá, aprobó el presupuesto', 'Mi jefa, quien vive en Bogotá, aprobó el presupuesto'] },
+            { prompt: 'Hay recibos y contratos en la mesa. Archiva ___ de este mes. (se refiere a los contratos)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Hay recibos y contratos en la mesa. Archiva los contratos de este mes'] },
+            { prompt: 'Para el pie pondremos: «Foto de Dana ___». (Dana aparece; el autor es Julio)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Para el pie pondremos: «Foto de Dana realizada por Julio»', 'Para el pie pondremos: «Foto de Dana hecha por Julio»', 'Para el pie pondremos: «Foto de Dana tomada por Julio»'] },
+            { prompt: 'Prefiero las reuniones presenciales ___ virtuales. (comparación, sin repetir «reuniones»)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Prefiero las reuniones presenciales a las virtuales'] },
+            { prompt: 'La escuela compró ___ para las dos aulas. (dos: lavaplatos)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La escuela compró dos lavaplatos para las dos aulas'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: '¿Se entiende una sola cosa? Revisa comas, relativos y núcleos.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Los socios, que pagan una cuota anual, pueden usar la sala. (Todos pagan.)', ok: true, why: 'Correcta: el comentario entre comas se atribuye a todo el grupo.' },
+            { sentence: 'Mi padre quien está jubilado cuida a sus nietos.', ok: false, options: ['Mi padre, que está jubilado, cuida a sus nietos.', 'Mi padre, cual está jubilado, cuida a sus nietos.', 'Mi padre, quien que está jubilado, cuida a sus nietos.'], answer: 0, why: 'El referente es único: la información es un comentario y necesita aislarse.' },
+            { sentence: 'El director pidió un orden por escrito para cerrar la sala.', ok: false, options: ['El director pidió unos orden por escrito para cerrar la sala.', 'El director pidió una orden por escrito para cerrar la sala.', 'El director pidió la orden de lista por escrito para cerrar la sala.'], answer: 1, why: 'Aquí es un mandato, no una secuencia: cambia el género.' },
+            { sentence: 'Entrevistamos a dos clubes del barrio y recibimos sus currículos.', ok: true, why: 'Correcta: «clubes» y «currículos» son plurales recomendados.' },
+            { sentence: 'Prefiero el horario de tarde a la de mañana.', ok: false, options: ['Prefiero el horario de tarde que de mañana.', 'Prefiero el horario de tarde a lo de mañana.', 'Prefiero el horario de tarde al de mañana.'], answer: 2, why: 'La segunda opción va con «a» y la elipsis concuerda con el nombre omitido.' },
+            { sentence: 'Los clientes quienes pagaron en efectivo reciben un descuento. (Solo ellos.)', ok: false, options: ['Los clientes, quienes pagaron en efectivo, reciben un descuento.', 'Los clientes que pagaron en efectivo reciben un descuento.', 'Los clientes cuales pagaron en efectivo reciben un descuento.'], answer: 1, why: 'En una relativa sin comas ni preposición se usa otro relativo.' },
+          ] },
+        ] },
       ],
     },
     {

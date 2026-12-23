@@ -231,6 +231,38 @@ export const lesson: LiveLesson = {
             { prompt: 'Esta taza es mía.', instruction: 'Escribe «Estas tazas…».', accept: ['Estas tazas son mías'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Cerca, a media distancia o lejos?', blocks: [
+          { kind: 'choice', title: 'Este, ese o aquel', items: [
+            { prompt: '___ reloj que llevo es nuevo.', options: ['Aquel', 'Esta', 'Este'], answer: 2, why: 'Lo lleva la persona que habla y el sustantivo es masculino.' },
+            { prompt: '¿Puedes traer ___ silla que está a tu lado?', options: ['aquella', 'esa', 'ese'], answer: 1, why: 'Está cerca de la otra persona. El sustantivo es femenino.' },
+            { prompt: '¿Ves ___ barcos tan lejos, en el mar?', options: ['estos', 'aquellas', 'aquellos'], answer: 2, why: 'Están muy lejos de los dos. Masculino y plural.' },
+            { prompt: 'No sé qué es ___ que tienes en la mano.', options: ['eso', 'ese', 'esa'], answer: 0, why: 'No sabemos el nombre del objeto y lo tiene la otra persona.' },
+            { prompt: '___ fotos de aquí son de mis vacaciones.', options: ['Estos', 'Estas', 'Esas'], answer: 1, why: 'Están aquí, con quien habla. Femenino y plural.' },
+            { prompt: '___ señora de allí, al final de la calle, es mi vecina.', options: ['Aquel', 'Aquella', 'Esta'], answer: 1, why: 'Está lejos y es una mujer.' },
+            { prompt: '¿Cuánto cuestan ___ lápices que tienes tú?', options: ['esos', 'estas', 'esas'], answer: 0, why: 'Los tiene la otra persona. Masculino y plural.' },
+            { prompt: '___ bolígrafo de mi mano no escribe.', options: ['Esto', 'Aquel', 'Este'], answer: 2, why: 'Está en tu mano y va delante de un sustantivo.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Mira la distancia y el género.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: '___ (cerca de mí) carpeta es azul.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Esta carpeta es azul'] },
+            { prompt: '___ (cerca de ti) zapatos son muy bonitos.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Esos zapatos son muy bonitos'] },
+            { prompt: '___ (muy lejos) torres son muy antiguas.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Aquellas torres son muy antiguas'] },
+            { prompt: '¿Qué es ___ (cerca de mí, no sé el nombre)? ¿Es para nosotros?', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['¿Qué es esto? ¿Es para nosotros?'] },
+            { prompt: '___ (cerca de ti) café está frío, pero ___ (cerca de mí) café está caliente.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Ese café está frío, pero este café está caliente'] },
+            { prompt: '___ (muy lejos) árbol es más alto que ___ (cerca de mí) casa.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Aquel árbol es más alto que esta casa'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Concordancia y neutro.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Esta llave que tengo aquí es de la tienda.', ok: true, why: 'Correcto: está cerca y concuerda en femenino.' },
+            { sentence: 'Esto silla está rota.', ok: false, options: ['Esta silla está rota.', 'Este silla está rota.', 'Estas silla está rota.'], answer: 0, why: 'Delante de un sustantivo no se usa la forma neutra.' },
+            { sentence: 'Aquel señor de allí vende flores.', ok: true, why: 'Correcto: está lejos y es un hombre.' },
+            { sentence: '¿Me pasas ese tijeras, por favor?', ok: false, options: ['¿Me pasas esos tijeras, por favor?', '¿Me pasas esas tijeras, por favor?', '¿Me pasas esa tijeras, por favor?'], answer: 1, why: 'El sustantivo es femenino y plural.' },
+            { sentence: '¿Qué es aquella, allí al fondo?', ok: false, options: ['¿Qué es aquel, allí al fondo?', '¿Qué es aquellos, allí al fondo?', '¿Qué es aquello, allí al fondo?'], answer: 2, why: 'No sabemos qué objeto es: hace falta la forma sin género.' },
+            { sentence: 'Estos mapa es de Madrid.', ok: false, options: ['Esta mapa es de Madrid.', 'Este mapa es de Madrid.', 'Esto mapa es de Madrid.'], answer: 1, why: 'Hay un solo objeto, y la palabra «mapa» es masculina aunque acabe en -a.' },
+          ] },
+        ] },
       ],
     },
     {

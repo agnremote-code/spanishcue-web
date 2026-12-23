@@ -229,6 +229,38 @@ export const lesson: LiveLesson = {
             { prompt: '¿Quieres té? ¿Quieres café?', instruction: 'Haz una sola pregunta con «o».', accept: ['¿Quieres té o café?', 'Quieres té o café', '¿Quieres té o quieres café?'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Sumas, eliges, contrastas o niegas?', blocks: [
+          { kind: 'choice', title: 'Unir dos ideas', items: [
+            { prompt: 'Mi vecina canta ___ toca la guitarra por las noches.', options: ['y', 'ni', 'pero'], answer: 0, why: 'Son dos actividades que se suman.' },
+            { prompt: '¿Pagas con tarjeta ___ en efectivo?', options: ['ni', 'o', 'pero'], answer: 1, why: 'La pregunta pide elegir una opción.' },
+            { prompt: 'El piso es pequeño, ___ tiene mucha luz.', options: ['ni', 'o', 'pero'], answer: 2, why: 'La segunda idea va en otra dirección.' },
+            { prompt: 'No tengo ascensor ___ balcón en mi casa.', options: ['ni', 'pero', 'e'], answer: 0, why: 'La frase empieza con una negación y niega dos cosas.' },
+            { prompt: 'Mi compañero es simpático ___ inteligente.', options: ['y', 'e', 'ni'], answer: 1, why: 'La palabra que sigue empieza con el sonido «i».' },
+            { prompt: 'Quiero ir al concierto, ___ mañana trabajo temprano.', options: ['o', 'ni', 'pero'], answer: 2, why: 'Hay un deseo y después una dificultad.' },
+            { prompt: 'Los sábados no cocino ___ limpio.', options: ['y', 'ni', 'pero'], answer: 1, why: 'Son dos acciones negadas.' },
+            { prompt: 'Para cenar podemos pedir pizza ___ hacer una ensalada.', options: ['pero', 'ni', 'o'], answer: 2, why: 'Son dos planes y elegimos uno.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Lee las dos ideas.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'El gimnasio está cerca de mi oficina, ___ cierra a las ocho. (contraste)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El gimnasio está cerca de mi oficina, pero cierra a las ocho.'] },
+            { prompt: 'Mi hermana no fuma ___ bebe alcohol. (negar dos cosas)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Mi hermana no fuma ni bebe alcohol.'] },
+            { prompt: 'Los martes salgo del trabajo ___ voy a clase de cocina. (sumar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Los martes salgo del trabajo y voy a clase de cocina.'] },
+            { prompt: '¿Prefieres viajar en tren ___ en avión este verano? (elegir)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['¿Prefieres viajar en tren o en avión este verano?'] },
+            { prompt: 'En la reunión hay profesores ___ ingenieros. (sumar, atención al sonido)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['En la reunión hay profesores e ingenieros.'] },
+            { prompt: 'No quiero sopa ___ ensalada, ___ sí quiero un bocadillo. (negar; contraste)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No quiero sopa ni ensalada, pero sí quiero un bocadillo.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Busca el error con y, o, pero y ni.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Mi primo estudia música e historia.', ok: true, why: 'Correcta: delante del sonido «i» cambia la conjunción.' },
+            { sentence: 'No tengo perro y gato en casa.', ok: false, options: ['No tengo perro pero gato en casa.', 'No tengo perro ni gato en casa.', 'No tengo perro e gato en casa.'], answer: 1, why: 'La frase niega dos cosas.' },
+            { sentence: 'El bar es bonito o el café es malo.', ok: false, options: ['El bar es bonito, pero el café es malo.', 'El bar es bonito ni el café es malo.', 'El bar es bonito e el café es malo.'], answer: 0, why: 'La segunda idea es algo negativo después de algo positivo.' },
+            { sentence: '¿Quieres salir ahora o esperar un poco?', ok: true, why: 'Correcta: la pregunta ofrece dos opciones.' },
+            { sentence: 'Ana vende frutas y huevos en el mercado, ni no vende pan.', ok: false, options: ['Ana vende frutas y huevos en el mercado, ni vende pan.', 'Ana vende frutas y huevos en el mercado, pero no vende pan.', 'Ana vende frutas y huevos en el mercado, o no vende pan.'], answer: 1, why: 'Hay un contraste entre lo que vende y lo que falta.' },
+            { sentence: 'Tengo una reunión con Pablo y Inés.', ok: false, options: ['Tengo una reunión con Pablo ni Inés.', 'Tengo una reunión con Pablo o Inés, las dos personas.', 'Tengo una reunión con Pablo e Inés.'], answer: 2, why: 'El segundo nombre empieza con el sonido «i».' },
+          ] },
+        ] },
       ],
     },
     {

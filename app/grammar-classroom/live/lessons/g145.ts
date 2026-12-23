@@ -246,6 +246,38 @@ export const lesson: LiveLesson = {
             { prompt: 'Esperar aquí. No abrir la ventana.', instruction: 'Escribe las dos instrucciones con tú.', accept: ['Espera aquí. No abras la ventana', 'Espera aquí y no abras la ventana', 'Espera aquí, no abras la ventana'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Haz o no hagas? Cambia la forma según el caso.', blocks: [
+          { kind: 'choice', title: 'Instrucciones, ruegos y avisos', items: [
+            { prompt: '___ la receta antes de empezar a cocinar.', options: ['Lees', 'Leas', 'Lee'], answer: 2, why: 'Es una instrucción afirmativa de «tú».' },
+            { prompt: 'No ___ el móvil mientras conduces.', options: ['mira', 'mires', 'miras'], answer: 1, why: 'En negativo, los verbos en -ar cambian la vocal.' },
+            { prompt: '___ las luces cuando salgas, por favor.', options: ['Apaga', 'Apagas', 'Apagues'], answer: 0, why: 'Forma afirmativa: como «tú» en presente, sin la última letra.' },
+            { prompt: '___ el abrigo; fuera hace mucho frío.', options: ['Póngaste', 'Te pones', 'Ponte'], answer: 2, why: 'Es una orden afirmativa de «tú» con un verbo irregular.' },
+            { prompt: 'Si estás cansado, ___ ya a la cama.', options: ['vete', 'va te', 'vayas'], answer: 0, why: 'El verbo «irse», en afirmativo, lleva el pronombre pegado.' },
+            { prompt: 'No ___ ruido, que los vecinos duermen.', options: ['haz', 'hagas', 'haces'], answer: 1, why: 'Es una prohibición: parte de la forma de «yo».' },
+            { prompt: '___ amable con la nueva compañera.', options: ['Sé', 'Es', 'Seas'], answer: 0, why: 'Es uno de los ocho afirmativos irregulares.' },
+            { prompt: 'Ese cajón es privado: no ___.', options: ['ábrelo', 'abras lo', 'lo abras'], answer: 2, why: 'En negativo, el pronombre va delante del verbo.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase completa en imperativo de «tú».', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: '___ la ventana y ___ las plantas antes de salir. (tú: abrir, regar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Abre la ventana y riega las plantas antes de salir'] },
+            { prompt: 'No ___ tarde, porque mañana tienes que madrugar. (acostarse)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No te acuestes tarde, porque mañana tienes que madrugar'] },
+            { prompt: '___ a la reunión y ___ tu portátil. (venir, traer)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Ven a la reunión y trae tu portátil'] },
+            { prompt: 'Este documento es importante: ___ y no ___. (guardar + lo; borrar + lo)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Este documento es importante: guárdalo y no lo borres'] },
+            { prompt: '___ la verdad, pero no ___ con nadie. (decirme; enfadarse)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Dime la verdad, pero no te enfades con nadie'] },
+            { prompt: '___ la llave en el recibidor y no ___ sin avisar. (poner, salir)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Pon la llave en el recibidor y no salgas sin avisar'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Revisa la vocal, los irregulares y el lugar del pronombre.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Ten cuidado con las escaleras.', ok: true, why: 'Correcta: «ten» es uno de los irregulares afirmativos.' },
+            { sentence: 'No cierra la puerta con llave.', ok: false, options: ['No cierras la puerta con llave.', 'No cerres la puerta con llave.', 'No cierres la puerta con llave.'], answer: 2, why: 'Para prohibir, los verbos en -ar usan la otra vocal y conservan el cambio de raíz.' },
+            { sentence: 'No comas delante del teclado.', ok: true, why: 'Correcta: «comer» cambia a «-as» en el negativo.' },
+            { sentence: 'Hace la cama antes de desayunar.', ok: false, options: ['Haz la cama antes de desayunar.', 'Hagas la cama antes de desayunar.', 'Haces la cama antes de desayunar.'], answer: 0, why: 'El afirmativo de este verbo es una forma corta irregular.' },
+            { sentence: 'No me lo dice todavía; espera al viernes.', ok: false, options: ['No dímelo todavía; espera al viernes.', 'No me lo digas todavía; espera al viernes.', 'No me lo decir todavía; espera al viernes.'], answer: 1, why: 'La prohibición usa la raíz de «yo» con la vocal cambiada.' },
+            { sentence: 'Sienta te aquí y descansa.', ok: false, options: ['Siéntate aquí y descansa.', 'Te sienta aquí y descansa.', 'Siéntase aquí y descansa.'], answer: 0, why: 'En afirmativo el pronombre se une al verbo y cambia la tilde.' },
+          ] },
+        ] },
       ],
     },
     {

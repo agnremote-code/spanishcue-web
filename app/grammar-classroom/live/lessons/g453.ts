@@ -268,6 +268,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno explica una costumbre suya que otros interpretan mal: qué hace, por qué no lo hace («no porque…») y por qué sí lo hace («sino porque…»).' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Pregúntate si la acción ocurre y qué causa se acepta.', blocks: [
+          { kind: 'choice', title: 'Causas, rechazos y conectores', items: [
+            { prompt: 'Pilar dejó de ir, y no porque ___ el recorrido, sino por el horario.', options: ['le cansa', 'le cansaría', 'le cansara'], answer: 2, why: 'La causa rechazada se sitúa en el pasado.' },
+            { prompt: '___ no hay señal en la cumbre, descarga el mapa antes de salir.', options: ['Ya que', 'Porque', 'Que'], answer: 0, why: 'Se presenta una razón conocida al principio de la frase.' },
+            { prompt: 'Llegaron a la cima ___ la ayuda de un pastor de la zona.', options: ['por culpa de', 'gracias a', 'debido a que'], answer: 1, why: 'El resultado es bueno y detrás solo va un nombre.' },
+            { prompt: 'Esteban no durmió bien ___ cenado demasiado tarde.', options: ['porque', 'como', 'por haber'], answer: 2, why: 'Detrás del hueco hay un participio y la causa es anterior.' },
+            { prompt: 'No es que Rocío no ___ venir; es que trabaja los sábados.', options: ['quiera', 'quiere', 'querrá'], answer: 0, why: 'Se rechaza una interpretación en presente.' },
+            { prompt: 'Date prisa, ___ el autobús no espera a nadie.', options: ['como', 'que', 'sino que'], answer: 1, why: 'Es la razón de una orden en la lengua hablada.' },
+            { prompt: 'Óscar no canceló la ruta porque ___ miedo de que nadie fuera.', options: ['tuviera', 'tenga', 'tenía'], answer: 2, why: 'La salida no se canceló por una causa real y afirmada.' },
+            { prompt: 'La junta se reunirá el jueves, ___ que varios socios han pedido explicaciones.', options: ['gracias', 'puesto', 'a causa'], answer: 1, why: 'Conector formal que se completa con «que».' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Une las ideas o completa la causa.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Este año vamos menos a la montaña no porque nos ___ (aburrir), sino porque tenemos turnos distintos.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Este año vamos menos a la montaña no porque nos aburra, sino porque tenemos turnos distintos.'] },
+            { prompt: 'Marina pidió un relevo, pero no porque alguien la ___ (presionar, perfecto).', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Marina pidió un relevo, pero no porque alguien la haya presionado.', 'Marina pidió un relevo, pero no porque alguien la hubiera presionado.', 'Marina pidió un relevo, pero no porque alguien la hubiese presionado.'] },
+            { prompt: 'Suspendieron la subida al volcán ___ (a causa de) la niebla y devolvieron el dinero.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Suspendieron la subida al volcán a causa de la niebla y devolvieron el dinero.'] },
+            { prompt: 'Perdimos el último autobús ___ (por + infinitivo compuesto, entretenernos) haciendo fotos.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Perdimos el último autobús por habernos entretenido haciendo fotos.'] },
+            { prompt: 'No es que los socios nuevos ___ (ser) lentos; es que la pendiente es durísima.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No es que los socios nuevos sean lentos; es que la pendiente es durísima.'] },
+            { prompt: '___ (como, llover) toda la semana, el sendero estaba lleno de barro.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Como había llovido toda la semana, el sendero estaba lleno de barro.', 'Como llovió toda la semana, el sendero estaba lleno de barro.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Revisa el modo de cada causa y la posición del conector.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Te lo digo porque te aprecio, no porque quiera meterme en tu vida.', ok: true, why: 'Correcta: la causa aceptada va en indicativo y la rechazada en subjuntivo.' },
+            { sentence: 'Porque nadie traía linterna, decidimos volver antes del anochecer.', ok: false, options: ['Como nadie traía linterna, decidimos volver antes del anochecer.', 'Que nadie traía linterna, decidimos volver antes del anochecer.', 'Sino porque nadie traía linterna, decidimos volver antes del anochecer.'], answer: 0, why: 'Cuando la razón abre la frase, hace falta otro conector.' },
+            { sentence: 'Me apunté al club no porque me apetecía andar, sino porque quería conocer gente.', ok: false, options: ['Me apunté al club no porque me apetecería andar, sino porque quería conocer gente.', 'Me apunté al club no porque me apeteciera andar, sino porque quería conocer gente.', 'Me apunté al club no porque me apetezca andar, sino porque quisiera conocer gente.'], answer: 1, why: 'Se rechaza un motivo dentro de un marco pasado.' },
+            { sentence: 'No subimos al mirador porque el guía se había torcido un tobillo.', ok: true, why: 'Correcta: la acción no ocurre y la causa real va en indicativo.' },
+            { sentence: 'Gracias a la tormenta, perdimos toda la mañana en el refugio.', ok: false, options: ['Debido que la tormenta, perdimos toda la mañana en el refugio.', 'Por culpa de la tormenta, perdimos toda la mañana en el refugio.', 'Porque la tormenta, perdimos toda la mañana en el refugio.'], answer: 1, why: 'El resultado es negativo: el conector debe reflejarlo.' },
+            { sentence: 'No es que la cuota es cara; es que este año no llego a fin de mes.', ok: false, options: ['No es que la cuota sería cara; es que este año no llego a fin de mes.', 'No es que la cuota fue cara; es que este año no llego a fin de mes.', 'No es que la cuota sea cara; es que este año no llego a fin de mes.'], answer: 2, why: 'La interpretación rechazada no se afirma, así que cambia el modo.' },
+          ] },
+        ] },
       ],
     },
     {

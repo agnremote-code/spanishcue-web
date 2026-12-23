@@ -248,6 +248,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno habla de tres planes reales de su semana: uno seguro («Seguro que…»), uno posible («A lo mejor…», «Puede que…») y uno dudoso («Dudo que…»).' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mezcla todo lo que sabes.', blocks: [
+          { kind: 'choice', title: 'Dudas y certezas en la feria', items: [
+            { prompt: 'Dudo que la carpa ___ aguantar tanto viento.', options: ['puede', 'poder', 'pueda'], answer: 2, why: 'Se expresa duda con «que»: subjuntivo.' },
+            { prompt: 'Está claro que la feria ___ cada año más gente.', options: ['atraiga', 'atrae', 'atraer'], answer: 1, why: 'La frase presenta un hecho como seguro.' },
+            { prompt: 'A lo mejor Mateo ___ más mesas desde la escuela.', options: ['traiga', 'traer', 'trae'], answer: 2, why: 'Esta expresión de posibilidad solo admite indicativo.' },
+            { prompt: 'Puede ser que la autora ___ unos minutos tarde.', options: ['llegue', 'llega', 'llegar'], answer: 0, why: '«Puede ser que» presenta algo solo como posible.' },
+            { prompt: 'Estoy segura de que los voluntarios ___ lo que tienen que hacer.', options: ['sepan', 'saber', 'saben'], answer: 2, why: 'Aquí no hay duda ni negación: es certeza.' },
+            { prompt: 'No es seguro que el ayuntamiento ___ los baños a tiempo.', options: ['instala', 'instale', 'instalar'], answer: 1, why: 'Con «no» delante de la certeza, el hecho queda en duda.' },
+            { prompt: 'Es posible que no ___ suficientes bolsas para todos.', options: ['hay', 'haya', 'haber'], answer: 1, why: 'Posibilidad con «es… que»: subjuntivo.' },
+            { prompt: 'Rodrigo viene, probablemente, en bicicleta porque el centro ___ cortado.', options: ['está', 'estar', 'estando'], answer: 0, why: 'La segunda parte da un motivo real con «porque».' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Frases largas: mira bien cada parte.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Es probable que ___ (vender, nosotros) más cuentos que novelas este domingo.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Es probable que vendamos más cuentos que novelas este domingo', 'Es probable que nosotros vendamos más cuentos que novelas este domingo'] },
+            { prompt: 'Seguro que Irene ya ___ (tener) la lista de voluntarios.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Seguro que Irene ya tiene la lista de voluntarios', 'Seguro que Irene tiene ya la lista de voluntarios'] },
+            { prompt: 'Dudo que ___ (caber) todas las cajas en el coche de Rodrigo.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Dudo que quepan todas las cajas en el coche de Rodrigo', 'Dudo que todas las cajas quepan en el coche de Rodrigo'] },
+            { prompt: 'Puede que el puesto de café ___ (abrir) antes, pero no estoy segura.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Puede que el puesto de café abra antes, pero no estoy segura', 'Puede que el puesto de café abra antes, pero no estoy seguro'] },
+            { prompt: 'A lo mejor ___ (cambiar, nosotros) la presentación a la biblioteca si llueve.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['A lo mejor cambiamos la presentación a la biblioteca si llueve', 'A lo mejor nosotros cambiamos la presentación a la biblioteca si llueve'] },
+            { prompt: 'Es evidente que los niños ___ (querer) repetir el taller de dibujo.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Es evidente que los niños quieren repetir el taller de dibujo'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'No todo está mal: piensa antes de corregir.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Tal vez el librero de Toledo venga el domingo.', ok: true, why: 'Con «tal vez» delante del verbo, el subjuntivo es correcto.' },
+            { sentence: 'Seguro que mañana hace sol.', ok: true, why: 'Certeza con indicativo: correcta.' },
+            { sentence: 'Puede que el micrófono no funciona bien.', ok: false, options: ['Puede que el micrófono no funcione bien.', 'Puede que el micrófono no funcionar bien.', 'Puede el micrófono no funcione bien.'], answer: 0, why: '«Puede que» no afirma el hecho: revisa el modo.' },
+            { sentence: 'A lo mejor la lluvia pare antes de las diez.', ok: false, options: ['A lo mejor la lluvia parar antes de las diez.', 'A lo mejor que la lluvia pare antes de las diez.', 'A lo mejor la lluvia para antes de las diez.'], answer: 2, why: 'Aunque indica posibilidad, esta expresión no cambia el modo del verbo.' },
+            { sentence: 'No estoy seguro de que las sillas son suficientes.', ok: false, options: ['No estoy seguro que las sillas ser suficientes.', 'No estoy seguro de que las sillas sean suficientes.', 'No estoy seguro de que las sillas estar suficientes.'], answer: 1, why: 'Hay duda por la negación: el verbo siguiente debe mostrarlo.' },
+            { sentence: 'Es seguro que la alcaldesa vaya a inaugurar la feria.', ok: false, options: ['Es seguro que la alcaldesa ir a inaugurar la feria.', 'Es seguro de la alcaldesa va a inaugurar la feria.', 'Es seguro que la alcaldesa va a inaugurar la feria.'], answer: 2, why: 'La frase presenta el hecho sin ninguna duda.' },
+          ] },
+        ] },
       ],
     },
     {

@@ -284,6 +284,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno lee en voz alta un titular real de su país y comenta la concordancia: ¿singular, plural, o las dos valdrían?' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Busca el núcleo antes de concordar.', blocks: [
+          { kind: 'choice', title: 'Última hora en la redacción', items: [
+            { prompt: 'En el barrio ___ muchas protestas contra la nueva línea.', options: ['hubieron', 'hubo', 'habían'], answer: 1, why: 'El verbo es impersonal: lo que sigue es su complemento, no su sujeto.' },
+            { prompt: 'El equipo de gobierno, además de la oposición, ___ el texto.', options: ['apoyan', 'apoyamos', 'apoya'], answer: 2, why: 'El núcleo del sujeto es un colectivo en singular; lo que va entre comas no se suma.' },
+            { prompt: 'Lo único que queda por arreglar ___ las aceras.', options: ['son', 'es', 'están'], answer: 0, why: 'Con «lo que» y un atributo en plural, el verbo copulativo concuerda con ese atributo.' },
+            { prompt: 'Los periodistas ___ que contrastar cada dato. (quien escribe se incluye)', options: ['tienen', 'tiene', 'tenemos'], answer: 2, why: 'La aclaración indica que el hablante forma parte del sujeto plural.' },
+            { prompt: 'A los usuarios les ___ los cambios de horario sin previo aviso.', options: ['molestan', 'molesta', 'molestamos'], answer: 0, why: 'El sujeto va detrás del verbo y es un nombre en plural.' },
+            { prompt: '___ dos horas que esperamos la rueda de prensa.', options: ['Hacen', 'Hace', 'Han hecho'], answer: 1, why: 'Para expresar tiempo transcurrido, este verbo es impersonal.' },
+            { prompt: 'Me ___ que bajen las tarifas y que amplíen el horario.', options: ['parece', 'parecen', 'parecemos'], answer: 0, why: 'Dos oraciones subordinadas coordinadas cuentan como sujeto neutro.' },
+            { prompt: 'Gran parte de las obras ___ terminadas antes de junio.', options: ['estará', 'estaremos', 'estarán'], answer: 2, why: 'Con cantidad + de + plural se admite la concordancia con el nombre del complemento, y el participio ya va en plural.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase entera. Piensa qué es el sujeto.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Ayer ___ tres reuniones seguidas en el ayuntamiento. (haber, indefinido)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Ayer hubo tres reuniones seguidas en el ayuntamiento.'] },
+            { prompt: 'Lo que más preocupa a los padres ___ los horarios del comedor. (ser, presente)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Lo que más preocupa a los padres son los horarios del comedor.'] },
+            { prompt: 'En este distrito se ___ más viviendas de las que se venden. (alquilar, presente)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['En este distrito se alquilan más viviendas de las que se venden.'] },
+            { prompt: 'El alcalde, junto con sus asesores, ___ la propuesta antes de votar. (revisar, indefinido)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El alcalde, junto con sus asesores, revisó la propuesta antes de votar.'] },
+            { prompt: 'Ya ___ cinco meses que no se publican las actas. (hacer, presente)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Ya hace cinco meses que no se publican las actas.'] },
+            { prompt: 'Es una de las pocas concejalas que ___ a todas las reuniones del barrio. (asistir, presente; texto cuidado)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Es una de las pocas concejalas que asisten a todas las reuniones del barrio.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Dos están bien; las demás no.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'La gente del barrio está harta de tantas obras.', ok: true, why: 'El colectivo en singular lleva el verbo en singular, aunque el complemento sea plural.' },
+            { sentence: 'Faltan dos semanas para el pleno y todavía no hay orden del día.', ok: true, why: 'El sujeto plural va detrás y el impersonal de existencia va en singular: correcta.' },
+            { sentence: 'Habrán cortes de agua en varias calles del centro.', ok: false, options: ['Habrían cortes de agua en varias calles del centro.', 'Habrá cortes de agua en varias calles del centro.', 'Van a haber cortes de agua en varias calles del centro.'], answer: 1, why: 'El impersonal de existencia no se pluraliza aunque lo que siga sea plural.' },
+            { sentence: 'Se necesita voluntarios para repartir los folletos.', ok: false, options: ['Se necesitan voluntarios para repartir los folletos.', 'Se necesitan voluntario para repartir los folletos.', 'Necesita voluntarios para repartir los folletos se.'], answer: 0, why: 'En la pasiva refleja el nombre sin preposición es el sujeto y manda en el verbo.' },
+            { sentence: 'A mi vecina le preocupa mucho las obras nocturnas.', ok: false, options: ['A mi vecina la preocupa mucho las obras nocturnas.', 'A mi vecina les preocupan mucho las obras nocturnas.', 'A mi vecina le preocupan mucho las obras nocturnas.'], answer: 2, why: 'El sujeto de este tipo de verbos es lo que va detrás.' },
+            { sentence: 'Ni el concejal ni la portavoz quiso responder a nuestras preguntas, y todos se fue.', ok: false, options: ['Ni el concejal ni la portavoz quisieron responder a nuestras preguntas, y todos se fueron.', 'Ni el concejal ni la portavoz quisimos responder a nuestras preguntas, y todos se fue.', 'Ni el concejal ni la portavoz quiso responder a nuestras preguntas, y todos se va.'], answer: 0, why: 'Fíjate en la segunda oración: su sujeto es claramente plural y en la primera ambos sujetos preceden al verbo.' },
+          ] },
+        ] },
       ],
     },
     {

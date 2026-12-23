@@ -248,6 +248,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno explica cómo se prepara su bebida favorita en tres pasos, sin persona: «Primero se calienta el agua…».' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Importa qué, no quién.', blocks: [
+          { kind: 'choice', title: 'Normas y recetas en La Ceiba', items: [
+            { prompt: 'En La Ceiba ___ las bicicletas por horas.', options: ['se alquila', 'se alquilan', 'alquilan se'], answer: 1, why: 'Mira la cosa que va detrás: son varias.' },
+            { prompt: 'Antes de cocinar, ___ las manos con jabón.', options: ['se lavan', 'se lava', 'lavan se'], answer: 0, why: 'Instrucción general, con una cosa en plural.' },
+            { prompt: 'En la recepción ___ inglés y francés los fines de semana.', options: ['habla se', 'hablan se', 'se hablan'], answer: 2, why: 'Hay dos cosas detrás del verbo y no hay sujeto personal.' },
+            { prompt: 'En la terraza no ___ comer con los pies en la silla.', options: ['se puede', 'se pueden', 'puede se'], answer: 0, why: 'Detrás hay un infinitivo y ninguna cosa en plural que concierte.' },
+            { prompt: 'La masa ___ con las manos durante cinco minutos.', options: ['se trabajan', 'trabajamos se', 'se trabaja'], answer: 2, why: 'La cosa va delante y es una sola.' },
+            { prompt: 'Aquí ___ muy tranquilo por las noches.', options: ['se duermen', 'se duerme', 'duerme se'], answer: 1, why: 'No hay ninguna cosa detrás.' },
+            { prompt: 'Las puertas del hostal ___ a las doce.', options: ['se cierra', 'se cierran', 'cierran se'], answer: 1, why: 'El nombre está delante: fíjate en su número.' },
+            { prompt: '¿Cómo ___ esta fruta en español?', options: ['se llaman', 'llama se', 'se llama'], answer: 2, why: 'Preguntas por el nombre de una sola cosa.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la norma con «se».', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'En este hostal ___ el desayuno en la terraza y ___ las mesas después. (servir; limpiar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['En este hostal se sirve el desayuno en la terraza y se limpian las mesas después'] },
+            { prompt: 'Para la salsa ___ dos tomates y media cebolla. (necesitar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Para la salsa se necesitan dos tomates y media cebolla'] },
+            { prompt: 'En las habitaciones no ___ comida. (guardar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['En las habitaciones no se guarda comida'] },
+            { prompt: 'Las llaves ___ en recepción cuando ___ del hostal. (dejar; salir, impersonal)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Las llaves se dejan en recepción cuando se sale del hostal'] },
+            { prompt: 'En la playa no ___ hacer fuego, pero sí ___ nadar. (poder)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['En la playa no se puede hacer fuego, pero sí se puede nadar'] },
+            { prompt: 'Primero ___ los huevos y después ___ el queso rallado. (batir; añadir)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Primero se baten los huevos y después se añade el queso rallado'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Concordancia y carteles.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'En esta tienda se vende sombreros de paja.', ok: false, options: ['En esta tienda se venden sombrero de paja.', 'En esta tienda se venden sombreros de paja.', 'En esta tienda vende se sombreros de paja.'], answer: 1, why: 'La cosa que se vende está en plural.' },
+            { sentence: 'En la cocina se usan sartenes grandes para las arepas.', ok: true, why: 'Correcto: verbo en plural porque la cosa es plural.' },
+            { sentence: 'Después de las diez no se pueden hacer ruido.', ok: false, options: ['Después de las diez no se puede hacen ruido.', 'Después de las diez no puede se hacer ruido.', 'Después de las diez no se puede hacer ruido.'], answer: 2, why: 'La cosa que acompaña al infinitivo es singular.' },
+            { sentence: 'Cartel de la puerta: «Aquí alquila habitaciones».', ok: false, options: ['Cartel de la puerta: «Aquí se alquilan habitaciones».', 'Cartel de la puerta: «Aquí se alquila habitaciones».', 'Cartel de la puerta: «Aquí alquilan se habitaciones».'], answer: 0, why: 'Un cartel no habla de una persona concreta, y la cosa es plural.' },
+            { sentence: 'En Santa Marta se come muy bien cerca del mar.', ok: true, why: 'Correcto: sin cosa detrás, el verbo va en singular.' },
+            { sentence: 'El agua se hierven antes de preparar el café.', ok: false, options: ['El agua hierve se antes de preparar el café.', 'Las agua se hierve antes de preparar el café.', 'El agua se hierve antes de preparar el café.'], answer: 2, why: 'La cosa es una sola, aunque vaya delante.' },
+          ] },
+        ] },
       ],
     },
     {

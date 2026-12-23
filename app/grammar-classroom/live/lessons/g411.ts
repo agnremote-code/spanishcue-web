@@ -252,6 +252,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tú dices cinco temas («¿Y el móvil?», «¿Y a tus padres?», «¿Y las llaves?»…) y tu alumno responde rápido con el tema delante y su pronombre.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mezcla todo lo que sabes.', blocks: [
+          { kind: 'choice', title: 'La academia: quién hace qué', items: [
+            { prompt: 'El contrato del señor Ortega ___ firmó Sofía esta mañana.', options: ['la', 'lo', 'le'], answer: 1, why: 'El objeto directo va delante del verbo: hace falta un pronombre que concuerde.' },
+            { prompt: 'A los nuevos alumnos ___ explicamos las normas el primer día.', options: ['los', 'le', 'les'], answer: 2, why: 'Son las personas que reciben la explicación, y son varias.' },
+            { prompt: 'A Julia ___ vi muy tranquila durante la jornada.', options: ['la', 'le', 'lo'], answer: 0, why: 'Julia es el objeto directo y va antes del verbo.' },
+            { prompt: '¿Las sillas? ___ trajo un voluntario en su coche.', options: ['Les', 'Los', 'Las'], answer: 2, why: 'El tema es femenino plural y recibe la acción directamente.' },
+            { prompt: 'A nosotros ___ gustó mucho la presentación de Julia.', options: ['os', 'nos', 'les'], answer: 1, why: 'Con este tipo de verbo el pronombre es obligatorio y concuerda con la persona.' },
+            { prompt: '—¿Raúl es el secretario? —No, no ___ es.', options: ['le', 'lo', 'la'], answer: 1, why: 'El pronombre recoge una cualidad y no cambia de forma.' },
+            { prompt: 'El informe te lo envió Raúl ___, no a mí.', options: ['a ti', 'ti', 'tú'], answer: 0, why: 'El destinatario que se quiere destacar lleva preposición y pronombre tónico.' },
+            { prompt: 'Sofía pagó las facturas ayer; los carteles ___ pagará mañana.', options: ['las', 'les', 'los'], answer: 2, why: 'El objeto va delante y es masculino plural.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Frases largas: mira bien cada parte.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Las llaves de la sala ___ (tener) Raúl en su mochila.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Las llaves de la sala las tiene Raúl en su mochila'] },
+            { prompt: 'A mis padres ___ (escribir, yo) una postal desde el congreso.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['A mis padres les escribí una postal desde el congreso', 'A mis padres les escribí yo una postal desde el congreso', 'A mis padres les escribo una postal desde el congreso'] },
+            { prompt: 'Pagué las mesas, pero el proyector no ___ (pagar, yo) todavía.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Pagué las mesas, pero el proyector no lo he pagado todavía', 'Pagué las mesas, pero el proyector no lo pagué todavía', 'Pagué las mesas, pero el proyector todavía no lo he pagado'] },
+            { prompt: 'Julia dice que a ella nadie ___ (llamar) durante el fin de semana.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Julia dice que a ella nadie la llamó durante el fin de semana', 'Julia dice que a ella nadie la ha llamado durante el fin de semana'] },
+            { prompt: '—¿Los alumnos están cansados? —Sí, ___ (estar), pero siguen aquí.', instruction: 'Escribe la pregunta y la respuesta completas. No repitas «cansados».', accept: ['¿Los alumnos están cansados? Sí, lo están, pero siguen aquí'] },
+            { prompt: 'A la nueva profesora ___ (encantar) los alumnos del grupo de la tarde.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['A la nueva profesora le encantan los alumnos del grupo de la tarde', 'A la nueva profesora le encantaron los alumnos del grupo de la tarde'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'No todo está mal: piensa antes de corregir.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'A Raúl le preocupa el contrato del señor Ortega.', ok: true, why: 'Con «preocupar» hace falta el pronombre.' },
+            { sentence: 'El proyector lo arregló un técnico el viernes.', ok: true, why: 'Objeto directo antes del verbo, con su pronombre.' },
+            { sentence: 'Las invitaciones envió Julia el lunes.', ok: false, options: ['Las invitaciones les envió Julia el lunes.', 'Las invitaciones envió las Julia el lunes.', 'Las invitaciones las envió Julia el lunes.'], answer: 2, why: 'El objeto está antes del verbo y falta algo que lo recoja.' },
+            { sentence: 'A las profesoras nuevas le explicamos el horario.', ok: false, options: ['A las profesoras nuevas la explicamos el horario.', 'A las profesoras nuevas les explicamos el horario.', 'A las profesoras nuevas las explicamos el horario.'], answer: 1, why: 'Fíjate en cuántas personas reciben la explicación y en qué función tienen.' },
+            { sentence: 'Sofía esperó a mí en la puerta.', ok: false, options: ['Sofía esperó me a mí en la puerta.', 'Sofía le esperó a mí en la puerta.', 'Sofía me esperó a mí en la puerta.'], answer: 2, why: 'Con un pronombre tónico como objeto, falta otro antes del verbo.' },
+            { sentence: '—¿Es difícil la jornada? —No, no la es.', ok: false, options: ['—¿Es difícil la jornada? —No, no lo es.', '—¿Es difícil la jornada? —No, no les es.', '—¿Es difícil la jornada? —No, no lo está.'], answer: 0, why: 'El pronombre sustituye una cualidad y es invariable.' },
+          ] },
+        ] },
       ],
     },
     {

@@ -247,6 +247,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno dice dos condiciones reales sobre su propia casa: una costumbre («Si llueve, mi perro…») y una instrucción para un invitado («Si tienes frío, …»).' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mezcla todo lo que sabes.', blocks: [
+          { kind: 'choice', title: 'Cuidar la casa de Lucía', items: [
+            { prompt: 'Si ___ mucho calor, pon el ventilador para Canela.', options: ['hará', 'haga', 'hace'], answer: 2, why: 'La condición es real y posible: después de «si» no hay futuro ni subjuntivo.' },
+            { prompt: 'Si el portero pregunta por mí, ___ que vuelvo el lunes.', options: ['le digas', 'dile', 'decirle'], answer: 1, why: 'Es una instrucción afirmativa a «tú».' },
+            { prompt: 'Si no riegas los helechos, se ___.', options: ['sequen', 'secar', 'van a secar'], answer: 2, why: 'Es la consecuencia futura que se predice.' },
+            { prompt: 'Si quieres ver la tele, ___ usar el mando del cajón.', options: ['puedes', 'puedas', 'podrás que'], answer: 0, why: 'Es un permiso: verbo modal en presente más infinitivo.' },
+            { prompt: '___ vuelva a casa, te cuento el viaje.', options: ['Si', 'Sino', 'Cuando'], answer: 2, why: 'El regreso es seguro y el verbo está en subjuntivo.' },
+            { prompt: 'No sé si el técnico ___ mañana o el jueves.', options: ['venga', 'vendrá', 'viniendo'], answer: 1, why: 'Aquí «si» introduce una duda sobre algo, no una condición.' },
+            { prompt: 'No quiero que lleves a Canela al parque, ___ que la dejes en casa.', options: ['si no', 'sino', 'pero'], answer: 1, why: 'Se corrige la primera idea negada con otra.' },
+            { prompt: 'Si Canela se esconde debajo de la cama, no la ___: saldrá sola.', options: ['saques', 'sacas', 'saca'], answer: 0, why: 'La instrucción es negativa.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Frases largas: mira bien cada parte.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Si la nevera ___ (hacer) ruido, llama al portero.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si la nevera hace ruido, llama al portero'] },
+            { prompt: 'Si tengo una reunión tarde, ___ (llamar, yo) por la mañana.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si tengo una reunión tarde, llamaré por la mañana', 'Si tengo una reunión tarde, voy a llamar por la mañana', 'Si tengo una reunión tarde, llamo por la mañana', 'Si tengo una reunión tarde, yo llamaré por la mañana'] },
+            { prompt: 'Si ___ (salir, tú) por la noche, tienes que cerrar las ventanas del salón.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si sales por la noche, tienes que cerrar las ventanas del salón', 'Si tú sales por la noche, tienes que cerrar las ventanas del salón'] },
+            { prompt: 'Si Canela no quiere la comida nueva, no ___ (insistir, tú) y ponle la de siempre.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si Canela no quiere la comida nueva, no insistas y ponle la de siempre'] },
+            { prompt: 'El cartero trae un paquete; si ___ (ser) grande, puedes dejarlo en la entrada.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El cartero trae un paquete; si es grande, puedes dejarlo en la entrada'] },
+            { prompt: 'Si no ___ (encontrar, tú) la arena de Canela, mira en el armario del baño.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si no encuentras la arena de Canela, mira en el armario del baño', 'Si tú no encuentras la arena de Canela, mira en el armario del baño'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'No todo está mal: piensa antes de corregir.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Si llueve, no hace falta regar el balcón.', ok: true, why: 'Condición en presente y consecuencia en presente.' },
+            { sentence: 'Lucía no sabe si tendrá tiempo de llamar.', ok: true, why: 'Este «si» indica duda, así que admite futuro.' },
+            { sentence: 'Si Raúl podrá, pasará por la tarde.', ok: false, options: ['Si Raúl puede, pasará por la tarde.', 'Si Raúl pueda, pasará por la tarde.', 'Si Raúl pudiendo, pasará por la tarde.'], answer: 0, why: 'La condición real no usa futuro.' },
+            { sentence: 'Si ves una mancha, no la limpias con agua.', ok: false, options: ['Si ves una mancha, no límpiala con agua.', 'Si veas una mancha, no la limpies con agua.', 'Si ves una mancha, no la limpies con agua.'], answer: 2, why: 'La orden es negativa: fíjate en su modo.' },
+            { sentence: 'Si el vuelo se retrasa, te aviso que.', ok: false, options: ['Si el vuelo se retrase, te aviso.', 'Si el vuelo se retrasa, te aviso.', 'Si el vuelo se retrasará, te aviso.'], answer: 1, why: 'Sobra algo al final de la frase.' },
+            { sentence: 'Si vuelva pronto, cenamos juntos.', ok: false, options: ['Si volveré pronto, cenamos juntos.', 'Si vuelva pronto, cenemos juntos.', 'Si vuelvo pronto, cenamos juntos.'], answer: 2, why: 'Después de «si» en una condición posible el modo es siempre el mismo.' },
+          ] },
+        ] },
       ],
     },
     {

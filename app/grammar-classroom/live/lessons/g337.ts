@@ -239,6 +239,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Después de cada frase, tu alumno dice la idea contraria: «La cena es más cara que el desayuno» → «El desayuno es más barato que la cena».' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Lee los números antes de decidir.', blocks: [
+          { kind: 'choice', title: 'Elige: más, menos, tan, que o como', items: [
+            { prompt: 'El hostal cuesta 45 € y el hotel 90 €: el hostal es ___ caro que el hotel.', options: ['más', 'tan', 'menos'], answer: 2, why: 'El primero tiene la mitad de precio.' },
+            { prompt: 'Mi piso mide 70 m² y el tuyo también: mi piso es ___ grande como el tuyo.', options: ['más', 'tan', 'menos'], answer: 1, why: 'Los dos números son iguales.' },
+            { prompt: 'El tren tarda dos horas y el autobús cinco: el autobús es más lento ___ el tren.', options: ['como', 'de', 'que'], answer: 2, why: 'Delante del primer adjetivo está «más».' },
+            { prompt: 'La playa de hoy no es tan tranquila ___ la de ayer.', options: ['como', 'que', 'de'], answer: 0, why: 'La frase empieza la comparación con «tan».' },
+            { prompt: 'Las sillas del comedor son más ___ que el sofá. (incómodas, para sentarse mucho tiempo)', options: ['incómodo', 'incómodas', 'incómodos'], answer: 1, why: 'El adjetivo concuerda con la primera cosa: femenino plural.' },
+            { prompt: 'Julio mide 1,80 y Nuria 1,65: Nuria es menos ___ que Julio.', options: ['baja', 'alto', 'alta'], answer: 2, why: 'Si tiene menos centímetros, tiene menos de la cualidad de la altura. Nuria es mujer.' },
+            { prompt: 'El café de la estación vale 2 € y el del museo 4 €: el del museo es ___ caro que el otro.', options: ['menos', 'más', 'tan'], answer: 1, why: 'El segundo café cuesta el doble.' },
+            { prompt: 'La habitación 20 es tan cómoda ___ la 31.', options: ['que', 'de', 'como'], answer: 2, why: 'Delante del adjetivo está «tan».' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la comparación completa.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'La moto es rápida, pero el avión es ___ que la moto. (rápido, +)', instruction: 'Escribe la frase completa con «más» o «menos».', accept: ['La moto es rápida, pero el avión es más rápido que la moto'] },
+            { prompt: 'Las calles del centro no son ___ anchas como las avenidas. (tan)', instruction: 'Escribe la frase completa.', accept: ['Las calles del centro no son tan anchas como las avenidas'] },
+            { prompt: 'Este mes la luz cuesta 60 € y el agua 25 €: el agua es ___ que la luz. (caro, −)', instruction: 'Escribe la frase completa con «menos».', accept: ['Este mes la luz cuesta 60 € y el agua 25 €: el agua es menos cara que la luz'] },
+            { prompt: 'Lima y Bogotá son grandes, pero para mí Lima es ___ ruidosa que Bogotá. (+)', instruction: 'Escribe la frase completa.', accept: ['Lima y Bogotá son grandes, pero para mí Lima es más ruidosa que Bogotá'] },
+            { prompt: 'Mis dos hermanas miden 1,70: Ana es ___ Eva. (alto, =)', instruction: 'Escribe la frase completa con la comparación de igualdad.', accept: ['Mis dos hermanas miden 1,70: Ana es tan alta como Eva'] },
+            { prompt: 'Las maletas negras pesan 20 kilos y la roja 12: las negras son ___ que la roja. (pesado, +)', instruction: 'Escribe la frase completa.', accept: ['Las maletas negras pesan 20 kilos y la roja 12: las negras son más pesadas que la roja'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Mira la palabra que une las dos partes.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Este apartamento es tan luminoso que el otro.', ok: false, options: ['Este apartamento es tan luminoso como el otro.', 'Este apartamento es tan luminoso de el otro.', 'Este apartamento es tan luminoso y el otro.'], answer: 0, why: 'Con la comparación de igualdad cambia la segunda palabra.' },
+            { sentence: 'El bar es más barato que el restaurante, pero menos tranquilo.', ok: true, why: 'Correcta: «más … que» y «menos» con el adjetivo en masculino.' },
+            { sentence: 'La cocina es menos grande como el salón.', ok: false, options: ['La cocina es menos grande de el salón.', 'La cocina es menos grande que el salón.', 'La cocina es menos grande y el salón.'], answer: 1, why: 'Una diferencia con «menos» pide otra palabra para unir.' },
+            { sentence: 'Los pisos del barrio no son tan caros como los del centro.', ok: true, why: 'Correcta: «tan … como» y adjetivo en masculino plural.' },
+            { sentence: 'Las noches aquí son más frío que los días.', ok: false, options: ['Las noches aquí son más fríos que los días.', 'Las noches aquí son más fría que los días.', 'Las noches aquí son más frías que los días.'], answer: 2, why: 'El adjetivo concuerda con lo primero que se compara.' },
+            { sentence: 'Mi oficina es más pequeño que la tuya.', ok: false, options: ['Mi oficina es más pequeña que la tuya.', 'Mi oficina es más pequeños que la tuya.', 'Mi oficina es más pequeñas que la tuya.'], answer: 0, why: 'Mira el género y el número de «oficina».' },
+          ] },
+        ] },
       ],
     },
     {

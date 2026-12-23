@@ -277,6 +277,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno toma un mensaje informal suyo (real o inventado) y lo sube de registro con dos conectores del día, sin pasar de uno culto por frase.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Precisión antes que adorno.', blocks: [
+          { kind: 'choice', title: 'El conector con su valor exacto', items: [
+            { prompt: 'Memorias: «___ entró el acusado, se hizo un silencio absoluto».', options: ['No más que bien', 'No bien', 'Si bien'], answer: 1, why: 'Hace falta la locución culta de inmediatez temporal.' },
+            { prompt: '«El tribunal, ___ presidido por la jueza Medina, tardó un mes en decidir.»', options: ['empero', 'por ende', 'a la sazón'], answer: 2, why: 'Se sitúa quién ocupaba el cargo en aquel momento, sin oponer ni deducir nada.' },
+            { prompt: '«No conviene precipitarse, ___ cuando hay un menor implicado.»', options: ['máxime', 'mas', 'toda vez'], answer: 0, why: 'Se refuerza lo dicho con la circunstancia más grave.' },
+            { prompt: '«Quiso absolverlo; ___ las pruebas no lo permitían.»', options: ['por ende', 'mas', 'amén de'], answer: 1, why: 'Hay oposición entre el deseo y la realidad, en registro literario.' },
+            { prompt: '«___ pianista y juez, Federico era un cocinero excelente.»', options: ['So pena de', 'Máxime', 'Amén de'], answer: 2, why: 'Se suma una cualidad a las ya mencionadas.' },
+            { prompt: '«Lo aceptó, ___ por cortesía.» (Aunque solo fuera por eso.)', options: ['siquiera fuese', 'a fuer de que', 'no bien'], answer: 0, why: 'Valor concesivo mínimo, con subjuntivo.' },
+            { prompt: '«___ sincero, reconoceré que me equivoqué en aquel caso.»', options: ['A mayor abundamiento', 'A fuer de', 'A la sazón'], answer: 1, why: 'La locución culta significa «precisamente porque soy así» y lleva detrás un adjetivo.' },
+            { prompt: 'Correo a una amiga: «No fui a la cena ___ estaba agotada».', options: ['toda vez que', 'habida cuenta de que', 'porque'], answer: 2, why: 'En un mensaje personal, la causa se expresa sin solemnidad.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Cuidado con la forma fija.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: '___ (locución causal con «cuenta») que no quedan plazas, se cierra la inscripción al homenaje.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Habida cuenta de que no quedan plazas, se cierra la inscripción al homenaje'] },
+            { prompt: 'La prueba era endeble y, ___ (conector de consecuencia con «ende»), el fiscal retiró la acusación.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La prueba era endeble y, por ende, el fiscal retiró la acusación'] },
+            { prompt: 'Sea como ___ (ser, futuro de subjuntivo en la fórmula fija), las memorias se publicarán en primavera.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Sea como fuere, las memorias se publicarán en primavera'] },
+            { prompt: 'Dicho ___ (relativo neutro con artículo), no pienso cambiar ni una línea del capítulo séptimo.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Dicho lo cual, no pienso cambiar ni una línea del capítulo séptimo'] },
+            { prompt: 'Deberá presentar el recibo antes del viernes, so ___ (sustantivo de la locución) de perder la reserva que hizo en enero.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Deberá presentar el recibo antes del viernes, so pena de perder la reserva que hizo en enero'] },
+            { prompt: 'No bien ___ (publicarse, indefinido) el primer tomo, los antiguos colegas de Federico empezaron a llamarlo.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No bien se publicó el primer tomo, los antiguos colegas de Federico empezaron a llamarlo'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Raro no significa mejor.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Toda vez que el plazo ha vencido, no se admitirán nuevas alegaciones.', ok: true, why: 'Valor causal propio del registro administrativo, con indicativo.' },
+            { sentence: 'El libro es ameno; con todo, algunos capítulos resultan demasiado largos.', ok: true, why: 'Introduce una objeción tras un elogio, con la puntuación adecuada.' },
+            { sentence: 'Toda vez que visito Ribalta, como en la misma taberna.', ok: false, options: ['Máxime que visito Ribalta, como en la misma taberna.', 'Cada vez que visito Ribalta, como en la misma taberna.', 'Habida cuenta que visito Ribalta, como en la misma taberna.'], answer: 1, why: 'La frase habla de repetición en el tiempo, y la locución escrita es causal.' },
+            { sentence: 'Actualmente, el autor no dijo nada falso en ese capítulo. (Quiere decir «en realidad».)', ok: false, options: ['Eventualmente, el autor no dijo nada falso en ese capítulo.', 'A la sazón, el autor no dijo nada falso en ese capítulo.', 'En realidad, el autor no dijo nada falso en ese capítulo.'], answer: 2, why: 'El adverbio usado se refiere al tiempo presente: es un falso amigo.' },
+            { sentence: 'La editorial pide recortes; empero, sin embargo, el autor se niega.', ok: false, options: ['La editorial pide recortes; sin embargo, el autor se niega.', 'La editorial pide recortes; empero sin embargo el autor se niega.', 'La editorial pide recortes; por ende, el autor se niega.'], answer: 0, why: 'Se han juntado dos conectores que dicen lo mismo.' },
+            { sentence: 'Asistieron más que cien personas a la presentación.', ok: false, options: ['Asistieron mas que cien personas a la presentación.', 'Asistieron más de cien personas a la presentación.', 'Asistieron empero cien personas a la presentación.'], answer: 1, why: 'Ante una cantidad numérica en una frase afirmativa, la comparación usa otra partícula.' },
+          ] },
+        ] },
       ],
     },
     {

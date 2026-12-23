@@ -258,6 +258,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno explica en voz alta un término técnico de su campo con tres conectores de funciones distintas: uno que explique («dicho de otro modo»), uno que rectifique («mejor dicho») y uno que cierre («en definitiva»).' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Explicas, corriges, relativizas o resumes?', blocks: [
+          { kind: 'choice', title: 'El conector exacto · The exact connector', items: [
+            { prompt: 'El riego por goteo es obligatorio en los parques, ___, en todas las zonas verdes públicas.', options: ['es decir', 'mejor dicho', 'en fin'], answer: 0, why: 'Se aclara con otras palabras la idea anterior.', en: 'Drip irrigation is compulsory in parks, that is, in all public green spaces.' },
+            { prompt: 'La reunión es el martes. ___, el miércoles: me he equivocado de día.', options: ['Es decir', 'En suma', 'Mejor dicho'], answer: 2, why: 'Se sustituye una información errónea.', en: 'The meeting is on Tuesday. Or rather, Wednesday: I got the day wrong.' },
+            { prompt: 'El coste es alto, la obra es larga y el beneficio tarda. ___, habrá que explicarlo muy bien.', options: ['Esto es', 'En definitiva', 'Mejor dicho'], answer: 1, why: 'Recoge todo lo anterior como conclusión.', en: 'The cost is high, the work is long and the benefit slow. In short, we’ll have to explain it very well.' },
+            { prompt: 'No sé si la sequía terminará en otoño. ___, hay que arreglar las fugas.', options: ['A saber', 'O sea', 'En cualquier caso'], answer: 2, why: 'Se deja de lado la duda: lo que sigue vale igualmente.', en: 'I don’t know whether the drought will end in autumn. In any case, the leaks must be fixed.' },
+            { prompt: 'El plan contempla tres medidas, ___: reparar tuberías, regar de noche y reutilizar aguas.', options: ['a saber', 'en fin', 'más bien'], answer: 0, why: 'Anuncia una enumeración completa.', en: 'The plan has three measures, namely: repairing pipes, watering at night and reusing water.' },
+            { prompt: 'No es una multa, ___ una advertencia por escrito.', options: ['es decir', 'o sea que', 'sino más bien'], answer: 2, why: 'Niega un término y propone otro ajustado.', en: 'It isn’t a fine, but rather a written warning.' },
+            { prompt: 'Cerramos las piscinas, subimos la tarifa y prohibimos lavar coches: ___, nadie está contento.', options: ['esto es', 'total, que', 'a saber'], answer: 1, why: 'Cierre coloquial para dar la consecuencia.', en: 'We close the pools, raise the tariff and ban car washing: in short, nobody’s happy.' },
+            { prompt: 'Nadie tiene la culpa de que no llueva; ___, es el clima.', options: ['mejor dicho', 'al fin y al cabo', 'a saber'], answer: 1, why: 'Justifica lo anterior apelando a algo que todos saben.', en: 'Nobody is to blame for the lack of rain; after all, it’s the climate.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Puntúa y elige el conector por su función.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'La restricción es temporal; ___ (conector explicativo, dos palabras), se levantará cuando ___ (subir) el embalse.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La restricción es temporal; es decir, se levantará cuando suba el embalse', 'La restricción es temporal; esto es, se levantará cuando suba el embalse', 'La restricción es temporal; o sea, se levantará cuando suba el embalse'] },
+            { prompt: 'Vendrán tres técnicos, ___ (conector para corregirte), cuatro, porque Héctor ___ (apuntarse) a última hora.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Vendrán tres técnicos, mejor dicho, cuatro, porque Héctor se ha apuntado a última hora', 'Vendrán tres técnicos, mejor dicho, cuatro, porque Héctor se apuntó a última hora', 'Vendrán tres técnicos, o mejor, cuatro, porque Héctor se ha apuntado a última hora', 'Vendrán tres técnicos, o mejor, cuatro, porque Héctor se apuntó a última hora'] },
+            { prompt: 'Puede que las obras ___ (retrasarse); ___ (conector: da igual, empieza por «en cualquier»), la red se renovará este año.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Puede que las obras se retrasen; en cualquier caso, la red se renovará este año'] },
+            { prompt: 'Ha habido fugas, robos de agua y riegos ilegales. ___ (conector de resumen, «en» + sustantivo femenino de «sumar»), ___ (haber, impersonal) un problema de control.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Ha habido fugas, robos de agua y riegos ilegales. En suma, hay un problema de control', 'Ha habido fugas, robos de agua y riegos ilegales. En suma, ha habido un problema de control'] },
+            { prompt: 'El ayuntamiento pide colaboración, ___ (conector: en otras palabras, «dicho de») modo: que cada casa ___ (gastar) menos.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El ayuntamiento pide colaboración, dicho de otro modo: que cada casa gaste menos'] },
+            { prompt: 'No es que no nos ___ (importar) el plan, sino ___ (dos palabras para afinar) que no lo entendemos.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No es que no nos importe el plan, sino más bien que no lo entendemos'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Revisa la función y la puntuación.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'El embalse está al treinta por ciento, o sea que no habrá fuentes este verano.', ok: true, why: 'Correcta: el nexo introduce una consecuencia en habla informal.' },
+            { sentence: 'La medida empieza en junio, mejor dicho: en todo el mes de verano.', ok: false, options: ['La medida empieza en junio, en suma: al principio del verano.', 'La medida empieza en junio, a saber: al principio del verano.', 'La medida empieza en junio, es decir, al principio del verano.'], answer: 2, why: 'Aquí se aclara una información, no se rectifica.' },
+            { sentence: 'Hemos hablado con los bares. Es decir, los bares no han contestado todavía.', ok: false, options: ['Hemos llamado a los bares. En cualquier caso, aún no han contestado.', 'Hemos llamado a los bares. A saber, aún no han contestado.', 'Hemos llamado a los bares. Esto es, aún no han contestado.'], answer: 0, why: 'La segunda frase no explica la primera: añade algo al margen.' },
+            { sentence: 'Hay dos excepciones, a saber: las residencias y las escuelas.', ok: true, why: 'Correcta: la enumeración lleva coma antes y dos puntos detrás.' },
+            { sentence: 'El plan ahorra agua, en suma, reduce la factura de cada casa.', ok: false, options: ['El plan ahorra agua, mejor dicho, reduce la factura de cada casa.', 'El plan ahorra agua, a saber, reduce la factura de cada casa.', 'El plan ahorra agua; es decir, reduce la factura de cada casa.'], answer: 2, why: 'La segunda parte solo aclara la primera: no recoge varias ideas ni corrige un dato.' },
+            { sentence: 'Fue un invierno seco, o sea, o sea, un desastre, o sea.', ok: false, options: ['Fue un invierno seco, mejor dicho, un desastre o sea.', 'Fue un invierno seco, es decir, un desastre.', 'Fue un invierno seco, en fin que un desastre.'], answer: 1, why: 'En un texto cuidado se evita la muletilla y se usa un conector preciso una sola vez.' },
+          ] },
+        ] },
       ],
     },
     {

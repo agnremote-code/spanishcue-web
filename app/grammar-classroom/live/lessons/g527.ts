@@ -271,6 +271,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno elige una noticia real y reescribe su titular con otro molde (participio, nominal o cita) sin cambiar los hechos.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'El verbo cuenta lo que pasó.', blocks: [
+          { kind: 'choice', title: 'Atribuir y precisar', items: [
+            { prompt: 'El portavoz, sin que nadie lo acusara, da un horario. Verbo neutro: «Montero ___ que habrá servicio desde las seis».', options: ['confesó', 'explicó', 'alegó'], answer: 1, why: 'No hay culpa ni defensa: solo se aclara un dato.' },
+            { prompt: 'Titular sobre una firma de ayer: «Empresa y comité ___ un preacuerdo».', options: ['firman', 'firmarán de', 'habrían firmado'], answer: 0, why: 'En los titulares, lo recién ocurrido se cuenta en un tiempo que lo acerca al lector.' },
+            { prompt: '«El 40 % de ayer frente al 30 % de hoy supone una caída de diez ___.»', options: ['por ciento', 'por cientos', 'puntos porcentuales'], answer: 2, why: 'Se restan dos porcentajes, y eso no es lo mismo que un tanto por ciento de descenso.' },
+            { prompt: '«El acusado, ___ autor del sabotaje, declaró ayer ante el juez.»', options: ['supuestísimo', 'presunto', 'presumible'], answer: 2, why: 'Es el adjetivo que se usa cuando hay una imputación y todavía no hay sentencia.' },
+            { prompt: '«La norma que la empresa ___ es la de descanso obligatorio.»', options: ['infringió', 'infligió', 'inflingió'], answer: 0, why: 'Se habla de quebrantar una regla, no de causar un daño.' },
+            { prompt: '«El gerente ___ tras la huelga.»', options: ['fue dimitido', 'dimitió', 'se dimitió'], answer: 1, why: 'Este verbo no admite en la norma culta que alguien «lo» haga a otra persona, ni pronombre reflexivo.' },
+            { prompt: '«___ este diario, la consejería negociará un segundo año.»', options: ['Como ha podido saber de', 'Según de', 'Según ha podido saber'], answer: 2, why: 'Es la fórmula habitual para una información obtenida por el propio medio.' },
+            { prompt: '«Pararon ___ 300 autobuses: en concreto, 297.»', options: ['casi', 'más de', 'exactamente'], answer: 0, why: 'La cifra exacta se queda un poco por debajo de la redonda.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Cifras y puntuación, al detalle.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'La consejera ___ (asegurar, indefinido) ayer que el servicio se restablecerá «antes del fin de semana».', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La consejera aseguró ayer que el servicio se restablecerá antes del fin de semana', 'La consejera aseguró ayer que el servicio se restablecería antes del fin de semana'] },
+            { prompt: 'Según el comité, la subida pactada ___ (ser, presente) del 3 %, aunque la empresa todavía no ___ (confirmar, pretérito perfecto) la cifra.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Según el comité, la subida pactada es del 3 %, aunque la empresa todavía no ha confirmado la cifra', 'Según el comité, la subida pactada es del 3 %, aunque la empresa no ha confirmado todavía la cifra'] },
+            { prompt: 'El portavoz ___ (reconocer, indefinido) que el comité ___ (haber, imperfecto: aceptar) antes una cifra más baja.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El portavoz reconoció que el comité había aceptado antes una cifra más baja'] },
+            { prompt: 'Los conductores, que ___ (llevar, imperfecto) tres semanas en huelga, ___ (volver, futuro) al trabajo el lunes.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Los conductores, que llevaban tres semanas en huelga, volverán al trabajo el lunes'] },
+            { prompt: 'La huelga ___ (afectar, indefinido) a cerca de 72 000 viajeros, según ___ (artículo + nota) difundida por la empresa.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La huelga afectó a cerca de 72 000 viajeros, según la nota difundida por la empresa', 'La huelga afectó a cerca de 72 000 viajeros, según una nota difundida por la empresa'] },
+            { prompt: 'En un comunicado, la empresa ___ (negar, presente) que ___ (haber, pretérito perfecto de subjuntivo: incumplir) los servicios mínimos.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['En un comunicado, la empresa niega que haya incumplido los servicios mínimos'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Cada dato con su fuente.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Aprobada la nueva línea nocturna de autobús', ok: true, why: 'Titular de participio: concuerda con «línea» y va sin punto final.' },
+            { sentence: 'Fuentes del departamento de Transportes confirmaron a este diario la reunión del jueves.', ok: true, why: 'La fuente queda identificada y el verbo afirma un hecho comprobado.' },
+            { sentence: 'El comité detenta el derecho legítimo a convocar una asamblea.', ok: false, options: ['El comité detenta legítimamente el derecho a convocar una asamblea.', 'El comité tiene derecho a convocar una asamblea.', 'El comité detiene el derecho a convocar una asamblea.'], answer: 1, why: 'El verbo usado significa ejercer algo de forma ilegítima, lo que contradice la idea.' },
+            { sentence: 'La empresa dimitió al jefe de cocheras.', ok: false, options: ['La empresa se dimitió del jefe de cocheras.', 'La empresa hizo dimitido al jefe de cocheras.', 'La empresa destituyó al jefe de cocheras.'], answer: 2, why: 'El verbo original no admite complemento directo de persona en la norma culta.' },
+            { sentence: 'Por último, señalar que habrá autobuses de refuerzo.', ok: false, options: ['Por último, cabe señalar que habrá autobuses de refuerzo.', 'Por último, señalando que habrá autobuses de refuerzo.', 'Por último, de señalar que habrá autobuses de refuerzo.'], answer: 0, why: 'Una oración principal no puede tener como único verbo un infinitivo.' },
+            { sentence: 'Pérez dice: que no habrá más recortes.', ok: false, options: ['Pérez dice; que no habrá más recortes.', 'Pérez: «No habrá más recortes»', 'Pérez dice que: no habrá más recortes.'], answer: 1, why: 'Se mezclan el estilo indirecto y los dos puntos: en un titular, las palabras se citan de otra manera.' },
+          ] },
+        ] },
       ],
     },
     {

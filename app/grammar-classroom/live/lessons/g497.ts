@@ -264,6 +264,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno escribe en la pizarra tres frases sobre su ciudad: una con aposición, una con un conector en medio y una con un dato entre paréntesis. Tú solo señalas si sobra o falta alguna coma; tu alumno la corrige.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Cada signo tiene un porqué.', blocks: [
+          { kind: 'choice', title: '¿Qué signo va en el hueco?', items: [
+            { prompt: '«Marta___ ¿puedes enviar el cartel a los clubes?» ¿Qué va en el hueco?', options: ['coma', 'punto y coma', 'nada'], answer: 0, why: 'Se llama a una persona al principio del mensaje y su nombre queda separado con la pausa más ligera.' },
+            { prompt: '«Queríamos ampliar el horario___ sin embargo, no hay presupuesto.»', options: ['nada', 'raya', 'punto y coma'], answer: 2, why: 'Delante de este conector, entre dos oraciones completas, hace falta una pausa fuerte.' },
+            { prompt: '«El taller de los jueves___ que dura dos horas, es gratuito.»', options: ['coma', 'nada', 'dos puntos'], answer: 0, why: 'La información añadida tiene que abrirse con el mismo signo con el que se cierra.' },
+            { prompt: '«Trajeron libros, revistas, mapas___ etc.»', options: ['puntos suspensivos', 'coma', 'nada'], answer: 1, why: 'La abreviatura que cierra una serie va precedida por el mismo signo que separa sus elementos.' },
+            { prompt: '«Los socios más antiguos de Valdeolmos___ votaron el nuevo reglamento.»', options: ['nada', 'coma', 'dos puntos'], answer: 0, why: 'Entre el sujeto y su verbo no se separa, aunque el sujeto sea largo.' },
+            { prompt: '«Necesitamos tres cosas___ sillas, carteles y café.»', options: ['nada', 'punto', 'dos puntos'], answer: 2, why: 'Se anuncia una enumeración que viene a continuación.' },
+            { prompt: '«La feria (celebrada en mayo)___ reunió a mil personas.»', options: ['coma', 'nada', 'punto y coma'], answer: 1, why: 'El sujeto ya lleva su aclaración marcada y después viene directamente el verbo.' },
+            { prompt: '«Clara organiza la tertulia, que es en mayo___ Hugo, el club juvenil.»', options: ['coma', 'nada', 'punto y coma'], answer: 2, why: 'Se separan dos oraciones paralelas, con el verbo omitido, que ya tienen comas dentro.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase completa con todos sus signos.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: '___, confírmanos la sala antes del viernes, por favor. (nombre: Daniel; vocativo)', instruction: 'Escribe la frase completa; escribe también los signos (la corrección compara las palabras).', accept: ['Daniel, confírmanos la sala antes del viernes, por favor.'] },
+            { prompt: 'El centro cierra en agosto; ___, los clubes continúan en la biblioteca central. (conector de oposición)', instruction: 'Escribe la frase completa; escribe también los signos (la corrección compara las palabras).', accept: ['El centro cierra en agosto; sin embargo, los clubes continúan en la biblioteca central.', 'El centro cierra en agosto; no obstante, los clubes continúan en la biblioteca central.'] },
+            { prompt: 'Marta Ruiz, ___, prepara la lista de lecturas. (aposición: la bibliotecaria del barrio)', instruction: 'Escribe la frase completa; escribe también los signos (la corrección compara las palabras).', accept: ['Marta Ruiz, la bibliotecaria del barrio, prepara la lista de lecturas.'] },
+            { prompt: 'Los clubes se reúnen cada quince días, ___, dos veces al mes. (conector para reformular)', instruction: 'Escribe la frase completa; escribe también los signos (la corrección compara las palabras).', accept: ['Los clubes se reúnen cada quince días, es decir, dos veces al mes.', 'Los clubes se reúnen cada quince días, o sea, dos veces al mes.', 'Los clubes se reúnen cada quince días, esto es, dos veces al mes.'] },
+            { prompt: 'Hay tres grupos (___) y todos tienen lista de espera. (dato: niños, adultos y mayores)', instruction: 'Escribe la frase completa; escribe también los signos (la corrección compara las palabras).', accept: ['Hay tres grupos (niños, adultos y mayores) y todos tienen lista de espera.'] },
+            { prompt: 'No queremos cerrar el taller de poesía; ___, queremos ampliarlo. (conector que corrige lo negado)', instruction: 'Escribe la frase completa; escribe también los signos (la corrección compara las palabras).', accept: ['No queremos cerrar el taller de poesía; al contrario, queremos ampliarlo.', 'No queremos cerrar el taller de poesía; por el contrario, queremos ampliarlo.', 'No queremos cerrar el taller de poesía; antes bien, queremos ampliarlo.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Dos están bien puntuadas.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Los lunes, miércoles y viernes hay lectura en voz alta.', ok: true, why: 'En una serie, delante de «y» no va ningún signo: correcta.' },
+            { sentence: 'La nueva sala, que da al patio, se abrirá en marzo.', ok: true, why: 'El dato extra queda entre un par de comas: correcta.' },
+            { sentence: 'Los socios nuevos —casi todos jubilados, llegaron en abril.', ok: false, options: ['Los socios nuevos —casi todos jubilados— llegaron en abril.', 'Los socios nuevos, casi todos jubilados— llegaron en abril.', 'Los socios nuevos —casi todos jubilados llegaron en abril.'], answer: 0, why: 'El signo que abre un inciso debe ser el mismo que lo cierra.' },
+            { sentence: 'El club juvenil (el más animado, se reúne los viernes.', ok: false, options: ['El club juvenil (el más animado, se reúne los viernes).', 'El club juvenil (el más animado) se reúne los viernes.', 'El club juvenil el más animado) se reúne los viernes.'], answer: 1, why: 'Este signo siempre se usa por parejas y encierra solo la aclaración.' },
+            { sentence: 'Queremos abrir los domingos, pero sin embargo, no tenemos personal.', ok: false, options: ['Queremos abrir los domingos; sin embargo, no tenemos personal.', 'Queremos abrir los domingos, sin embargo pero, no tenemos personal.', 'Queremos abrir los domingos pero, sin embargo no tenemos personal.'], answer: 0, why: 'No se juntan dos conectores de oposición; con uno solo basta.' },
+            { sentence: 'Habrá café, pastas, refrescos y etc.', ok: false, options: ['Habrá café, pastas, refrescos y, etc.', 'Habrá café, pastas, refrescos y etcétera...', 'Habrá café, pastas, refrescos, etc.'], answer: 2, why: 'La abreviatura ya incluye la idea de añadir: no lleva conjunción.' },
+          ] },
+        ] },
       ],
     },
     {

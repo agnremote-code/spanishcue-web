@@ -241,6 +241,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno elige una frase de un contrato o de un aviso real y la dice en voz alta en lenguaje claro. Tú, como jurista, compruebas si obliga exactamente a lo mismo.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Busca primero quién hace qué.', blocks: [
+          { kind: 'choice', title: 'El esqueleto y sus condiciones', items: [
+            { prompt: '«Los solicitantes que no ___ la documentación a tiempo perderán la ayuda.»', options: ['entregan de', 'hayan entregado', 'entregarían'], answer: 1, why: 'La relativa habla de personas aún no identificadas y de un hecho anterior al resultado.' },
+            { prompt: '«___ presentado alegaciones el interesado, se archivó el expediente.»', options: ['No habiendo', 'Sin habiendo', 'No habido'], answer: 0, why: 'Gerundio compuesto de causa con sujeto propio: se niega con la partícula que va delante del verbo.' },
+            { prompt: '«La ayuda se concederá, ___ lo dispuesto en la base quinta.»', options: ['a los efectos', 'en su caso', 'de conformidad con'], answer: 2, why: 'Hace falta la fórmula que presenta una norma como fundamento.' },
+            { prompt: '«Se le impondrá una multa, ___ de que además tenga que reparar el daño.»', options: ['sin perjuicio', 'a tenor', 'en virtud'], answer: 0, why: 'Las dos consecuencias pueden acumularse: la fórmula deja a salvo la segunda.' },
+            { prompt: '«La subvención no se abonará, salvo que el solicitante ___ estar al corriente de pago.»', options: ['acredita de', 'acredite', 'acreditará'], answer: 1, why: 'La excepción depende de un hecho futuro y todavía no comprobado.' },
+            { prompt: 'Una carta clara dice «puede renunciar a la ayuda»; el original decía «deberá renunciar». La versión clara ___.', options: ['conserva la obligación', 'amplía el plazo', 'convierte una obligación en una opción'], answer: 2, why: 'Compara lo que permite cada verbo modal.' },
+            { prompt: '«Examinadas las solicitudes, la comisión ___ la lista definitiva.»', options: ['aprobando de', 'aprobado', 'aprobó'], answer: 2, why: 'Falta el verbo principal conjugado de toda la frase.' },
+            { prompt: '«Quienes ___ obtenido la ayuda el año anterior no podrán solicitarla de nuevo.»', options: ['hubieren', 'habrán de', 'habiendo'], answer: 0, why: 'El pasaje imita un texto legal antiguo: busca el futuro de subjuntivo del auxiliar.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Cada condición cuenta.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Si la documentación ___ (estar, presente) incompleta, el interesado ___ (deber, futuro) subsanarla en el plazo de diez días hábiles.', instruction: 'Escribe la frase completa sin cambiar el sentido jurídico.', accept: ['Si la documentación está incompleta, el interesado deberá subsanarla en el plazo de diez días hábiles'] },
+            { prompt: 'Orden de 3 de marzo por ___ (la + que) se ___ (regular, presente) las ayudas para la rehabilitación de fachadas.', instruction: 'Escribe la frase completa sin cambiar el sentido jurídico.', accept: ['Orden de 3 de marzo por la que se regulan las ayudas para la rehabilitación de fachadas'] },
+            { prompt: 'El solicitante que ___ (español actual de «falseare») algún dato perderá la ayuda, sin perjuicio de las sanciones que, en su caso, ___ (corresponder).', instruction: 'Escribe la frase completa sin cambiar el sentido jurídico.', accept: ['El solicitante que falsee algún dato perderá la ayuda, sin perjuicio de las sanciones que, en su caso, correspondan', 'El solicitante que falsee algún dato perderá la ayuda, sin perjuicio de las sanciones que, en su caso, correspondieran'] },
+            { prompt: '___ (haber, gerundio compuesto: transcurrir) el plazo sin respuesta, se entenderá que el interesado desiste de su solicitud.', instruction: 'Escribe la frase completa sin cambiar el sentido jurídico.', accept: ['Habiendo transcurrido el plazo sin respuesta, se entenderá que el interesado desiste de su solicitud'] },
+            { prompt: 'Salvo que ___ (demostrar, usted, presente) que vive en el edificio, no podrá solicitar la ayuda para arreglar la fachada.', instruction: 'Escribe la frase completa sin cambiar el sentido jurídico.', accept: ['Salvo que demuestre que vive en el edificio, no podrá solicitar la ayuda para arreglar la fachada', 'Salvo que usted demuestre que vive en el edificio, no podrá solicitar la ayuda para arreglar la fachada'] },
+            { prompt: 'La comisión revisó los expedientes en junio y ___ (se + publicar, indefinido) los resultados en septiembre.', instruction: 'Escribe la frase completa sin cambiar el sentido jurídico.', accept: ['La comisión revisó los expedientes en junio y se publicaron los resultados en septiembre', 'La comisión revisó los expedientes en junio y los resultados se publicaron en septiembre'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Claro, pero igual de exacto.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'A los efectos de estas bases, se considera vecino a quien esté empadronado en Monteluz.', ok: true, why: 'La fórmula delimita para qué vale la definición y el subjuntivo es correcto en la relativa eventual.' },
+            { sentence: 'No habiendo recibido respuesta del interesado, el Ayuntamiento archivó la solicitud.', ok: true, why: 'Gerundio compuesto de anterioridad y causa, referido correctamente al sujeto.' },
+            { sentence: 'Decreto modificando el horario de las terrazas.', ok: false, options: ['Decreto modificado el horario de las terrazas.', 'Decreto por el que se modifica el horario de las terrazas.', 'Decreto, modificando, el horario de las terrazas.'], answer: 1, why: 'El gerundio no puede complementar a un sustantivo como si fuera un adjetivo.' },
+            { sentence: 'El técnico visitó la obra en abril, emitiendo el informe en julio.', ok: false, options: ['El técnico visitó la obra en abril, habiendo emitido el informe en julio.', 'El técnico visitó la obra en abril, siendo emitido el informe en julio.', 'El técnico visitó la obra en abril y emitió el informe en julio.'], answer: 2, why: 'Entre las dos acciones pasan meses: no son simultáneas.' },
+            { sentence: 'Los interesados deberán de abonar la tasa antes de recoger el permiso.', ok: false, options: ['Los interesados deberán abonar la tasa antes de recoger el permiso.', 'Los interesados deberán a abonar la tasa antes de recoger el permiso.', 'Los interesados deberán de que abonar la tasa antes de recoger el permiso.'], answer: 0, why: 'Para una obligación, la norma recomienda la perífrasis sin preposición.' },
+            { sentence: 'Revisada la solicitud, se notificará al titular de la misma el resultado.', ok: false, options: ['Revisada la solicitud, se notificará al titular de lo mismo el resultado.', 'Revisada la solicitud, se notificará el resultado a su titular.', 'Revisada la solicitud, se notificará al titular de dicha misma el resultado.'], answer: 1, why: 'La expresión con «mismo» hace de simple pronombre o posesivo, un uso desaconsejado.' },
+          ] },
+        ] },
       ],
     },
     {

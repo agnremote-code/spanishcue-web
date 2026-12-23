@@ -290,6 +290,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno cuenta la anécdota de Nuria en el metro con sus palabras, en tercera persona («Resulta que Nuria…»), y tú reaccionas dos veces.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Escena, hecho o antes?', blocks: [
+          { kind: 'choice', title: 'Escena, hechos y marcadores', items: [
+            { prompt: 'Anoche estábamos cenando tranquilos y, ___, se fue la luz en todo el edificio.', options: ['mientras', 'de repente', 'al principio'], answer: 1, why: 'Es algo inesperado que corta la escena.' },
+            { prompt: 'Cuando abrí la maleta, me di cuenta de que ___ los zapatos en casa.', options: ['había dejado', 'dejaba', 'dejaré'], answer: 0, why: 'La acción es anterior a abrir la maleta.' },
+            { prompt: '___ Irene se casaba en Valencia, en Madrid caía un aguacero tremendo.', options: ['De pronto', 'Por fin', 'Mientras'], answer: 2, why: 'Introduce una escena simultánea con imperfecto.' },
+            { prompt: 'Marcos: «Y la tarta se cayó al suelo delante de los novios». Clara: «___»', options: ['¡Qué barbaridad!', '¡Menos mal!', '¿Sabes qué?'], answer: 0, why: 'Es una reacción ante un desastre.' },
+            { prompt: 'Al principio nadie me creía; ___, les enseñé la foto y se callaron.', options: ['resulta que', 'mientras', 'al rato'], answer: 2, why: 'Pasó un poco de tiempo antes del siguiente hecho.' },
+            { prompt: 'El sábado ___ esperando el taxi media hora y después nos fuimos en metro.', options: ['estábamos', 'estuvimos', 'habíamos'], answer: 1, why: 'Es un periodo cerrado, con duración.' },
+            { prompt: 'Perdí el primer tren. ___ que la boda empezaba a las doce y cogí el siguiente.', options: ['De repente', 'A que no sabes', 'Menos mal'], answer: 2, why: 'Introduce algo que salvó la situación.' },
+            { prompt: '___ una vez, en mi primer trabajo, me quedé encerrada en el archivo.', options: ['Resulta que', 'Total que', 'Al final'], answer: 0, why: 'Sirve para abrir una anécdota.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Cuenta la historia con sus tiempos.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Justo cuando yo ___ (salir, imperfecto) de la ducha, ___ (sonar) el timbre.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Justo cuando yo salía de la ducha, sonó el timbre.', 'Justo cuando salía de la ducha, sonó el timbre.'] },
+            { prompt: 'Cuando llegamos al restaurante, ya ___ (cerrar) la cocina y solo ___ (quedar) pan.', instruction: 'Usa pluscuamperfecto e imperfecto.', accept: ['Cuando llegamos al restaurante, ya habían cerrado la cocina y solo quedaba pan.'] },
+            { prompt: 'Mientras la vecina me ___ (explicar) el problema, yo ___ (buscar) las llaves.', instruction: 'Dos acciones en marcha a la vez.', accept: ['Mientras la vecina me explicaba el problema, yo buscaba las llaves.', 'Mientras la vecina me explicaba el problema, yo estaba buscando las llaves.', 'Mientras la vecina me estaba explicando el problema, yo buscaba las llaves.', 'Mientras la vecina me explicaba el problema, buscaba las llaves.'] },
+            { prompt: 'Al principio pensé que era una broma, pero luego ___ (ver) que mi jefe ___ (venir) en pijama.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Al principio pensé que era una broma, pero luego vi que mi jefe había venido en pijama.', 'Al principio pensé que era una broma, pero luego vi que mi jefe venía en pijama.'] },
+            { prompt: 'Estuvimos dos horas en el aeropuerto y ___ (con «fin»), a las once, ___ (salir) el avión.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Estuvimos dos horas en el aeropuerto y por fin, a las once, salió el avión.'] },
+            { prompt: 'El portero me dijo que ___ (él, ver) un gato en mi balcón, ___ (con «total») que subí corriendo.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El portero me dijo que había visto un gato en mi balcón, total que subí corriendo.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Tiempos y marcadores.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Resulta que me había equivocado de fecha y la reserva era para junio.', ok: true, why: 'Correcto: el error es anterior al descubrimiento.' },
+            { sentence: 'Mientras preparé la cena, mi hijo pintó la pared.', ok: false, options: ['Mientras había preparado la cena, mi hijo pintó la pared.', 'Mientras preparo la cena, mi hijo pintaba la pared.', 'Mientras preparaba la cena, mi hijo pintó la pared.'], answer: 2, why: 'La acción de fondo pide la forma de escena.' },
+            { sentence: 'De pronto, un perro entraba en la iglesia.', ok: false, options: ['De pronto, un perro estaba entrando en la iglesia cada vez.', 'De pronto, un perro entró en la iglesia.', 'De pronto, un perro había entraba en la iglesia.'], answer: 1, why: 'Un suceso repentino es un hecho, no una descripción.' },
+            { sentence: 'Total, que al final nos quedamos a dormir allí.', ok: true, why: 'Correcto: fórmula para cerrar la historia.' },
+            { sentence: 'Cuando me desperté, mi compañera ya se fue a la oficina.', ok: false, options: ['Cuando me desperté, mi compañera ya se había ido a la oficina.', 'Cuando me desperté, mi compañera ya se iba ido a la oficina.', 'Cuando me desperté, mi compañera ya se fuera a la oficina.'], answer: 0, why: 'La salida ocurrió antes de otro momento pasado.' },
+            { sentence: 'Estuvimos caminando por el parque cuando empezó la tormenta.', ok: false, options: ['Habremos caminado por el parque cuando empezó la tormenta.', 'Estuvimos caminado por el parque cuando empezó la tormenta.', 'Estábamos caminando por el parque cuando empezó la tormenta.'], answer: 2, why: 'La acción interrumpida necesita el auxiliar en la forma de escena.' },
+          ] },
+        ] },
       ],
     },
     {

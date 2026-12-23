@@ -241,6 +241,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno cuenta tres regalos reales de su vida con dos pronombres: «¿Mi reloj? Me lo regaló mi padre».' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Persona, cosa y verbo.', blocks: [
+          { kind: 'choice', title: 'Regalos, préstamos y recados', items: [
+            { prompt: '¿La receta del arroz? Mi suegra ___ explicó por teléfono.', options: ['me lo', 'me la', 'la me'], answer: 1, why: 'Primero la persona (a mí) y después la cosa, que aquí es femenina y singular.' },
+            { prompt: 'Tus gafas de sol están en mi coche. Mañana ___ llevo.', options: ['te las', 'te los', 'las te'], answer: 0, why: 'La persona va primero; la segunda palabra concuerda con «gafas».' },
+            { prompt: 'El señor Vega quiere el contrato. Ahora mismo ___ mando.', options: ['le lo', 'se la', 'se lo'], answer: 2, why: 'La persona es «a él» y cambia de forma delante de la cosa; «contrato» es masculino.' },
+            { prompt: 'Compramos dos sillas y el vendedor ___ trajo a casa.', options: ['nos las', 'nos los', 'las nos'], answer: 0, why: '«A nosotros» va delante; mira el género y el número de «sillas».' },
+            { prompt: 'Mis padres no saben la noticia. Todavía no ___ conté.', options: ['les la', 'se lo', 'se la'], answer: 2, why: '«A ellos» cambia delante de la cosa, y «noticia» es femenina.' },
+            { prompt: '¿Necesitas mis apuntes? ___ presto hasta el lunes.', options: ['Te las', 'Te los', 'Los te'], answer: 1, why: 'Hablas con un «tú»; «apuntes» es masculino y plural.' },
+            { prompt: 'Señora Ibáñez, aquí está su paraguas. ___ dejó usted en la mesa de la entrada. No, perdón: fui yo quien ___ guardó. ¿Qué palabra falta las dos veces?', options: ['la', 'lo', 'le'], answer: 1, why: 'Las dos veces hablas de la cosa: el paraguas, masculino y singular.' },
+            { prompt: 'Los niños quieren un cuento. Su abuelo ___ lee cada noche.', options: ['les lo', 'se los', 'se lo'], answer: 2, why: '«A los niños» no puede quedarse como «les» delante de la cosa, y el cuento es uno.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Frases más largas.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Mi hermano quería mi bicicleta y ayer ___ . (dar: yo; usa dos pronombres)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Mi hermano quería mi bicicleta y ayer se la di', 'Mi hermano quería mi bicicleta y ayer yo se la di'] },
+            { prompt: 'Si necesitas las llaves del garaje, ___ ahora. (dar: yo, presente; a ti)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si necesitas las llaves del garaje, te las doy ahora', 'Si necesitas las llaves del garaje, yo te las doy ahora'] },
+            { prompt: 'Tenemos las entradas porque Nuria ___ ayer. (regalar, pretérito; a nosotros)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Tenemos las entradas porque Nuria nos las regaló ayer'] },
+            { prompt: 'Los clientes pidieron el presupuesto y Pilar ___ esta mañana. (enviar, pretérito)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Los clientes pidieron el presupuesto y Pilar se lo envió esta mañana'] },
+            { prompt: 'Rosa tiene mi libro, pero todavía no ___ . (devolver, presente; a mí)', instruction: 'Completa con dos pronombres y el verbo.', accept: ['Rosa tiene mi libro, pero todavía no me lo devuelve', 'Rosa tiene mi libro, pero todavía no me lo ha devuelto'] },
+            { prompt: 'A tu vecina le gustan estas plantas. ¿Por qué no ___ ? (regalar, presente: tú)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['A tu vecina le gustan estas plantas. ¿Por qué no se las regalas?', 'A tu vecina le gustan estas plantas. ¿Por qué no se las regalas tú?'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Revisa la persona y la cosa.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'El casero quería una copia del contrato y le la mandé ayer.', ok: false, options: ['El casero quería una copia del contrato y la le mandé ayer.', 'El casero quería una copia del contrato y se la mandé ayer.', 'El casero quería una copia del contrato y se lo mandé ayer.'], answer: 1, why: 'Delante de la cosa, la persona «a él» cambia de forma; «copia» es femenina.' },
+            { sentence: 'Mis tíos querían ver el vídeo de la boda, así que se lo enseñé.', ok: true, why: 'Correcto: la persona es plural, pero la cosa (el vídeo) es singular.' },
+            { sentence: '¿La contraseña del wifi? No me dio la nadie.', ok: false, options: ['¿La contraseña del wifi? Nadie la me dio.', '¿La contraseña del wifi? Nadie me lo dio.', '¿La contraseña del wifi? Nadie me la dio.'], answer: 2, why: 'Los dos pronombres van juntos delante del verbo, primero la persona, y «contraseña» es femenina.' },
+            { sentence: 'Ana perdió sus guantes y yo se lo encontré.', ok: false, options: ['Ana perdió sus guantes y yo se los encontré.', 'Ana perdió sus guantes y yo le los encontré.', 'Ana perdió sus guantes y yo se las encontré.'], answer: 0, why: 'La segunda palabra concuerda con la cosa perdida: es masculina y plural.' },
+            { sentence: 'Este jersey me queda pequeño. ¿Te lo quedas tú?', ok: true, why: 'Correcto: «te» es la persona y «lo» es el jersey.' },
+            { sentence: 'Pedimos la cuenta y el camarero la nos trajo enseguida.', ok: false, options: ['Pedimos la cuenta y el camarero nos lo trajo enseguida.', 'Pedimos la cuenta y el camarero trajo nos la enseguida.', 'Pedimos la cuenta y el camarero nos la trajo enseguida.'], answer: 2, why: 'El orden es fijo: primero quién recibe y después qué recibe, delante del verbo.' },
+          ] },
+        ] },
       ],
     },
     {

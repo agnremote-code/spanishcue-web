@@ -237,6 +237,38 @@ export const lesson: LiveLesson = {
             { prompt: '¿Cómo te llamas?', instruction: 'Pregunta con «usted».', accept: ['¿Cómo se llama usted?', '¿Cómo se llama?', '¿Usted cómo se llama?'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mira quién hace la acción.', blocks: [
+          { kind: 'choice', title: 'Me, te, se o nos', items: [
+            { prompt: 'Mi padre ___ afeita por la mañana.', options: ['me', 'se', 'te'], answer: 1, why: 'La persona es él.' },
+            { prompt: 'Yo ___ visto en cinco minutos.', options: ['me', 'se', 'te'], answer: 0, why: 'Habla la persona que dice «yo».' },
+            { prompt: '¿Tú ___ peinas antes de salir?', options: ['se', 'nos', 'te'], answer: 2, why: 'Es una pregunta directa a un amigo.' },
+            { prompt: 'Mi marido y yo ___ despertamos con la radio.', options: ['se', 'me', 'nos'], answer: 2, why: 'Son dos personas y una es la que habla.' },
+            { prompt: 'Los niños ___ lavan las manos antes de comer.', options: ['se', 'nos', 'te'], answer: 0, why: 'Son varios y no incluye al que habla.' },
+            { prompt: 'Señora Ruiz, ¿dónde ___ sienta usted?', options: ['te', 'se', 'me'], answer: 1, why: 'Con el trato formal, la forma es como la de «ella».' },
+            { prompt: 'Ana cocina hoy y ___ limpio la casa.', options: ['me', 'mí', 'yo'], answer: 2, why: 'Falta la persona que hace la acción, para marcar el contraste.' },
+            { prompt: 'Ustedes ___ acuestan muy tarde.', options: ['se', 'nos', 'te'], answer: 0, why: 'El verbo está en plural y no incluye al que habla.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase completa con el pronombre.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Por la mañana yo ___ (ducharse) y desayuno en la cocina.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Por la mañana yo me ducho y desayuno en la cocina.'] },
+            { prompt: 'Mi madre ___ (levantarse) muy temprano los lunes.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Mi madre se levanta muy temprano los lunes.'] },
+            { prompt: '¿A qué hora ___ (despertarse, tú) los sábados?', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['¿A qué hora te despiertas los sábados?', '¿A qué hora tú te despiertas los sábados?'] },
+            { prompt: 'En verano nosotros ___ (acostarse) a las doce.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['En verano nosotros nos acostamos a las doce.'] },
+            { prompt: 'Mis abuelos ___ (sentarse) en el parque por la tarde.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Mis abuelos se sientan en el parque por la tarde.'] },
+            { prompt: 'Yo estudio por la noche y ___ (él, contraste) estudia por la mañana.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Yo estudio por la noche y él estudia por la mañana.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Dos frases están bien. Cambia las otras.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Mi hija te duchas sola por la noche.', ok: false, options: ['Mi hija se duchas sola por la noche.', 'Mi hija se ducha sola por la noche.', 'Mi hija nos duchas sola por la noche.'], answer: 1, why: 'La acción es de ella y vuelve a ella.' },
+            { sentence: '¿Cómo se llama tu profesora?', ok: true, why: 'Correcta: hablamos de una tercera persona.' },
+            { sentence: 'Nosotros levantamos a las siete cada día.', ok: false, options: ['Nosotros nos levantamos a las siete cada día.', 'Nosotros se levantamos a las siete cada día.', 'Nosotros me levantamos a las siete cada día.'], answer: 0, why: 'Falta el pronombre que acompaña al verbo reflexivo.' },
+            { sentence: 'Hoy me quedo en casa con mi gato.', ok: true, why: 'Correcta: habla una persona de sí misma.' },
+            { sentence: 'Tú se vistes muy rápido.', ok: false, options: ['Tú te viste muy rápido.', 'Tú te vistes muy rápido.', 'Tú se viste muy rápido.'], answer: 1, why: 'Con la segunda persona, el pronombre es otro.' },
+            { sentence: 'Mis amigos se llaman es Leo y Sara.', ok: false, options: ['Mis amigos se llama Leo y Sara.', 'Mis amigos se llaman son Leo y Sara.', 'Mis amigos se llaman Leo y Sara.'], answer: 2, why: 'Sobra un verbo antes de los nombres.' },
+          ] },
+        ] },
       ],
     },
     {

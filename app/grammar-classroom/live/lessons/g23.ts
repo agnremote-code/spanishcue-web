@@ -251,6 +251,38 @@ export const lesson: LiveLesson = {
             { text: 'Si llueve mañana, nos quedamos en casa.', answer: 'real', why: 'Condición posible en el futuro.' },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Resultado de ayer o de hoy?', blocks: [
+          { kind: 'choice', title: 'Otros finales y sus consecuencias hoy', items: [
+            { prompt: 'Si hubiera visto el anuncio a tiempo, ayer ___ la plaza.', options: ['habría pedido', 'pediría', 'habré pedido'], answer: 0, why: 'El resultado es pasado y cerrado.' },
+            { prompt: 'Si mis padres no se hubieran conocido en aquel viaje, hoy yo no ___ aquí.', options: ['habré estado', 'estaría', 'habría estar'], answer: 1, why: 'La palabra «hoy» trae el resultado al presente.' },
+            { prompt: 'Si ___ el paraguas, no habríamos llegado empapados.', options: ['habríamos cogido', 'cogeríamos', 'hubiéramos cogido'], answer: 2, why: 'Detrás de «si» no va el condicional.' },
+            { prompt: 'Si no hubieras borrado el archivo, ahora no ___ que repetirlo.', options: ['tendríamos', 'habríamos tenido', 'tuviéramos'], answer: 0, why: 'El resultado se siente en este momento.' },
+            { prompt: 'Si el médico me lo ___ antes, habría dejado de fumar.', options: ['habría dicho', 'hubiera dicho', 'ha dicho'], answer: 1, why: 'La condición contraria a la realidad usa el auxiliar de subjuntivo.' },
+            { prompt: 'Si hubieran arreglado el ascensor la semana pasada, el lunes nadie ___ por la escalera.', options: ['subirá', 'habrá subido', 'habría subido'], answer: 2, why: 'El marco temporal del resultado ya terminó.' },
+            { prompt: 'Si hubiera guardado mis ahorros, hoy ___ comprar el local.', options: ['habré podido', 'podría', 'habría poder'], answer: 1, why: 'Es un estado actual distinto del real.' },
+            { prompt: 'Si no se hubiera roto la cafetera, no habríamos ___ la cafetería de la esquina.', options: ['descubrir', 'descubiertos', 'descubierto'], answer: 2, why: 'Falta el participio invariable de un verbo irregular.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Si hubiera…, y después mira el ancla.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Si tú me ___ tu dirección, te habría mandado una postal. (dar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si tú me hubieras dado tu dirección, te habría mandado una postal.', 'Si me hubieras dado tu dirección, te habría mandado una postal.', 'Si tú me hubieses dado tu dirección, te habría mandado una postal.', 'Si me hubieses dado tu dirección, te habría mandado una postal.'] },
+            { prompt: 'Si no ___ aquel curso, hoy no trabajaría en una radio. (yo: hacer)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si no hubiera hecho aquel curso, hoy no trabajaría en una radio.', 'Si no hubiese hecho aquel curso, hoy no trabajaría en una radio.'] },
+            { prompt: 'Si hubiéramos puesto la alarma, no ___ el avión aquella mañana. (nosotros: perder)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si hubiéramos puesto la alarma, no habríamos perdido el avión aquella mañana.', 'Si hubiéramos puesto la alarma, no hubiéramos perdido el avión aquella mañana.'] },
+            { prompt: 'Si mi abuelo no hubiera emigrado, ahora toda la familia ___ en otro país. (vivir)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si mi abuelo no hubiera emigrado, ahora toda la familia viviría en otro país.'] },
+            { prompt: 'Si los organizadores ___ las entradas antes, el concierto se habría llenado y hoy no ___ tantas deudas. (vender, tener)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si los organizadores hubieran vendido las entradas antes, el concierto se habría llenado y hoy no tendrían tantas deudas.', 'Si los organizadores hubiesen vendido las entradas antes, el concierto se habría llenado y hoy no tendrían tantas deudas.'] },
+            { prompt: 'Si no ___ tan tarde anoche, ahora no ___ tanto sueño. (tú: acostarse, tener)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si no te hubieras acostado tan tarde anoche, ahora no tendrías tanto sueño.', 'Si no te hubieses acostado tan tarde anoche, ahora no tendrías tanto sueño.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Revisa la condición y el resultado.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Si no hubiéramos hablado con el casero, todavía estaríamos sin agua caliente.', ok: true, why: 'Correcta: condición pasada y resultado actual.' },
+            { sentence: 'Si el taxista habría tomado otra calle, habríamos llegado.', ok: false, options: ['Si el taxista hubiera tomado otra calle, habríamos llegado.', 'Si el taxista tomaría otra calle, habríamos llegado.', 'Si el taxista ha tomado otra calle, habríamos llegado.'], answer: 0, why: 'La condición no lleva condicional.' },
+            { sentence: 'Si hubiera nacido en Japón, ahora habría hablado japonés perfectamente.', ok: false, options: ['Si hubiera nacido en Japón, ahora hablo japonés perfectamente.', 'Si hubiera nacido en Japón, ahora hablaría japonés perfectamente.', 'Si habría nacido en Japón, ahora hablaría japonés perfectamente.'], answer: 1, why: 'La palabra «ahora» pide un resultado actual.' },
+            { sentence: 'Si me hubiesen avisado, habría salido del trabajo antes.', ok: true, why: 'Correcta: la forma en -se también vale.' },
+            { sentence: 'Si hubiéramos leído la carta, ayer no pagaríamos la multa.', ok: false, options: ['Si hubiéramos leído la carta, ayer no pagamos la multa.', 'Si habríamos leído la carta, ayer no pagaríamos la multa.', 'Si hubiéramos leído la carta, ayer no habríamos pagado la multa.'], answer: 2, why: 'El resultado se sitúa en un momento ya terminado.' },
+            { sentence: 'Si hubieras escribido antes, te habríamos reservado sitio.', ok: false, options: ['Si hubieras escrito antes, te habríamos reservado sitio.', 'Si habrías escrito antes, te habríamos reservado sitio.', 'Si hubieras escritos antes, te habríamos reservado sitio.'], answer: 0, why: 'El participio de este verbo es irregular.' },
+          ] },
+        ] },
       ],
     },
     {

@@ -213,6 +213,38 @@ export const lesson: LiveLesson = {
             { prompt: 'Estudias español. (Pregunta la razón.)', instruction: 'Escribe la pregunta.', accept: ['¿Por qué estudias español?', 'Por qué estudias español'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Opinión, razón u objetivo?', blocks: [
+          { kind: 'choice', title: 'Opinar, explicar y decir para qué', items: [
+            { prompt: 'Llamo a mi madre ___ hablar de la cena.', options: ['porque', 'para', 'que'], answer: 1, why: 'Después hay un infinitivo y es un objetivo.' },
+            { prompt: 'No uso el coche ___ vivo cerca del trabajo.', options: ['porque', 'para', 'creo'], answer: 0, why: 'Después hay un verbo conjugado y es una razón.' },
+            { prompt: 'Creo ___ hoy va a llover.', options: ['porque', 'para', 'que'], answer: 2, why: 'Es una opinión y después va una frase completa.' },
+            { prompt: '¿___ estás en casa tan temprano?', options: ['Porque', 'Por qué', 'Para que'], answer: 1, why: 'Es una pregunta sobre la razón.' },
+            { prompt: 'Compro huevos para ___ una tortilla.', options: ['hago', 'haciendo', 'hacer'], answer: 2, why: 'Después de esa palabra va la forma terminada en -ar, -er o -ir.' },
+            { prompt: 'Mi amigo está cansado porque ___ mucho.', options: ['trabaja', 'trabajar', 'trabajando'], answer: 0, why: 'Después de la razón va un verbo conjugado.' },
+            { prompt: 'Me gusta este parque. ___ que es muy tranquilo.', options: ['Para', 'Porque', 'Creo'], answer: 2, why: 'Es una opinión personal.' },
+            { prompt: 'Voy a la farmacia ___ comprar aspirinas.', options: ['porque', 'para', 'que'], answer: 1, why: 'Dice el objetivo de ir.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Mira qué viene después.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Ahorro dinero ___ viajar a México con mi familia en verano. (objetivo)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Ahorro dinero para viajar a México con mi familia en verano.'] },
+            { prompt: 'Hoy como fuera ___ no tengo nada en la nevera. (razón)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Hoy como fuera porque no tengo nada en la nevera.'] },
+            { prompt: '___ el español es útil para mi trabajo. (yo: opinión)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Creo que el español es útil para mi trabajo.'] },
+            { prompt: 'Pablo se levanta temprano porque ___ a las ocho. (empezar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Pablo se levanta temprano porque empieza a las ocho.'] },
+            { prompt: 'Uso una aplicación para ___ palabras nuevas, porque ___ poco tiempo. (aprender; yo: tener)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Uso una aplicación para aprender palabras nuevas, porque tengo poco tiempo.'] },
+            { prompt: '¿___ quieres cambiar de piso? (preguntar la razón)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['¿Por qué quieres cambiar de piso?'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Revisa que, porque y para.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Creo que la biblioteca cierra a las nueve.', ok: true, why: 'Correcta: la opinión lleva «que» y una frase completa.' },
+            { sentence: 'Voy a la tienda porque comprar leche.', ok: false, options: ['Voy a la tienda para compro leche.', 'Voy a la tienda para comprar leche.', 'Voy a la tienda porque comprando leche.'], answer: 1, why: 'Antes del infinitivo va la palabra del objetivo.' },
+            { sentence: 'Creo mi profesora es muy paciente.', ok: false, options: ['Creo que mi profesora es muy paciente.', 'Creo porque mi profesora es muy paciente.', 'Creo para mi profesora es muy paciente.'], answer: 0, why: 'Falta una palabra obligatoria después de la opinión.' },
+            { sentence: 'Corro por la mañana porque me gusta el aire fresco.', ok: true, why: 'Correcta: la razón lleva un verbo conjugado.' },
+            { sentence: '¿Porqué no comes con nosotros?', ok: false, options: ['¿Porque no comes con nosotros?', '¿Por que no comes con nosotros?', '¿Por qué no comes con nosotros?'], answer: 2, why: 'En la pregunta se escribe en dos palabras y con tilde.' },
+            { sentence: 'Hago ejercicio para estoy sano.', ok: false, options: ['Hago ejercicio para estar sano.', 'Hago ejercicio para estando sano.', 'Hago ejercicio porque estar sano.'], answer: 0, why: 'Después del objetivo no va un verbo conjugado.' },
+          ] },
+        ] },
       ],
     },
     {

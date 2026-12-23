@@ -285,6 +285,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Si sobra tiempo: tu alumno elige dos frases del classify que suben o bajan el compromiso y las dice en voz alta en versión fiel; tú haces de miembro del panel y preguntas «¿eso es seguro o probable?».' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Fuente, grado de compromiso y destinatario.', blocks: [
+          { kind: 'choice', title: 'Sintetizar sin torcer', items: [
+            { prompt: 'El informe prevé cortes «con alta probabilidad». En la síntesis: «___ que haya cortes en agosto».', options: ['Está demostrado', 'Es muy probable', 'Apenas se rumorea'], answer: 1, why: 'Conserva el mismo grado de seguridad que la fuente, sin subirlo ni bajarlo.' },
+            { prompt: 'La asociación «exige» revisar las tuberías. La síntesis fiel dice: «La asociación ___ una revisión».', options: ['reclama', 'insinúa', 'acepta'], answer: 0, why: 'El verbo de atribución debe tener la misma fuerza que el original.' },
+            { prompt: 'El panel no niega que el consumo ___ alto en los chalés.', options: ['es', 'será', 'sea'], answer: 2, why: 'Recuerda el modo que sigue a los verbos de negación, también cuando van negados.' },
+            { prompt: '«Gonzalo aseguró que para entonces ya ___ los contadores nuevos», recoge el acta: era una previsión desde el pasado.', options: ['habrán instalado', 'habrían instalado', 'hayan instalado'], answer: 1, why: 'Un futuro anterior contado desde un verbo en pasado cambia de tiempo.' },
+            { prompt: 'Señoras y señores del panel, les ruego que ___ las cifras antes de votar.', options: ['revisen', 'revisad', 'revisas'], answer: 0, why: 'Fíjate en el pronombre de cortesía plural que aparece en la frase.' },
+            { prompt: 'La medida es urgente, ___ las reservas bajan cada semana.', options: ['así y todo', 'toda vez que', 'con todo'], answer: 1, why: 'Necesitas un conector causal, nada de objeciones.' },
+            { prompt: 'La tarifa por tramos es útil; ___, castigaría a los hogares numerosos si no se calcula por persona.', options: ['habida cuenta de que', 'de ahí que', 'con todo'], answer: 2, why: 'Después de una valoración favorable viene una objeción.' },
+            { prompt: 'Para los vecinos, en lenguaje claro, «una reducción del 15 % del consumo» puede explicarse como «gastar ___ de cada siete litros uno menos».', options: ['más o menos', 'como mucho', 'al menos'], answer: 0, why: 'La equivalencia es aproximada: ni un techo ni un mínimo.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Frases de acta: modo y tiempo en su sitio.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'La economista no descarta que las familias numerosas ___ más. (pagar, presente)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La economista no descarta que las familias numerosas paguen más.'] },
+            { prompt: 'El informe advertía de que, si no llovía, las reservas ___ antes de octubre. (agotarse, condicional)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El informe advertía de que, si no llovía, las reservas se agotarían antes de octubre.'] },
+            { prompt: 'La asociación niega que las fugas ___ un problema menor y exige un calendario. (ser, presente)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La asociación niega que las fugas sean un problema menor y exige un calendario.'] },
+            { prompt: 'Las reservas están al 31 %; de ahí que el ayuntamiento ___ limitar el riego. (querer, presente)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Las reservas están al 31 %; de ahí que el ayuntamiento quiera limitar el riego.'] },
+            { prompt: 'Gonzalo explicó que la empresa ya ___ las fugas más graves antes de la sesión. (reparar, pluscuamperfecto)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Gonzalo explicó que la empresa ya había reparado las fugas más graves antes de la sesión.'] },
+            { prompt: 'Si ustedes me ___, resumiré las tres posturas antes de dar la mía. (permitir, presente de indicativo)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si ustedes me permiten, resumiré las tres posturas antes de dar la mía.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Fiel y correcto: las dos cosas a la vez.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Si bien las obras son necesarias, todo apunta a que no resolverán este verano.', ok: true, why: '«Si bien» con indicativo concede un hecho y «todo apunta a que» calibra la previsión.' },
+            { sentence: 'El panel no cree que la tarifa basta para cubrir las obras.', ok: false, options: ['El panel no cree que la tarifa baste para cubrir las obras.', 'El panel no cree de que la tarifa baste para cubrir las obras.', 'El panel no cree que la tarifa bastará para cubrir las obras.'], answer: 0, why: 'Al negar una opinión, cambia el modo de la subordinada.' },
+            { sentence: 'Les pido a ustedes que me permitáis terminar la explicación.', ok: false, options: ['Les pido a ustedes que me permiten terminar la explicación.', 'Les pido a ustedes que me permitan terminar la explicación.', 'Les pido a vosotros que me permitáis terminar la explicación.'], answer: 1, why: 'El verbo debe concordar con el tratamiento formal y, tras una petición, ir en subjuntivo.' },
+            { sentence: 'La medida es cara; máxime cuando, la apoyo.', ok: false, options: ['La medida es cara; así y todo, la apoyo.', 'La medida es cara; toda vez que, la apoyo.', 'La medida es cara; habida cuenta de que, la apoyo.'], answer: 0, why: 'La idea final va contra lo esperable: hace falta un conector concesivo.' },
+            { sentence: 'No estaría de más que el ayuntamiento publicara el consumo de cada barrio.', ok: true, why: 'Propuesta atenuada correcta: condicional seguido de imperfecto de subjuntivo.' },
+            { sentence: 'La prensa afirmó que habrían pérdidas importantes en la red.', ok: false, options: ['La prensa afirmó que habría pérdidas importantes en la red.', 'La prensa afirmó que habrían habido pérdidas importantes en la red.', 'La prensa afirmó de que habría pérdidas importantes en la red.'], answer: 0, why: 'El verbo de existencia es impersonal: no concuerda con lo que viene detrás.' },
+          ] },
+        ] },
       ],
     },
     {

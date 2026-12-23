@@ -261,6 +261,38 @@ export const lesson: LiveLesson = {
             { prompt: 'Pedimos sopa de pescado.', instruction: 'Escribe la frase con ellos. (they)', accept: ['Piden sopa de pescado', 'Ellos piden sopa de pescado'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Deseo, posibilidad o encargo?', blocks: [
+          { kind: 'choice', title: 'Querer, poder o pedir', items: [
+            { prompt: 'Yo no ___ dormir con tanto ruido.', options: ['podo', 'puedo', 'puede'], answer: 1, why: 'La persona soy yo y la vocal cambia.' },
+            { prompt: 'Mi hermana ___ cambiar de hotel.', options: ['quiere', 'quere', 'quiero'], answer: 0, why: 'Es ella y expresa un deseo.' },
+            { prompt: 'Los huéspedes ___ toallas limpias.', options: ['peden', 'pide', 'piden'], answer: 2, why: 'Son varios y en este verbo la e cambia a otra vocal.' },
+            { prompt: 'Nosotros ___ salir antes de las siete.', options: ['puedemos', 'podemos', 'pueden'], answer: 1, why: 'En la forma del grupo no hay cambio de vocal.' },
+            { prompt: '¿Tú ___ un taxi para el aeropuerto?', options: ['pedes', 'pide', 'pides'], answer: 2, why: 'Hablas con un amigo sobre encargar algo.' },
+            { prompt: '¿___ ustedes una habitación con vistas?', options: ['Queren', 'Quieren', 'Queremos'], answer: 1, why: 'Ustedes usa la forma de ellos.' },
+            { prompt: 'Vosotros ___ pagar mañana, no hay problema.', options: ['puedéis', 'pueden', 'podéis'], answer: 2, why: 'Varias personas en España: la raíz no cambia.' },
+            { prompt: 'El señor Ruiz siempre ___ la cuenta.', options: ['pede', 'pide', 'pido'], answer: 1, why: 'Una persona y la e cambia.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Un viaje en frases completas.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Yo ___ un billete de ida y vuelta. (querer)', instruction: 'Escribe la frase completa.', accept: ['Quiero un billete de ida y vuelta', 'Yo quiero un billete de ida y vuelta'] },
+            { prompt: '¿Tú ___ ayudarme con las maletas? (poder)', instruction: 'Escribe la pregunta completa.', accept: ['Puedes ayudarme con las maletas', 'Tú puedes ayudarme con las maletas', 'Me puedes ayudar con las maletas'] },
+            { prompt: 'Mis padres no ___ caminar mucho. (poder)', instruction: 'Escribe la frase completa.', accept: ['Mis padres no pueden caminar mucho'] },
+            { prompt: 'Yo ___ agua y mis amigos ___ café. (pedir, pedir)', instruction: 'Escribe la frase completa.', accept: ['Yo pido agua y mis amigos piden café', 'Pido agua y mis amigos piden café'] },
+            { prompt: 'Nosotras ___ ir, pero no ___. (querer, poder)', instruction: 'Escribe la frase completa.', accept: ['Nosotras queremos ir pero no podemos', 'Queremos ir pero no podemos'] },
+            { prompt: 'Lucas ___ viajar a Cuba, pero no ___ pagar el vuelo. (querer, poder)', instruction: 'Escribe la frase completa.', accept: ['Lucas quiere viajar a Cuba pero no puede pagar el vuelo'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Cuidado con la raíz.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Yo quero una mesa junto a la ventana.', ok: false, options: ['Yo quiero una mesa junto a la ventana.', 'Yo quiere una mesa junto a la ventana.', 'Yo querro una mesa junto a la ventana.'], answer: 0, why: 'En la primera persona la e cambia.' },
+            { sentence: 'Pedimos dos cafés y la cuenta.', ok: true, why: 'Correcta: nosotros + pedimos, sin preposición.' },
+            { sentence: '¿Puedes pagas tú esta vez?', ok: false, options: ['¿Puedes pago tú esta vez?', '¿Puedes pagar tú esta vez?', '¿Puedes a pagas tú esta vez?'], answer: 1, why: 'Después de este verbo va un infinitivo.' },
+            { sentence: 'El camarero pide por nosotros una mesa libre.', ok: true, why: 'Correcta: aquí «por nosotros» significa en nuestro lugar.' },
+            { sentence: 'Ellos poden reservar por internet.', ok: false, options: ['Ellos puede reservar por internet.', 'Ellos podemos reservar por internet.', 'Ellos pueden reservar por internet.'], answer: 2, why: 'La raíz cambia y el sujeto es plural.' },
+            { sentence: 'Vosotros quieréis ver el castillo.', ok: false, options: ['Vosotros queréis ver el castillo.', 'Vosotros quieren ver el castillo.', 'Vosotros quiereis de ver el castillo ya.'], answer: 0, why: 'En la forma de vosotros la raíz no cambia.' },
+          ] },
+        ] },
       ],
     },
     {

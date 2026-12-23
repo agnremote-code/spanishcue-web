@@ -256,6 +256,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno explica con tres suposiciones por qué un amigo no ha contestado a su último mensaje.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Sitúa primero la suposición: ahora, hace un rato o hace años.', blocks: [
+          { kind: 'choice', title: '¿Qué estará pasando?', items: [
+            { prompt: 'Huele a café en el rellano: la vecina ya ___.', options: ['habrá levantado', 'se habrá levantado', 'se levantaría'], answer: 1, why: 'Deducción sobre algo recién ocurrido, que explica el olor de ahora.' },
+            { prompt: 'Mira cuántas cartas. ___ más de cincuenta.', options: ['Habrá', 'Haya', 'Habría habido'], answer: 0, why: 'Se calcula la cantidad de algo que tenemos delante.' },
+            { prompt: 'Cuando la abuela llegó a la ciudad, el barrio ___ cuatro calles y una plaza.', options: ['será', 'sea', 'sería'], answer: 2, why: 'La suposición trata de una época lejana que se describe.' },
+            { prompt: '¿Quién ___ a estas horas? Están llamando al portero.', options: ['será', 'sería', 'fuera'], answer: 0, why: 'Alguien se pregunta por una persona que está abajo en este momento.' },
+            { prompt: 'Héctor no respondió anoche; ___ con el móvil en silencio.', options: ['estará', 'estaría', 'esté'], answer: 1, why: 'Es una conjetura sobre un momento ya terminado.' },
+            { prompt: 'Ese reloj ___ muy bonito, pero no funciona desde hace años.', options: ['fuera', 'sería', 'será'], answer: 2, why: 'Se admite algo que se ve ahora para luego objetar.' },
+            { prompt: 'Puede que Iván ___ atrapado en el atasco.', options: ['esté', 'está', 'estará'], answer: 0, why: 'La expresión del principio exige un modo concreto.' },
+            { prompt: 'La casa de al lado lleva meses cerrada; los dueños ya la ___ antes de que la abuela se mudara.', options: ['habrán vendido', 'habrían vendido', 'venderán'], answer: 1, why: 'Se conjetura algo anterior a otro momento pasado.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Cambia la suposición al verbo: escribe la frase completa.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Iván trae una caja enorme. Dentro ___ (haber, conjetura) libros viejos.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Iván trae una caja enorme. Dentro habrá libros viejos.'] },
+            { prompt: 'La abuela guardó esta llave cuarenta años: ___ (ser, conjetura) muy importante para ella.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La abuela guardó esta llave cuarenta años: sería muy importante para ella.'] },
+            { prompt: 'No encuentro el álbum azul; mi madre lo ___ (llevar, conjetura reciente) a su casa.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No encuentro el álbum azul; mi madre lo habrá llevado a su casa.'] },
+            { prompt: 'El cartero de la foto ___ (vivir, conjetura) cerca, porque la abuela decía que pasaba dos veces al día.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El cartero de la foto viviría cerca, porque la abuela decía que pasaba dos veces al día.'] },
+            { prompt: '¿Cuántas veces ___ (leer, ella, conjetura reciente) Pilar esta carta sin decirnos nada?', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['¿Cuántas veces habrá leído Pilar esta carta sin decirnos nada?'] },
+            { prompt: 'Aquel mueble ___ (costar, concesión en pasado) poco, pero ha aguantado tres mudanzas.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Aquel mueble costaría poco, pero ha aguantado tres mudanzas.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Comprueba de qué momento se habla y qué modo pide cada expresión.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Tendrían mucha prisa, porque se dejaron la puerta abierta.', ok: true, why: 'Correcta: se supone cómo estaban en el momento de irse.' },
+            { sentence: 'Ahora mismo mamá estaría en la farmacia; siempre va a esta hora los jueves.', ok: false, options: ['Ahora mismo mamá esté en la farmacia; siempre va a esta hora los jueves.', 'Ahora mismo mamá estará en la farmacia; siempre va a esta hora los jueves.', 'Ahora mismo mamá estuviera en la farmacia; siempre va a esta hora los jueves.'], answer: 1, why: 'La suposición trata del presente, así que el tiempo adelanta un solo paso.' },
+            { sentence: 'Quizás mañana encontraríamos la respuesta en las cartas.', ok: false, options: ['Quizás mañana encontrábamos la respuesta en las cartas.', 'Quizás mañana habríamos encontrado la respuesta en las cartas.', 'Quizás mañana encontremos la respuesta en las cartas.'], answer: 2, why: 'Se mira hacia el futuro con un adverbio de duda.' },
+            { sentence: '¿Habrá cerrado ya la tienda de marcos? Son casi las ocho.', ok: true, why: 'Correcta: pregunta al aire por algo que quizá acaba de ocurrir.' },
+            { sentence: 'En 1962 el cartero tendrá unos veinte años.', ok: false, options: ['En 1962 el cartero tenga unos veinte años.', 'En 1962 el cartero tendría unos veinte años.', 'En 1962 el cartero habrá tenido unos veinte años.'], answer: 1, why: 'Una fecha tan antigua pide la conjetura de los hechos terminados.' },
+            { sentence: 'Puede que Iván habrá perdido el autobús.', ok: false, options: ['Puede que Iván haya perdido el autobús.', 'Puede que Iván habría perdido el autobús.', 'Puede que Iván ha perdido el autobús.'], answer: 0, why: 'La expresión inicial rechaza los tiempos del indicativo.' },
+          ] },
+        ] },
       ],
     },
     {

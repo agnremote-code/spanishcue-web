@@ -257,6 +257,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno toma un texto largo propio (un informe, un trabajo, un correo extenso) y subraya con colores una cadena anafórica completa. Después dice dónde reintroduciría el referente.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Cuanto más lejos, más explícito.', blocks: [
+          { kind: 'choice', title: '¿A quién remite?', items: [
+            { prompt: '«La fundación compró un segundo vehículo. ___ entró en servicio en marzo.»', options: ['El mismo', 'Aquel primero', 'Este último'], answer: 2, why: 'Se señala lo que se acaba de mencionar y no hay competencia.' },
+            { prompt: '«Los pueblos pequeños tienen menos servicios. ___ explica la buena acogida del bibliobús.»', options: ['Esta carencia', 'Esta persona', 'Estos'], answer: 0, why: 'Hace falta un sustantivo que resuma y clasifique toda la oración anterior.' },
+            { prompt: '«Rocío habló con Lidia y con el alcalde. ___ pidió más horas.» (Quien pidió fue Lidia.)', options: ['Ella', 'Lidia', 'La misma'], answer: 1, why: 'Hay dos mujeres posibles: el género no basta.' },
+            { prompt: '«El informe propone ___ siguiente: ampliar el horario de verano.»', options: ['el', 'la', 'lo'], answer: 2, why: 'Se anuncia algo que no es un sustantivo femenino ni masculino: elige el artículo adecuado.' },
+            { prompt: '«Se analizan el préstamo adulto y el infantil: el primero crece poco; ___, mucho.»', options: ['el segundo', 'el mismo', 'aquel mismo'], answer: 0, why: 'Hay que seguir la serie ordinal que se ha abierto.' },
+            { prompt: '«El pueblo perdió su escuela en 2019. ___ sigue vacío y sirve de parada al bibliobús.»', options: ['Un edificio cualquiera', 'El edificio', 'Los edificios'], answer: 1, why: 'Por asociación con la escuela, se puede identificar: no lo presentes como uno cualquiera ni varios.' },
+            { prompt: 'Capítulo 6, sobre algo tratado en el capítulo 1: «___ condicionaron todo el proyecto».', options: ['Estas', 'Ellas', 'Las críticas de los alcaldes, recogidas en el capítulo 1,'], answer: 2, why: 'Cinco capítulos después, hay que decir con claridad qué se retoma y dónde apareció.' },
+            { prompt: '«La comunidad educativa apoyó la medida; ___ pidió, además, un horario de tarde.»', options: ['esta', 'estos', 'los mismos'], answer: 0, why: 'El antecedente es un colectivo en singular y la concordancia del verbo lo confirma.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Que nadie tenga que volver atrás.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'El bibliobús y el archivo móvil comparten conductor; este ___ (último) solo sale dos días al mes.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El bibliobús y el archivo móvil comparten conductor; este último solo sale dos días al mes'] },
+            { prompt: 'Como se ___ (ver, futuro) en el capítulo 4, las familias ___ (valorar, presente) sobre todo la regularidad.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Como se verá en el capítulo 4, las familias valoran sobre todo la regularidad'] },
+            { prompt: 'La mediadora recomendó talleres para adultos; ___ (dicho, concordancia con «propuesta») propuesta se aprobó un año después.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La mediadora recomendó talleres para adultos; dicha propuesta se aprobó un año después'] },
+            { prompt: 'Los alcaldes criticaron el gasto, pero tal ___ (sustantivo que retoma la crítica: objeción) desapareció cuando ___ (ver, indefinido, ellos) las cifras.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Los alcaldes criticaron el gasto, pero tal objeción desapareció cuando vieron las cifras'] },
+            { prompt: 'Inés envió el borrador a Mateo y ___ (este) lo devolvió con tres capítulos corregidos.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Inés envió el borrador a Mateo y este lo devolvió con tres capítulos corregidos'] },
+            { prompt: 'Las conclusiones son ___ (número: dos): el servicio es barato y, además, ___ (pronombre neutro que retoma que es barato) sorprende a muchos.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Las conclusiones son dos: el servicio es barato y, además, esto sorprende a muchos', 'Las conclusiones son dos: el servicio es barato y, además, eso sorprende a muchos'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Nombra cuando haya dos candidatos.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'El bibliobús lleva novelas y cuentos; estos últimos son los más solicitados.', ok: true, why: 'La expresión apunta al segundo elemento de la pareja, recién mencionado.' },
+            { sentence: 'La escuela de Valdeoca pidió una segunda parada. Esta petición se atendió en otoño.', ok: true, why: 'El sustantivo resume la acción anterior y queda justo al lado de ella.' },
+            { sentence: 'El concejal se reunió con el director de la escuela y su equipo apoyó el plan. (Es el equipo del director.)', ok: false, options: ['El concejal se reunió con el director de la escuela y su propio equipo apoyó el plan.', 'El concejal se reunió con el director de la escuela y el equipo de este apoyó el plan.', 'El concejal se reunió con el director de la escuela y el mismo equipo apoyó el plan.'], answer: 1, why: 'El posesivo admite dos dueños: hay que señalar al último nombrado.' },
+            { sentence: 'La fundación publicó un informe. La misma recoge datos de cinco años.', ok: false, options: ['La fundación publicó un informe. El mismo recoge datos de cinco años.', 'La fundación publicó un informe. Ella recoge datos de cinco años.', 'La fundación publicó un informe. El documento recoge datos de cinco años.'], answer: 2, why: 'Se necesita un sustantivo que retome claramente la cosa publicada.' },
+            { sentence: 'La gente de los pueblos usa mucho el servicio y lo recomiendan a sus vecinos.', ok: false, options: ['La gente de los pueblos usa mucho el servicio y lo recomienda a sus vecinos.', 'La gente de los pueblos usan mucho el servicio y lo recomienda a sus vecinos.', 'La gente de los pueblos usa mucho el servicio y las recomiendan a sus vecinos.'], answer: 0, why: 'El colectivo en singular mantiene la concordancia dentro de la misma oración.' },
+            { sentence: 'En una frase lo diré, sin mediadora no hay lectores.', ok: false, options: ['En una frase lo diré que sin mediadora no hay lectores.', 'Lo diré así de claro: sin mediadora no hay lectores.', 'En una frase la diré, sin mediadora no hay lectores.'], answer: 1, why: 'Falta un signo que presente el anuncio.' },
+          ] },
+        ] },
       ],
     },
     {

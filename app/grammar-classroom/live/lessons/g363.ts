@@ -241,6 +241,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno cuenta tres cosas que hicieron otras personas por él o por ella esta semana: «Mi hermana me prestó…», «Mis amigos me mandaron…», «Mi jefe nos dio…».' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Pregúntate: ¿a quién?', blocks: [
+          { kind: 'choice', title: 'Objeto indirecto: ¿qué pronombre?', items: [
+            { prompt: 'Mi profesora ___ explicó el ejercicio a mí dos veces.', options: ['me', 'te', 'le'], answer: 0, why: 'La persona que recibe eres tú, el que habla.' },
+            { prompt: 'A los niños ___ regalaron un juego de mesa.', options: ['le', 'los', 'les'], answer: 2, why: 'Son varias personas las que reciben.' },
+            { prompt: 'Señora Ríos, ___ mando el contrato esta tarde.', options: ['te', 'la', 'le'], answer: 2, why: 'Es trato formal y la persona recibe el documento.' },
+            { prompt: '¿___ prestas tu cargador, por favor? Lo necesito.', options: ['Me', 'Te', 'Le'], answer: 0, why: 'Quien pide es quien recibe.' },
+            { prompt: 'A Óscar y a mí ___ dieron las entradas en la puerta.', options: ['les', 'nos', 'os'], answer: 1, why: 'Óscar y yo formamos un grupo que te incluye.' },
+            { prompt: 'Lucía, mañana ___ traigo las fotos de la fiesta.', options: ['le', 'la', 'te'], answer: 2, why: 'Hablas directamente a Lucía, de tú.' },
+            { prompt: 'A Marta ___ contestaron el correo esta mañana.', options: ['le', 'la', 'les'], answer: 0, why: 'Es una sola persona que recibe una respuesta.' },
+            { prompt: '¿A Rubén? ___ invité ayer a comer.', options: ['Le', 'Les', 'Lo'], answer: 2, why: 'Este verbo actúa directamente sobre la persona, que es un hombre.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase completa con el pronombre.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'A mis compañeros ___ dije que la sala está libre los viernes. (decir, yo)', instruction: 'Escribe la frase completa.', accept: ['A mis compañeros les dije que la sala está libre los viernes'] },
+            { prompt: 'El director ___ la llave a nosotras y nos explicó las reglas. (dar)', instruction: 'Escribe la frase completa.', accept: ['El director nos dio la llave a nosotras y nos explicó las reglas'] },
+            { prompt: '¿___ puedes mandar el archivo a mí antes de las tres? (mandar)', instruction: 'Escribe la pregunta completa; el pronombre puede ir en dos sitios.', accept: ['¿Me puedes mandar el archivo a mí antes de las tres?', '¿Puedes mandarme el archivo a mí antes de las tres?'] },
+            { prompt: 'A Carmen ___ el regalo porque hoy es su cumpleaños. (entregar, nosotros)', instruction: 'Escribe la frase completa con «entregamos».', accept: ['A Carmen le entregamos el regalo porque hoy es su cumpleaños'] },
+            { prompt: 'Si tienes dudas, ___ a tu jefe: él ___ contesta rápido. (preguntar, a tu jefe: le; contestar, a ti)', instruction: 'Escribe la frase completa: primero una orden con «tú» y después el verbo en presente.', accept: ['Si tienes dudas, pregúntale a tu jefe: él te contesta rápido'] },
+            { prompt: 'Mi madre ___ una receta a mis amigos y a ellos ___ encantó. (escribir, gustar mucho)', instruction: 'Escribe la frase completa con «les».', accept: ['Mi madre les escribió una receta a mis amigos y a ellos les encantó'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Mira quién recibe y dónde va la palabra.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'A mi vecino di las gracias por la ayuda.', ok: false, options: ['A mi vecino lo di las gracias por la ayuda.', 'A mi vecino la di las gracias por la ayuda.', 'A mi vecino le di las gracias por la ayuda.'], answer: 2, why: 'Cuando la persona va delante, falta una palabra corta antes del verbo.' },
+            { sentence: 'Les contesté a mis primos esta mañana.', ok: true, why: 'Correcta: pronombre plural y persona repetida con «a».' },
+            { sentence: 'La mandé un correo a mi jefa.', ok: false, options: ['Lo mandé un correo a mi jefa.', 'Le mandé un correo a mi jefa.', 'Les mandé un correo a mi jefa.'], answer: 1, why: 'La jefa recibe el correo y es una sola persona.' },
+            { sentence: '¿Te explicó el plan Rubén?', ok: true, why: 'Correcta: el pronombre va delante del verbo.' },
+            { sentence: 'Voy a escribir le una nota a Lucía.', ok: false, options: ['Voy a le escribir una nota a Lucía.', 'Voy a escribirle una nota a Lucía.', 'Voy le a escribir una nota a Lucía.'], answer: 1, why: 'Con un infinitivo, la palabra corta va unida a él o antes del primer verbo.' },
+            { sentence: 'A ustedes os mandamos las fotos ayer. (en México)', ok: false, options: ['A ustedes le mandamos las fotos ayer.', 'A ustedes los mandamos las fotos ayer.', 'A ustedes les mandamos las fotos ayer.'], answer: 2, why: 'Con esa forma de «you» plural, el pronombre es de tercera persona.' },
+          ] },
+        ] },
       ],
     },
     {

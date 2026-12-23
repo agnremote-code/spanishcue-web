@@ -274,6 +274,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno dice tres frases reales: algo que volvió a hacer esta semana, algo que hacía otra vez cada verano de niño (volvía a…) y una promesa con «no voy a volver a…».' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mezcla todo lo que sabes.', blocks: [
+          { kind: 'choice', title: 'Averías, repeticiones y regresos', items: [
+            { prompt: 'El martes el piso se mojó; el miércoles Óscar ___ a preguntar cómo iba todo.', options: ['volvió', 'volvía', 'ha vuelto'], answer: 0, why: 'Es un hecho único y terminado, con fecha concreta.' },
+            { prompt: 'De niña, Lucía ___ a ver su película favorita todos los domingos.', options: ['volvió', 'volverá', 'volvía'], answer: 2, why: 'Es una repetición habitual en el pasado.' },
+            { prompt: 'Este mes ya he ___ a llamar a la agencia tres veces.', options: ['volvido', 'vuelto', 'volver'], answer: 1, why: 'El participio de este verbo es irregular.' },
+            { prompt: 'Ramiro, por favor, no ___ a dejar herramientas en el pasillo.', options: ['vuelve', 'volver', 'vuelva'], answer: 2, why: 'Es una orden negativa tratando de usted.' },
+            { prompt: 'Cuando terminé el informe, lo ___ a leer con calma.', options: ['volví', 'volveré', 'vuelvo'], answer: 0, why: 'La primera acción está en pasado y la segunda también.' },
+            { prompt: 'Si el técnico no viene hoy, ___ a escribir a la agencia mañana.', options: ['volví', 'volvía', 'volveré'], answer: 2, why: 'Es una decisión sobre el futuro.' },
+            { prompt: 'Marta está en Sevilla y quiere ___ a casa antes del domingo.', options: ['volver a', 'volver', 'de nuevo'], answer: 1, why: 'Aquí se habla de regresar a un lugar; ya está la «a» que necesita.' },
+            { prompt: 'El contrato tiene un error: la agencia tiene que ___ a enviarlo.', options: ['vuelve', 'volver', 'volviendo'], answer: 1, why: 'Después de «tener que» va la forma sin conjugar.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Frases largas: mira bien cada parte.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Si la lavadora ___ (volver, ella) a hacer ese ruido, apáguela y llame enseguida.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si la lavadora vuelve a hacer ese ruido, apáguela y llame enseguida'] },
+            { prompt: 'Lucía no encontraba la factura, así que la ___ (volver a pedir) a la agencia.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Lucía no encontraba la factura, así que la volvió a pedir a la agencia', 'Lucía no encontraba la factura, así que volvió a pedirla a la agencia'] },
+            { prompt: 'Ramiro dice que nunca ___ (volver a traer, él) una pieza sin revisarla.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Ramiro dice que nunca volverá a traer una pieza sin revisarla', 'Ramiro dice que nunca va a volver a traer una pieza sin revisarla'] },
+            { prompt: 'Espero que el agua no ___ (volver a salir) por debajo de la puerta.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Espero que el agua no vuelva a salir por debajo de la puerta'] },
+            { prompt: 'Marta, ___ (volver a contarme) lo que dijo el señor de la agencia, que no lo entendí.', instruction: 'Escribe la frase completa con «tú». Cuida el pronombre.', accept: ['Marta, vuelve a contarme lo que dijo el señor de la agencia, que no lo entendí', 'Marta, vuélveme a contar lo que dijo el señor de la agencia, que no lo entendí'] },
+            { prompt: 'Antes de este lunes, la lavadora ya ___ (volver a fallar) dos veces.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Antes de este lunes, la lavadora ya había vuelto a fallar dos veces'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'No todo está mal: piensa antes de corregir.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'El técnico volvió a apretar la manguera.', ok: true, why: 'Repetición en pasado: volver a + infinitivo.' },
+            { sentence: 'No quiero volver a ver agua en el suelo de la cocina.', ok: true, why: 'Solo «volver» cambia y detrás va el infinitivo.' },
+            { sentence: 'Óscar volvió llamar a Lucía por la tarde.', ok: false, options: ['Óscar volvió de llamar a Lucía por la tarde.', 'Óscar volvió a llamó a Lucía por la tarde.', 'Óscar volvió a llamar a Lucía por la tarde.'], answer: 2, why: 'Falta una preposición antes del infinitivo.' },
+            { sentence: 'Lucía repitió a escribir el mensaje.', ok: false, options: ['Lucía volvió a escribir el mensaje.', 'Lucía repitió escribiendo el mensaje.', 'Lucía repitió de escribir el mensaje.'], answer: 0, why: 'Para expresar que una acción ocurre otra vez, este verbo no lleva infinitivo.' },
+            { sentence: 'Me volví a mojarme al abrir la puerta de la lavadora.', ok: false, options: ['Volví a me mojar al abrir la puerta de la lavadora.', 'Me volví mojarme al abrir la puerta de la lavadora.', 'Me volví a mojar al abrir la puerta de la lavadora.'], answer: 2, why: 'El pronombre aparece dos veces.' },
+            { sentence: 'No vuelve a dejar la llave puesta, Marta.', ok: false, options: ['No volver a dejar la llave puesta, Marta.', 'No vuelvas a dejar la llave puesta, Marta.', 'No vuelves a dejar la llave puesta, Marta.'], answer: 1, why: 'Es una prohibición a una persona de confianza.' },
+          ] },
+        ] },
       ],
     },
     {

@@ -263,6 +263,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno piensa en una persona real que empieza algo nuevo (un trabajo, un viaje, un examen) y le dice tres deseos: uno con «espero que», uno con «ojalá» y uno corto con «¡Que…!».' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Una persona o dos?', blocks: [
+          { kind: 'choice', title: 'Deseos antes del viaje', items: [
+            { prompt: 'Los padres de Daniel desean que él ___ feliz en Canadá.', options: ['sea', 'es', 'ser'], answer: 0, why: 'Quien desea y quien vive la situación son personas distintas.' },
+            { prompt: 'Valeria quiere ___ una tarta de chocolate para la despedida.', options: ['que haga', 'que hacer', 'hacer'], answer: 2, why: 'La misma persona desea y hace la acción.' },
+            { prompt: 'Ojalá no ___ mucho frío en enero.', options: ['hace', 'haga', 'hará'], answer: 1, why: 'La palabra del principio pide siempre el mismo modo.' },
+            { prompt: 'Espero que ustedes ___ pronto.', options: ['vuelven', 'vuelvan', 'volver'], answer: 1, why: 'Cambia el sujeto y el verbo lleva la forma de deseo.' },
+            { prompt: 'Antes del examen, tu amigo te dice: «¡Que ___ suerte!»', options: ['tienes', 'tener', 'tengas'], answer: 2, why: 'Es un buen deseo dirigido a ti.' },
+            { prompt: 'Irene espera que Daniel no ___ de llamar.', options: ['se olvida', 'se olvide', 'olvidarse'], answer: 1, why: 'El deseo es sobre lo que hace otra persona.' },
+            { prompt: 'Hugo quiere que nosotros ___ temprano para ayudar.', options: ['vayamos', 'vamos a ir', 'iremos'], answer: 0, why: 'El sujeto del segundo verbo es «nosotros», distinto del primero.' },
+            { prompt: 'Daniel: «Yo espero ___ nuevos amigos en Montreal».', options: ['que conozca', 'que conocer', 'conocer'], answer: 2, why: 'No cambia la persona entre los dos verbos.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Expresa el deseo.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Quiero que tú ___ a mi fiesta y que ___ a tu hermana. (venir; traer)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Quiero que vengas a mi fiesta y que traigas a tu hermana', 'Quiero que tú vengas a mi fiesta y que traigas a tu hermana'] },
+            { prompt: 'Ojalá el apartamento ___ una cocina grande. (tener)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Ojalá el apartamento tenga una cocina grande', 'Ojalá que el apartamento tenga una cocina grande'] },
+            { prompt: 'Esperamos que ustedes ___ de la fiesta. (disfrutar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Esperamos que ustedes disfruten de la fiesta', 'Esperamos que disfruten de la fiesta'] },
+            { prompt: 'Mi hermana espera ___ a Daniel antes de que se vaya. (ella, ver)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Mi hermana espera ver a Daniel antes de que se vaya'] },
+            { prompt: 'Daniel quiere que sus padres ___ cuando él ___ instalado. (visitar + lo; estar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Daniel quiere que sus padres lo visiten cuando él esté instalado', 'Daniel quiere que sus padres lo visiten cuando esté instalado'] },
+            { prompt: '¡Que ___ un buen viaje y que todo ___ bien! (tú, tener; salir)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['¡Que tengas un buen viaje y que todo salga bien!', '¡Que tengas un buen viaje y que todo te salga bien!'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Deseos con la forma justa.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Deseo que mi hijo encontrará un buen apartamento.', ok: false, options: ['Deseo que mi hijo encuentra un buen apartamento.', 'Deseo que mi hijo encontrar un buen apartamento.', 'Deseo que mi hijo encuentre un buen apartamento.'], answer: 2, why: 'El deseo sobre otra persona no admite futuro.' },
+            { sentence: 'Espero poder despedirme de todos antes de salir.', ok: true, why: 'Correcto: la misma persona, con infinitivo.' },
+            { sentence: 'Ojalá mis amigos pueden venir a la fiesta.', ok: false, options: ['Ojalá mis amigos podrán venir a la fiesta.', 'Ojalá mis amigos puedan venir a la fiesta.', 'Ojalá mis amigos poder venir a la fiesta.'], answer: 1, why: 'Después de esa palabra va siempre el modo de deseo.' },
+            { sentence: 'Valeria quiere que se queda un año más.', ok: false, options: ['Valeria quiere que se quedará un año más.', 'Valeria quiere que quedarse un año más.', 'Valeria quiere que se quede un año más.'], answer: 2, why: 'La persona que desea no es la que se queda.' },
+            { sentence: '¡Que descansen bien y hasta mañana!', ok: true, why: 'Correcto: buen deseo dirigido a ustedes.' },
+            { sentence: 'Yo quiero que yo practique francés cada día.', ok: false, options: ['Yo quiero practicar francés cada día.', 'Yo quiero que practico francés cada día.', 'Yo quiero que practicar francés cada día.'], answer: 0, why: 'Cuando no cambia la persona, no hace falta «que».' },
+          ] },
+        ] },
       ],
     },
     {

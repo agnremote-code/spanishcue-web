@@ -266,6 +266,38 @@ export const lesson: LiveLesson = {
             { text: 'El domingo habré nadado mil metros esta semana.', answer: 'balance', why: 'Lo acumulado hasta el domingo.' },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Previsión, balance o conjetura?', blocks: [
+          { kind: 'choice', title: 'Antes de una fecha o solo una suposición', items: [
+            { prompt: 'El lunes por la tarde ya ___ la mesa nueva, así que podremos cenar en ella.', options: ['habrán entregado', 'habrían entregado', 'habían entregado'], answer: 0, why: 'Es algo que estará terminado antes de un momento futuro.' },
+            { prompt: 'No encuentro las gafas. Me las ___ en el taxi, supongo.', options: ['habré dejaré', 'habré dejado', 'haya dejado'], answer: 1, why: 'Es una suposición sobre algo que ya pasó.' },
+            { prompt: 'Cuando mi hija termine la carrera, nosotros ___ el préstamo del coche.', options: ['habríamos pagado', 'habremos pagados', 'habremos pagado'], answer: 2, why: 'Antes de ese momento futuro la acción estará completa, con participio invariable.' },
+            { prompt: 'En diciembre tú ___ diez años en esta empresa.', options: ['habrás cumplido', 'habrás cumplirás', 'has cumplirá'], answer: 0, why: 'Es un balance hasta una fecha futura.' },
+            { prompt: 'La cocina huele a quemado. Tu hermano ___ algo al fuego.', options: ['habrá ponido', 'habrá puesto', 'habrá puesta'], answer: 1, why: 'Hay una evidencia y una explicación probable, con participio irregular.' },
+            { prompt: 'Cuando ___ el informe, ya habremos preparado las preguntas.', options: ['leerás', 'habrás leerás', 'leas'], answer: 2, why: 'Después de «cuando» con idea de futuro no va un tiempo futuro.' },
+            { prompt: 'Antes de que acabe el verano, los pintores ___ toda la fachada.', options: ['habrán cubierto', 'habrán cubrido', 'habrán cubiertos'], answer: 0, why: 'Es una previsión y el participio del verbo es irregular.' },
+            { prompt: 'Qué raro que Rosa no esté. ___ el último autobús.', options: ['Habrá perdida', 'Habrá perdido', 'Habrá perdiendo'], answer: 1, why: 'Se intenta explicar algo reciente sin confirmarlo.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Busca el punto de referencia.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'A las ocho de la noche yo ya ___ de trabajar, así que puedes llamarme. (salir)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['A las ocho de la noche yo ya habré salido de trabajar, así que puedes llamarme.', 'A las ocho de la noche ya habré salido de trabajar, así que puedes llamarme.'] },
+            { prompt: 'No coge el teléfono; ___ en el sofá viendo la película. (él: quedarse dormido, suposición)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No coge el teléfono; se habrá quedado dormido en el sofá viendo la película.'] },
+            { prompt: 'Cuando vuelvas de Japón, nosotros ya ___ de casa. (mudarse)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Cuando vuelvas de Japón, nosotros ya nos habremos mudado de casa.', 'Cuando vuelvas de Japón, ya nos habremos mudado de casa.'] },
+            { prompt: 'Para finales de año, el museo ___ más de un millón de visitantes. (recibir)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Para finales de año, el museo habrá recibido más de un millón de visitantes.'] },
+            { prompt: 'Si seguimos a este ritmo, antes de junio ___ todo el libro y ___ los ejercicios. (tú y yo: ver, hacer)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si seguimos a este ritmo, antes de junio habremos visto todo el libro y habremos hecho los ejercicios.', 'Si seguimos a este ritmo, antes de junio habremos visto todo el libro y hecho los ejercicios.'] },
+            { prompt: 'La tienda está cerrada y las luces apagadas: los dueños ___ temprano porque ___ a algún sitio. (irse, tener que ir: conjetura en el primero)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La tienda está cerrada y las luces apagadas: los dueños se habrán ido temprano porque tenían que ir a algún sitio.', 'La tienda está cerrada y las luces apagadas: los dueños se habrán ido temprano porque tendrían que ir a algún sitio.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Revisa el auxiliar y el participio.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Para cuando empiece la película, ya habremos comprado las palomitas.', ok: true, why: 'Correcta: «cuando» va con subjuntivo y el resultado con futuro compuesto.' },
+            { sentence: 'El mes que viene habré cumplidos dos años sin fumar.', ok: false, options: ['El mes que viene habré cumplida dos años sin fumar.', 'El mes que viene habré cumplido dos años sin fumar.', 'El mes que viene he cumplir dos años sin fumar.'], answer: 1, why: 'El participio con «haber» no cambia.' },
+            { sentence: 'Cuando habremos llegado al hotel, te escribo.', ok: false, options: ['Cuando hayamos llegado al hotel, te escribo.', 'Cuando llegaremos al hotel, te escribo.', 'Cuando habríamos llegado al hotel, te escribo.'], answer: 0, why: 'Tras «cuando» con idea de futuro hace falta subjuntivo.' },
+            { sentence: 'Habrán cerrado la calle, porque no pasa ningún coche.', ok: true, why: 'Correcta: es una conjetura a partir de una evidencia.' },
+            { sentence: 'Para las diez, los niños habrán volvido del cine.', ok: false, options: ['Para las diez, los niños habrán volvidos del cine.', 'Para las diez, los niños han volver del cine.', 'Para las diez, los niños habrán vuelto del cine.'], answer: 2, why: 'Ese verbo tiene un participio irregular.' },
+            { sentence: 'El sofá no está. Lo habrá vendiendo mi compañero.', ok: false, options: ['El sofá no está. Lo habrá vendido mi compañero.', 'El sofá no está. Lo habré vendido mi compañero.', 'El sofá no está. Lo habrá vendida mi compañero.'], answer: 0, why: 'Después del auxiliar va el participio, sin cambios, y el sujeto es una tercera persona.' },
+          ] },
+        ] },
       ],
     },
     {

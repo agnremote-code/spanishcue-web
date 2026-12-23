@@ -247,6 +247,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Después de cada frase, tu alumno dice la versión negativa y explica qué significa: «No tiene que reservar» (no es necesario), «No puede reservar» (es imposible).' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Primero piensa en la idea; después, en la persona.', blocks: [
+          { kind: 'choice', title: '¿Deseo, posible o necesario?', items: [
+            { prompt: 'Mi hermana ___ aprender a conducir: es su sueño.', options: ['tiene que', 'quiere', 'puede'], answer: 1, why: 'Es su sueño, una idea que le gusta.' },
+            { prompt: 'Lo siento, hoy no ___ ir: el coche está en el taller.', options: ['puedo', 'quiero', 'puedes'], answer: 0, why: 'No es posible por culpa de una avería, y hablas de ti.' },
+            { prompt: 'Si quieres entrar al museo, ___ comprar una entrada.', options: ['quieres', 'puedes', 'tienes que'], answer: 2, why: 'No hay otra opción para entrar.' },
+            { prompt: 'Nosotros ___ descansar este fin de semana: no tenemos obligaciones.', options: ['podemos', 'puedemos', 'pueden'], answer: 0, why: 'Es posible; con «nosotros» la vocal no cambia.' },
+            { prompt: '¿Los niños ___ jugar en el jardín, por favor?', options: ['puedemos', 'pueden', 'poden'], answer: 1, why: 'Los niños son ellos y la vocal cambia.' },
+            { prompt: 'Tengo ___ terminar el informe antes del lunes.', options: ['de', 'a', 'que'], answer: 2, why: 'Con la forma «tengo» falta una palabra antes del infinitivo.' },
+            { prompt: '¿Tú ___ venir a mi fiesta? Me encantaría.', options: ['quiere', 'quieres', 'queres'], answer: 1, why: 'Es una invitación a una persona de tú.' },
+            { prompt: 'Ellos no ___ pagar tanto por una habitación. Prefieren un hostal.', options: ['quieren', 'queren', 'quieres'], answer: 0, why: 'Hablas de ellos y la vocal cambia.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase completa con la forma justa.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Gabriel ___ salir, pero primero ___ terminar su trabajo. (querer, tener que)', instruction: 'Escribe la frase completa.', accept: ['Gabriel quiere salir, pero primero tiene que terminar su trabajo'] },
+            { prompt: 'Yo no ___ ir a la playa hoy porque ___ cuidar a mi sobrino. (poder, tener que)', instruction: 'Escribe la frase completa.', accept: ['Yo no puedo ir a la playa hoy porque tengo que cuidar a mi sobrino', 'No puedo ir a la playa hoy porque tengo que cuidar a mi sobrino'] },
+            { prompt: '¿Tú ___ ayudarme? ___ mover este sofá. (poder, querer yo)', instruction: 'Escribe las dos frases completas.', accept: ['¿Tú puedes ayudarme? Quiero mover este sofá', '¿Puedes ayudarme? Quiero mover este sofá', '¿Tú me puedes ayudar? Quiero mover este sofá', '¿Me puedes ayudar? Quiero mover este sofá'] },
+            { prompt: 'Nosotros ___ reservar el tren hoy porque mañana no ___ ir a la estación. (tener que, poder)', instruction: 'Escribe la frase completa.', accept: ['Nosotros tenemos que reservar el tren hoy porque mañana no podemos ir a la estación', 'Tenemos que reservar el tren hoy porque mañana no podemos ir a la estación'] },
+            { prompt: 'Mis amigas ___ visitar Cuba, pero no ___ viajar este año. (querer, poder)', instruction: 'Escribe la frase completa.', accept: ['Mis amigas quieren visitar Cuba, pero no pueden viajar este año'] },
+            { prompt: 'Señor Gómez, usted no ___ pagar hoy: ___ pagar el viernes. (tener que, poder)', instruction: 'Escribe la frase completa.', accept: ['Señor Gómez, usted no tiene que pagar hoy: puede pagar el viernes', 'Señor Gómez, no tiene que pagar hoy: puede pagar el viernes'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Revisa la persona, la palabra «que» y el infinitivo.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Mi padre quiere de vivir cerca del mar.', ok: false, options: ['Mi padre quiere a vivir cerca del mar.', 'Mi padre quiere que vivir cerca del mar.', 'Mi padre quiere vivir cerca del mar.'], answer: 2, why: 'Este verbo va directo con el infinitivo.' },
+            { sentence: 'No puedo salir esta noche porque tengo que madrugar.', ok: true, why: 'Correcta: «puedo» + infinitivo y «tengo que» + infinitivo.' },
+            { sentence: 'Vosotros tenéis de estudiar para el examen.', ok: false, options: ['Vosotros tenéis a estudiar para el examen.', 'Vosotros tenéis que estudiar para el examen.', 'Vosotros tenéis estudiar para el examen.'], answer: 1, why: 'La obligación con tener lleva una palabra concreta.' },
+            { sentence: 'Si no tienes dinero, puedes pagar mañana.', ok: true, why: 'Correcta: «puedes» + infinitivo para decir que es posible.' },
+            { sentence: 'Ellas puede venir el sábado sin problema.', ok: false, options: ['Ellas pueden venir el sábado sin problema.', 'Ellas puedemos venir el sábado sin problema.', 'Ellas podéis venir el sábado sin problema.'], answer: 0, why: 'El sujeto es plural y el primer verbo tiene que serlo también.' },
+            { sentence: 'Nosotros queremos visitamos el castillo.', ok: false, options: ['Nosotros queremos visitando el castillo.', 'Nosotros queremos visitado el castillo.', 'Nosotros queremos visitar el castillo.'], answer: 2, why: 'Solo se conjuga el primer verbo.' },
+          ] },
+        ] },
       ],
     },
     {

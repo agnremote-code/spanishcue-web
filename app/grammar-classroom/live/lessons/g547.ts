@@ -214,6 +214,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno redacta en voz alta tres titulares sobre su ciudad con el esquema calificativo + nombre + relacional.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Relacional, calificativo o adverbial?', blocks: [
+          { kind: 'choice', title: 'Titulares precisos', items: [
+            { prompt: 'La redacción publica hoy ___ sobre la sequía.', options: ['un extenso reportaje fotográfico', 'un fotográfico reportaje extenso', 'un reportaje extenso y fotográfico'], answer: 0, why: 'El adjetivo que clasifica queda pegado detrás del nombre.' },
+            { prompt: 'Las dos fotógrafas trabajaron ___ para llegar al cierre.', options: ['duras', 'duro', 'duramente duras'], answer: 1, why: 'La palabra modifica al verbo, así que no concuerda.' },
+            { prompt: 'Los becarios salieron ___ de la reunión.', options: ['preocupado', 'preocupadamente', 'preocupados'], answer: 2, why: 'Describe cómo estaban los sujetos: concuerda con ellos.' },
+            { prompt: 'El pleno rechaza ___.', options: ['la reforma fiscal', 'la reforma muy fiscal', 'la fiscal reforma'], answer: 0, why: 'Este adjetivo significa «de los impuestos»: ni grado ni anteposición.' },
+            { prompt: 'Los vecinos ___ ante el concejal: no quieren más ruido.', options: ['hablaron clara', 'hablaron claro', 'hablaron claros'], answer: 1, why: 'El adjetivo usado como adverbio no cambia.' },
+            { prompt: 'Darío propone: «Fracasa ___ con el país vecino».', options: ['el diplomático intento', 'el intento muy diplomático de acuerdo', 'el último intento diplomático'], answer: 2, why: 'El que se refiere a la diplomacia va detrás y sin grado.' },
+            { prompt: 'Antes de titular, Carmen pide a todos que respiren ___.', options: ['hondo', 'hondos', 'honda'], answer: 0, why: 'Es una expresión fija invariable.' },
+            { prompt: 'El ayuntamiento anuncia ___.', options: ['una urgente y sanitaria medida', 'una medida sanitaria urgente', 'una medida urgente sanitaria'], answer: 1, why: 'Primero lo que clasifica y después la cualidad.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Orden y concordancia en la frase entera.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'La crisis ___ preocupa a todos los sectores de la región. (de la industria, adjetivo relacional)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La crisis industrial preocupa a todos los sectores de la región.'] },
+            { prompt: 'Las periodistas jugaron ___ y publicaron las dos versiones. (limpio)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Las periodistas jugaron limpio y publicaron las dos versiones.'] },
+            { prompt: 'La directora quiere que las noticias ___ sean breves y claras. (del deporte)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La directora quiere que las noticias deportivas sean breves y claras.'] },
+            { prompt: 'Darío y Carmen apuntaron ___ al elegir la portada de este año. (alto)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Darío y Carmen apuntaron alto al elegir la portada de este año.'] },
+            { prompt: 'Las redactoras llegaron ___ a la imprenta, pero con todas las páginas. (cansado)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Las redactoras llegaron cansadas a la imprenta, pero con todas las páginas.'] },
+            { prompt: 'El periódico prepara un suplemento ___ para el domingo. (de la cultura, adjetivo relacional + extenso)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El periódico prepara un suplemento cultural extenso para el domingo.', 'El periódico prepara un extenso suplemento cultural para el domingo.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Algunos titulares están listos para imprenta.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'La portavoz pisó fuerte en su primera rueda de prensa.', ok: true, why: 'El adjetivo adverbial «fuerte» permanece invariable.' },
+            { sentence: 'El pleno municipal aprobó una económica ayuda para los comercios.', ok: false, options: ['El pleno municipal aprobó una ayuda económica para los comercios.', 'El pleno municipal aprobó una muy económica ayuda para los comercios.', 'El pleno municipal aprobó una ayuda muy económica y para los comercios.'], answer: 0, why: 'Ese adjetivo significa «de dinero»: cuida su posición.' },
+            { sentence: 'Los dos testigos respondieron seguros y hablaron claros ante el juez.', ok: false, options: ['Los dos testigos respondieron seguros y hablaron claro ante el juez.', 'Los dos testigos respondieron seguro y hablaron claros ante el juez.', 'Los dos testigos respondieron segura y hablaron claro ante el juez.'], answer: 0, why: 'Uno describe a las personas y el otro, la manera de hablar.' },
+            { sentence: 'La policía abrió una investigación interna rigurosa.', ok: true, why: 'Nombre, relacional y calificativo en el orden habitual.' },
+            { sentence: 'Anuncian una campaña publicitaria y enorme.', ok: false, options: ['Anuncian una campaña enorme publicitaria.', 'Anuncian una enorme campaña publicitaria.', 'Anuncian una publicitaria campaña enorme.'], answer: 1, why: 'Los dos adjetivos son de distinta clase y no se unen con conjunción.' },
+            { sentence: 'La situación muy laboral de los becarios preocupa a Carmen.', ok: false, options: ['La situación laboral de los becarios preocupa a Carmen.', 'La laboral situación de los becarios preocupa a Carmen.', 'La situación laboralmente de los becarios preocupa a Carmen.'], answer: 0, why: 'El adjetivo que significa «del trabajo» no admite intensificación.' },
+          ] },
+        ] },
       ],
     },
     {

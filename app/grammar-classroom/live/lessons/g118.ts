@@ -243,6 +243,38 @@ export const lesson: LiveLesson = {
             { prompt: 'Se mencionan un acta y una nota. «Firma la de ayer.» (Se refiere al acta.)', instruction: 'Aclara la instrucción.', accept: ['Firma el acta de ayer'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Busca cuántas lecturas admite la frase.', blocks: [
+          { kind: 'choice', title: 'Titulares, avisos y mensajes sin dobles lecturas', items: [
+            { prompt: 'El público abucheó al árbitro. Titular sin dudas: «Abucheos ___».', options: ['del árbitro', 'del público y el árbitro', 'del público al árbitro'], answer: 2, why: 'Con los dos participantes, cada uno necesita su propia marca.' },
+            { prompt: 'Firmamos un contrato y un convenio. «Envía ___ firmado ayer.» (El convenio.)', options: ['el', 'el convenio', 'uno'], answer: 1, why: 'Hay dos candidatos masculinos singulares.' },
+            { prompt: 'Me gustaría que me llamaras. Tengo el deseo ___.', options: ['de que me llames', 'de llamarte', 'de llamarme'], answer: 0, why: 'Quien desea y quien actúa no son la misma persona.' },
+            { prompt: 'A Sara le asusta suspender. «El temor ___ no la deja dormir.»', options: ['a que suspendan', 'a que la suspendan otros', 'a suspender'], answer: 2, why: 'El sujeto de las dos acciones es el mismo.' },
+            { prompt: 'Los profesores evaluaron el programa. Lo más claro es: «La evaluación ___».', options: ['que hicieron los profesores', 'de los profesores', 'a los profesores'], answer: 0, why: 'Hace falta mostrar quién realiza la acción y no quién la recibe.' },
+            { prompt: 'En «la traducción de la poeta», ¿cuál indica que ella traduce? «La traducción ___».', options: ['de la obra de la poeta', 'hecha por la poeta', 'sobre la poeta'], answer: 1, why: 'Busca la fórmula que marca al agente.' },
+            { prompt: 'Hay una carta y una factura de marzo. «Paga ___.»', options: ['la factura de marzo', 'la de marzo', 'esa'], answer: 0, why: 'Los dos nombres comparten género y número.' },
+            { prompt: 'Vimos un piso luminoso y una casa antigua. «Prefiero ___.»', options: ['la luminosa', 'uno', 'el luminoso'], answer: 2, why: 'Solo uno de los candidatos es masculino.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Reformula para que solo quede una lectura.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Mi madre tiene el deseo ___. (ella desea; yo estudio fuera)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Mi madre tiene el deseo de que yo estudie fuera', 'Mi madre tiene el deseo de que estudie fuera'] },
+            { prompt: 'Las críticas ___ fueron durísimas. (critican: los vecinos; criticado: el alcalde)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Las críticas de los vecinos al alcalde fueron durísimas', 'Las críticas de los vecinos contra el alcalde fueron durísimas', 'Las críticas al alcalde por parte de los vecinos fueron durísimas'] },
+            { prompt: 'Salgo ya porque tengo miedo ___. (yo temo y yo llego tarde)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Salgo ya porque tengo miedo de llegar tarde'] },
+            { prompt: 'Antes del lunes, corrige ___, no el resumen. (el guion)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Antes del lunes, corrige el guion, no el resumen'] },
+            { prompt: 'La elección ___ sorprendió a todos. (eligen: los padres; elegido: el nuevo director)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La elección del nuevo director por los padres sorprendió a todos', 'La elección del nuevo director por parte de los padres sorprendió a todos', 'La elección que hicieron los padres del nuevo director sorprendió a todos'] },
+            { prompt: 'Luis no oculta su deseo ___. (quien se jubila: su socio)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Luis no oculta su deseo de que su socio se jubile', 'Luis no oculta su deseo de que se jubile su socio'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: '¿Ambigua, incorrecta o clara? Decide y corrige.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'La posibilidad de que nos suban el sueldo anima a la plantilla.', ok: true, why: 'Correcta: «de que» + subjuntivo con un sujeto explícito y distinto.' },
+            { sentence: 'Mi hermano tiene miedo de que él se quede sin trabajo.', ok: false, options: ['Mi hermano tiene miedo de que él se queda sin trabajo.', 'Mi hermano tiene miedo a que quedarse sin trabajo.', 'Mi hermano tiene miedo de quedarse sin trabajo.'], answer: 2, why: 'Si quien teme y quien actúa coinciden, sobra la oración con «que».' },
+            { sentence: 'El temor a que cierran la línea de autobús preocupa al pueblo.', ok: false, options: ['El temor a que cierren la línea de autobús preocupa al pueblo.', 'El temor a que cerrar la línea de autobús preocupa al pueblo.', 'El temor a que cerrarán la línea de autobús preocupa al pueblo.'], answer: 0, why: 'Lo temido todavía no es un hecho: revisa el modo.' },
+            { sentence: 'Las críticas del público al concierto fueron muy positivas.', ok: true, why: 'Correcta: «de» marca quién opina y «a» lo que se valora.' },
+            { sentence: 'Se mencionan un contrato y un anexo. Firma el de hoy. (el contrato)', ok: false, options: ['Se mencionan un contrato y un anexo. Firma lo de hoy.', 'Se mencionan un contrato y un anexo. Firma el contrato de hoy.', 'Se mencionan un contrato y un anexo. Firma uno de hoy.'], answer: 1, why: 'Quedan dos nombres masculinos posibles: hay que nombrar uno.' },
+            { sentence: 'Se citan un estudio y un artículo. El primero y el segundo se publicó en 2020.', ok: false, options: ['Se citan un estudio y un artículo. Ambos se publicaron en 2020.', 'Se citan un estudio y un artículo. Ambos se publicó en 2020.', 'Se citan un estudio y un artículo. El primero y segundo se publica en 2020.'], answer: 0, why: 'Los dos sujetos juntos exigen el verbo en plural.' },
+          ] },
+        ] },
       ],
     },
     {

@@ -256,6 +256,38 @@ export const lesson: LiveLesson = {
             { prompt: 'La oficina · pequeña · dos ventanas', instruction: 'Escribe una frase con «es» y «hay».', accept: ['La oficina es pequeña y hay dos ventanas', 'La oficina es pequeña y en la oficina hay dos ventanas', 'La oficina es pequeña En la oficina hay dos ventanas'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Qué es, dónde está o qué hay?', blocks: [
+          { kind: 'choice', title: 'La oficina nueva de Julia', items: [
+            { prompt: 'En la sala de reuniones ___ una pantalla grande.', options: ['está', 'es', 'hay'], answer: 2, why: 'Presenta algo nuevo, con «una».' },
+            { prompt: 'Las llaves de Julia ___ en la mesa.', options: ['hay', 'están', 'son'], answer: 1, why: 'Expresa la ubicación de unas cosas conocidas.' },
+            { prompt: 'Pablo ___ muy simpático con todos.', options: ['está', 'hay', 'es'], answer: 2, why: 'Describe el carácter habitual de una persona.' },
+            { prompt: 'Hoy el café ___ frío.', options: ['está', 'es', 'hay'], answer: 0, why: 'Es un estado de este momento.' },
+            { prompt: 'En mi planta no ___ ascensor.', options: ['está', 'es', 'hay'], answer: 2, why: 'Habla de la existencia de una cosa.' },
+            { prompt: 'La reunión ___ a las diez.', options: ['está', 'es', 'hay'], answer: 1, why: 'Dice la hora de un evento.' },
+            { prompt: 'Nosotras ___ de Perú.', options: ['estamos', 'somos', 'hay'], answer: 1, why: 'Habla del origen.' },
+            { prompt: '¿___ cansado hoy, Iván?', options: ['Estás', 'Eres', 'Hay'], answer: 0, why: 'Pregunta cómo se siente hoy una persona.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase entera.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Julia ___ (estar) en la oficina y sus compañeros ___ (estar) en la cafetería.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Julia está en la oficina y sus compañeros están en la cafetería'] },
+            { prompt: 'En mi mesa ___ (verbo de existencia) un ordenador; el ordenador ___ (ser) nuevo.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['En mi mesa hay un ordenador; el ordenador es nuevo'] },
+            { prompt: 'Mi jefa ___ (ser) argentina, pero ahora ___ (estar) en Madrid.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Mi jefa es argentina, pero ahora está en Madrid', 'Mi jefa es argentina pero ahora está en Madrid'] },
+            { prompt: 'Las ventanas ___ (ser) grandes y hoy ___ (estar) abiertas.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Las ventanas son grandes y hoy están abiertas', 'Las ventanas son grandes y están abiertas hoy'] },
+            { prompt: 'Yo ___ (estar) contento porque mi nuevo trabajo ___ (ser) interesante.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Yo estoy contento porque mi nuevo trabajo es interesante', 'Estoy contento porque mi nuevo trabajo es interesante'] },
+            { prompt: 'Cerca de la oficina ___ (verbo de existencia) dos restaurantes, y el mejor ___ (estar) en la esquina.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Cerca de la oficina hay dos restaurantes, y el mejor está en la esquina', 'Cerca de la oficina hay dos restaurantes y el mejor está en la esquina'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Dos frases están bien. Búscalas.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'La impresora está al lado de la puerta.', ok: true, why: 'Correcta: dice dónde está una cosa conocida.' },
+            { sentence: 'En la nevera está una botella de agua.', ok: false, options: ['En la nevera hay una botella de agua.', 'En la nevera es una botella de agua.', 'En la nevera hay la botella de agua.'], answer: 0, why: 'Se presenta algo nuevo, sin artículo definido.' },
+            { sentence: 'Mi compañera está ingeniera.', ok: false, options: ['Mi compañera hay ingeniera.', 'Mi compañera es en ingeniera.', 'Mi compañera es ingeniera.'], answer: 2, why: 'Se habla de su profesión.' },
+            { sentence: 'Los baños son al final del pasillo.', ok: false, options: ['Los baños hay al final del pasillo.', 'Los baños están al final del pasillo.', 'Los baños está al final del pasillo.'], answer: 1, why: 'Habla de la ubicación de unos baños conocidos.' },
+            { sentence: 'Hoy no hay nadie en recepción.', ok: true, why: 'Correcta: expresa que no existe ninguna persona allí.' },
+            { sentence: 'Mi oficina es muy desordenada hoy.', ok: false, options: ['Mi oficina hay muy desordenada hoy.', 'Mi oficina están muy desordenada hoy.', 'Mi oficina está muy desordenada hoy.'], answer: 2, why: 'Es un estado de hoy, no una característica.' },
+          ] },
+        ] },
       ],
     },
     {

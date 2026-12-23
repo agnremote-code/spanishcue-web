@@ -273,6 +273,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno dice tres instrucciones reales para su casa: una afirmativa con pronombre, una negativa y un plan con «voy a».' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Pronombres en su sitio.', blocks: [
+          { kind: 'choice', title: 'Encargos para una semana fuera', items: [
+            { prompt: 'Mateo, el paquete llega el martes. ___ en la entrada, por favor.', options: ['Déjalo', 'Lo deja', 'Déjelo'], answer: 0, why: 'Orden afirmativa: el pronombre va detrás, pegado; cuenta las sílabas para la tilde.' },
+            { prompt: 'Estas ventanas, con lluvia, ___.', options: ['no ábrelas', 'no abras las', 'no las abras'], answer: 2, why: 'Es una prohibición: piensa dónde va el pronombre con «no» y en qué forma va el verbo.' },
+            { prompt: '¿La factura de la luz? ___ pagar esta tarde.', options: ['La voy a', 'Voy la a', 'Voy a la'], answer: 0, why: 'Con dos verbos, el pronombre nunca va en medio.' },
+            { prompt: 'Nube está en el balcón. Estoy ___ ahora mismo.', options: ['llámandola la', 'la llamando', 'llamándola'], answer: 2, why: 'El pronombre se une al gerundio y la palabra pasa a llevar la fuerza muy lejos del final.' },
+            { prompt: 'Antes de ___, mira si la tierra está seca.', options: ['las regar', 'regarlas', 'regándolas'], answer: 1, why: 'Infinitivo solo después de «antes de»: piensa en la posición y si hace falta tilde.' },
+            { prompt: 'El buzón está lleno. ___ cuando puedas.', options: ['Lo vacía', 'Vacíalo', 'Vacíelo'], answer: 1, why: 'Es una orden positiva; el pronombre se pega y hay que marcar la sílaba fuerte.' },
+            { prompt: 'Mateo, el correo de la comunidad es urgente: ___ hoy.', options: ['lo lee', 'léalo', 'léelo'], answer: 2, why: 'Pide algo de forma directa: verbo primero, pronombre pegado, y revisa la tilde.' },
+            { prompt: 'La llave pequeña no ___ en la puerta, que se puede perder.', options: ['dejes la', 'la dejes', 'déjala'], answer: 1, why: 'Con una prohibición el pronombre se coloca antes del verbo.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Ahora, sin opciones.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'El ordenador está encendido. ___ antes de salir, por favor. (apagar + lo, tú)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El ordenador está encendido. Apágalo antes de salir, por favor'] },
+            { prompt: 'Las toallas están mojadas. ___ en la silla. (no + dejar + las, tú)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Las toallas están mojadas. No las dejes en la silla'] },
+            { prompt: 'La factura es importante: ___ a Irene hoy. (tener que + mandar + la, tú)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La factura es importante: la tienes que mandar a Irene hoy', 'La factura es importante: tienes que mandarla a Irene hoy', 'La factura es importante: tienes que mandársela a Irene hoy', 'La factura es importante: se la tienes que mandar a Irene hoy'] },
+            { prompt: 'Si ves al cartero, ___ que Irene vuelve el domingo. (decir + le, tú)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si ves al cartero, dile que Irene vuelve el domingo'] },
+            { prompt: 'No encuentro mis gafas y llevo diez minutos ___ . (buscar + las, gerundio)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No encuentro mis gafas y llevo diez minutos buscándolas'] },
+            { prompt: 'Cuando llegues a casa, ___ y cuéntame cómo está la gata. (llamar + me, tú)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Cuando llegues a casa, llámame y cuéntame cómo está la gata'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Mira la posición y la tilde.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Las plantas del balcón, no las regas mañana.', ok: false, options: ['Las plantas del balcón, no riégalas mañana.', 'Las plantas del balcón, no riegues las mañana.', 'Las plantas del balcón, no las riegues mañana.'], answer: 2, why: 'Para prohibir se usa otra forma del verbo, con el pronombre delante.' },
+            { sentence: 'El paraguas está en la entrada; cógelo si vas a salir.', ok: true, why: 'Correcto: orden positiva con el pronombre pegado y la tilde en su sitio.' },
+            { sentence: 'La cena está en el horno. Saca la a las ocho.', ok: false, options: ['La cena está en el horno. Sácala a las ocho.', 'La cena está en el horno. La saca a las ocho.', 'La cena está en el horno. Sacala a las ocho.'], answer: 0, why: 'En una orden positiva verbo y pronombre forman una sola palabra, con acento escrito.' },
+            { sentence: 'Este cable no funciona; estoy lo cambiando.', ok: false, options: ['Este cable no funciona; estoy cambiandolo.', 'Este cable no funciona; estoy cambiando lo.', 'Este cable no funciona; lo estoy cambiando.'], answer: 2, why: 'Con dos verbos hay dos sitios posibles, pero nunca entre ellos.' },
+            { sentence: 'Tengo tu cargador; te lo puedo llevar esta noche.', ok: true, why: 'Correcto: los dos pronombres van delante del primer verbo.' },
+            { sentence: 'Si llama mi madre, dígale tú que estoy bien, Mateo.', ok: false, options: ['Si llama mi madre, le di tú que estoy bien, Mateo.', 'Si llama mi madre, dile tú que estoy bien, Mateo.', 'Si llama mi madre, díle tú que estoy bien, Mateo.'], answer: 1, why: 'A Mateo se le habla de «tú»; el imperativo irregular de «decir» es muy corto y no necesita tilde con un solo pronombre.' },
+          ] },
+        ] },
       ],
     },
     {

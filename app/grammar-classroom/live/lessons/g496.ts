@@ -245,6 +245,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Si sobra tiempo: tu alumno lee en voz alta sus respuestas con la entonación adecuada (la retórica, bajando; la exclamativa, con fuerza en la palabra exclamativa) y tú dices si suena a pregunta real o a afirmación.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Pregunta de verdad o afirmación disfrazada?', blocks: [
+          { kind: 'choice', title: 'Más debate en la sala', items: [
+            { prompt: '«¿___ no ha soñado alguna vez con trabajar desde casa?»', options: ['Qué', 'Cuál', 'Quién'], answer: 2, why: 'Se pregunta por personas y la respuesta implícita es que todos lo han hecho.' },
+            { prompt: '¡___ cambiado está el barrio desde la última vez!', options: ['Qué', 'Cómo', 'Cuánto de'], answer: 0, why: 'Delante de un adjetivo o participio con verbo detrás se pondera el grado.' },
+            { prompt: '—¿Te apetece presentar el proyecto? —¿___ no? ¡Me encanta hablar en público!', options: ['Por qué', 'Para qué', 'Cómo'], answer: 2, why: 'Es una fórmula enfática que equivale a «por supuesto que sí».' },
+            { prompt: '«¿___ tiene sentido construir más aparcamientos si nadie quiere venir en coche?»', options: ['Acaso', 'Quién', 'Cuándo'], answer: 0, why: 'Sugiere que la respuesta es negativa: se usa para cuestionar una idea.' },
+            { prompt: '¡___ ruido hacen los camiones a las seis de la mañana!', options: ['Cuán', 'Cuánto', 'Cómo de'], answer: 1, why: 'Pondera la cantidad de un nombre incontable.' },
+            { prompt: '¡___ pudiera tener tu paciencia!', options: ['Quién', 'Que', 'Cuál'], answer: 0, why: 'Expresa un deseo poco probable; es una exclamativa con palabra acentuada.' },
+            { prompt: '¡___ sorpresa nos has dado con tu discurso!', options: ['Menudo de', 'Tanta de', 'Menuda'], answer: 2, why: 'Concuerda en género con el nombre que va detrás y es coloquial.' },
+            { prompt: 'Te quedas a la votación, ¿___?', options: ['qué', 'no', 'quién'], answer: 1, why: 'Es una coletilla que pide confirmación de una pregunta real.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la exclamación o pregunta entera, con sus tildes.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: '¡___ bien argumentó Pablo su postura! (exclamativa sobre la manera)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['¡Qué bien argumentó Pablo su postura!'] },
+            { prompt: '¿___ no vamos a protestar, si nos quitan el único parque? (retórica que afirma que sí)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['¿Cómo no vamos a protestar, si nos quitan el único parque?'] },
+            { prompt: '¡___ difícil es convencer a quien no quiere escuchar! (grado)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['¡Qué difícil es convencer a quien no quiere escuchar!'] },
+            { prompt: '¿___ se le ocurre organizar la final un lunes a las ocho? (pregunta retórica sobre una persona)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['¿A quién se le ocurre organizar la final un lunes a las ocho?'] },
+            { prompt: '¡___ veces te habré dicho que no leas las fichas en el atril! (cantidad)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['¡Cuántas veces te habré dicho que no leas las fichas en el atril!'] },
+            { prompt: '¡Quién ___ sabido que acabaríamos ganando el torneo! (haber, deseo en el pasado)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['¡Quién hubiera sabido que acabaríamos ganando el torneo!', '¡Quién hubiese sabido que acabaríamos ganando el torneo!'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Mira las tildes y la puntuación.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: '¿Acaso no recuerdas lo que prometiste en la campaña?', ok: true, why: 'La pregunta afirma que sí lo recuerdas o deberías: correcta.' },
+            { sentence: '¡Cuánto ha mejorado tu forma de rebatir!', ok: true, why: 'Con un verbo, la cantidad se pondera así y con tilde: correcta.' },
+            { sentence: '¡Qué una respuesta tan buena has dado al final!', ok: false, options: ['¡Qué la respuesta tan buena has dado al final!', '¡Qué de una respuesta tan buena has dado al final!', '¡Qué respuesta tan buena has dado al final!'], answer: 2, why: 'La exclamación con nombre no lleva ningún artículo delante del nombre.' },
+            { sentence: '¡Cuánto de tarde has llegado hoy!', ok: false, options: ['¡Qué tarde has llegado hoy!', '¡Cuánta tarde has llegado hoy!', '¡Cómo tarde has llegado hoy!'], answer: 0, why: 'Delante de un adverbio se usa otra palabra exclamativa.' },
+            { sentence: 'Quién no le gustaría tener una plaza así cerca de casa?', ok: false, options: ['¿Quién no le gustaría tener una plaza así cerca de casa?', '¿A quién no le gustaría tener una plaza así cerca de casa?', '¿A quien no le gustaría tener una plaza así cerca de casa?'], answer: 1, why: 'El verbo «gustar» necesita que la persona vaya introducida por una preposición; además, faltan signos.' },
+            { sentence: '¡Menudo semana de ensayos llevamos!', ok: false, options: ['¡Menuda semana de ensayos llevamos!', '¡Menudos semana de ensayos llevamos!', '¡Menuda de semana de ensayos llevamos!'], answer: 0, why: 'La forma concuerda con el género del nombre.' },
+          ] },
+        ] },
       ],
     },
     {

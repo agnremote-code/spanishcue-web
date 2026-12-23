@@ -255,6 +255,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno lee en voz alta una de las réplicas con dos entonaciones: una neutra y otra enfadada. ¿Cambia el efecto del usted?' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Primero mira quién habla con quién.', blocks: [
+          { kind: 'choice', title: '¿Qué trato toca aquí?', items: [
+            { prompt: 'Valeria, a su hermana, en Rosario: «Vos ___ la única que me entiende».', options: ['eres', 'sos', 'sois'], answer: 1, why: 'Con ese pronombre, en el área rioplatense, el verbo «ser» tiene forma propia.' },
+            { prompt: 'Marta, a todo el equipo de Madrid: «Chicos, ___ los guiones antes de las seis».', options: ['enviame', 'envíen', 'enviad'], answer: 2, why: 'Plural de confianza en España: el imperativo que no se usa en América.' },
+            { prompt: 'Camilo, a dos actrices colombianas: «Cuando ___ listas, grabamos».', options: ['estén', 'estéis', 'estés'], answer: 0, why: 'En América el plural es uno solo, sea cual sea la confianza.' },
+            { prompt: 'En el capítulo seis, Elena le dice a Ramón, ya amigos, en la versión rioplatense: «___ acá, que te muestro algo».', options: ['Ven', 'Vení', 'Venga'], answer: 1, why: 'La versión es la de Rosario y hay confianza: imperativo agudo.' },
+            { prompt: 'Una vendedora bogotana le dice a un cliente mayor: «¿___ ayudo en algo, sumercé?».', options: ['Lo', 'Te', 'Vos'], answer: 0, why: '«Sumercé» concuerda en tercera persona, como el trato de usted.' },
+            { prompt: 'Un actor chileno improvisa entre amigos: «¿Y tú cómo ___ eso?».', options: ['sabéis', 'sepa', 'sabís'], answer: 2, why: 'Voseo solo en el verbo, con el pronombre de tuteo: es coloquial en Chile.' },
+            { prompt: 'Ramón, ofendido, deja de tutear a su abogada: «No hace falta que ___ explique nada, doctora».', options: ['me', 'me lo', 'os'], answer: 0, why: 'Basta con el pronombre de la persona que habla; el resto de la frase ya marca la distancia.' },
+            { prompt: 'Para un anuncio que verán en España y en América, Marta escribe: «Descarga la app y ___ episodios sin conexión».', options: ['miren', 'mira', 'mirad'], answer: 1, why: 'Mensaje individual y sin marca regional: la opción de confianza más general.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Todo el turno en el mismo trato.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Che, si ___ (vos / poder) venir temprano, ___ (vos, imperativo: traer) las pruebas de sonido.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Che, si podés venir temprano, traé las pruebas de sonido', 'Che, si vos podés venir temprano, traé las pruebas de sonido'] },
+            { prompt: 'Señora Duarte, antes de que ___ (usted / firmar), ___ (usted, imperativo: leer) la última página con calma.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Señora Duarte, antes de que firme, lea la última página con calma', 'Señora Duarte, antes de que usted firme, lea la última página con calma'] },
+            { prompt: 'No ___ (vos, imperativo negativo: preocuparse; forma de tú, muy común), que yo ___ (encargarse) de avisarle a Marta.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No te preocupes, que yo me encargo de avisarle a Marta', 'No te preocupes, que yo me encargaré de avisarle a Marta'] },
+            { prompt: 'Ayer vos me ___ (decir, indefinido) que ___ (vos / querer) cambiar el final, y hoy no te acordás.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Ayer vos me dijiste que querías cambiar el final, y hoy no te acordás'] },
+            { prompt: 'Queridos colegas de Bogotá: cuando ___ (terminar) la mezcla, ___ (imperativo: avisarnos) para revisar los subtítulos.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Queridos colegas de Bogotá: cuando terminen la mezcla, avísennos para revisar los subtítulos'] },
+            { prompt: 'Ramón, ¿___ (tú / recordar) lo que me pediste el día que ___ (nosotros) empezamos a tutearnos?', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Ramón, ¿recuerdas lo que me pediste el día que empezamos a tutearnos?', 'Ramón, ¿tú recuerdas lo que me pediste el día que empezamos a tutearnos?', 'Ramón, ¿te acuerdas de lo que me pediste el día que empezamos a tutearnos?'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Verbo, pronombre y posesivo juntos.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: '¿Nos tratamos de vos, o preferís que sigamos como hasta ahora?', ok: true, why: 'Propuesta rioplatense coherente: «preferís» es la forma de vos.' },
+            { sentence: 'Mire, don Ramón, yo le explico su contrato cuando usted quiera.', ok: true, why: 'Todo el turno va en usted: «mire», «le», «su» y «quiera».' },
+            { sentence: 'Valeria, vos puedes venir más tarde si querés. (Versión rioplatense.)', ok: false, options: ['Valeria, vos podés venir más tarde si querés.', 'Valeria, vos podéis venir más tarde si queréis.', 'Valeria, vos puede venir más tarde si quiere.'], answer: 0, why: 'En esta versión los dos verbos van en el mismo sistema: revisa el primero.' },
+            { sentence: 'Señores pasajeros, ocupad sus asientos, por favor.', ok: false, options: ['Señores pasajeros, ocupa sus asientos, por favor.', 'Señores pasajeros, ocupen sus asientos, por favor.', 'Señores pasajeros, ocupad su asiento, por favor.'], answer: 1, why: 'Trato de respeto a varias personas: el imperativo tiene que concordar con el posesivo.' },
+            { sentence: 'Para ti traje esto; no se lo digas a nadie, ¿sí? Vos sos el primero. (Versión neutra, de tú.)', ok: false, options: ['Para vos traje esto; no se lo digas a nadie, ¿sí? Vos sos el primero.', 'Para ti traje esto; no se lo digáis a nadie, ¿sí? Tú eres el primero.', 'Para ti traje esto; no se lo digas a nadie, ¿sí? Tú eres el primero.'], answer: 2, why: 'La versión neutra no puede cambiar de sistema a mitad del turno.' },
+            { sentence: 'Antes eras más amable conmigo, ¿o es que ahora soy «usted»? Sentate y contame. (Todo en tú.)', ok: false, options: ['Antes eras más amable conmigo, ¿o es que ahora soy «usted»? Siéntate y cuéntame.', 'Antes eras más amable conmigo, ¿o es que ahora soy «usted»? Siéntese y cuénteme.', 'Antes eras más amable conmigo, ¿o es que ahora soy «usted»? Sentaos y contadme.'], answer: 0, why: 'Los dos últimos imperativos tienen que seguir el trato que abre la frase.' },
+          ] },
+        ] },
       ],
     },
     {

@@ -251,6 +251,38 @@ export const lesson: LiveLesson = {
             { context: 'No sabes si te van a aceptar en el máster.', prompt: 'Aunque no me ___, seguiré estudiando por mi cuenta.', options: ['acepten', 'aceptan', 'aceptarán'], answer: 0, why: 'Un resultado todavía incierto: subjuntivo.', en: 'You don’t know if you’ll be accepted onto the master’s.' },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Informas o das el dato por sabido?', blocks: [
+          { kind: 'choice', title: 'Conceder y mantener tu postura', items: [
+            { prompt: 'Aunque no lo sabías, te lo cuento: la tienda ___ los lunes, pero hoy está abierta.', options: ['cierre', 'cierra', 'cerraría'], answer: 1, why: 'Es información nueva que el hablante afirma.' },
+            { prompt: 'Ya sé que te preocupa el dinero. Aunque el viaje ___ caro, quiero ir.', options: ['sería', 'será de', 'sea'], answer: 2, why: 'El dato ya lo conocen los dos y se deja en segundo plano.' },
+            { prompt: 'No sé si habrá sitio. Aunque no ___ mesa, cenaremos juntos en algún lugar.', options: ['haya', 'hay', 'habrá'], answer: 0, why: 'No se sabe si ocurrirá: se concede como posibilidad.' },
+            { prompt: 'Aunque mi jefe ___ que no, voy a pedir el cambio de turno; todavía no le he preguntado.', options: ['dirá', 'diga', 'diría'], answer: 1, why: 'Equivale a «incluso si», sobre algo futuro.' },
+            { prompt: 'Te doy una noticia: aunque el médico me ___ descansar, mañana voy a trabajar.', options: ['ha recomendar', 'recomienda que', 'ha recomendado'], answer: 2, why: 'Se anuncia algo que la otra persona no conocía.' },
+            { prompt: 'Sí, ya me has dicho que ha nevado. Aunque ___, voy a subir al pueblo.', options: ['haya nevado', 'ha nevar', 'habrá nevado'], answer: 0, why: 'Se retoma algo conocido por los dos, anterior al momento de hablar.' },
+            { prompt: 'Aunque me ___ muy cansado mañana, iré al cumpleaños de mi abuela.', options: ['sentiré', 'sienta', 'sentiría'], answer: 1, why: 'El cansancio es futuro y no seguro.' },
+            { prompt: 'A pesar de que el piso ___ pequeño, lo alquilamos ayer: es un dato que no conocías.', options: ['sería', 'sea', 'es'], answer: 2, why: 'El hablante informa de una característica que la otra persona ignora.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Piensa qué haces con el dato.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Ya lo hemos hablado cien veces. Aunque el gimnasio ___ lejos, voy a apuntarme. (estar; das el dato por sabido)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Ya lo hemos hablado cien veces. Aunque el gimnasio esté lejos, voy a apuntarme.'] },
+            { prompt: 'Aunque mañana ___ mucho calor, iremos caminando al mercado. (hacer; no es seguro)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Aunque mañana haga mucho calor, iremos caminando al mercado.'] },
+            { prompt: 'Te informo: aunque mi vuelo ___ a las seis, no llego a casa hasta las diez. (aterrizar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Te informo: aunque mi vuelo aterriza a las seis, no llego a casa hasta las diez.'] },
+            { prompt: 'Sí, todos sabemos que el proveedor ha subido los precios. Aunque los ___, no vamos a cambiar de proveedor. (subir; dato conocido)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Sí, todos sabemos que el proveedor ha subido los precios. Aunque los haya subido, no vamos a cambiar de proveedor.'] },
+            { prompt: 'Aunque no ___ a nadie en la ciudad, Irene aceptará el puesto, porque lleva años esperándolo. (conocer; incluso si)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Aunque no conozca a nadie en la ciudad, Irene aceptará el puesto, porque lleva años esperándolo.'] },
+            { prompt: 'A pesar de que ayer ___ muy tarde, hoy me he levantado a las siete. (yo: acostarse; dato nuevo)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['A pesar de que ayer me acosté muy tarde, hoy me he levantado a las siete.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Revisa el modo después de «aunque».', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Aunque no tengas ganas, deberías llamar a tu hermano.', ok: true, why: 'Correcta: se concede la posibilidad y se mantiene el consejo.' },
+            { sentence: 'Aunque mañana lloverá, plantaremos el árbol. (No sabes si lloverá.)', ok: false, options: ['Aunque mañana llovería, plantaremos el árbol.', 'Aunque mañana llueva, plantaremos el árbol.', 'Aunque mañana llover, plantaremos el árbol.'], answer: 1, why: 'Con algo que no es seguro, no se usa el futuro tras este conector.' },
+            { sentence: 'Aunque esté caro, pero lo voy a comprar.', ok: false, options: ['Aunque esté caro, sin embargo pero lo voy a comprar.', 'Aunque estaría caro, lo voy a comprar.', 'Aunque esté caro, lo voy a comprar.'], answer: 2, why: 'Con este conector sobra otra palabra de contraste.' },
+            { sentence: 'Aunque trabajo desde casa, no tengo más tiempo libre; te lo cuento porque no lo sabías.', ok: true, why: 'Correcta: información nueva con indicativo.' },
+            { sentence: 'Aunque sería lunes, el museo abrirá.', ok: false, options: ['Aunque sea lunes, el museo abrirá.', 'Aunque será lunes, el museo abrirá.', 'Aunque fue lunes, el museo abrirá.'], answer: 0, why: 'Detrás de este conector no va el condicional para conceder algo.' },
+            { sentence: 'Ya sé que no te gusta el plan. Aunque no te gustará, hay que hacerlo.', ok: false, options: ['Ya sé que no te gusta el plan. Aunque no te gustaría, hay que hacerlo.', 'Ya sé que no te gusta el plan. Aunque no te gustar, hay que hacerlo.', 'Ya sé que no te gusta el plan. Aunque no te guste, hay que hacerlo.'], answer: 2, why: 'El dato ya es conocido y se deja en segundo plano.' },
+          ] },
+        ] },
       ],
     },
     {

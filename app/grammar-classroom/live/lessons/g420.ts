@@ -269,6 +269,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno cuenta cómo está ahora su casa o su lugar de trabajo: dos cosas con está / están + participio, una con «tengo» + participio y una que «se quedó» abierta, encendida o rota alguna vez.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Cómo está ahora?', blocks: [
+          { kind: 'choice', title: 'Estado, acción o proceso', items: [
+            { prompt: 'Irene no puede entrar en el garaje: la puerta ___.', options: ['ha cerrada', 'está cerrada', 'está cerrando'], answer: 1, why: 'Describe cómo se encuentra ahora la puerta, con concordancia.' },
+            { prompt: 'Los muebles del salón ya ___.', options: ['están cubridos', 'han cubiertos', 'están cubiertos'], answer: 2, why: 'Es un estado, y este verbo tiene un participio irregular.' },
+            { prompt: 'Mauricio ___ el inventario antes de firmar.', options: ['ha revisado', 'está revisada', 'ha revisada'], answer: 0, why: 'Es una acción de una persona sobre una cosa: con ese auxiliar no hay concordancia.' },
+            { prompt: 'Después de fregar, la cocina ___.', options: ['está limpiada', 'está limpia', 'ha limpia'], answer: 1, why: 'Para el resultado de este verbo se usa el adjetivo corto.' },
+            { prompt: 'El contrato ___ por las dos partes desde el lunes.', options: ['ha firmado', 'está firmado', 'está firmada'], answer: 1, why: 'Un estado que dura desde un momento; el sustantivo es masculino.' },
+            { prompt: 'Con la mudanza, Irene todavía ___ la ropa sin guardar y media casa sin ordenar.', options: ['tiene', 'está', 'ha'], answer: 0, why: 'Falta el verbo que acompaña a las cosas que alguien posee o mantiene así.' },
+            { prompt: 'No uses esa silla: ___ una pata rota.', options: ['está', 'es', 'tiene'], answer: 2, why: 'Detrás viene una parte de la silla, no una cualidad.' },
+            { prompt: 'Cuando Beatriz llegó, las luces ya ___.', options: ['estaban apagadas', 'habían apagadas', 'estaban apagados'], answer: 0, why: 'Un estado en el pasado; el sustantivo es femenino plural.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Cuida el género y el número.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Las facturas de la luz ya ___ (pagar), así que no le debo nada a la propietaria.', instruction: 'Usa «estar» + participio.', accept: ['Las facturas de la luz ya están pagadas, así que no le debo nada a la propietaria.'] },
+            { prompt: 'Cuando volvimos de cenar, el grifo ___ (abrir) y el suelo ___ (mojar).', instruction: 'Usa «estaba» + participio o adjetivo.', accept: ['Cuando volvimos de cenar, el grifo estaba abierto y el suelo estaba mojado.', 'Cuando volvimos de cenar, el grifo estaba abierto y el suelo mojado.'] },
+            { prompt: 'Pablo ya ___ (poner) los enchufes, pero las cortinas todavía no ___ (colgar).', instruction: 'Primero «haber» (acción), después «estar» (estado).', accept: ['Pablo ya ha puesto los enchufes, pero las cortinas todavía no están colgadas.'] },
+            { prompt: 'Irene ya tiene ___ (hacer) la cama y ___ (ordenar) los libros.', instruction: 'Concuerda el participio con la cosa.', accept: ['Irene ya tiene hecha la cama y ordenados los libros.'] },
+            { prompt: 'Con el viento, las ventanas del baño ___ (quedarse) abiertas toda la noche.', instruction: 'Usa «quedarse» en indefinido y escribe la frase completa.', accept: ['Con el viento, las ventanas del baño se quedaron abiertas toda la noche.'] },
+            { prompt: 'Las paredes ya ___ (pintar) y los armarios ___ (vaciar).', instruction: 'Usa «están» + participio o adjetivo.', accept: ['Las paredes ya están pintadas y los armarios están vacíos.', 'Las paredes ya están pintadas y los armarios vacíos.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Participios irregulares y concordancia.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'La nevera está enchufada, pero todavía está vacía.', ok: true, why: 'Correcto: dos estados con concordancia.' },
+            { sentence: 'Los dos juegos de llaves están devueltas.', ok: false, options: ['Los dos juegos de llaves están devueltos.', 'Los dos juegos de llaves están devolvidos.', 'Los dos juegos de llaves han devueltos.'], answer: 0, why: 'El participio concuerda con el núcleo «juegos», no con lo que viene detrás.' },
+            { sentence: 'Sara ha escrita un mensaje muy largo.', ok: false, options: ['Sara ha escribido un mensaje muy largo.', 'Sara está escrito un mensaje muy largo.', 'Sara ha escrito un mensaje muy largo.'], answer: 2, why: 'Con ese auxiliar el participio no cambia, y es irregular.' },
+            { sentence: 'En el acta queda escrito que el sofá tiene una mancha.', ok: true, why: 'Correcto: fórmula habitual en acuerdos.' },
+            { sentence: 'La mesa del comedor está ya poniendo.', ok: false, options: ['La mesa del comedor ya está puesta.', 'La mesa del comedor ya está ponida.', 'La mesa del comedor ya ha puesta.'], answer: 0, why: 'Se quiere describir el resultado, no una acción en marcha.' },
+            { sentence: 'Las cajas del trastero están llenadas de fotos.', ok: false, options: ['Las cajas del trastero están llenados de fotos.', 'Las cajas del trastero están llenas de fotos.', 'Las cajas del trastero han llenas de fotos.'], answer: 1, why: 'Para el estado de este verbo no se usa el participio largo.' },
+          ] },
+        ] },
       ],
     },
     {

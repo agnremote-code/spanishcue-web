@@ -241,6 +241,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno elige dos adjetivos de la clase y dice dos frases con cada uno, una con ser y otra con estar: «Mi hermana es muy lista» / «¿Estás lista?».' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Primero el significado; luego el verbo.', blocks: [
+          { kind: 'choice', title: '¿Ser o estar?', items: [
+            { prompt: 'No le des esos plátanos al niño: todavía ___ verdes y le sientan mal.', options: ['son', 'están', 'tienen'], answer: 1, why: 'Hablas de la fruta que aún no ha madurado.' },
+            { prompt: 'El padre de Rubén ___ muy rico: tiene tres restaurantes en el centro.', options: ['es', 'está', 'hay'], answer: 0, why: 'Se habla de dinero, no de sabor.' },
+            { prompt: 'Irene, repite la receta, por favor. Perdona, no ___ atento.', options: ['era', 'tenía', 'estaba'], answer: 2, why: 'Aquí importa la concentración en ese momento, no la amabilidad.' },
+            { prompt: 'La película de anoche duró tres horas y ___ tan aburrida que me dormí.', options: ['era', 'estaba', 'había'], answer: 0, why: 'El adjetivo describe lo que la película provoca, no lo que alguien siente.' },
+            { prompt: 'Daniel no ha venido hoy: ___ malo, tiene fiebre desde anoche.', options: ['es', 'está', 'tiene'], answer: 1, why: 'La fiebre indica un problema de salud pasajero.' },
+            { prompt: 'No cojas el taxi de ese señor: conduce fatal y ___ muy poco seguro.', options: ['está', 'tiene', 'es'], answer: 2, why: 'Describe al conductor como alguien que da peligro; nada que ver con sus dudas.' },
+            { prompt: 'Carmen ha vuelto de las vacaciones y ya ___ lista para la clase de repostería.', options: ['está', 'es', 'tiene'], answer: 0, why: '«Para» indica que ya se ha preparado.' },
+            { prompt: 'La vecina del segundo ___ muy interesada: solo te saluda cuando necesita algo.', options: ['está', 'es', 'hay'], answer: 1, why: 'La frase describe su manera egoísta de actuar.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Frases largas: mira si hablas de cómo es o de cómo está.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'El postre que has preparado hoy ___ riquísimo, ¿me das la receta? (ser o estar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El postre que has preparado hoy está riquísimo, ¿me das la receta?'] },
+            { prompt: 'Aunque Daniel ___ muy despierto en clase, por las mañanas no está despierto hasta las diez. (ser o estar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Aunque Daniel es muy despierto en clase, por las mañanas no está despierto hasta las diez.'] },
+            { prompt: 'Irene ___ orgullosa de sus alumnos, pero nunca presume delante de ellos. (ser o estar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Irene está orgullosa de sus alumnos, pero nunca presume delante de ellos.'] },
+            { prompt: 'Mi jefe ___ tan orgulloso que jamás pide perdón a nadie. (ser o estar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Mi jefe es tan orgulloso que jamás pide perdón a nadie.'] },
+            { prompt: 'El examen de cocina es mañana y yo todavía no ___ seguro de los tiempos del horno. (ser o estar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El examen de cocina es mañana y yo todavía no estoy seguro de los tiempos del horno.', 'El examen de cocina es mañana y todavía no estoy seguro de los tiempos del horno.'] },
+            { prompt: 'Carmen ___ muy buena con los nuevos: siempre les ayuda a limpiar. (ser o estar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Carmen es muy buena con los nuevos: siempre les ayuda a limpiar.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Algunas están bien. Piensa qué quiere decir cada una.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Este aceite es malo: lo compré muy barato y no sabe a nada.', ok: true, why: '«Ser malo» habla de la calidad del producto.' },
+            { sentence: 'El pescado huele raro; creo que es malo desde ayer.', ok: false, options: ['El pescado huele raro; creo que está malo desde ayer.', 'El pescado huele raro; creo que están malos desde ayer.', 'El pescado huele raro; creo que hay malo desde ayer.'], answer: 0, why: 'No hablas de la calidad, sino de que se ha estropeado.' },
+            { sentence: 'Rubén está un chico muy listo: resuelve las cuentas sin calculadora.', ok: false, options: ['Rubén es un chico muy lista: resuelve las cuentas sin calculadora.', 'Rubén es un chico muy listo: resuelve las cuentas sin calculadora.', 'Rubén tiene un chico muy listo: resuelve las cuentas sin calculadora.'], answer: 1, why: 'Delante de un nombre que identifica a la persona se usa el otro verbo.' },
+            { sentence: 'Estoy aburrido: la clase se ha cancelado y no sé qué hacer.', ok: true, why: '«Estar aburrido» expresa lo que siente la persona.' },
+            { sentence: '¿Eres seguro de que has apagado el fuego antes de salir?', ok: false, options: ['¿Estás seguro de que has apagado el fuego antes de salir?', '¿Estás seguro que de has apagado el fuego antes de salir?', '¿Tienes seguro de que has apagado el fuego antes de salir?'], answer: 0, why: 'Preguntas por una duda, no por el carácter de la persona.' },
+            { sentence: 'Daniel solo lleva una semana en la cocina y todavía es muy verde.', ok: false, options: ['Daniel solo lleva una semana en la cocina y todavía está muy verde.', 'Daniel solo lleva una semana en la cocina y todavía está muy verdes.', 'Daniel solo lleva una semana en la cocina y todavía tiene muy verde.'], answer: 0, why: 'Hablas de su falta de experiencia, algo que cambiará; no de un color.' },
+          ] },
+        ] },
       ],
     },
     {

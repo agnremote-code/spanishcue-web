@@ -231,6 +231,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno mira a su alrededor y dice dos cosas que están pasando ahora mismo: «Tú estás hablando, yo estoy escribiendo…».' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Busca la palabra de tiempo.', blocks: [
+          { kind: 'choice', title: '¿Ahora o siempre?', items: [
+            { prompt: 'Silencio, por favor: el bebé ___.', options: ['duerme siempre', 'está durmiendo', 'está dormiendo'], answer: 1, why: 'Pasa en este momento y la vocal del gerundio cambia.' },
+            { prompt: 'Ahora mi jefe ___ un correo urgente.', options: ['está escribiendo', 'escribe siempre', 'está escribir'], answer: 0, why: '«Ahora» pide una acción en desarrollo.' },
+            { prompt: 'Los martes yo ___ en el gimnasio.', options: ['estoy entrenando ahora', 'estoy entreno', 'entreno'], answer: 2, why: 'Es una costumbre semanal.' },
+            { prompt: '¿Qué ___ ustedes en este momento?', options: ['estáis haciendo', 'están haciendo', 'son haciendo'], answer: 1, why: '«Ustedes» usa la misma forma que «ellos».' },
+            { prompt: 'Mis vecinos ___ música muy alta ahora mismo.', options: ['están poniendo', 'está poniendo', 'son poniendo'], answer: 0, why: 'Son varias personas y el verbo que acompaña es el de «en desarrollo».' },
+            { prompt: 'Yo ___ una serie buenísima en este momento; no me llames.', options: ['estoy veo', 'estoy viendo', 'estoy vendo'], answer: 1, why: 'El verbo «ver» guarda la e en el gerundio.' },
+            { prompt: 'Ana ___ el periódico en el tren, como todas las mañanas.', options: ['está leiendo', 'está leer', 'lee'], answer: 2, why: '«Como todas las mañanas» habla de una rutina.' },
+            { prompt: 'Nosotros ___ la mudanza esta tarde: estamos muy cansados.', options: ['estamos haciendo', 'estamos hacer', 'somos haciendo'], answer: 0, why: 'Está en desarrollo y el segundo verbo acaba en -iendo.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe «estar» y el gerundio.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Ahora mismo yo ___ la mesa y mi pareja está cocinando. (poner)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Ahora mismo yo estoy poniendo la mesa y mi pareja está cocinando', 'Ahora mismo estoy poniendo la mesa y mi pareja está cocinando'] },
+            { prompt: 'No podemos salir porque ___ mucho. (llover)', instruction: 'Escribe la frase completa.', accept: ['No podemos salir porque está lloviendo mucho', 'Nosotros no podemos salir porque está lloviendo mucho'] },
+            { prompt: '¿Tú ___ o estás viendo la tele? (dormir)', instruction: 'Escribe la pregunta completa.', accept: ['¿Tú estás durmiendo o estás viendo la tele?', '¿Estás durmiendo o estás viendo la tele?'] },
+            { prompt: 'Mis padres normalmente cenan a las nueve, pero hoy ___ a las siete. (cenar)', instruction: 'Escribe la frase completa.', accept: ['Mis padres normalmente cenan a las nueve, pero hoy están cenando a las siete'] },
+            { prompt: 'Lucas trabaja en un banco, pero ahora ___ en un café. (leer)', instruction: 'Escribe la frase completa.', accept: ['Lucas trabaja en un banco, pero ahora está leyendo en un café'] },
+            { prompt: 'Sofía y yo ___ a la abuela porque está en el hospital. (ayudar)', instruction: 'Escribe la frase completa.', accept: ['Sofía y yo estamos ayudando a la abuela porque está en el hospital'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Revisa «estar», el gerundio y la palabra de tiempo.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Mi hermano está oyiendo un pódcast.', ok: false, options: ['Mi hermano está oíendo un pódcast.', 'Mi hermano está oiendo un pódcast.', 'Mi hermano está oyendo un pódcast.'], answer: 2, why: 'Cuando la i queda entre vocales, cambia.' },
+            { sentence: 'Ahora estamos comiendo, pero normalmente comemos más tarde.', ok: true, why: 'Correcta: acción en desarrollo y después una costumbre.' },
+            { sentence: 'En este momento estoy trabajo en casa.', ok: false, options: ['En este momento estoy trabajar en casa.', 'En este momento estoy trabajando en casa.', 'En este momento estoy trabajado en casa.'], answer: 1, why: 'Después de «estoy» el verbo termina en -ando o -iendo.' },
+            { sentence: '¿Ustedes son esperando el taxi?', ok: false, options: ['¿Ustedes están esperando el taxi?', '¿Ustedes hay esperando el taxi?', '¿Ustedes tienen esperando el taxi?'], answer: 0, why: 'El gerundio de una acción en desarrollo va con otro verbo.' },
+            { sentence: 'Ahora Irene no está durmiendo: está leyendo.', ok: true, why: 'Correcta: «no» va antes de «está» y los dos gerundios están bien formados.' },
+            { sentence: 'Pablo está prepara la cena.', ok: false, options: ['Pablo está preparado la cena.', 'Pablo está preparando la cena.', 'Pablo está preparar la cena.'], answer: 1, why: 'El segundo verbo de la acción en desarrollo es un gerundio.' },
+          ] },
+        ] },
       ],
     },
     {

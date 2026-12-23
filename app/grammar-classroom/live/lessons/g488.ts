@@ -266,6 +266,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Si sobra tiempo: tu alumno toma un párrafo de un texto oficial (de su trabajo, de una web pública) y marca las nominalizaciones: cuáles condensan bien, cuáles son relleno y dónde hay cadenas de «de».' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Hecho, cualidad u opinión?', blocks: [
+          { kind: 'choice', title: 'El sustantivo que toca · The right noun', items: [
+            { prompt: '___ de la línea 3 durante las obras ha molestado a los vecinos.', options: ['La desviamiento', 'El desvío', 'El desviar'], answer: 1, why: 'Es la acción correspondiente a «desviar», con sufijo cero.', en: 'Diverting line 3 during the works has annoyed residents.' },
+            { prompt: 'El informe critica ___ de la información en las paradas.', options: ['la escasez', 'la escasidad', 'el escaso'], answer: 0, why: 'Cualidad que corresponde al adjetivo «escaso»: mira el sufijo.', en: 'The report criticises the scarcity of information at stops.' },
+            { prompt: 'Publicar los datos con seis meses de retraso ha sido ___.', options: ['una torpedad', 'un torpe', 'una torpeza'], answer: 2, why: 'Sustantivo valorativo: opina sobre decisiones ajenas.', en: 'Publishing the data six months late was a blunder.' },
+            { prompt: 'La ___ de billetes sencillos ha caído un 8 % desde la subida.', options: ['vendición', 'venta', 'vendimiento'], answer: 1, why: 'La nominalización del verbo «vender» no es predecible: es la forma corta.', en: 'Single-ticket sales have fallen 8% since the increase.' },
+            { prompt: '___ de aceras ha obligado a los peatones a caminar por la calzada.', options: ['El no haber', 'La ausentada', 'La falta'], answer: 2, why: 'Una negación se condensa con un sustantivo femenino.', en: 'The lack of pavements has forced pedestrians to walk on the road.' },
+            { prompt: 'La mejora de la frecuencia se ha traducido ___ más pasajeros.', options: ['en', 'de', 'por'], answer: 0, why: 'Conector causal: indica el resultado final de algo.', en: 'The better frequency has translated into more passengers.' },
+            { prompt: '___ de los conductores fue decisiva para evitar el accidente.', options: ['El rápido', 'La rapidación', 'La rapidez'], answer: 2, why: 'Es una cualidad, no una acción.', en: 'The drivers’ quickness was decisive in preventing the accident.' },
+            { prompt: '___ protestan por el nuevo recorrido, según el diario local.', options: ['Un vecino', 'Vecinos', 'La vecina'], answer: 1, why: 'En un titular con hecho general, el plural va sin nada delante.', en: 'Residents are protesting over the new route, according to the local paper.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Convierte la oración en un grupo nominal.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: '___ (subir: nombre) de los precios del billete provocó ___ (bajar: nombre) del número de viajeros.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La subida de los precios del billete provocó la bajada del número de viajeros', 'La subida de los precios del billete provocó una bajada del número de viajeros'] },
+            { prompt: '___ (retrasar: nombre) de las obras se debe a ___ (faltar: nombre) de material.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El retraso de las obras se debe a la falta de material', 'El retraso de las obras se debe a una falta de material'] },
+            { prompt: '___ (abrir: nombre) de la estación está prevista para junio, si ___ (cumplirse) los plazos.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La apertura de la estación está prevista para junio, si se cumplen los plazos'] },
+            { prompt: '___ (limpio: nombre) de los autobuses es ___ (acertar: nombre) de la nueva empresa.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La limpieza de los autobuses es un acierto de la nueva empresa', 'La limpieza de los autobuses es el acierto de la nueva empresa'] },
+            { prompt: '___ (cerrar: nombre) del puente obligó a los comerciantes a ___ (reducir) sus horarios.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El cierre del puente obligó a los comerciantes a reducir sus horarios'] },
+            { prompt: 'Lo ___ (preocupante: adjetivo) del informe es ___ (ausente: nombre) de un plan de emergencia.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Lo preocupante del informe es la ausencia de un plan de emergencia'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Densidad, pero sin perder claridad.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'El sobrecoste de la obra se ha conocido por una filtración.', ok: true, why: 'Correcta: dos nombres de hecho y un verbo pasivo con «se».' },
+            { sentence: 'La llegación del primer autobús fue a las seis.', ok: false, options: ['El llegamiento del primer autobús fue a las seis.', 'La llegada del primer autobús fue a las seis.', 'La llegadura del primer autobús fue a las seis.'], answer: 1, why: 'El sustantivo de ese verbo tiene un sufijo concreto, no el de «-ción».' },
+            { sentence: 'La abertura de la nueva estación está prevista para marzo.', ok: false, options: ['El abrimiento de la nueva estación está prevista para marzo.', 'La abrición de la nueva estación está prevista para marzo.', 'La apertura de la nueva estación está prevista para marzo.'], answer: 2, why: 'Al hablar de una inauguración, se usa otra forma, distinta de la de un hueco físico.' },
+            { sentence: 'La supresión de la línea 12 afecta a tres barrios.', ok: true, why: 'Correcta: el nombre de acción resume una oración entera.' },
+            { sentence: 'La frecuencia de autobuses de noche es un problema, por la eso bajada de usuarios.', ok: false, options: ['La frecuencia de los autobuses de noche es un problema y explica la bajada de usuarios.', 'La frecuencia de los autobuses de noche es un problema, explica que bajada los usuarios.', 'La frecuencia de los autobuses de noche es un problema, por eso la bajar de usuarios.'], answer: 0, why: 'El conector causal puede sustituirse por un verbo que exprese causa.' },
+            { sentence: 'Los vecinos denuncian el ruidoso de las obras nocturnas.', ok: false, options: ['Los vecinos denuncian la ruidosidad de las obras nocturnas.', 'Los vecinos denuncian lo ruidoso de las obras nocturnos.', 'Los vecinos denuncian el ruido de las obras nocturnas.'], answer: 2, why: 'Tras un artículo se necesita un sustantivo básico, no otra clase de palabra.' },
+          ] },
+        ] },
       ],
     },
     {

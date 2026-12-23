@@ -273,6 +273,38 @@ export const lesson: LiveLesson = {
             { context: 'Mensaje original: «Prometo que te llamaré esta semana».', prompt: '¿Cómo lo transmites la semana siguiente?', options: ['Prometió que me llamaría esa semana.', 'Prometió que me llamará esta semana.', 'Prometió que me llame esa semana.'], answer: 0, why: 'Futuro → condicional; «esta semana» → «esa semana».', en: 'Original message: “I promise I’ll call you this week.”' },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Afirmó, preguntó o pidió?', blocks: [
+          { kind: 'choice', title: 'Recados, preguntas y peticiones', items: [
+            { prompt: 'Mi vecina me dijo ayer que ___ a pintar su casa la semana siguiente.', options: ['va', 'iba', 'fuera'], answer: 1, why: 'El verbo introductor está en pasado y se habla de un plan.' },
+            { prompt: 'El casero preguntó ___ habíamos pagado ya la luz.', options: ['que', 'como', 'si'], answer: 2, why: 'La pregunta original se contesta afirmando o negando.' },
+            { prompt: 'La entrenadora nos pidió que ___ diez minutos antes.', options: ['llegáramos', 'llegamos', 'llegaríamos'], answer: 0, why: 'Es una petición contada desde el pasado.' },
+            { prompt: 'Pablo aseguró que ___ el formulario antes de salir.', options: ['envía', 'había enviado', 'enviara'], answer: 1, why: 'Lo que dijo en indefinido pasa a un tiempo anterior.' },
+            { prompt: 'La doctora me preguntó ___ me dolía más.', options: ['si que', 'que si cuando', 'cuándo'], answer: 2, why: 'La pregunta original pedía saber el momento.' },
+            { prompt: 'Julia prometió que nos ___ en cuanto tuviera noticias.', options: ['llamaría', 'llama', 'llamara'], answer: 0, why: 'Lo que dijo en futuro pasa a otra forma.' },
+            { prompt: 'Mi jefa siempre dice que la puntualidad ___ importante.', options: ['fuera', 'es', 'sería'], answer: 1, why: 'El verbo que introduce está en presente.' },
+            { prompt: 'El lunes Tomás dijo: «Mañana no voy». El viernes lo cuentas: «Dijo que no iría ___».', options: ['mañana', 'ayer', 'al día siguiente'], answer: 2, why: 'La referencia de tiempo depende del momento en que lo cuentas.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Cambia tiempos y referencias.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Mi hermana me explicó que ___ una reunión. (tener)', instruction: 'Escribe la frase completa con la forma correcta. Frase original: «Tengo una reunión»', accept: ['Mi hermana me explicó que tenía una reunión.'] },
+            { prompt: 'Mi padre me preguntó dónde ___ las llaves. (yo: dejar)', instruction: 'Escribe la frase completa con la forma correcta. Frase original: «¿Dónde has dejado las llaves?»', accept: ['Mi padre me preguntó dónde había dejado las llaves.'] },
+            { prompt: 'Mi compañera me pidió que ___ la ventana. (yo: cerrar)', instruction: 'Escribe la frase completa con la forma correcta. Frase original: «Cierra la ventana, por favor»', accept: ['Mi compañera me pidió que cerrara la ventana.', 'Mi compañera me pidió que cerrase la ventana.'] },
+            { prompt: 'Sergio me preguntó ___ a la cena. (venir → ir)', instruction: 'Escribe la frase completa con la forma correcta. Frase original: «¿Vendrás a la cena?»', accept: ['Sergio me preguntó si iría a la cena.'] },
+            { prompt: 'El técnico dijo que ___ ___, pero no apareció. (volver; mañana)', instruction: 'Escribe la frase completa con la forma correcta. Frase original: Hace un mes el técnico dijo: «Volveré mañana»', accept: ['El técnico dijo que volvería al día siguiente, pero no apareció.'] },
+            { prompt: 'La anfitriona nos pidió que no ___ tarde y que ___ algo de beber. (llegar, traer)', instruction: 'Escribe la frase completa con la forma correcta. Frase original: «No lleguéis tarde y traed algo de beber»', accept: ['La anfitriona nos pidió que no llegáramos tarde y que trajéramos algo de beber.', 'La anfitriona nos pidió que no llegásemos tarde y que trajésemos algo de beber.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Revisa el verbo y las palabras de tiempo.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'El profesor nos recomendó que viéramos esa película.', ok: true, why: 'Correcta: recomendación con subjuntivo.' },
+            { sentence: 'El portero me preguntó que si esperaba un paquete.', ok: false, options: ['El portero me preguntó que esperaba un paquete si.', 'El portero me preguntó si esperaba un paquete.', 'El portero me preguntó si esperara un paquete.'], answer: 1, why: 'Sobra una palabra delante de la pregunta.' },
+            { sentence: 'Mi madre me pidió que la llamo al llegar.', ok: false, options: ['Mi madre me pidió que la llamaría al llegar.', 'Mi madre me pidió que la llamara al llegar.', 'Mi madre me pidió de la llamar al llegar.'], answer: 1, why: 'Es una petición desde el pasado.' },
+            { sentence: 'Carmen dice que mañana traerá las fotos.', ok: true, why: 'Correcta: con el verbo introductor en presente no cambian los tiempos.' },
+            { sentence: 'Me preguntó qué cuando terminaba el curso.', ok: false, options: ['Me preguntó cuándo terminaba el curso.', 'Me preguntó que cuándo terminaría si el curso.', 'Me preguntó si cuándo terminaba el curso.'], answer: 0, why: 'La pregunta conserva la palabra interrogativa, con tilde y sin añadidos.' },
+            { sentence: 'Aquel martes mi amigo me dijo que hoy ha llegado tarde al trabajo.', ok: false, options: ['Aquel martes mi amigo me dijo que hoy llegará tarde al trabajo.', 'Aquel martes mi amigo me dijo que ese día había llegado tarde al trabajo.', 'Aquel martes mi amigo me dijo que mañana llegó tarde al trabajo.'], answer: 1, why: 'Hay que adaptar el tiempo verbal y la referencia al momento en que se cuenta.' },
+          ] },
+        ] },
       ],
     },
     {

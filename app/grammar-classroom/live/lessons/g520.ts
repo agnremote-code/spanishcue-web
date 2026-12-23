@@ -250,6 +250,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno toma un párrafo propio (un informe, un correo largo) y marca con tres colores el tema de cada frase. Después dice qué progresión domina y dónde se rompe el hilo.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'De lo conocido a lo nuevo.', blocks: [
+          { kind: 'choice', title: 'El orden dentro del párrafo', items: [
+            { prompt: '«En el patio central del edificio ___ tres naranjos centenarios.»', options: ['creciendo', 'crecen', 'crece'], answer: 1, why: 'El sujeto va pospuesto, pero sigue mandando en el número del verbo.' },
+            { prompt: '«El informe anuncia dos medidas. ___, limpiar el cauce; la segunda, cortar el tráfico.»', options: ['Primero de la una', 'La una primera', 'La primera'], answer: 2, why: 'Se derivan temas de un conjunto ya mencionado y hay que seguir la serie que marca la segunda parte.' },
+            { prompt: '«Las obras costaron mucho. Mayor ___ el beneficio para el barrio.»', options: ['ha sido', 'han', 'sido ha'], answer: 0, why: 'Con el atributo antepuesto, el verbo va inmediatamente detrás y se necesita una forma completa.' },
+            { prompt: '«A los vecinos, el ayuntamiento no ___ consultó.»', options: ['lo', 'los', 'le'], answer: 1, why: 'El objeto conocido se adelanta y se retoma con un pronombre que concuerda con él.' },
+            { prompt: 'Tras hablar de la fauna, el autor cambia de tema: «___ al tráfico, ha bajado un veinte por ciento».', options: ['En cuanto', 'Por parte', 'Respecto'], answer: 2, why: 'Solo una forma se combina correctamente con la preposición que sigue para introducir un tema.' },
+            { prompt: '«La consulta se hizo en agosto. ___ explica la baja participación.»', options: ['Lo cual de', 'Ello', 'Él'], answer: 1, why: 'Se necesita un neutro que recoja toda la frase anterior.' },
+            { prompt: 'Primera frase de un capítulo: «Aquel invierno llegó al valle ___».', options: ['una ingeniera sin experiencia', 'la ingeniera', 'esa ingeniera'], answer: 0, why: 'El personaje aparece por primera vez: el determinante no puede presentarlo como conocido.' },
+            { prompt: '«El molino se restauró en 2021. ___ funciona hoy como museo del agua.»', options: ['Un molino', 'Algún molino', 'El edificio'], answer: 2, why: 'Sigue siendo lo mismo: hace falta un sustantivo más general para retomar algo ya mencionado.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Antepón con intención.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: '___ (grande, atributo antepuesto) fue la sorpresa de los vecinos cuando vieron correr el agua otra vez.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Grande fue la sorpresa de los vecinos cuando vieron correr el agua otra vez'] },
+            { prompt: 'Esa pasarela, los ciclistas ___ (pronombre + utilizar, presente) a diario, aunque se pensó solo para peatones.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Esa pasarela, los ciclistas la utilizan a diario, aunque se pensó solo para peatones'] },
+            { prompt: 'El ayuntamiento prometió tres parques; de ellos, solo ___ (inaugurarse, pretérito perfecto, sujeto pospuesto: el de la ribera).', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El ayuntamiento prometió tres parques; de ellos, solo se ha inaugurado el de la ribera'] },
+            { prompt: 'Los regantes pidieron más agua. ___ (demostrativo + petición) llegó cuando el embalse ya estaba casi vacío.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Los regantes pidieron más agua. Esa petición llegó cuando el embalse ya estaba casi vacío', 'Los regantes pidieron más agua. Esta petición llegó cuando el embalse ya estaba casi vacío'] },
+            { prompt: 'En cuanto ___ (preposición + artículo) costes, nadie ha explicado por qué se duplicaron en solo un año.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['En cuanto a los costes, nadie ha explicado por qué se duplicaron en solo un año'] },
+            { prompt: 'Si cambió el paisaje, mucho más ___ (cambiar, pretérito perfecto, verbo antes del sujeto) las costumbres de los vecinos.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si cambió el paisaje, mucho más han cambiado las costumbres de los vecinos'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'El hilo no se rompe.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Junto al embalse viven desde hace un año dos parejas de garzas.', ok: true, why: 'El lugar abre como tema y el sujeto nuevo, pospuesto, concuerda con el verbo.' },
+            { sentence: 'Las cuentas, las aprobó la junta sin discutirlas.', ok: true, why: 'Tema antepuesto con pausa y retomado por el pronombre: la forma es correcta.' },
+            { sentence: 'El proyecto tenía un defecto. El defecto ese, lo nadie vio.', ok: false, options: ['El proyecto tenía un defecto. Ese defecto, nadie lo vio.', 'El proyecto tenía un defecto. Ese defecto, lo nadie vio.', 'El proyecto tenía un defecto. Nadie ese defecto lo vio.'], answer: 0, why: 'El objeto se antepone, pero el pronombre tiene que ir pegado al verbo y detrás del sujeto.' },
+            { sentence: 'Importante fue la de los vecinos participación en el diseño del parque.', ok: false, options: ['Importante la participación fue de los vecinos en el diseño del parque.', 'Importante fue la participación de los vecinos en el diseño del parque.', 'Importante, la participación de los vecinos fue en el diseño del parque.'], answer: 1, why: 'Tras el atributo adelantado va el verbo, y después el sujeto completo sin partirlo.' },
+            { sentence: 'En 2023 apareció unas plantas acuáticas que se creían perdidas.', ok: false, options: ['En 2023 se apareció unas plantas acuáticas que se creían perdidas.', 'En 2023 apareció plantas acuáticas que se creía perdidas.', 'En 2023 aparecieron unas plantas acuáticas que se creían perdidas.'], answer: 2, why: 'Aunque vaya detrás, el sujeto plural exige concordancia.' },
+            { sentence: 'La obra terminó tarde. Por lo que respecta la obra, costó más.', ok: false, options: ['La obra terminó tarde y, además, costó más.', 'La obra terminó tarde. En cuanto la obra, costó más.', 'La obra terminó tarde. Respecto la obra, costó más.'], answer: 0, why: 'Si el tema no cambia, sobra cualquier fórmula que anuncie uno nuevo.' },
+          ] },
+        ] },
       ],
     },
     {

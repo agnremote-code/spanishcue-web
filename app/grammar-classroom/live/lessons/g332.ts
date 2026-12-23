@@ -273,6 +273,38 @@ export const lesson: LiveLesson = {
             { prompt: 'I love travelling.', instruction: 'Escribe la frase en español con encantar. (Write it in Spanish.)', accept: ['Me encanta viajar', 'A mí me encanta viajar'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Una cosa o varias?', blocks: [
+          { kind: 'choice', title: 'Gusta, gustan o encantan', items: [
+            { prompt: 'A mi madre le ___ las series coreanas.', options: ['gusta', 'gustan', 'gusto'], answer: 1, why: 'Lo que gusta está en plural.' },
+            { prompt: '¿Te ___ cocinar para tus amigos?', options: ['gustan', 'gustas', 'gusta'], answer: 2, why: 'Después va un infinitivo.' },
+            { prompt: 'A nosotros ___ encanta la montaña.', options: ['nos', 'les', 'os'], answer: 0, why: 'El pronombre corresponde a «nosotros».' },
+            { prompt: 'A mis hijos no ___ gusta madrugar.', options: ['le', 'les', 'se'], answer: 1, why: 'El gusto es de varias personas: tus hijos.' },
+            { prompt: 'Me gusta ___ cine francés.', options: ['un de', 'la', 'el'], answer: 2, why: 'Gusto general con un nombre masculino.' },
+            { prompt: 'A Sergio le ___ mucho los animales.', options: ['encanta a', 'gustan', 'gusta'], answer: 1, why: 'El nombre que sigue es plural.' },
+            { prompt: 'No me gusta el fútbol. —___. Prefiero nadar.', options: ['A mí también', 'A mí tampoco', 'Yo sí que no tampoco'], answer: 1, why: 'Las dos personas piensan lo mismo en negativo.' },
+            { prompt: 'A mí ___ encantan las tortillas.', options: ['se', 'le', 'me'], answer: 2, why: 'El pronombre tiene que ir con «a mí».' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: '¿A quién le gusta qué?', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: '___ gustan los mercados antiguos. (a mí)', instruction: 'Escribe la frase completa.', accept: ['A mí me gustan los mercados antiguos', 'Me gustan los mercados antiguos'] },
+            { prompt: 'A mi jefe le ___ el café muy fuerte. (encantar)', instruction: 'Escribe la frase completa.', accept: ['A mi jefe le encanta el café muy fuerte'] },
+            { prompt: '¿A ustedes les ___ las películas de terror? (gustar)', instruction: 'Escribe la pregunta completa.', accept: ['A ustedes les gustan las películas de terror', 'Les gustan las películas de terror a ustedes'] },
+            { prompt: 'A nosotros no ___ esperar en la cola. (gustar)', instruction: 'Escribe la frase completa.', accept: ['A nosotros no nos gusta esperar en la cola', 'No nos gusta esperar en la cola'] },
+            { prompt: 'A Laura ___ bailar y ___ los conciertos. (encantar, gustar)', instruction: 'Escribe la frase completa.', accept: ['A Laura le encanta bailar y le gustan los conciertos'] },
+            { prompt: 'Tú ___ el mar, pero a mí ___ las ciudades. (gustar, gustar)', instruction: 'Empieza con «A ti» y escribe la frase completa.', accept: ['A ti te gusta el mar pero a mí me gustan las ciudades'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Mira quién gusta y a quién.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'A Pedro gusta mucho la paella.', ok: false, options: ['A Pedro le gusta mucho la paella.', 'A Pedro se gusta mucho la paella.', 'A Pedro le gustan mucho la paella.'], answer: 0, why: 'Falta el pronombre de la persona.' },
+            { sentence: 'Nos gusta pasear por el centro.', ok: true, why: 'Correcta: infinitivo y verbo en singular.' },
+            { sentence: '¿Te gusta los gatos?', ok: false, options: ['¿Te gustas los gatos?', '¿Te gustan los gatos?', '¿Tú gustan los gatos?'], answer: 1, why: 'El verbo concuerda con lo que gusta.' },
+            { sentence: 'Yo encanto viajar en tren.', ok: false, options: ['A mí encanto viajar en tren.', 'Yo me encanta viajar en tren.', 'Me encanta viajar en tren.'], answer: 2, why: 'La persona se expresa con un pronombre, no es el sujeto.' },
+            { sentence: 'A ellas les encantan los perros.', ok: true, why: 'Correcta: les y plural.' },
+            { sentence: 'No me gusta muy el ruido.', ok: false, options: ['No me gusta mucho el ruido.', 'No me gusta muy mucho el ruido.', 'No me gustan mucho el ruido.'], answer: 0, why: 'Con un verbo no se usa «muy».' },
+          ] },
+        ] },
       ],
     },
     {

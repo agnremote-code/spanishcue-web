@@ -250,6 +250,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno cuenta un pequeño problema real de esta semana en tres frases: una de escena (hora, tiempo o lugar) y dos de hechos.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Pregúntate: ¿descripción o algo que pasa?', blocks: [
+          { kind: 'choice', title: '¿Escena o hecho?', items: [
+            { prompt: 'Eran las once de la noche y ___ un frío terrible cuando se apagó la luz.', options: ['hacía', 'hizo', 'hace'], answer: 0, why: 'Describe el ambiente antes del suceso.' },
+            { prompt: 'Yo caminaba por el parque cuando, de repente, un perro ___ hacia mí.', options: ['corría', 'corrió', 'corre'], answer: 1, why: 'Es un suceso repentino que hace avanzar la historia.' },
+            { prompt: 'Ayer en mi calle ___ un incendio pequeño.', options: ['era', 'estaba', 'hubo'], answer: 2, why: 'Es algo que pasó, no un fondo.' },
+            { prompt: 'Cuando era niña, la estación ___ vieja y tenía un reloj enorme.', options: ['era', 'fue', 'es'], answer: 0, why: 'Describe el lugar en una época pasada: no es un suceso.' },
+            { prompt: 'Mientras Marta cocinaba, su vecino ___ a la puerta.', options: ['llamaba', 'llamó', 'llama'], answer: 1, why: 'Es un hecho que interrumpe otra acción.' },
+            { prompt: 'El sábado ___ todo el día y no salimos.', options: ['llovió', 'llueve', 'lloverá'], answer: 0, why: 'Es un periodo cerrado, con principio y final.' },
+            { prompt: 'La mujer que vi ___ gafas y un abrigo verde.', options: ['llevó', 'llevaba', 'lleva'], answer: 1, why: 'Es parte de la descripción de la persona.' },
+            { prompt: 'La policía ___ a los diez minutos y habló con los testigos.', options: ['llegaba', 'llega', 'llegó'], answer: 2, why: 'Es el siguiente hecho de la historia.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Elige la escena o el hecho y escribe la frase entera.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Yo ___ en el autobús cuando el conductor ___ de repente. (dormir, frenar)', instruction: 'Escribe la frase completa con imperfecto e indefinido.', accept: ['Yo dormía en el autobús cuando el conductor frenó de repente', 'Dormía en el autobús cuando el conductor frenó de repente'] },
+            { prompt: 'Cuando ___ a la oficina, no ___ nadie porque era muy temprano. (llegar yo, haber)', instruction: 'Escribe la frase completa.', accept: ['Cuando llegué a la oficina, no había nadie porque era muy temprano'] },
+            { prompt: '___ las nueve y el sol ___ fuerte cuando salimos de la estación. (ser, brillar)', instruction: 'Escribe la frase completa con la escena en imperfecto.', accept: ['Eran las nueve y el sol brillaba fuerte cuando salimos de la estación'] },
+            { prompt: 'Diego ___ mucha prisa, por eso no ___ el coche que venía. (tener, mirar)', instruction: 'Escribe la frase completa: primero la situación y después el hecho.', accept: ['Diego tenía mucha prisa, por eso no miró el coche que venía'] },
+            { prompt: 'El año pasado ___ una tormenta enorme y muchos árboles ___. (haber, caerse)', instruction: 'Escribe la frase completa con los dos hechos.', accept: ['El año pasado hubo una tormenta enorme y muchos árboles se cayeron'] },
+            { prompt: 'Mientras la agente ___ el informe, el chico ___ sentado en la acera. (escribir, estar)', instruction: 'Escribe la frase completa con las dos acciones en desarrollo.', accept: ['Mientras la agente escribía el informe, el chico estaba sentado en la acera'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Escena: imperfecto. Hecho: indefinido.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Ayer había un apagón en todo el barrio.', ok: false, options: ['Ayer hubo un apagón en todo el barrio.', 'Ayer habrá un apagón en todo el barrio.', 'Ayer hay un apagón en todo el barrio.'], answer: 0, why: 'Es un suceso que ocurrió en un momento concreto.' },
+            { sentence: 'La tienda estaba llena cuando entró el ladrón.', ok: true, why: 'Correcta: la escena en imperfecto y el hecho en indefinido.' },
+            { sentence: 'Mientras yo cenaba, mi hermano llamaba y colgó enseguida.', ok: false, options: ['Mientras yo cenaba, mi hermano llamó y colgó enseguida.', 'Mientras yo cenaba, mi hermano llama y colgó enseguida.', 'Mientras yo cenaba, mi hermano llamará y colgó enseguida.'], answer: 0, why: 'La llamada fue corta y completa: es un hecho.' },
+            { sentence: 'La casa de mi infancia fue grande y tuvo un jardín precioso.', ok: false, options: ['La casa de mi infancia fue grande y tenía un jardín precioso.', 'La casa de mi infancia era grande y tuvo un jardín precioso.', 'La casa de mi infancia era grande y tenía un jardín precioso.'], answer: 2, why: 'Las dos partes son una descripción, no sucesos.' },
+            { sentence: 'El tren salió tarde porque había nieve en las vías.', ok: true, why: 'Correcta: el hecho en indefinido y la causa como fondo.' },
+            { sentence: 'Fueron las seis cuando empezó a llover.', ok: false, options: ['Eran las seis cuando empezó a llover.', 'Son las seis cuando empezó a llover.', 'Serán las seis cuando empezó a llover.'], answer: 0, why: 'La hora de una historia pertenece al fondo.' },
+          ] },
+        ] },
       ],
     },
     {

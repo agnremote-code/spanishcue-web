@@ -272,6 +272,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno elige tres frases de una noticia real que haya leído esta semana y dice si sus gerundios son correctos y qué valor tienen.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Qué relación esconde el gerundio?', blocks: [
+          { kind: 'choice', title: 'El contexto decide · Context decides', items: [
+            { prompt: '___ tantas erratas, la jefa decidió revisar la página entera.', options: ['Haber', 'Habido', 'Habiendo'], answer: 2, why: 'Es causa anterior a la acción principal: detrás va un participio.', en: 'Since there were so many typos, the chief decided to check the whole page.' },
+            { prompt: 'Los periodistas salieron del pleno ___ entre ellos en voz baja.', options: ['discutidos', 'discutiendo', 'a discutir'], answer: 1, why: 'Indica la manera en que salen, a la vez que la acción principal.', en: 'The reporters left the council session arguing quietly among themselves.' },
+            { prompt: 'Aun ___ el cierre tan cerca, Alicia no quiso publicar sin contrastar.', options: ['tener', 'tenga', 'teniendo'], answer: 2, why: 'Con «aun» delante se expresa concesión con una forma no personal.', en: 'Even with the deadline so close, Alicia refused to publish without checking.' },
+            { prompt: 'Ramiro envió un archivo ___ las fotos de la inauguración.', options: ['que contenía', 'conteniendo', 'contenido'], answer: 0, why: 'Se describe un objeto: la norma culta evita el gerundio ahí.', en: 'Ramiro sent a file containing the photos from the opening.' },
+            { prompt: 'El incendio empezó de madrugada y ___ tres locales.', options: ['destruyendo', 'destruido', 'destruyó'], answer: 2, why: 'El efecto es posterior: hace falta un verbo conjugado.', en: 'The fire started before dawn and destroyed three shops.' },
+            { prompt: '___ así las cosas, mejor dejamos la portada para mañana.', options: ['Estado', 'Estando', 'Estén'], answer: 1, why: 'Fórmula de circunstancia o causa que describe la situación.', en: 'Things being as they are, we’d better leave the front page for tomorrow.' },
+            { prompt: 'Óscar encontró a la vendedora ___ las cajas de fruta.', options: ['ordenada', 'ordenando', 'orden'], answer: 1, why: 'Se percibe a una persona en plena acción.', en: 'Óscar found the stallholder sorting the fruit boxes.' },
+            { prompt: 'Una vez ___ las pruebas, Lucía apagó el ordenador.', options: ['corregidas', 'corrigiendo', 'corregir'], answer: 0, why: 'La forma debe concordar con el sustantivo que la sigue.', en: 'Once the proofs had been corrected, Lucía switched off the computer.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Cuida la concordancia y el momento.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: '___ (haber) terminado la entrevista, Óscar se dio cuenta de que no había grabado nada. (gerundio compuesto)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Habiendo terminado la entrevista, Óscar se dio cuenta de que no había grabado nada'] },
+            { prompt: 'Aun ___ (saber, ellos) que el dato era dudoso, lo publicaron en portada.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Aun sabiendo que el dato era dudoso, lo publicaron en portada', 'Aun sabiendo ellos que el dato era dudoso, lo publicaron en portada'] },
+            { prompt: 'Una vez ___ (revisar) las leyendas, Ramiro envió las fotos a la imprenta.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Una vez revisadas las leyendas, Ramiro envió las fotos a la imprenta'] },
+            { prompt: '___ (pedir, tú) las cosas con tiempo, el fotógrafo te ayudará encantado.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Pidiendo las cosas con tiempo, el fotógrafo te ayudará encantado', 'Pidiendo tú las cosas con tiempo, el fotógrafo te ayudará encantado'] },
+            { prompt: 'El redactor entregó la crónica a las nueve y ___ (marcharse) a casa media hora después.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El redactor entregó la crónica a las nueve y se marchó a casa media hora después'] },
+            { prompt: 'Buscamos una ordenanza que ___ (regular) los puestos ambulantes, no una ___ (decir) solo cuánto cuestan.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Buscamos una ordenanza que regule los puestos ambulantes, no una que diga solo cuánto cuestan'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'No todos los gerundios son sospechosos.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Pasando por delante del mercado, vi la cola de vecinos.', ok: true, why: 'Correcta: el sujeto es el mismo y la acción es simultánea.' },
+            { sentence: 'El concejal dimitió en enero, siendo sustituido por su adjunta en marzo.', ok: false, options: ['El concejal dimitió en enero y su adjunta lo sustituyó en marzo.', 'El concejal dimitió en enero, sustituido por su adjunta en marzo.', 'El concejal dimitió en enero, habiendo sido sustituido por su adjunta en marzo.'], answer: 0, why: 'Un hecho ocurrido dos meses después no puede expresarse con esa forma.' },
+            { sentence: 'Publicaron un decreto prohibiendo la venta en la acera.', ok: false, options: ['Publicaron un decreto prohibido la venta en la acera.', 'Publicaron un decreto prohibir la venta en la acera.', 'Publicaron un decreto que prohíbe la venta en la acera.'], answer: 2, why: 'El sustantivo necesita una oración de relativo para describirlo.' },
+            { sentence: 'Los operarios trabajaron toda la noche, dejando el mercado listo por la mañana.', ok: true, why: 'Correcta: la forma indica un resultado inmediato y natural de la acción.' },
+            { sentence: 'Una vez entregado las fotos, el fotógrafo se fue a dormir.', ok: false, options: ['Una vez entregada las fotos, el fotógrafo se fue a dormir.', 'Una vez entregadas las fotos, el fotógrafo se fue a dormir.', 'Una vez entregando las fotos, el fotógrafo se fue a dormir.'], answer: 1, why: 'Fíjate en el género y el número del sustantivo que sigue.' },
+            { sentence: 'Lucía corrigiendo la página, sonó el teléfono de la redacción.', ok: false, options: ['Lucía estado corrigiendo la página, sonó el teléfono de la redacción.', 'Siendo Lucía corregir la página, sonó el teléfono de la redacción.', 'Estando Lucía corrigiendo la página, sonó el teléfono de la redacción.'], answer: 2, why: 'Con un sujeto distinto, falta un apoyo que sitúe la circunstancia.' },
+          ] },
+        ] },
       ],
     },
     {

@@ -264,6 +264,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno dice tres frases sobre su semana: una causa con «por», un plazo con «para» y un precio con «por».' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Causa o destino.', blocks: [
+          { kind: 'choice', title: 'Turnos, regalos y viajes', items: [
+            { prompt: 'Lucía hace horas extra ___ pagar el viaje.', options: ['para', 'por', 'porque'], answer: 0, why: 'Dices el objetivo, con infinitivo.' },
+            { prompt: 'Cerramos el café ___ la tormenta.', options: ['para', 'porque', 'por'], answer: 2, why: 'Es la causa y detrás va un nombre.' },
+            { prompt: 'Este sobre es ___ Ana: hay que dárselo hoy.', options: ['por', 'para', 'con'], answer: 1, why: 'Dices quién lo recibe.' },
+            { prompt: 'Pablo compra un traje ___ sesenta euros.', options: ['para', 'por', 'de'], answer: 1, why: 'Es el dinero que da a cambio.' },
+            { prompt: 'Tengo que entregar el horario ___ el viernes como máximo.', options: ['por', 'en', 'para'], answer: 2, why: 'Es un plazo.' },
+            { prompt: 'Marta está feliz ___ todos vienen a la boda.', options: ['por', 'porque', 'para'], answer: 1, why: 'Detrás hay un sujeto y un verbo conjugado.' },
+            { prompt: 'Damos un paseo ___ el centro antes de cenar.', options: ['por', 'para', 'a'], answer: 0, why: 'Es la zona donde paseas, sin un punto final.' },
+            { prompt: 'Mañana salimos ___ Sevilla muy temprano.', options: ['por', 'con', 'para'], answer: 2, why: 'El lugar es el final del viaje.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: '¿Por o para?', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Gracias ___ venir a cubrir mi turno, Lucía. (causa)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Gracias por venir a cubrir mi turno, Lucía'] },
+            { prompt: 'Ahorro dinero ___ comprar un regalo ___ mi hermana. (objetivo; destinataria)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Ahorro dinero para comprar un regalo para mi hermana'] },
+            { prompt: 'Pablo no llega a tiempo ___ el tráfico del centro. (causa)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Pablo no llega a tiempo por el tráfico del centro'] },
+            { prompt: 'Ana quiere las facturas ___ el jueves ___ la mañana. (plazo; parte del día)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Ana quiere las facturas para el jueves por la mañana'] },
+            { prompt: 'Cambio mi turno ___ el tuyo, ___ ayudarte con la boda. (cambio; objetivo)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Cambio mi turno por el tuyo, para ayudarte con la boda'] },
+            { prompt: 'No compramos la tarta ___ está muy cara. (causa con verbo)', instruction: 'Completa con la palabra de causa correcta.', accept: ['No compramos la tarta porque está muy cara'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Causa, plazo o destino.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'La cafetería abre tarde para la huelga de autobuses.', ok: false, options: ['La cafetería abre tarde porque la huelga de autobuses.', 'La cafetería abre tarde de la huelga de autobuses.', 'La cafetería abre tarde por la huelga de autobuses.'], answer: 2, why: 'La huelga es la causa y detrás va un nombre.' },
+            { sentence: 'Te pago veinte euros por las dos tazas.', ok: true, why: 'Correcto: el precio que das a cambio.' },
+            { sentence: 'Necesito una caja por llevar las flores.', ok: false, options: ['Necesito una caja porque llevar las flores.', 'Necesito una caja para llevar las flores.', 'Necesito una caja de llevar las flores.'], answer: 1, why: 'Dices para qué sirve la caja.' },
+            { sentence: 'Estoy cansado porque el turno de anoche.', ok: false, options: ['Estoy cansado para el turno de anoche.', 'Estoy cansado porque de el turno de anoche.', 'Estoy cansado por el turno de anoche.'], answer: 2, why: 'Sin verbo conjugado detrás, la causa se introduce de otra manera.' },
+            { sentence: 'Pablo camina por la plaza todas las mañanas.', ok: true, why: 'Correcto: el lugar por donde pasa.' },
+            { sentence: 'Estas flores son por mi compañera: hoy es su cumpleaños.', ok: false, options: ['Estas flores son para mi compañera: hoy es su cumpleaños.', 'Estas flores son a mi compañera: hoy es su cumpleaños.', 'Estas flores son de por mi compañera: hoy es su cumpleaños.'], answer: 0, why: 'Quien recibe el regalo se marca con otra preposición.' },
+          ] },
+        ] },
       ],
     },
     {

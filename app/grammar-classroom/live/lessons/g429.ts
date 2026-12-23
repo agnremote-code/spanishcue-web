@@ -274,6 +274,38 @@ export const lesson: LiveLesson = {
             { text: 'Cuando era niña, mis padres no dejaban que ___ (ver) la tele por la noche.', answer: 'solo', why: 'Una norma de la infancia: solo «viera».' },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Quién pide y quién actúa?', blocks: [
+          { kind: 'choice', title: 'Pedir, querer y sentir en pasado', items: [
+            { prompt: 'Antes del estreno, Lucía nos aconsejó que ___ bien.', options: ['descansáramos', 'descansamos', 'descansaremos'], answer: 0, why: 'El consejo se dio en el pasado y va dirigido a otras personas.' },
+            { prompt: 'Valeria esperaba que su hermana ___ en primera fila.', options: ['estaría', 'estaba', 'estuviera'], answer: 2, why: 'Es un deseo contado en pasado.' },
+            { prompt: 'Ernesto prohibió ___ con el móvil en la sala.', options: ['que entramos', 'entrar', 'entraremos'], answer: 1, why: 'No se dice quién: la construcción más breve.' },
+            { prompt: 'A Camilo le molestó que nadie ___ las luces.', options: ['apagó', 'apagaría', 'apagara'], answer: 2, why: 'Es una emoción en pasado y el sujeto cambia.' },
+            { prompt: 'El director no nos dejaba ___ durante los ensayos.', options: ['comer', 'que comíamos', 'comiéramos'], answer: 0, why: 'Con este verbo y un pronombre delante no hace falta conjunción.' },
+            { prompt: 'Diego escribió a sus padres que el teatro ___ lleno.', options: ['estuviera', 'había estado', 'esté'], answer: 1, why: 'Aquí se transmite una información, no una petición.' },
+            { prompt: 'Lucía necesitaba que alguien ___ el vestuario a Medellín.', options: ['llevaba', 'llevase', 'lleva'], answer: 1, why: 'La necesidad es pasada; hay dos terminaciones posibles para este modo.' },
+            { prompt: 'Me hizo ___ la frase veinte veces.', options: ['repetir', 'que repetí', 'repitiendo'], answer: 0, why: 'Con este causativo sin conjunción va la forma no personal.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Pon el verbo de la cola en su forma.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Ernesto nos pidió que no ___ (hacer) ruido entre bastidores.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Ernesto nos pidió que no hiciéramos ruido entre bastidores.', 'Ernesto nos pidió que no hiciésemos ruido entre bastidores.'] },
+            { prompt: 'A la productora le sorprendió que el público ___ (ponerse) de pie y ___ (aplaudir) tanto tiempo.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['A la productora le sorprendió que el público se pusiera de pie y aplaudiera tanto tiempo.', 'A la productora le sorprendió que el público se pusiese de pie y aplaudiese tanto tiempo.'] },
+            { prompt: 'Valeria quería ___ (dormir) toda la mañana, pero Natalia insistió en que ___ (ellas, desayunar) juntas.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Valeria quería dormir toda la mañana, pero Natalia insistió en que desayunaran juntas.', 'Valeria quería dormir toda la mañana, pero Natalia insistió en que desayunasen juntas.'] },
+            { prompt: 'Camilo bajó las luces para que los actores ___ (poder) cambiar el decorado sin que nadie los ___ (ver).', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Camilo bajó las luces para que los actores pudieran cambiar el decorado sin que nadie los viera.', 'Camilo bajó las luces para que los actores pudiesen cambiar el decorado sin que nadie los viese.'] },
+            { prompt: 'Ayer me dijeron que ___ (yo, mandar) las fotos mañana, así que todavía tengo tiempo.', instruction: 'La petición sigue pendiente: escribe la frase completa.', accept: ['Ayer me dijeron que mande las fotos mañana, así que todavía tengo tiempo.', 'Ayer me dijeron que mandara las fotos mañana, así que todavía tengo tiempo.', 'Ayer me dijeron que mandase las fotos mañana, así que todavía tengo tiempo.'] },
+            { prompt: 'El médico le recomendó a Diego que ___ (no gritar) y que ___ (beber) mucha agua.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El médico le recomendó a Diego que no gritara y que bebiera mucha agua.', 'El médico le recomendó a Diego que no gritase y que bebiese mucha agua.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Tiempo, sujeto y preposición.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Ernesto nos recordó que la función empezaba a las ocho.', ok: true, why: 'Correcto: es una información, con indicativo.' },
+            { sentence: 'La productora quería que firmamos el contrato ese mismo día.', ok: false, options: ['La productora quería que firmaremos el contrato ese mismo día.', 'La productora quería firmáramos el contrato ese mismo día.', 'La productora quería que firmáramos el contrato ese mismo día.'], answer: 2, why: 'Deseo pasado sobre la acción de otras personas: cambia el modo.' },
+            { sentence: 'Me encantó que vinierais todos, chicos, les dije a mis amigos colombianos.', ok: false, options: ['Me encantó que vinieran todos, chicos, les dije a mis amigos colombianos.', 'Me encantó que venían todos, chicos, les dije a mis amigos colombianos.', 'Me encantó que vengan todos, chicos, les dije a mis amigos colombianos.'], answer: 0, why: 'En Colombia el plural informal usa la tercera persona.' },
+            { sentence: 'Diego esperaba actuar en Europa algún día.', ok: true, why: 'Correcto: mismo sujeto, va en infinitivo.' },
+            { sentence: 'Lucía le pidió a Camilo que arreglaría el micrófono.', ok: false, options: ['Lucía le pidió a Camilo que arreglaba el micrófono.', 'Lucía le pidió a Camilo que arreglara el micrófono.', 'Lucía le pidió a Camilo de arreglar el micrófono.'], answer: 1, why: 'Después de una petición pasada no cabe el condicional.' },
+            { sentence: 'Natalia se alegró de que su hermana tiene tanto éxito aquella noche.', ok: false, options: ['Natalia se alegró que su hermana tuviera tanto éxito aquella noche.', 'Natalia se alegró de que su hermana tenga tanto éxito aquella noche.', 'Natalia se alegró de que su hermana tuviera tanto éxito aquella noche.'], answer: 2, why: 'La emoción y el hecho son del pasado; no olvides la preposición.' },
+          ] },
+        ] },
       ],
     },
     {

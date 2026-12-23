@@ -279,6 +279,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno cuenta un pequeño incidente real (algo perdido, un malentendido) con un verbo de percepción + infinitivo, un verbo de influencia + infinitivo y una disculpa con «siento haber / no haber…».' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Quién hace la acción del segundo verbo?', blocks: [
+          { kind: 'choice', title: 'Sujeto y momento · Subject and time', items: [
+            { prompt: 'Nadia prefiere ___ ella misma las fotografías del cuaderno.', options: ['hacer', 'que haga', 'haciendo'], answer: 0, why: 'El sujeto de los dos verbos es la misma persona.', en: 'Nadia prefers to take the photographs of the notebook herself.' },
+            { prompt: 'Elena quiere que Marcos ___ todas las cajas esta tarde.', options: ['revisar', 'revisa', 'revise'], answer: 2, why: 'Las dos acciones tienen sujetos distintos.', en: 'Elena wants Marcos to check all the boxes this afternoon.' },
+            { prompt: 'Rafael cree ___ una luz en el depósito a medianoche.', options: ['ver', 'haber visto', 'habiendo visto'], answer: 1, why: 'La acción es anterior al momento del verbo principal y tiene el mismo sujeto.', en: 'Rafael thinks he saw a light in the storeroom at midnight.' },
+            { prompt: '___ comprobado el inventario, Marcos se fue a casa.', options: ['Haber', 'Habido', 'Habiendo'], answer: 2, why: 'Acción anterior que explica la siguiente: forma compuesta adverbial.', en: 'Having checked the inventory, Marcos went home.' },
+            { prompt: 'La directora no nos deja ___ las cajas sin guantes.', options: ['tocar', 'que tocamos', 'tocando'], answer: 0, why: 'Con ese verbo de permiso y pronombre delante, sigue la forma base.', en: 'The director doesn’t let us touch the boxes without gloves.' },
+            { prompt: 'Antes de ___ Nadia, el archivo estaba cerrado con llave.', options: ['llegue', 'llegaría', 'llegar'], answer: 2, why: 'Sujeto propio pospuesto tras preposición: el verbo no se conjuga.', en: 'Before Nadia arrived, the archive was locked.' },
+            { prompt: 'Me alegro de ___ el cuaderno en la caja equivocada y no en la basura.', options: ['que lo encuentro', 'haberlo encontrado', 'encontrarlo habido'], answer: 1, why: 'Es algo ya pasado y el sujeto coincide con el de «alegro».', en: 'I’m glad to have found the notebook in the wrong box and not in the bin.' },
+            { prompt: 'Clara le pidió a Marcos que ___ el registro del viernes.', options: ['buscar', 'buscara', 'buscaba'], answer: 1, why: 'Petición a otra persona, contada en pasado.', en: 'Clara asked Marcos to look for Friday’s log.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Mismo sujeto o distinto: decide la forma.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Elena no recuerda ___ (cerrar, ella) el depósito, así que le pidió a Rafael que lo ___ (comprobar).', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Elena no recuerda haber cerrado el depósito, así que le pidió a Rafael que lo comprobara', 'Elena no recuerda haber cerrado el depósito, así que le pidió a Rafael que lo comprobase'] },
+            { prompt: 'Antes de ___ (ponerse, yo) los guantes, me gustaría que alguien me ___ (explicar) cómo se abre la caja.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Antes de ponerme los guantes, me gustaría que alguien me explicara cómo se abre la caja', 'Antes de ponerme los guantes, me gustaría que alguien me explicase cómo se abre la caja'] },
+            { prompt: 'Nadia lamenta no ___ (avisar, ella) antes; espera que el equipo ___ (entenderlo).', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Nadia lamenta no haber avisado antes; espera que el equipo lo entienda'] },
+            { prompt: 'Al ___ (mover, ellos) la estantería, apareció una llave que nadie ___ (recordar, él) haber guardado.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Al mover la estantería, apareció una llave que nadie recordaba haber guardado', 'Al mover ellos la estantería, apareció una llave que nadie recordaba haber guardado'] },
+            { prompt: 'El ruido del deshumidificador no le dejó a Rafael ___ (oír) si alguien ___ (subir: pluscuamperfecto) por la escalera.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El ruido del deshumidificador no le dejó a Rafael oír si alguien había subido por la escalera', 'El ruido del deshumidificador no dejó a Rafael oír si alguien había subido por la escalera'] },
+            { prompt: 'La fundación obliga a los investigadores a ___ (firmar) el registro y les prohíbe que ___ (fotografiar) sin permiso.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La fundación obliga a los investigadores a firmar el registro y les prohíbe que fotografíen sin permiso'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Cuidado con las preposiciones que sobran.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Al terminar la visita, los patrocinadores pidieron ver el cuaderno.', ok: true, why: 'Correcta: tras «al» y tras «pedir» sin cambio de sujeto va el infinitivo.' },
+            { sentence: 'Marcos asegura de haber dejado la caja en el segundo estante.', ok: false, options: ['Marcos asegura a haber dejado la caja en el segundo estante.', 'Marcos asegura de que haber dejado la caja en el segundo estante.', 'Marcos asegura haber dejado la caja en el segundo estante.'], answer: 2, why: 'Ese verbo no pide ninguna preposición ante la forma base.' },
+            { sentence: 'Nadia espera que terminar su investigación antes de volver a Barranquilla.', ok: false, options: ['Nadia espera terminar su investigación antes de volver a Barranquilla.', 'Nadia espera de terminar su investigación antes de volver a Barranquilla.', 'Nadia espera que termina su investigación antes de volver a Barranquilla.'], answer: 0, why: 'Quien espera y quien termina es la misma persona.' },
+            { sentence: 'Rafael oyó cerrarse una puerta en la planta de arriba.', ok: true, why: 'Correcta: verbo de percepción seguido de infinitivo pronominal.' },
+            { sentence: 'Elena quiere nosotros firmar el registro cada vez que entramos.', ok: false, options: ['Elena quiere que firmar el registro cada vez que entramos.', 'Elena quiere a nosotros firmar el registro cada vez que entramos.', 'Elena quiere que firmemos el registro cada vez que entramos.'], answer: 2, why: 'Cuando cambia el sujeto, se necesita un nexo y un verbo conjugado.' },
+            { sentence: 'Siento no poder haber llegado ayer; ayer tuve el tren retrasado.', ok: false, options: ['Siento no poder llegado ayer; tuve el tren retrasado.', 'Siento no haber podido llegar ayer; tuve el tren retrasado.', 'Siento no haber poder llegar ayer; tuve el tren retrasado.'], answer: 1, why: 'La acción lamentada es anterior: revisa dónde va el auxiliar.' },
+          ] },
+        ] },
       ],
     },
     {

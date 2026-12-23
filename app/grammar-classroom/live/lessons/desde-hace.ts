@@ -226,6 +226,38 @@ export const desdeHace: LiveLesson = {
           { kind: 'guide', text: { teacher: 'Entren al barrio y visiten a los vecinos. El alumno lee la ficha en voz alta y elige la frase; pregunta por qué antes de confirmar.' } },
           { kind: 'visual', visual: 'barrio-mission' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Momento, cantidad o hecho terminado?', blocks: [
+          { kind: 'choice', title: 'Desde, desde hace y hace', items: [
+            { prompt: 'Pablo lleva el quiosco ___ el verano pasado.', options: ['desde', 'desde hace', 'hace'], answer: 0, why: 'Se nombra el momento en que empezó, y sigue.' },
+            { prompt: 'Elena no ve a su hermano ___ ocho meses.', options: ['desde', 'desde hace', 'durante desde'], answer: 1, why: 'Es una cantidad de tiempo y la situación continúa.' },
+            { prompt: 'Andrés se mudó al barrio ___ dos años.', options: ['desde', 'desde hace', 'hace'], answer: 2, why: 'La mudanza es un hecho terminado.' },
+            { prompt: '___ mucho tiempo que no comemos juntos.', options: ['Hace', 'Desde', 'Desde hace'], answer: 0, why: 'Va al principio, seguida de cantidad y «que».' },
+            { prompt: '¿___ tiempo hace que estudias guitarra?', options: ['Desde', 'Cuánto', 'Cuándo'], answer: 1, why: 'Se pregunta por una cantidad.' },
+            { prompt: 'La panadería de la esquina abre temprano ___ 1998.', options: ['hace', 'desde hace', 'desde'], answer: 2, why: 'El año es un punto de partida.' },
+            { prompt: 'Terminé la carrera ___ tres años y todavía no he trabajado de lo mío.', options: ['hace', 'desde', 'desde hace'], answer: 0, why: 'El primer verbo cuenta algo que ya acabó.' },
+            { prompt: 'Mi vecina hace yoga ___ marzo.', options: ['hace', 'desde', 'desde hace'], answer: 1, why: 'El mes señala cuándo empezó.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase entera con la expresión de tiempo.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Elena vive en el barrio ___ diez años y conoce a todos. (desde o desde hace)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Elena vive en el barrio desde hace diez años y conoce a todos.'] },
+            { prompt: '___ tres semanas que Pablo no duerme bien por las obras. (hace)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Hace tres semanas que Pablo no duerme bien por las obras.'] },
+            { prompt: 'Andrés empezó a trabajar en la farmacia ___ un año, justo después de mudarse. (hace)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Andrés empezó a trabajar en la farmacia hace un año, justo después de mudarse.'] },
+            { prompt: 'No como carne ___ enero, pero sí pescado los fines de semana. (desde o desde hace)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No como carne desde enero, pero sí pescado los fines de semana.'] },
+            { prompt: '¿___ cuándo conoces a la profesora que vive en el tercero? (desde)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['¿Desde cuándo conoces a la profesora que vive en el tercero?'] },
+            { prompt: 'Cuando llegué al barrio, ___ dos meses que la biblioteca estaba cerrada. (hacer, imperfecto)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Cuando llegué al barrio, hacía dos meses que la biblioteca estaba cerrada.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Mira el verbo: ¿sigue o terminó?', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Hace un año que aprendo italiano en el centro cultural.', ok: true, why: '«Hace» + cantidad + «que» + presente: la situación sigue.' },
+            { sentence: 'Conocí a Andrés desde hace seis meses.', ok: false, options: ['Conocí a Andrés hace seis meses.', 'Conocí a Andrés desde seis meses.', 'Conocí a Andrés hace que seis meses.'], answer: 0, why: 'Es un hecho ya terminado.' },
+            { sentence: 'Trabajo de noche desde hace el lunes.', ok: false, options: ['Trabajo de noche hace el lunes.', 'Trabajo de noche desde el lunes.', 'Trabajo de noche desde hace lunes.'], answer: 1, why: '«Lunes» señala un punto concreto, no una cantidad.' },
+            { sentence: 'No hablo con Pablo desde la fiesta de junio.', ok: true, why: '«Desde» marca el momento de inicio.' },
+            { sentence: 'Hace cinco años desde vivimos en esta calle.', ok: false, options: ['Hace cinco años que vivimos en esta calle.', 'Hace cinco años de vivimos en esta calle.', 'Desde hace cinco años que vivimos en esta calle.'], answer: 0, why: 'La cantidad y la frase necesitan otro nexo.' },
+            { sentence: 'Mi padre usa gafas desde muchos años.', ok: false, options: ['Mi padre usa gafas desde hace muchos años.', 'Mi padre usa gafas hace muchos años desde.', 'Mi padre usó gafas desde muchos años.'], answer: 0, why: 'Detrás viene una cantidad y la situación continúa.' },
+          ] },
+        ] },
       ],
     },
     {

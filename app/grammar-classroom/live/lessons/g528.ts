@@ -246,6 +246,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno explica en voz alta un documento real que haya leído hace poco (una factura, un contrato, un prospecto) a alguien sin formación técnica, y señala qué matiz ha cuidado de no perder.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Qué se conserva y qué cambia.', blocks: [
+          { kind: 'choice', title: 'Cambiar de registro sin perder nada', items: [
+            { prompt: 'Prospecto: «puede producir somnolencia». Clara se lo explica a su padre: «___».', options: ['Le va a dejar dormido seguro', 'Puede que le entre sueño', 'No le afecta para nada'], answer: 1, why: 'El original habla solo de una posibilidad: no lo des por seguro ni lo niegues.' },
+            { prompt: '«El tratamiento está contraindicado salvo prescripción expresa.» Versión llana: «No lo tome ___ su médico se lo mande claramente».', options: ['porque', 'aunque', 'a no ser que'], answer: 2, why: 'La frase abre una excepción: descarta lo causal y lo concesivo.' },
+            { prompt: 'Rubén escribe «se ha petado el server». En el informe: «Se produjo ___ del servidor».', options: ['una caída', 'un petardazo', 'una movida'], answer: 0, why: 'El informe necesita un sustantivo neutro, sin jerga.' },
+            { prompt: '«Hipertensión», explicado a un vecino: «tener ___».', options: ['la sangre gorda', 'la tensión alta', 'nervios'], answer: 1, why: 'Busca el término corriente que significa exactamente lo mismo, no algo parecido.' },
+            { prompt: '«No se conoce con certeza la causa.» Para Ernesto: «Todavía no ___ por qué pasa».', options: ['está claro que no', 'se ha descartado', 'saben seguro'], answer: 2, why: 'La duda es sobre el motivo: hay que mantenerla sin convertirla en negación de otra cosa.' },
+            { prompt: '«Dicho de otro modo, el fármaco relaja los vasos; ___, la sangre pasa con menos presión, como el agua por una manguera más ancha.»', options: ['es decir', 'sin embargo', 'en cambio'], answer: 0, why: 'Lo que sigue vuelve a explicar lo mismo con una imagen.' },
+            { prompt: 'WhatsApp: «creo que fue sobre las tres». Informe: «El fallo se detectó ___».', options: ['a las 15:00 en punto', 'aproximadamente a las 15:00', 'a las 15:03'], answer: 1, why: 'No se puede inventar una precisión que la fuente no tiene.' },
+            { prompt: '«Se recomienda la suspensión de la actividad física intensa.» En llano: «___ hacer ejercicio fuerte por ahora».', options: ['Le prohíben', 'Tiene que seguir sin', 'Es mejor que deje de'], answer: 2, why: 'Solo aconseja interrumpir algo por un tiempo, nada tajante.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'No pierdas la condición ni el matiz.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Si usted ___ (tomar, presente) otros medicamentos, ___ (consultar, imperativo de usted) a su médico antes de empezar.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si usted toma otros medicamentos, consulte a su médico antes de empezar', 'Si usted toma otros medicamentos, consulte a su médico antes de empezar el tratamiento'] },
+            { prompt: 'Papá, no es que la pastilla cause mareos siempre; ___ (venir a significar, presente: lo que) es que a algunas personas les pasa.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Papá, no es que la pastilla cause mareos siempre; lo que viene a significar es que a algunas personas les pasa'] },
+            { prompt: 'El técnico ___ (revisar, indefinido) el cuadro eléctrico, aunque no ___ (poder, indefinido) confirmar el origen del fallo.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El técnico revisó el cuadro eléctrico, aunque no pudo confirmar el origen del fallo'] },
+            { prompt: 'La medicina puede ___ (aumentar) el riesgo de caídas, sobre todo si el paciente se ___ (levantar, presente) muy deprisa.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La medicina puede aumentar el riesgo de caídas, sobre todo si el paciente se levanta muy deprisa'] },
+            { prompt: 'No deje el tratamiento aunque se ___ (usted, encontrar, presente de subjuntivo) bien, salvo que su médico se lo ___ (indicar, presente de subjuntivo).', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No deje el tratamiento aunque se encuentre bien, salvo que su médico se lo indique'] },
+            { prompt: 'Cuando los técnicos ___ (terminar, indefinido) la revisión, la dirección ___ (autorizar, indefinido) volver a la actividad.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Cuando los técnicos terminaron la revisión, la dirección autorizó volver a la actividad'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'En las dos direcciones.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: '«Puede provocar sequedad de boca» se convierte en «Puede que note la boca seca».', ok: true, why: 'Conserva la posibilidad y traduce el sustantivo técnico a una sensación cotidiana.' },
+            { sentence: 'En el informe: «Según el técnico, el corte podría deberse a una sobrecarga».', ok: true, why: 'Mantiene la fuente y la incertidumbre del relato oral.' },
+            { sentence: '«En pacientes mayores puede requerirse un ajuste de dosis» se explica: «Todos los mayores toman menos cantidad».', ok: false, options: ['«Los mayores siempre toman la mitad.»', '«En algunos casos, el médico cambia la cantidad a personas mayores.»', '«Si es mayor, tome usted menos.»'], answer: 1, why: 'Original: habla únicamente de una posibilidad puntual; decidirlo nunca corresponde al paciente.' },
+            { sentence: '«Uno de cada diez pacientes puede presentar tos» se explica: «Casi todos tosen».', ok: false, options: ['«Algunas personas, más o menos una de cada diez, pueden tener tos.»', '«Nueve de cada diez personas pueden tener tos.»', '«La tos es muy rara: casi nadie la tiene.»'], answer: 0, why: 'Revisa la proporción: la explicación no puede aumentarla ni reducirla.' },
+            { sentence: 'En el informe: «El compañero rompió el equipo», cuando Rubén escribió que el equipo dejó de funcionar mientras él lo usaba.', ok: false, options: ['«El compañero averió a propósito el equipo.»', '«El equipo fue roto por el compañero.»', '«El equipo dejó de funcionar mientras el compañero lo utilizaba.»'], answer: 2, why: 'La fuente no atribuye la causa a ninguna persona.' },
+            { sentence: '«No conduzca hasta saber cómo le sienta» se sube de registro: «Se prohíbe conducir a todos los pacientes».', ok: false, options: ['«Se desaconseja conducir hasta conocer los efectos del fármaco en cada paciente.»', '«Se prohíbe definitivamente la conducción de vehículos.»', '«Se aconseja conducir para conocer los efectos del fármaco.»'], answer: 0, why: 'Subir el registro no puede endurecer el consejo ni borrar su límite temporal.' },
+          ] },
+        ] },
       ],
     },
     {

@@ -285,6 +285,38 @@ export const lesson: LiveLesson = {
             { prompt: 'Dale las entradas a Celia.', instruction: 'Cambia «las entradas» por un pronombre. (Replace “las entradas” with a pronoun.)', accept: ['Dáselas a Celia.', 'Dáselas.'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mezcla todo lo que sabes.', blocks: [
+          { kind: 'choice', title: 'Órdenes y recados antes del estreno', items: [
+            { prompt: 'Iván, ___ a doña Amparo en la puerta, por favor.', options: ['esperes', 'esperas', 'espera'], answer: 2, why: 'Es una orden afirmativa directa a «tú».' },
+            { prompt: 'Raúl, no ___ las luces todavía: estamos ensayando.', options: ['apagues', 'apaga', 'apagas'], answer: 0, why: 'La orden a «tú» es negativa.' },
+            { prompt: 'Doña Amparo, ___ asiento en la primera fila.', options: ['toma', 'tomas', 'tome'], answer: 2, why: 'La trata de usted: mira «Doña».' },
+            { prompt: 'Celia, Marisol te pide que ___ el vestido azul antes de las siete.', options: ['te pones', 'te pongas', 'ponte'], answer: 1, why: 'El recado se transmite con «te pide que».' },
+            { prompt: 'Señores, por favor, no ___ fotos durante la función.', options: ['hacen', 'hagan', 'hacéis'], answer: 1, why: 'Es una orden negativa a «ustedes».' },
+            { prompt: 'Si ves a Lucas, ___ que venga al camerino.', options: ['dile', 'dígale', 'le dices'], answer: 0, why: 'Es una orden afirmativa a un compañero de confianza, con el pronombre unido.' },
+            { prompt: 'El guion está en tu mesa: ___ a Celia cuando termines.', options: ['dáselas', 'se lo das', 'dáselo'], answer: 2, why: 'El objeto es masculino singular y la orden es afirmativa.' },
+            { prompt: 'Marisol dice que ___ las puertas a las siete y media: es el plan de siempre.', options: ['abramos', 'abrimos', 'abrid'], answer: 1, why: 'Aquí se explica un horario habitual; no se pide nada nuevo.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Frases largas: mira bien cada parte.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Marisol quiere que ___ (traer, yo) las flores.', instruction: 'Marisol le dijo a Iván: «Trae las flores». Escribe lo que Iván le cuenta a Raúl.', accept: ['Marisol quiere que traiga las flores', 'Marisol quiere que yo traiga las flores'] },
+            { prompt: 'Lucas, por favor, no ___ (salir) al escenario hasta que oigas la música.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Lucas, por favor, no salgas al escenario hasta que oigas la música'] },
+            { prompt: 'Señora Ruiz, ___ (venir) conmigo y le enseño su asiento.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Señora Ruiz, venga conmigo y le enseño su asiento'] },
+            { prompt: 'El micrófono está roto: ___ (decir, tú) a Raúl que lo revise antes del ensayo.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El micrófono está roto: dile a Raúl que lo revise antes del ensayo'] },
+            { prompt: 'Las entradas de los invitados no me ___ (las + dar, tú) a mí; dáselas a Celia.', instruction: 'Escribe la frase completa con el pronombre y el verbo en la forma correcta.', accept: ['Las entradas de los invitados no me las des a mí; dáselas a Celia'] },
+            { prompt: 'Celia, Marisol dice que ___ (calentar, tú) la voz antes de que llegue el público.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Celia, Marisol dice que calientes la voz antes de que llegue el público'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'No todo está mal: piensa antes de corregir.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Dile a Raúl que encienda la luz azul.', ok: true, why: 'Es una orden transmitida: que + subjuntivo.' },
+            { sentence: 'No se preocupen: las entradas ya están listas.', ok: true, why: 'Orden negativa a «ustedes»: forma correcta.' },
+            { sentence: 'Iván, no ven tarde mañana.', ok: false, options: ['Iván, no venga tarde mañana.', 'Iván, no vengas tarde mañana.', 'Iván, no vienes tarde mañana.'], answer: 1, why: 'La orden es negativa y a «tú»: no sirve la forma afirmativa.' },
+            { sentence: 'Lucas, dile a Celia que me espera en el camerino.', ok: false, options: ['Lucas, dile a Celia que esperarme en el camerino.', 'Lucas, dile a Celia que espérame en el camerino.', 'Lucas, dile a Celia que me espere en el camerino.'], answer: 2, why: 'Se le pide algo a Celia, no se informa de lo que hace.' },
+            { sentence: 'Ese sobre es de doña Amparo: no lo abre, por favor.', ok: false, options: ['Ese sobre es de doña Amparo: no lo abras, por favor.', 'Ese sobre es de doña Amparo: no ábrelo, por favor.', 'Ese sobre es de doña Amparo: no abras lo, por favor.'], answer: 0, why: 'Para prohibir algo a un compañero no vale el presente normal.' },
+            { sentence: 'Raúl, el cable está en la caja: me lo trae, por favor.', ok: false, options: ['Raúl, el cable está en la caja: me tráelo, por favor.', 'Raúl, el cable está en la caja: traigas me lo, por favor.', 'Raúl, el cable está en la caja: tráemelo, por favor.'], answer: 2, why: 'Con «tú» y en afirmativo, los pronombres van unidos al final.' },
+          ] },
+        ] },
       ],
     },
     {

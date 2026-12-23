@@ -231,6 +231,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno describe a un compañero de trabajo o de clase con dos frases: una con «como si» + imperfecto y otra con «como si» + pluscuamperfecto.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Imaginado, anterior o real?', blocks: [
+          { kind: 'choice', title: 'Como si, como o ni que', items: [
+            { prompt: 'Rosa habla de los decorados como si ___ una obra de arte.', options: ['fueran', 'son', 'sean'], answer: 0, why: 'Comparación imaginada, a la vez que habla.' },
+            { prompt: 'Daniel está afónico, como si ___ gritando toda la tarde.', options: ['habría estado', 'hubiera estado', 'ha estado'], answer: 1, why: 'La acción imaginada es anterior.' },
+            { prompt: 'Irene saludó a los técnicos como si no ___ nada.', options: ['pasa', 'pasara', 'pasaría'], answer: 1, why: 'Es la expresión para actuar con total normalidad, en pasado.' },
+            { prompt: 'Ponte el sombrero ___ lo lleva don Ernesto en la foto.', options: ['como', 'como si', 'ni que'], answer: 0, why: 'La manera es real y conocida: detrás hay indicativo.' },
+            { prompt: 'Lucía se disculpa por un minuto de retraso. ¡Ni que ___ tres horas!', options: ['ha tardado', 'tardaría', 'hubiera tardado'], answer: 2, why: 'Exclamación irónica sobre algo anterior.' },
+            { prompt: 'Mañana Marcos entrará en escena como si ___ la oficina de toda la vida.', options: ['conociera', 'conoce', 'conocerá'], answer: 0, why: 'El verbo principal en futuro no cambia el tiempo de la comparación.' },
+            { prompt: 'El protagonista abraza la impresora como si ___ a un viejo amigo después de años.', options: ['haya encontrado', 'había encontrado', 'hubiera encontrado'], answer: 2, why: 'El encuentro imaginado ya habría ocurrido.' },
+            { prompt: 'Rosa hace como si no ___ cuando Daniel pide más café.', options: ['oiga', 'oyera', 'oirá'], answer: 1, why: 'Fingir: detrás va el mismo modo que en las comparaciones irreales.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Simultáneo o anterior.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Clara contesta el teléfono como si ___ (llevar, ella) años en la empresa.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Clara contesta el teléfono como si llevara años en la empresa.', 'Clara contesta el teléfono como si llevase años en la empresa.'] },
+            { prompt: 'Marcos tiene ojeras, como si no ___ (acostarse) en toda la semana.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Marcos tiene ojeras, como si no se hubiera acostado en toda la semana.', 'Marcos tiene ojeras, como si no se hubiese acostado en toda la semana.'] },
+            { prompt: 'Irene gritó «¡fuego!» como si de verdad ___ (haber) humo en la sala.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Irene gritó «¡fuego!» como si de verdad hubiera humo en la sala.', 'Irene gritó «¡fuego!» como si de verdad hubiese humo en la sala.'] },
+            { prompt: '¡Ni que yo ___ (tener) la culpa de que el telón no baje!', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['¡Ni que yo tuviera la culpa de que el telón no baje!', '¡Ni que yo tuviese la culpa de que el telón no baje!', '¡Ni que tuviera la culpa de que el telón no baje!'] },
+            { prompt: 'Repite la frase ___ (usar «como» + decir, yo, ayer), sin añadir nada.', instruction: 'Es una manera real: usa indicativo.', accept: ['Repite la frase como dije ayer, sin añadir nada.', 'Repite la frase como la dije ayer, sin añadir nada.', 'Repite la frase como yo la dije ayer, sin añadir nada.'] },
+            { prompt: 'Rosa recogió las tazas rotas como si ___ (no ocurrir) nada antes.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Rosa recogió las tazas rotas como si no hubiera ocurrido nada antes.', 'Rosa recogió las tazas rotas como si no hubiese ocurrido nada antes.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Después de «como si», solo un modo.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'El público reía como si conociera a cada personaje.', ok: true, why: 'Correcto: comparación simultánea.' },
+            { sentence: 'Irene explica la escena como si nosotros somos niños.', ok: false, options: ['Irene explica la escena como si nosotros seamos niños.', 'Irene explica la escena como si nosotros fuéramos niños.', 'Irene explica la escena como si nosotros seríamos niños.'], answer: 1, why: 'La comparación es imaginada y pide el pasado del subjuntivo.' },
+            { sentence: 'Marcos se quedó callado como si haya olvidado el texto.', ok: false, options: ['Marcos se quedó callado como si hubiera olvidado el texto.', 'Marcos se quedó callado como si ha olvidado el texto.', 'Marcos se quedó callado como si habría olvidado el texto.'], answer: 0, why: 'Nunca va detrás un perfecto de subjuntivo ni de indicativo.' },
+            { sentence: 'Lucía entró como si no hubiera pasado nada.', ok: true, why: 'Correcto: algo anterior que se finge ignorar.' },
+            { sentence: '¡Ni que somos profesionales de Hollywood!', ok: false, options: ['¡Ni que seamos profesionales de Hollywood!', '¡Ni que seríamos profesionales de Hollywood!', '¡Ni que fuéramos profesionales de Hollywood!'], answer: 2, why: 'La exclamación lleva el mismo modo que las comparaciones irreales.' },
+            { sentence: 'Coloca la silla como si marcó Rosa en el suelo.', ok: false, options: ['Coloca la silla como marcó Rosa en el suelo.', 'Coloca la silla como si marcara Rosa en el suelo.', 'Coloca la silla como si marcaría Rosa en el suelo.'], answer: 0, why: 'Hay una marca real: no se imagina nada.' },
+          ] },
+        ] },
       ],
     },
     {

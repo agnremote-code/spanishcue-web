@@ -246,6 +246,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno cuenta la última vez que se puso nervioso o nerviosa y la última vez que se quedó en casa todo el día. Tú repites su frase con la forma correcta si hace falta.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Pregúntate: ¿cambio, resultado o permanencia?', blocks: [
+          { kind: 'choice', title: '¿Ponerse, quedarse o estar?', items: [
+            { prompt: 'Cuando el director dijo mi nombre, yo ___ rojo como un tomate.', options: ['me puse', 'me quedé en', 'me puso'], answer: 0, why: 'Es un cambio de color rápido y hablas de ti.' },
+            { prompt: 'Con la mala noticia, mis padres ___ sin saber qué decir.', options: ['se pusieron', 'se quedaron', 'se quedó'], answer: 1, why: 'Es el estado que resulta, y son dos personas.' },
+            { prompt: 'Ayer llovía tanto que nosotros ___ en casa todo el día.', options: ['nos pusimos', 'quedamos', 'nos quedamos'], answer: 2, why: 'No salir: hace falta el pronombre de «nosotros».' },
+            { prompt: 'Mi hija siempre ___ muy contenta cuando viene su abuela.', options: ['se pone', 'se quedan', 'me pone'], answer: 0, why: 'Es una reacción emocional repetida: hace falta un pronombre para mi hija.' },
+            { prompt: '¿Tú ___ nervioso antes de las entrevistas?', options: ['os ponéis', 'te pones', 'se pone'], answer: 1, why: 'Preguntas a una persona de tú por su reacción.' },
+            { prompt: 'El concierto terminó y el público ___ en silencio unos segundos.', options: ['se quedó', 'se quedaron', 'puso'], answer: 0, why: 'La palabra «público» es singular y es un estado después de algo.' },
+            { prompt: 'El año pasado mi tía ___ enferma justo antes del viaje.', options: ['se quedó en', 'se puso', 'se pusieron'], answer: 1, why: 'Es un cambio de salud en un momento terminado.' },
+            { prompt: 'Ahora Javier ___ tranquilo; no ha pasado nada.', options: ['se pone', 'se queda', 'está'], answer: 2, why: 'Solo describe cómo se encuentra, sin cambio.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase completa con el verbo que se indica.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Cuando vimos la casa nueva, mis hermanos ___ sorprendidos y yo ___ muy contenta. (quedarse, ponerse)', instruction: 'Escribe la frase completa.', accept: ['Cuando vimos la casa nueva, mis hermanos se quedaron sorprendidos y yo me puse muy contenta', 'Cuando vimos la casa nueva, mis hermanos se quedaron sorprendidos y me puse muy contenta'] },
+            { prompt: 'Mi abuelo ___ dormido mientras veía la película. (quedarse)', instruction: 'Escribe la frase completa.', accept: ['Mi abuelo se quedó dormido mientras veía la película'] },
+            { prompt: 'Como mi coche no funcionaba, ___ a dormir en casa de Elena. (quedarse, yo)', instruction: 'Escribe la frase completa.', accept: ['Como mi coche no funcionaba, me quedé a dormir en casa de Elena'] },
+            { prompt: 'Ellas ___ serias cuando el profesor habló de las notas. (ponerse)', instruction: 'Escribe la frase completa.', accept: ['Ellas se pusieron serias cuando el profesor habló de las notas'] },
+            { prompt: '¿Tú ___ nerviosa cuando tienes que hablar en público? (ponerse)', instruction: 'Escribe la pregunta completa.', accept: ['¿Tú te pones nerviosa cuando tienes que hablar en público?', '¿Te pones nerviosa cuando tienes que hablar en público?'] },
+            { prompt: 'El sábado nosotros ___ hasta muy tarde y todos ___ muy contentos. (quedarse, ponerse)', instruction: 'Escribe la frase completa con el indefinido.', accept: ['El sábado nosotros nos quedamos hasta muy tarde y todos se pusieron muy contentos', 'El sábado nos quedamos hasta muy tarde y todos se pusieron muy contentos'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Comprueba el verbo, el pronombre y la concordancia.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Marta se puso callada durante toda la cena.', ok: false, options: ['Marta se quedó callada durante toda la cena.', 'Marta se puso de callada durante toda la cena.', 'Marta quedó se callada durante toda la cena.'], answer: 0, why: 'Permanecer sin hablar un rato es un estado que queda.' },
+            { sentence: 'Nos pusimos muy tristes cuando cerraron el bar.', ok: true, why: 'Correcta: reacción de varias personas, con adjetivo en plural.' },
+            { sentence: 'Mis amigas se pusieron nervioso antes del vuelo.', ok: false, options: ['Mis amigas se pusieron nerviosa antes del vuelo.', 'Mis amigas se pusieron nerviosos antes del vuelo.', 'Mis amigas se pusieron nerviosas antes del vuelo.'], answer: 2, why: 'El adjetivo copia el género y el número de las personas.' },
+            { sentence: 'Me quedé en la oficina hasta las nueve para terminar el informe.', ok: true, why: 'Correcta: permanecer en un lugar hasta una hora.' },
+            { sentence: 'Yo me puso muy contento con tu mensaje.', ok: false, options: ['Yo me puse muy contento con tu mensaje.', 'Yo me ponió muy contento con tu mensaje.', 'Yo me pone muy contento con tu mensaje.'], answer: 0, why: 'La forma irregular tiene que ser la de «yo».' },
+            { sentence: 'El perro quedó se dormido en la alfombra.', ok: false, options: ['El perro quedó dormido se en la alfombra.', 'El perro quedó me dormido en la alfombra.', 'El perro se quedó dormido en la alfombra.'], answer: 2, why: 'Con un verbo conjugado, el pronombre va delante.' },
+          ] },
+        ] },
       ],
     },
     {

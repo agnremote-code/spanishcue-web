@@ -265,6 +265,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno cuenta algo que no haría aunque se lo pidieran y una decisión pasada que repetiría aunque hubiera sabido lo que pasó después.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Informas, quitas peso o imaginas?', blocks: [
+          { kind: 'choice', title: '¿Qué haces al conceder? · What are you doing when you concede?', items: [
+            { prompt: 'Para que lo sepas: aunque nadie lo creía, ayer ___ todas las localidades.', options: ['se agotaron', 'se agoten', 'se agotaran'], answer: 0, why: 'Es una noticia nueva para quien escucha.', en: 'Just so you know: although nobody believed it, all the tickets sold out yesterday.' },
+            { prompt: 'Ya sé que el Principal es más grande. Aunque lo ___, la obra pide una sala pequeña.', options: ['fuera a ser', 'habrá sido', 'sea'], answer: 2, why: 'El dato ya se ha dicho: el hablante le quita importancia.', en: 'I know the Principal is bigger. Even so, the play calls for a small room.' },
+            { prompt: 'Julián no firmaría aunque le ___ el teatro gratis todo un año.', options: ['regalan', 'regalaran', 'regalen'], answer: 1, why: 'La principal en condicional presenta algo muy improbable.', en: 'Julián wouldn’t sign even if they gave him the theatre free for a year.' },
+            { prompt: 'Aunque Inés ___ el corte en marzo, el concejal habría buscado otra excusa.', options: ['aceptara', 'acepte', 'hubiera aceptado'], answer: 2, why: 'Se rehace un pasado que no ocurrió.', en: 'Even if Inés had accepted the cut in March, the councillor would have found another excuse.' },
+            { prompt: 'El ensayo salió bien, y eso que la actriz ___ con fiebre.', options: ['estaba', 'estuviera', 'esté'], answer: 0, why: 'Esa locución presenta un hecho real que sorprende.', en: 'The rehearsal went well, even though the actress had a fever.' },
+            { prompt: 'Por muy caro que ___ el alquiler de la fábrica, lo pagaremos.', options: ['resulta', 'resultará', 'resulte'], answer: 2, why: 'La estructura con «por muy» quita importancia a cualquier grado.', en: 'However expensive renting the mill turns out to be, we’ll pay it.' },
+            { prompt: '___ que se enfade el concejal, Carmen dirá su monólogo entero.', options: ['Y eso', 'Aun a riesgo de', 'Incluso si'], answer: 1, why: 'Solo una opción admite «que se enfade» después con este sentido.', en: 'Even at the risk of angering the councillor, Carmen will deliver her whole monologue.' },
+            { prompt: 'Aun ___ los riesgos, la compañía decidió estrenar en la fábrica.', options: ['conozca', 'conociendo', 'conocieran'], answer: 1, why: 'Detrás de «aun», sin conjunción, va una forma no personal.', en: 'Even knowing the risks, the company decided to open at the mill.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Decide primero si el hecho es real, conocido o imaginario.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Aunque ayer ___ (ensayar, nosotros) hasta las once, hoy nadie se ha quejado.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Aunque ayer ensayamos hasta las once, hoy nadie se ha quejado', 'Aunque ayer nosotros ensayamos hasta las once, hoy nadie se ha quejado', 'Aunque ayer hemos ensayado hasta las once, hoy nadie se ha quejado'] },
+            { prompt: 'Diga lo que ___ (decir) Paredes, no vamos a cortar ni una línea.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Diga lo que diga Paredes, no vamos a cortar ni una línea'] },
+            { prompt: 'Aunque nos ___ (dar) el Principal gratis, no habríamos quitado el final.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Aunque nos hubieran dado el Principal gratis, no habríamos quitado el final', 'Aunque nos hubiesen dado el Principal gratis, no habríamos quitado el final'] },
+            { prompt: 'Por más que Julián ___ (insistir), Inés no cambiaría de opinión aunque ___ (perder) la ayuda.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Por más que Julián insistiera, Inés no cambiaría de opinión aunque perdiera la ayuda', 'Por más que Julián insistiese, Inés no cambiaría de opinión aunque perdiese la ayuda', 'Por más que Julián insistiera, Inés no cambiaría de opinión aunque perdiese la ayuda', 'Por más que Julián insistiese, Inés no cambiaría de opinión aunque perdiera la ayuda'] },
+            { prompt: 'No pienso firmar, así me ___ (ofrecer, ellos) el doble de dinero.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No pienso firmar, así me ofrezcan el doble de dinero', 'No pienso firmar, así me ofrezcan ellos el doble de dinero'] },
+            { prompt: '—La sala de la fábrica no tiene camerinos. —Ya, aunque no los ___ (tener), es el único sitio con sentido para esta obra.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['—La sala de la fábrica no tiene camerinos. —Ya, aunque no los tenga, es el único sitio con sentido para esta obra'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'No todo indicativo ni todo subjuntivo está mal.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Aunque te parezca mentira, todavía no hemos cobrado la subvención de enero.', ok: true, why: 'Correcta: el hablante se adelanta a la sorpresa del otro con la fórmula habitual.' },
+            { sentence: 'Incluso si lloviera mañana, el ensayo general se hará dentro.', ok: false, options: ['Incluso si llueva mañana, el ensayo general se hará dentro.', 'Incluso si lloverá mañana, el ensayo general se hará dentro.', 'Incluso si llueve mañana, el ensayo general se hará dentro.'], answer: 2, why: 'Posibilidad abierta con futuro en la principal: esa conjunción no admite presente de subjuntivo.' },
+            { sentence: 'Aunque me lo hubiera pedido ayer, no le habría dado el guion.', ok: true, why: 'Correcta: se imagina un pasado distinto y se mantiene la negativa.' },
+            { sentence: 'Digan lo que dicen en el municipio, estrenamos el día catorce.', ok: false, options: ['Digan lo que digan en el municipio, estrenamos el día catorce.', 'Digan lo que dirán en el municipio, estrenamos el día catorce.', 'Digan lo que dijeron en el municipio, estrenamos el día catorce.'], answer: 0, why: 'La fórmula repite el verbo en el mismo modo.' },
+            { sentence: 'Aunque Carmen tenga veinte años cuando cerró la fábrica, se acuerda de cada detalle.', ok: false, options: ['Aunque Carmen solo tenga veinte años cuando cerró la fábrica, se acuerda de cada detalle.', 'Aunque Carmen solo tendrá veinte años cuando cerró la fábrica, se acuerda de cada detalle.', 'Aunque Carmen solo tenía veinte años cuando cerró la fábrica, se acuerda de cada detalle.'], answer: 2, why: 'Es un dato real situado en el pasado, que se cuenta como información.' },
+            { sentence: 'Por muy bien que actúa, Sonia no le dará el papel.', ok: false, options: ['Por muy bien que actuará, Sonia no le dará el papel.', 'Por muy bien que actúe, Sonia no le dará el papel.', 'Por muy bien que actuaría, Sonia no le dará el papel.'], answer: 1, why: 'Con esa estructura no importa el grado: el modo lo marca.' },
+          ] },
+        ] },
       ],
     },
     {

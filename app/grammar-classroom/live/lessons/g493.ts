@@ -262,6 +262,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno toma un titular real de esta semana y lo reescribe tres veces: con un verbo neutro, con un verbo que lo da por cierto y con una marca de distancia.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Quién responde de cada dato?', blocks: [
+          { kind: 'choice', title: 'Más noticias del barrio', items: [
+            { prompt: 'La comerciante ___ que las ventas habían bajado desde que empezó la obra.', options: ['pretendió de', 'según', 'aseguró'], answer: 2, why: 'Hace falta un verbo que presente la afirmación de la fuente y que admita «que» con indicativo.' },
+            { prompt: 'El alcalde niega que el proyecto ___ a perjudicar al mercado.', options: ['vaya', 'va', 'iba'], answer: 0, why: 'Tras un verbo que rechaza la información, el modo cambia.' },
+            { prompt: '___ la asociación, faltan bancos y sombra en la plaza.', options: ['Según que', 'Según', 'A según'], answer: 1, why: 'La fuente se introduce con una preposición sola, sin conjunción.' },
+            { prompt: 'El ___ autor de las pintadas declarará el viernes ante el juez.', options: ['presunto', 'llamado', 'según'], answer: 0, why: 'Se trata de una persona acusada de algo que todavía no está probado.' },
+            { prompt: 'El portavoz ___ que se había cometido un error en el cálculo.', options: ['pretendió', 'negó de', 'admitió'], answer: 2, why: 'La fuente acepta algo que le perjudica.' },
+            { prompt: 'La vecina advirtió ___ la grieta del muro era cada vez mayor.', options: ['que de', 'de que', 'a que'], answer: 1, why: 'Este verbo, cuando avisa de un hecho, rige una preposición.' },
+            { prompt: '___, la constructora ha pedido otra prórroga; todavía no lo ha confirmado.', options: ['Por supuesto', 'Sin duda', 'Al parecer'], answer: 2, why: 'La segunda parte indica que el hablante no puede asegurarlo.' },
+            { prompt: 'A ___ de los técnicos, el solar no admite un edificio de cinco plantas.', options: ['juicio', 'según', 'forma'], answer: 0, why: 'Con «a ... de» se introduce la opinión de alguien.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase entera. Ojo con el modo.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Rubén niega que la asociación ___ financiada por ninguna empresa. (estar, presente)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Rubén niega que la asociación esté financiada por ninguna empresa.'] },
+            { prompt: 'La concejala reconoció que nadie ___ consultado a los comerciantes antes de redactar el plan. (haber, pluscuamperfecto)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La concejala reconoció que nadie había consultado a los comerciantes antes de redactar el plan.'] },
+            { prompt: 'Supuestamente, las obras ___ a terminar antes del verano, pero no hay ningún calendario. (ir, presente)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Supuestamente, las obras van a terminar antes del verano, pero no hay ningún calendario.'] },
+            { prompt: '¿Pretende el alcalde que los vecinos ___ el ruido sin quejarse? (soportar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['¿Pretende el alcalde que los vecinos soporten el ruido sin quejarse?'] },
+            { prompt: 'La empresa alegó que no ___ avisar porque el correo se había perdido. (poder, imperfecto)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La empresa alegó que no podía avisar porque el correo se había perdido.'] },
+            { prompt: 'En ___ de la arquitecta, el patio central es la mejor parte del proyecto. (cita literal)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['En palabras de la arquitecta, el patio central es la mejor parte del proyecto.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Dos son correctas. Busca las demás.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'El informe sostiene que la plaza necesita más árboles.', ok: true, why: 'Con un verbo de postura afirmativo, el indicativo es lo normal.' },
+            { sentence: 'La concejalía niega que vaya a subir el precio del aparcamiento.', ok: true, why: 'El verbo de rechazo va seguido de subjuntivo: correcta.' },
+            { sentence: 'Según que dicen los vecinos, la obra lleva un mes parada.', ok: false, options: ['Según que los vecinos, la obra lleva un mes parada.', 'Según de que dicen los vecinos, la obra lleva un mes parada.', 'Según dicen los vecinos, la obra lleva un mes parada.'], answer: 2, why: 'Delante de un verbo conjugado, la fuente no necesita conjunción.' },
+            { sentence: 'Sin prueba alguna, un vecino afirma que el llamado ladrón de bicicletas vive en el número 3.', ok: false, options: ['Sin prueba alguna, un vecino afirma que el presunto ladrón de bicicletas vive en el número 3.', 'Sin prueba alguna, un vecino afirma que el aparente ladrón de bicicletas vive en el número 3.', 'Sin prueba alguna, un vecino afirma que el pretendiente ladrón de bicicletas vive en el número 3.'], answer: 0, why: 'Se habla de alguien sospechoso de un delito que no está demostrado, no de un apodo.' },
+            { sentence: 'El portavoz negó que los retrasos fueron culpa del ayuntamiento.', ok: false, options: ['El portavoz negó de que los retrasos fueron culpa del ayuntamiento.', 'El portavoz negó que los retrasos fueran culpa del ayuntamiento.', 'El portavoz negó que los retrasos serían culpa del ayuntamiento.'], answer: 1, why: 'El verbo de rechazo, en pasado, exige otro modo en la subordinada.' },
+            { sentence: 'En palabras de que la presidenta, «la fuga puede agravarse en cualquier momento».', ok: false, options: ['En palabras de la presidenta, «la fuga puede agravarse en cualquier momento».', 'En palabras que la presidenta, «la fuga puede agravarse en cualquier momento».', 'A palabras de la presidenta, «la fuga puede agravarse en cualquier momento».'], answer: 0, why: 'Lo que sigue es un nombre, así que la locución no lleva conjunción.' },
+          ] },
+        ] },
       ],
     },
     {

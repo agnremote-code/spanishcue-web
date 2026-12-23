@@ -271,6 +271,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno revisa un texto suyo antiguo (un correo, un trabajo) y busca al menos tres formas que hoy corregiría: una tilde de «solo», un «ex» separado, un mes con mayúscula, unos miles con punto…' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Nombra la regla antes de elegir.', blocks: [
+          { kind: 'choice', title: 'Norma, variante o descuido', items: [
+            { prompt: '«El cajista guardó el manuscrito para ___ y no se lo enseñó a nadie.»', options: ['mí mismo', 'sí mismo', 'él solo mismo'], answer: 1, why: 'Es un reflexivo de tercera persona detrás de una preposición.' },
+            { prompt: 'En «No recuerdo quien/quién imprimió el primer periódico», la palabra dudosa se escribe ___.', options: ['con tilde, porque pregunta', 'sin tilde, porque es relativo', 'en plural'], answer: 0, why: 'Aunque no haya signos, la frase encierra una interrogación indirecta.' },
+            { prompt: '«El ___ de tantas erratas fue la prisa.»', options: ['por que', 'porque no', 'porqué'], answer: 2, why: 'Lleva artículo delante y significa «el motivo».' },
+            { prompt: '«___ sin licencia, el taller siguió abierto.» (Significa «incluso sin ella».) La palabra es ___.', options: ['«aun», sin tilde', '«aún», con tilde', '«aunque»'], answer: 0, why: 'Aquí equivale a «incluso», no a «todavía».' },
+            { prompt: '«La revista dedica un número a la imprenta ___.»', options: ['decimonónica y a los ex libris', 'del siglo XIX y a los Ex Libris', 'del Siglo xix y a los ex-libris'], answer: 0, why: 'Revisa las mayúsculas y los guiones: la norma pide minúscula y ningún guion.' },
+            { prompt: '«El torneo de tipografía es para menores de 21: la categoría ___.»', options: ['sub 21', 'sub-21', 'sub21'], answer: 1, why: 'El prefijo va ante una cifra.' },
+            { prompt: 'El pretérito de «huir» en «El impresor ___ de Jalapa» se escribe ___.', options: ['con tilde, como aguda de dos sílabas', 'sin tilde, como monosílabo', 'con «y» y sin tilde en la «o»'], answer: 0, why: 'Fíjate: el acento fónico cae al final, justo en una vocal.' },
+            { prompt: 'Mateo duda entre «periodo» y «período». Lucía responde: «___».', options: ['Elige una y mantenla en todo el artículo', 'Solo la primera es correcta', 'Alterna las dos para no repetir'], answer: 0, why: 'Las dos formas existen; lo que se pide es coherencia editorial.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Norma de 2010 en frases largas.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Según el inventario, el 20 ___ (signo de porcentaje, escrito con cifra y espacio) de los folletos ___ (perderse, indefinido) antes de 1900.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Según el inventario, el 20 % de los folletos se perdió antes de 1900', 'Según el inventario, el 20 % de los folletos se perdieron antes de 1900'] },
+            { prompt: 'Yo ___ (saber, presente) que él no ___ (dar, presente) nada por perdido, aunque el taller ___ (estar, presente de subjuntivo) cerrado.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Yo sé que él no da nada por perdido, aunque el taller esté cerrado'] },
+            { prompt: 'Nos preguntamos ___ (por qué / porque) el gobernador cerró la imprenta, ___ (conjunción causal) no hay ninguna orden escrita.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Nos preguntamos por qué el gobernador cerró la imprenta, porque no hay ninguna orden escrita'] },
+            { prompt: 'El ___ (ex + primer ministro) conservaba siete ___ (plural de «guion») de aquellas obras.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El ex primer ministro conservaba siete guiones de aquellas obras'] },
+            { prompt: 'El taller imprimía para curas ___ (conjunción ante «hidalgos») hidalgos, y cobraba siete ___ (conjunción ante «ocho») ocho reales por pliego.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El taller imprimía para curas e hidalgos, y cobraba siete u ocho reales por pliego'] },
+            { prompt: 'No sabemos ___ (cuándo / cuando) llegó la segunda prensa ni ___ (cuánto / cuanto) costó traerla desde Europa.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No sabemos cuándo llegó la segunda prensa ni cuánto costó traerla desde Europa'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'No toda diferencia es un error.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Mateo me preguntó si el título llevaba tilde, y le dije que sí.', ok: true, why: 'El primer «si» introduce una pregunta y va sin tilde; el segundo es la afirmación y la lleva.' },
+            { sentence: 'El censor revisaba solo los sábados esos pliegos.', ok: true, why: 'El adverbio va sin tilde según la recomendación general, incluso si admite dos lecturas; el contexto o el orden pueden aclararlo.' },
+            { sentence: 'El historiador no quiso decir porque abandonó el archivo.', ok: false, options: ['El historiador no quiso decir por que abandonó el archivo.', 'El historiador no quiso decir por qué abandonó el archivo.', 'El historiador no quiso decir el porqué abandonó el archivo.'], answer: 1, why: 'Se trata de una pregunta indirecta sobre la causa.' },
+            { sentence: 'El inventario anota 1.200.000 pliegos.', ok: false, options: ['El inventario anota 1,200,000 pliegos.', 'El inventario anota 1 200.000 pliegos.', 'El inventario anota 1 200 000 pliegos.'], answer: 2, why: 'La Ortografía no recomienda signos de puntuación para separar los millares.' },
+            { sentence: 'El nuevo ex-director de la revista llega el lunes.', ok: false, options: ['El nuevo exdirector de la revista llega el lunes.', 'El nuevo ex director de la revista llega el lunes.', 'El nuevo Ex-director de la revista llega el lunes.'], answer: 0, why: 'Cuando el prefijo afecta a una sola palabra, se escribe de una manera concreta.' },
+            { sentence: 'El taller cerró entre setiembre o octubre.', ok: false, options: ['El taller cerró entre setiembre u octubre.', 'El taller cerró entre setiembre y octubre.', 'El taller cerró entre setiembre ó octubre.'], answer: 1, why: 'La preposición de la frase exige una conjunción que sume los dos extremos.' },
+          ] },
+        ] },
       ],
     },
     {

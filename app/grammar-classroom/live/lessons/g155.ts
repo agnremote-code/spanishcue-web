@@ -250,6 +250,38 @@ export const lesson: LiveLesson = {
             { text: 'fueres', answer: 'fsubj', why: 'Terminación -res: tú, futuro de subjuntivo.' },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Qué situación posible plantea?', blocks: [
+          { kind: 'choice', title: 'Reglamentos, refranes y versiones actuales', items: [
+            { prompt: 'El socio que ___ de domicilio lo comunicará al secretario. (texto antiguo)', options: ['mudare', 'mudará', 'mudó'], answer: 0, why: 'Se habla de una persona eventual en un reglamento antiguo.' },
+            { prompt: 'En un aviso de hoy: «Quien ___ una plaza, que rellene el formulario».', options: ['quisiere', 'querrá', 'quiera'], answer: 2, why: 'En un texto actual no se usan las formas en -re.' },
+            { prompt: 'Si alguien ___ (texto legal antiguo, verbo «hacer») daño a la biblioteca, pagará la reparación.', options: ['haciere', 'hiciere', 'hará'], answer: 1, why: 'La raíz sale del indefinido irregular.' },
+            { prompt: '«Adonde fueres, haz lo que ___.»', options: ['verás', 'vieres', 'veas'], answer: 1, why: 'El refrán conserva dos verbos en la misma forma antigua.' },
+            { prompt: 'Versión actual de «Si el comprador no viniere»: «Si el comprador no ___».', options: ['viene', 'venga', 'viniera'], answer: 0, why: 'Tras «si» el español actual usa el indicativo para una condición posible.' },
+            { prompt: 'Versión actual de «Cuando el testigo llegare»: «Cuando el testigo ___».', options: ['llega', 'llegará', 'llegue'], answer: 2, why: 'Tras «cuando» con idea de futuro hace falta presente de subjuntivo.' },
+            { prompt: 'El que ___ (ser) culpable perderá su derecho. (texto antiguo)', options: ['fuere', 'será', 'sería'], answer: 0, why: 'La forma es eventual y sale de la tercera persona plural del indefinido.' },
+            { prompt: '«Venga lo que ___, seguiremos juntos.» (fórmula fija)', options: ['vendrá', 'viniere', 'vino'], answer: 1, why: 'Es una fórmula solemne que mira a lo que pueda pasar.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Cuidado con -re y -rá.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'El que ___ tarde a la sesión no tendrá voto. (llegar)', instruction: 'Escribe la frase completa del texto antiguo con la forma en -re.', accept: ['El que llegare tarde a la sesión no tendrá voto.'] },
+            { prompt: 'Si los herederos no ___ acuerdo, el juez decidirá el reparto. (tener)', instruction: 'Escribe la frase completa del texto antiguo con la forma en -re.', accept: ['Si los herederos no tuvieren acuerdo, el juez decidirá el reparto.'] },
+            { prompt: 'Quien no ___ asistir, que envíe un representante. (poder)', instruction: 'Di en español actual: «Quien no pudiere asistir, envíe un representante».', accept: ['Quien no pueda asistir, que envíe un representante.'] },
+            { prompt: 'Si el vecino ___ obras, avisará con tiempo. (hacer)', instruction: 'Di en español actual: «Si el vecino hiciere obras, avisará con tiempo».', accept: ['Si el vecino hace obras, avisará con tiempo.'] },
+            { prompt: 'Los alumnos que ___ un certificado lo pedirán en secretaría. (desear)', instruction: 'Di en español actual: «Los alumnos que desearen un certificado lo pedirán en secretaría».', accept: ['Los alumnos que deseen un certificado lo pedirán en secretaría.'] },
+            { prompt: 'Cuando vosotros ___ a la villa, presentaréis esta carta y diréis quién os envía. (venir)', instruction: 'Escribe la frase completa del texto antiguo con la forma en -re.', accept: ['Cuando vosotros viniereis a la villa, presentaréis esta carta y diréis quién os envía.', 'Cuando viniereis a la villa, presentaréis esta carta y diréis quién os envía.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Piensa cómo se diría hoy.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'En un reglamento antiguo: «Quien perdiere el recibo pagará de nuevo».', ok: true, why: 'Correcta: forma en -re para un caso eventual.' },
+            { sentence: 'Texto antiguo: «Si el guarda verá humo, tocará la campana».', ok: false, options: ['Texto antiguo: «Si el guarda vería humo, tocará la campana».', 'Texto antiguo: «Si el guarda viere humo, tocará la campana».', 'Texto antiguo: «Si el guarda viese humo, tocará la campana».'], answer: 1, why: 'Es una condición eventual, hacia el futuro, en un texto legal antiguo.' },
+            { sentence: 'Cartel de hoy: «Cuando terminare la función, salgan por la puerta lateral».', ok: false, options: ['Cartel de hoy: «Cuando terminará la función, salgan por la puerta lateral».', 'Cartel de hoy: «Cuando terminaría la función, salgan por la puerta lateral».', 'Cartel de hoy: «Cuando termine la función, salgan por la puerta lateral».'], answer: 2, why: 'Un aviso actual usa el subjuntivo de hoy, no la forma antigua ni un futuro.' },
+            { sentence: 'Texto antiguo: «El que dijiere falsedades será expulsado».', ok: false, options: ['Texto antiguo: «El que dijere falsedades será expulsado».', 'Texto antiguo: «El que deciere falsedades será expulsado».', 'Texto antiguo: «El que dirére falsedades será expulsado».'], answer: 0, why: 'La raíz sale del indefinido en tercera persona del plural.' },
+            { sentence: 'Versión actual: «Sea cual sea la respuesta, mañana la publicaremos».', ok: true, why: 'Correcta: la fórmula antigua se sustituye por presente de subjuntivo.' },
+            { sentence: 'Explicación: «El que hallare un animal» habla de alguien que ya lo encontró ayer.', ok: false, options: ['Explicación: «El que hallare un animal» habla de alguien que lo encontrará con seguridad.', 'Explicación: «El que hallare un animal» habla de cualquiera que pueda encontrarlo.', 'Explicación: «El que hallare un animal» habla de alguien que lo habría encontrado.'], answer: 1, why: 'La forma presenta un caso posible, sin asegurar que ocurra.' },
+          ] },
+        ] },
       ],
     },
     {

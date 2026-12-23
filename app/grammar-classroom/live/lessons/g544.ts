@@ -211,6 +211,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno cuenta en un minuto cómo es empezar en un trabajo nuevo, con al menos tres formas distintas de generalizar.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Registro, hablante incluido o excluido.', blocks: [
+          { kind: 'choice', title: '¿Quién habla en general?', items: [
+            { prompt: 'Cuando llegas a una ciudad nueva, ___ todo el mapa en el móvil.', options: ['llevas', 'se llevan', 'uno llevan'], answer: 0, why: 'La frase empieza con un tú genérico: mantén el mismo.' },
+            { prompt: 'En el extranjero, ___ cuenta de cosas que antes no veía.', options: ['se se da', 'uno se da', 'uno se dan'], answer: 1, why: 'El verbo pronominal ya tiene su pronombre: necesitas otro sujeto, en singular.' },
+            { prompt: '«En este país ___ el castellano y el guaraní», explica el folleto oficial.', options: ['hablas', 'uno hablan', 'se hablan'], answer: 2, why: 'Es un texto formal y el complemento es plural.' },
+            { prompt: 'Han entrado en la casa de Marta y ___ el ordenador.', options: ['le han robado', 'se ha robado uno', 'uno le ha robado'], answer: 0, why: 'No se sabe quién fue y el hablante queda fuera.' },
+            { prompt: 'Una sola mujer comenta: «Con dos niños, una no ___ descansar».', options: ['puede', 'puedes', 'pueden'], answer: 0, why: 'El verbo concuerda con el sujeto genérico femenino.' },
+            { prompt: '___ que este año suben los alquileres, pero yo no sé quién lo afirma.', options: ['Ellos dicen', 'Dicen', 'Uno dicen'], answer: 1, why: 'La fuente es indeterminada y no lleva sujeto.' },
+            { prompt: 'En las oficinas de aquí ___ a las nueve en punto.', options: ['entran uno', 'uno entran', 'se entra'], answer: 2, why: 'Norma general y neutral con un verbo sin complemento directo.' },
+            { prompt: 'Lucía: «Yo al principio pensaba: ___ aquí y te sientes perdida».', options: ['llegas', 'llegamos a uno', 'se llegan'], answer: 0, why: 'La segunda parte de la frase ya marca la persona genérica.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase entera con la forma pedida.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'En este barrio ___ bien aunque los pisos sean pequeños. (vivir, con «se»)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['En este barrio se vive bien aunque los pisos sean pequeños.'] },
+            { prompt: 'Al principio ___ solo, pero después haces amigos. (sentirse, con «uno»)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Al principio uno se siente solo, pero después haces amigos.'] },
+            { prompt: 'Ayer ___ a la puerta, pero cuando abrí no había nadie. (llamar, 3.ª plural, indefinido)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Ayer llamaron a la puerta, pero cuando abrí no había nadie.'] },
+            { prompt: 'Cuando vives fuera, ___ la comida de casa más de lo que imaginas. (echar de menos, tú genérico, presente)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Cuando vives fuera, echas de menos la comida de casa más de lo que imaginas.'] },
+            { prompt: 'En verano aquí ___ con la ventana abierta porque hace mucho calor. (dormir, con «se»)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['En verano aquí se duerme con la ventana abierta porque hace mucho calor.', 'En verano se duerme aquí con la ventana abierta porque hace mucho calor.'] },
+            { prompt: 'Como mujer, ___ aprende a ahorrar cuando vive sola. (sujeto genérico femenino)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Como mujer, una aprende a ahorrar cuando vive sola.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Comprueba el verbo: singular o plural.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Cuando uno no conoce el idioma, todo cuesta el doble.', ok: true, why: '«Uno» con verbo en singular generaliza la experiencia.' },
+            { sentence: 'Uno se acostumbran rápido al horario nuevo.', ok: false, options: ['Uno se acostumbra rápido al horario nuevo.', 'Unos se acostumbra rápido al horario nuevo.', 'Uno acostumbran rápido al horario nuevo.'], answer: 0, why: 'El sujeto genérico es singular.' },
+            { sentence: 'En España se cenan muy tarde.', ok: false, options: ['En España se cena muy tarde.', 'En España se cenan uno muy tarde.', 'En España uno cenan muy tarde.'], answer: 0, why: 'No hay ningún nombre plural que sea sujeto del verbo.' },
+            { sentence: 'Me han llamado del banco esta mañana.', ok: true, why: 'Tercera persona del plural: importa la llamada, no quién la hizo.' },
+            { sentence: 'Para integrarse, uno se tiene que se apuntar a actividades.', ok: false, options: ['Para integrarse, uno tiene que apuntarse a actividades.', 'Para integrarse, uno se tiene que apuntarse a actividades.', 'Para integrarse, uno tienen que apuntarse a actividades.'], answer: 0, why: 'Sobra un pronombre repetido en la perífrasis.' },
+            { sentence: 'Informe oficial: en esta región trabajas sobre todo en el campo.', ok: false, options: ['Informe oficial: en esta región se trabaja sobre todo en el campo.', 'Informe oficial: en esta región uno trabajas sobre todo en el campo.', 'Informe oficial: en esta región se trabajan sobre todo en el campo.'], answer: 0, why: 'El registro del texto no admite dirigirse al lector de forma coloquial.' },
+          ] },
+        ] },
       ],
     },
     {

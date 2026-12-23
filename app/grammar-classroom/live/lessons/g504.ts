@@ -261,6 +261,38 @@ export const lesson: LiveLesson = {
             { prompt: 'El informe dice que la productividad sube. Yo no lo tengo tan claro.', instruction: 'Una sola oración: «Según el informe, …» con el condicional de rumor («subiría») y termina con «aunque los datos son limitados».', accept: ['Según el informe, la productividad subiría, aunque los datos son limitados'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Cohesión, conector justo y matiz.', blocks: [
+          { kind: 'choice', title: 'El tercer borrador', items: [
+            { prompt: 'La cooperativa amplió el horario de atención al público. ___ generó quejas entre quienes tienen turno de tarde.', options: ['Dicha decisión', 'La misma', 'El mismo'], answer: 0, why: 'Hace falta un sintagma que resuma la idea anterior con un nombre.' },
+            { prompt: 'La prueba costó más de lo previsto; ___, los socios votaron mantenerla.', options: ['por consiguiente', 'es decir', 'aun así'], answer: 2, why: 'Lo segundo contradice lo que se esperaría de lo primero.' },
+            { prompt: 'El ahorro depende de la planta; ___ que no convenga generalizarlo todavía.', options: ['de ahí', 'a pesar de', 'así es'], answer: 0, why: 'Introduce una consecuencia y lleva detrás un subjuntivo.' },
+            { prompt: '___ indica que las bajas han disminuido, aunque el periodo es corto.', options: ['Cualquiera', 'Todo', 'Nada'], answer: 1, why: 'Es la fórmula que presenta una conclusión prudente a partir de datos.' },
+            { prompt: 'Los turnos se reorganizaron y, con ___, mejoró la conciliación.', options: ['ello', 'lo cual', 'eso de'], answer: 0, why: 'Se retoma toda la acción anterior con un pronombre neutro formal.' },
+            { prompt: 'No se trata de trabajar menos; ___, de repartir mejor las horas.', options: ['en cambio de', 'sino', 'más bien'], answer: 2, why: 'Es una corrección formal tras una frase negada, separada por punto y coma.' },
+            { prompt: '___, la semana de cuatro días es viable en oficinas, pero requiere ajustes en la planta.', options: ['Sin embargo', 'En definitiva', 'Por ejemplo'], answer: 1, why: 'Cierra el texto resumiendo lo que se ha argumentado.' },
+            { prompt: 'La plantilla está, ___ el informe, satisfecha con el cambio.', options: ['conforme de', 'de acuerdo en', 'según'], answer: 2, why: 'Se atribuye la afirmación a una fuente escrita.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase con el conector o el referente adecuado.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Concedo que la planta plantea dificultades; ___, la propuesta sigue siendo viable. (conector concesivo formal)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Concedo que la planta plantea dificultades; no obstante, la propuesta sigue siendo viable.', 'Concedo que la planta plantea dificultades; aun así, la propuesta sigue siendo viable.', 'Concedo que la planta plantea dificultades; con todo, la propuesta sigue siendo viable.'] },
+            { prompt: 'Los turnos son muy distintos; de ahí que la medida no ___ igual en todos los departamentos. (funcionar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Los turnos son muy distintos; de ahí que la medida no funcione igual en todos los departamentos.'] },
+            { prompt: 'La asamblea aprobó el nuevo calendario. ___ medida entrará en vigor en enero. (demostrativo formal)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La asamblea aprobó el nuevo calendario. Esta medida entrará en vigor en enero.', 'La asamblea aprobó el nuevo calendario. Dicha medida entrará en vigor en enero.', 'La asamblea aprobó el nuevo calendario. La citada medida entrará en vigor en enero.'] },
+            { prompt: 'Según el comité, las reuniones ___ reducirse a la mitad sin perder calidad. (poder, condicional de prudencia)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Según el comité, las reuniones podrían reducirse a la mitad sin perder calidad.'] },
+            { prompt: 'Los resultados son positivos, al ___ durante el primer semestre. (matizar el alcance)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Los resultados son positivos, al menos durante el primer semestre.'] },
+            { prompt: 'Aunque los datos ___ alentadores, conviene esperar un año antes de sacar conclusiones. (ser)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Aunque los datos son alentadores, conviene esperar un año antes de sacar conclusiones.', 'Aunque los datos sean alentadores, conviene esperar un año antes de sacar conclusiones.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Dos frases son correctas.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'La medida reduce el desgaste; con todo, no resuelve la falta de personal.', ok: true, why: 'El conector concesivo une dos ideas y la puntuación es adecuada.' },
+            { sentence: 'Todo indica que la plantilla prefiere mantener el nuevo horario.', ok: true, why: 'La formulación es prudente y lleva indicativo: correcta.' },
+            { sentence: 'Es indiscutible que ningún trabajador quiera volver al horario anterior, sin duda ninguna.', ok: false, options: ['Es indiscutible que ningún trabajador quiera volver al horario anterior.', 'Sin duda ninguna es indiscutible que nadie quiere volver al horario anterior.', 'Los datos sugieren que la mayoría prefiere no volver al horario anterior.'], answer: 2, why: 'La afirmación exagera; un texto argumentativo serio mide lo que puede demostrar.' },
+            { sentence: 'La empresa aplicó la medida, de ahí que los sindicatos la apoyaron.', ok: false, options: ['La empresa aplicó la medida, de ahí que los sindicatos la apoyaran.', 'La empresa aplicó la medida, de ahí que los sindicatos la apoyarían.', 'La empresa aplicó la medida, de ahí que los sindicatos la habían apoyado.'], answer: 0, why: 'Este conector pide un modo distinto del indicativo.' },
+            { sentence: 'El plan beneficia a la mayoría. El mismo, además, ahorra energía.', ok: false, options: ['El plan beneficia a la mayoría. Lo mismo, además, ahorra energía.', 'El plan beneficia a la mayoría. Además, ahorra energía.', 'El plan beneficia a la mayoría. El cual, además, ahorra energía.'], answer: 1, why: 'Usar este adjetivo como pronombre es innecesario: el sujeto ya se sobrentiende.' },
+            { sentence: 'Las ventas cayeron en verano. Es decir, habrá que contratar más gente.', ok: false, options: ['Las ventas cayeron en verano. Por lo tanto, habrá que reducir turnos.', 'Las ventas cayeron en verano. O sea, habrá que contratar más gente.', 'Las ventas cayeron en verano. Aun así de, habrá que contratar.'], answer: 0, why: 'El conector elegido reformula; aquí la segunda frase debería ser una consecuencia lógica de la primera.' },
+          ] },
+        ] },
       ],
     },
     {

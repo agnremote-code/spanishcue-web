@@ -273,6 +273,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno resume la postura de Elena en cuatro frases: una sustitución («sino»), una contraposición («mientras que» o «frente a»), una restricción («si acaso» o «salvo que») y una consecuencia («de ahí que»).' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Sustituyes, contrapones, restringes o sacas una consecuencia?', blocks: [
+          { kind: 'choice', title: 'El debate continúa en «El Faro»', items: [
+            { prompt: 'La concejala no propone cerrar los pisos turísticos, ___ repartirlos mejor por los barrios.', options: ['sino que', 'sino', 'si no'], answer: 1, why: 'Se niega una acción y se ofrece otra con un infinitivo, sin verbo conjugado nuevo; además, sustituye: no plantea ninguna condición.' },
+            { prompt: 'Iván no ha subido el precio a sus huéspedes, ___ ha reducido las estancias mínimas.', options: ['sino', 'pero', 'sino que'], answer: 2, why: 'Después de la negación se sustituye una acción por otra con un verbo conjugado.' },
+            { prompt: 'El casco antiguo pierde tiendas de barrio; el puerto, ___, gana comercios cada año.', options: ['en cambio', 'antes bien', 'sino'], answer: 0, why: 'Son dos realidades que se comparan entre zonas distintas; no se corrige ninguna idea negada y el conector va entre comas.' },
+            { prompt: 'Las nuevas licencias se conceden sin condiciones, ___ en zonas saturadas, donde hay un cupo.', options: ['salvo que', 'sino', 'salvo'], answer: 2, why: 'Se resta un elemento del conjunto y lo que sigue no tiene verbo conjugado.' },
+            { prompt: 'El ayuntamiento concedió cientos de licencias, ___ los alquileres se dispararon en pocos meses.', options: ['frente a', 'salvo que', 'de modo que'], answer: 2, why: 'Introduce un resultado real, ya ocurrido, con indicativo.' },
+            { prompt: 'El ruido en la plaza ha sido constante durante años; ___ los vecinos desconfíen de cualquier promesa.', options: ['de modo que', 'de ahí que', 'así que'], answer: 1, why: 'La forma verbal «desconfíen» indica qué conector formal de consecuencia puede ir aquí.' },
+            { prompt: 'No sé si el plan funcionará; ___, nadie ha propuesto nada mejor.', options: ['en todo caso', 'por si acaso', 'de ahí que'], answer: 0, why: 'Cierra la duda y añade lo que se puede afirmar pase lo que pase.' },
+            { prompt: 'Me gustaría apoyar la norma, ___ no explica quién vigilará su cumplimiento.', options: ['sino que', 'a no ser', 'solo que'], answer: 2, why: 'Introduce, en tono conversacional, la pega que limita lo que se acaba de decir.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe cada frase entera. Piensa en el modo del verbo.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'El ayuntamiento no ha rechazado las alegaciones, ___ las estudiará antes de votar. (sustitución con verbo)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El ayuntamiento no ha rechazado las alegaciones, sino que las estudiará antes de votar.'] },
+            { prompt: 'Los alquileres son caros en todo el centro, excepto si ___ un contrato antiguo. (tener, tú)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Los alquileres son caros en todo el centro, excepto si tienes un contrato antiguo.', 'Los alquileres son caros en todo el centro, excepto si tú tienes un contrato antiguo.'] },
+            { prompt: 'Nadie podrá abrir un piso turístico nuevo, salvo que ___ una licencia anterior a la norma. (conservar, él o ella; condición)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Nadie podrá abrir un piso turístico nuevo, salvo que conserve una licencia anterior a la norma.'] },
+            { prompt: 'El proyecto se redactó a toda prisa; de ahí que ___ tantos errores. (contener, presente)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El proyecto se redactó a toda prisa; de ahí que contenga tantos errores.'] },
+            { prompt: 'Publicaremos las cifras de modo que cualquier vecino ___ comprobarlas cuando quiera. (poder; finalidad)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Publicaremos las cifras de modo que cualquier vecino pueda comprobarlas cuando quiera.'] },
+            { prompt: 'Todos los comerciantes firmaron la carta, menos ___ y ___, que estábamos de viaje. (tú, yo)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Todos los comerciantes firmaron la carta, menos tú y yo, que estábamos de viaje.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Algunas están bien. Fíjate en el modo y la puntuación.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Elena no critica el turismo, sino la falta de límites.', ok: true, why: 'La frase niega una idea y pone otra en su lugar, sin verbo nuevo: la forma escrita en una palabra es la adecuada.' },
+            { sentence: 'El casco antiguo no está vacío, sino que está lleno de maletas.', ok: true, why: 'Con un verbo conjugado después de la negación, la construcción es correcta.' },
+            { sentence: 'La tasa no solo no frenó las visitas, sino se duplicaron los ingresos.', ok: false, options: ['La tasa no solo no frenó las visitas, si no se duplicaron los ingresos.', 'La tasa no solo no frenó las visitas, pero se duplicaron los ingresos.', 'La tasa no solo no frenó las visitas, sino que además se duplicaron los ingresos.'], answer: 2, why: 'Tras «no solo», cuando lo segundo lleva verbo conjugado hace falta un «que».' },
+            { sentence: 'El sorteo es público, de ahí que nadie puede protestar.', ok: false, options: ['El sorteo es público, de ahí que nadie pueda protestar.', 'El sorteo es público, de ahí que nadie podrá protestar.', 'El sorteo es público, de ahí que nadie podría protestar.'], answer: 0, why: 'Este conector formal de consecuencia no admite indicativo.' },
+            { sentence: 'Frente a que los hoteles, los pisos turísticos no tienen recepción.', ok: false, options: ['Frente que los hoteles, los pisos turísticos no tienen recepción.', 'Frente a los hoteles, los pisos turísticos no tienen recepción.', 'Mientras a los hoteles, los pisos turísticos no tienen recepción.'], answer: 1, why: 'Delante de un nombre, sin verbo, la contraposición no necesita ningún «que».' },
+            { sentence: 'Llevo llaves de repuesto si acaso el huésped pierde las suyas.', ok: false, options: ['Llevo llaves de repuesto por si acaso el huésped pierde las suyas.', 'Llevo llaves de repuesto si no el huésped pierde las suyas.', 'Llevo llaves de repuesto en todo caso el huésped pierde las suyas.'], answer: 0, why: 'Se habla de una precaución, no de una propuesta rebajada: falta una preposición.' },
+          ] },
+        ] },
       ],
     },
     {

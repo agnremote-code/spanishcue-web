@@ -257,6 +257,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno negocia contigo el precio de algo que vende (una bici, un sofá): pone un requisito, una excepción y un plan B con tres nexos distintos.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Requisito, excepción, aviso o costumbre?', blocks: [
+          { kind: 'choice', title: 'Elige el nexo y el modo', items: [
+            { prompt: 'Te presto la furgoneta para el montaje siempre y cuando la ___ con el depósito lleno.', options: ['devuelvas', 'devuelves', 'devolverás'], answer: 0, why: 'Es un requisito para prestarla: piensa en el modo que exige.' },
+            { prompt: 'El coloquio se hará en la terraza, ___ haga demasiado viento.', options: ['siempre que', 'a no ser que', 'con tal de que'], answer: 1, why: 'Se menciona la única circunstancia que impediría hacerlo allí.' },
+            { prompt: 'Llévate una copia de las fotos en otra memoria ___ se estropea el ordenador.', options: ['en caso de que', 'a menos que', 'por si'], answer: 2, why: 'El verbo que sigue está en indicativo y es una precaución.' },
+            { prompt: 'Como no ___ el contrato antes del lunes, se la damos a otro artista.', options: ['firmes', 'firmas', 'firmarás'], answer: 0, why: 'Es un aviso al principio de la frase.' },
+            { prompt: 'Marcela autorizó el taller con tal de que los participantes ___ una ficha.', options: ['rellenen', 'rellenaran', 'rellenan'], answer: 1, why: 'La autorización ya ocurrió: el verbo principal está en pasado.' },
+            { prompt: 'Siempre que Hugo ___ una exposición, invita a los vecinos del barrio.', options: ['organice', 'organizará', 'organiza'], answer: 2, why: 'Aquí significa «cada vez que»: es una costumbre.' },
+            { prompt: '___ no llegar los marcos a tiempo, colgaremos las fotos con pinzas.', options: ['De', 'Como', 'Si'], answer: 0, why: 'Detrás viene un infinitivo, no un verbo conjugado.' },
+            { prompt: 'Paula aceptaría el turno del sábado a condición de que le ___ el transporte.', options: ['pagan', 'pagaran', 'paguen'], answer: 1, why: 'El verbo principal está en condicional.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'La principal manda el tiempo. Mírala primero.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Clara expondrá en abril siempre que el centro ___ el seguro de las obras. (pagar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Clara expondrá en abril siempre que el centro pague el seguro de las obras.'] },
+            { prompt: 'Hugo dijo que abriría el domingo a menos que ___ problemas con la luz. (haber)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Hugo dijo que abriría el domingo a menos que hubiera problemas con la luz.', 'Hugo dijo que abriría el domingo a menos que hubiese problemas con la luz.'] },
+            { prompt: 'En caso de que ___ más de veinte alumnos, abriremos un segundo grupo por la tarde. (apuntarse)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['En caso de que se apunten más de veinte alumnos, abriremos un segundo grupo por la tarde.'] },
+            { prompt: 'No le dejes la llave a nadie, salvo que Marcela te lo ___ por escrito. (pedir)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No le dejes la llave a nadie, salvo que Marcela te lo pida por escrito.'] },
+            { prompt: 'Rebeca aceptó la sala pequeña con tal de que ___ luz natural. (tener, ella: la sala)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Rebeca aceptó la sala pequeña con tal de que tuviera luz natural.', 'Rebeca aceptó la sala pequeña con tal de que tuviese luz natural.'] },
+            { prompt: 'El taller fue muy bien, excepto que dos cámaras no ___ durante la primera hora. (funcionar, indefinido)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El taller fue muy bien, excepto que dos cámaras no funcionaron durante la primera hora.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Comprueba el modo y el sentido.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Siempre que llueve, el patio del centro se inunda.', ok: true, why: 'Con sentido de «cada vez que», lleva indicativo.' },
+            { sentence: 'Te mando el presupuesto por si acaso necesites enseñárselo a Marcela.', ok: false, options: ['Te mando el presupuesto por si acaso necesitas enseñárselo a Marcela.', 'Te mando el presupuesto por si acaso necesitarás enseñárselo a Marcela.', 'Te mando el presupuesto por si acaso que necesites enseñárselo a Marcela.'], answer: 0, why: 'Este nexo de precaución no admite presente de subjuntivo.' },
+            { sentence: 'Podéis usar el aula a condición de que la dejaréis recogida.', ok: false, options: ['Podéis usar el aula a condición de que la dejéis recogida.', 'Podéis usar el aula a condición que la dejéis recogida.', 'Podéis usar el aula a condición de que la dejáis recogida.'], answer: 0, why: 'Es un requisito: el nexo lleva preposición y pide subjuntivo.' },
+            { sentence: 'Salvo que tú tengas otra idea, colgaremos las fotos en orden cronológico.', ok: true, why: 'Excepción con subjuntivo, colocada al principio.' },
+            { sentence: 'Clara dijo que no firmaría a menos que le respeten las fechas.', ok: false, options: ['Clara dijo que no firmaría a menos que le respetaran las fechas.', 'Clara dijo que no firmaría a menos que le respetarían las fechas.', 'Clara dijo que no firmaría a menos de que le respeten las fechas.'], answer: 0, why: 'El verbo principal está en pasado y condicional: ajusta el tiempo.' },
+            { sentence: 'De saberlo antes, habría que pedido otra fecha.', ok: false, options: ['De saberlo antes, habríamos pedido otra fecha.', 'De que saberlo antes, habríamos pedido otra fecha.', 'De sabríamos antes, habríamos pedido otra fecha.'], answer: 0, why: 'El infinitivo tras la preposición está bien; revisa la forma del verbo principal compuesto.' },
+          ] },
+        ] },
       ],
     },
     {

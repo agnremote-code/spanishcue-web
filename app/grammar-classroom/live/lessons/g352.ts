@@ -247,6 +247,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno cuenta tres costumbres de una época de su vida (la escuela, la universidad, un trabajo antiguo) con «solía» y una cosa que pasó una vez.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Busca las palabras de tiempo.', blocks: [
+          { kind: 'choice', title: '¿Costumbre, hecho o ahora?', items: [
+            { prompt: 'De pequeña, yo ___ dormir con una luz encendida.', options: ['solía', 'solí', 'suelo'], answer: 0, why: 'Es una costumbre de la infancia.' },
+            { prompt: 'Ahora mis padres ___ cenar a las siete.', options: ['solían', 'suelen', 'solen'], answer: 1, why: 'Habla del presente y la raíz cambia.' },
+            { prompt: 'Antes, en el pueblo, nosotros ___ lavar la ropa en el río.', options: ['solíamos', 'suelemos', 'solemos'], answer: 0, why: 'Es pasado y el grupo te incluye.' },
+            { prompt: 'Aquel día de 1990 mi abuelo ___ la tienda una hora antes.', options: ['solía cerrar', 'suele cerrar', 'cerró'], answer: 2, why: 'Pasó una sola vez, en un día concreto.' },
+            { prompt: '¿Tú ___ montar en bicicleta cuando eras niño?', options: ['solías', 'sueles', 'solíais'], answer: 0, why: 'Preguntas por el pasado a una sola persona, de tú.' },
+            { prompt: 'Ahora nosotras no ___ salir entre semana.', options: ['suelemos', 'solemos', 'suelen'], answer: 1, why: 'Presente con «nosotras»: la vocal no cambia.' },
+            { prompt: 'La casa de mis abuelos ___ un patio con un limonero.', options: ['solía', 'tenía', 'tiene'], answer: 1, why: 'Se describe cómo era un lugar.' },
+            { prompt: 'Los veranos, los vecinos ___ sacar las sillas a la calle.', options: ['solían', 'suelió', 'solieron'], answer: 0, why: 'Es un hábito repetido del pasado, de varias personas.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase completa con soler.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'De joven, mi padre ___ en el campo y ahora trabaja en una oficina. (soler trabajar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['De joven, mi padre solía trabajar en el campo y ahora trabaja en una oficina'] },
+            { prompt: 'Antes yo no ___ café, pero ahora tomo dos al día. (soler tomar)', instruction: 'Escribe la frase completa.', accept: ['Antes yo no solía tomar café, pero ahora tomo dos al día', 'Antes no solía tomar café, pero ahora tomo dos al día'] },
+            { prompt: 'Ahora nosotros ___ al trabajo en bicicleta. (soler ir)', instruction: 'Escribe la frase completa en presente.', accept: ['Ahora nosotros solemos ir al trabajo en bicicleta', 'Ahora solemos ir al trabajo en bicicleta'] },
+            { prompt: 'Cuando vivíamos en el centro, ___ temprano los domingos. (nosotros, soler levantarse)', instruction: 'Escribe la frase completa.', accept: ['Cuando vivíamos en el centro, solíamos levantarnos temprano los domingos', 'Cuando vivíamos en el centro, nos solíamos levantar temprano los domingos'] },
+            { prompt: '¿Dónde ___ tú las vacaciones de niña? (soler pasar)', instruction: 'Escribe la pregunta completa.', accept: ['¿Dónde solías pasar tú las vacaciones de niña?', '¿Dónde solías pasar las vacaciones de niña?'] },
+            { prompt: 'En 1975 los niños ___ en la plaza, pero un día ___ la policía. (soler jugar, llegar)', instruction: 'Escribe la frase completa: la costumbre y el hecho.', accept: ['En 1975 los niños solían jugar en la plaza, pero un día llegó la policía'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Distingue la costumbre del hecho único.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Mi abuela solía a cocinar los domingos.', ok: false, options: ['Mi abuela solía cocinar los domingos.', 'Mi abuela solía de cocinar los domingos.', 'Mi abuela solía cocinaba los domingos.'], answer: 0, why: 'Detrás de este verbo va directo el infinitivo.' },
+            { sentence: 'De niño no solía comer verduras, pero ahora me encantan.', ok: true, why: 'Correcta: «no» delante y contraste con el presente.' },
+            { sentence: 'El martes pasado solíamos perder el autobús.', ok: false, options: ['El martes pasado solemos perder el autobús.', 'El martes pasado perdimos el autobús.', 'El martes pasado solimos perder el autobús.'], answer: 1, why: 'Es un suceso concreto, no una costumbre.' },
+            { sentence: 'Ahora mis abuelos suelen pasear por la tarde.', ok: true, why: 'Correcta: soler en presente, con cambio de vocal.' },
+            { sentence: 'Antes mi familia solían viajar en verano.', ok: false, options: ['Antes mi familia solíamos viajar en verano.', 'Antes mi familia solíais viajar en verano.', 'Antes mi familia solía viajar en verano.'], answer: 2, why: 'El sujeto es una sola palabra en singular.' },
+            { sentence: 'Nosotros ahora suelemos comer a las dos.', ok: false, options: ['Nosotros ahora solíamos comer a las dos.', 'Nosotros ahora suele comer a las dos.', 'Nosotros ahora solemos comer a las dos.'], answer: 2, why: 'En el presente, con nosotros la raíz no cambia.' },
+          ] },
+        ] },
       ],
     },
     {

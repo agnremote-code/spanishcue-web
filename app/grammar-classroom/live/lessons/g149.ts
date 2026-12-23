@@ -276,6 +276,38 @@ export const lesson: LiveLesson = {
             { prompt: 'Has hecho un gran trabajo. (Me alegra.)', instruction: 'Empieza con «Me alegra que…».', accept: ['Me alegra que hayas hecho un gran trabajo'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Hecho, duda o reacción?', blocks: [
+          { kind: 'choice', title: 'Reacciones, dudas y certezas', items: [
+            { prompt: 'Ya recibimos la carta del museo. Me alegra muchísimo que nos ___ a exponer.', options: ['han invitado', 'hayan invitado', 'inviten'], answer: 1, why: 'La invitación ya llegó y la frase empieza con una reacción.' },
+            { prompt: 'No creo que el electricista ___ la avería en tan poco tiempo; llegó hace cinco minutos.', options: ['haya arreglado', 'ha arreglado', 'arregle'], answer: 0, why: 'Es una duda sobre algo que supuestamente ya ocurrió.' },
+            { prompt: 'El recibo tiene sello y firma: está claro que Sergio ___ el alquiler.', options: ['haya pagado', 'pague', 'ha pagado'], answer: 2, why: 'La expresión del principio presenta el dato como seguro.' },
+            { prompt: 'Es una pena que mis padres ___ el concierto de ayer.', options: ['han perdido', 'se hayan', 'hayan'], answer: 1, why: 'Valoras algo que ya pasó con un verbo pronominal.' },
+            { prompt: 'Las luces están apagadas; puede que los vecinos ___ temprano.', options: ['se hayan acostado', 'se han acostado', 'se acuesten'], answer: 0, why: 'Es una hipótesis sobre algo anterior.' },
+            { prompt: 'Qué raro que tu hermano todavía no ___ nada sobre la mudanza.', options: ['ha dicho', 'haya dicho', 'haya decido'], answer: 1, why: 'Es una reacción ahora ante algo que no ocurrió hasta este momento, con un participio irregular.' },
+            { prompt: 'Creo que la guía ___ las entradas esta mañana.', options: ['haya reservado', 'ha reservado', 'reserve'], answer: 1, why: 'La persona da su opinión en afirmativo, sin dudar.' },
+            { prompt: 'Estoy contenta de que mis alumnas ___ el vídeo antes de la clase.', options: ['han visto', 'hayan visto', 'hayan veído'], answer: 1, why: 'Es una emoción por algo anterior, con un participio irregular.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Fíjate en quién afirma y quién reacciona.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Me sorprende que la directora ___ el presupuesto sin preguntar nada. (aprobar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Me sorprende que la directora haya aprobado el presupuesto sin preguntar nada.'] },
+            { prompt: 'No estoy seguro de que yo ___ bien la puerta antes de salir de casa. (cerrar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No estoy seguro de que yo haya cerrado bien la puerta antes de salir de casa.', 'No estoy seguro de que haya cerrado bien la puerta antes de salir de casa.'] },
+            { prompt: 'Aunque no lo sé, es probable que los técnicos ya ___ el problema que les contamos. (resolver)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Aunque no lo sé, es probable que los técnicos ya hayan resuelto el problema que les contamos.'] },
+            { prompt: 'Sé que Irene ___ la maleta, pero dudo que ___ el pasaporte dentro. (hacer, poner)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Sé que Irene ha hecho la maleta, pero dudo que haya puesto el pasaporte dentro.'] },
+            { prompt: '¡Qué bien que tú y yo ___ a la misma conclusión después de tanta discusión! (llegar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['¡Qué bien que tú y yo hayamos llegado a la misma conclusión después de tanta discusión!'] },
+            { prompt: 'Llámame cuando ___ el informe, pero solo si ya ___ las cifras. (tú: escribir, revisar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Llámame cuando hayas escrito el informe, pero solo si ya has revisado las cifras.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Caza las formas que no encajan.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Me molesta que nadie haya avisado del cambio de sala.', ok: true, why: 'Correcta: una reacción actual ante algo que ya pasó.' },
+            { sentence: 'Es posible que Daniela ha perdido el autobús.', ok: false, options: ['Es posible que Daniela haya perdida el autobús.', 'Es posible que Daniela haya perdido el autobús.', 'Es posible que Daniela había perdido el autobús.'], answer: 1, why: 'Con una posibilidad sobre algo anterior, el auxiliar cambia de modo.' },
+            { sentence: 'Me alegra que las invitadas hayan llegadas bien.', ok: false, options: ['Me alegra que las invitadas han llegado bien.', 'Me alegra que las invitadas hayan llegado bien.', 'Me alegra que las invitadas hayan llegada bien.'], answer: 1, why: 'Con «haber», el participio no concuerda con nadie.' },
+            { sentence: 'Estoy segura de que ya han cobrado la entrada.', ok: true, why: 'Correcta: la seguridad pide indicativo.' },
+            { sentence: 'Es una lástima que no vengas a la cena de ayer.', ok: false, options: ['Es una lástima que no has venido a la cena de ayer.', 'Es una lástima que no hayas venida a la cena de ayer.', 'Es una lástima que no hayas venido a la cena de ayer.'], answer: 2, why: 'La cena ya pasó, así que la forma tiene que mirar hacia atrás.' },
+            { sentence: 'Qué pena que el perro haya rompido tus gafas.', ok: false, options: ['Qué pena que el perro haya roto tus gafas.', 'Qué pena que el perro ha roto tus gafas.', 'Qué pena que el perro haya rotado tus gafas.'], answer: 0, why: 'El participio de ese verbo es irregular.' },
+          ] },
+        ] },
       ],
     },
     {

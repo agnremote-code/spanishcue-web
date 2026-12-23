@@ -267,6 +267,38 @@ export const lesson: LiveLesson = {
             { prompt: 'La tía nos permite que pongamos música hasta las once.', instruction: 'Di lo mismo con infinitivo. (Say the same with the infinitive.)', accept: ['La tía nos permite poner música hasta las once.', 'La tía nos permite poner música hasta las 11.'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mezcla todo lo que sabes.', blocks: [
+          { kind: 'choice', title: 'Los preparativos de la fiesta', items: [
+            { prompt: 'Mariana quiere ___ un video con fotos antiguas de sus papás.', options: ['que prepara', 'preparar', 'que prepare'], answer: 1, why: 'La misma persona quiere y hace el video.' },
+            { prompt: 'Rodrigo quiere que la tía ___ su receta de mole.', options: ['hace', 'hacer', 'haga'], answer: 2, why: 'Una persona quiere y otra cocina.' },
+            { prompt: 'Me alegra ___ aquí otra vez después de tantos meses.', options: ['estar', 'que estoy', 'que esté'], answer: 0, why: 'Quien se alegra es quien está: no hace falta otra frase con «que».' },
+            { prompt: 'A la tía le preocupa que ___ el viernes por la tarde.', options: ['llueve', 'llover', 'llueva'], answer: 2, why: 'Hay una preocupación y un sujeto distinto (la lluvia).' },
+            { prompt: 'Para una fiesta sorpresa es importante ___ el secreto.', options: ['que guarda', 'guardar', 'guardando'], answer: 1, why: 'No se habla de ninguna persona concreta.' },
+            { prompt: 'Tu primo no puede conducir de noche; te pido que lo ___ al hotel.', options: ['llevas', 'lleves', 'llevar'], answer: 1, why: 'Con «te pido que» la otra persona actúa: subjuntivo.' },
+            { prompt: 'Mariana prefiere que nosotros ___ las flores el mismo día.', options: ['compremos', 'compramos', 'comprar'], answer: 0, why: 'Quien prefiere no es quien compra.' },
+            { prompt: 'La tía no deja que los niños ___ cerca de la piscina.', options: ['juegan', 'jugar', 'jueguen'], answer: 2, why: '«No deja que» se refiere a lo que hacen otras personas.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Frases largas: mira bien cada parte.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Rodrigo espera ___ (llegar, él) a Guadalajara antes de que empiece a preparar todo su hermana.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Rodrigo espera llegar a Guadalajara antes de que empiece a preparar todo su hermana', 'Rodrigo espera llegar a Guadalajara antes de que su hermana empiece a preparar todo'] },
+            { prompt: 'Queremos que mis papás no ___ (sospechar) nada hasta el sábado.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Queremos que mis papás no sospechen nada hasta el sábado', 'Nosotros queremos que mis papás no sospechen nada hasta el sábado'] },
+            { prompt: 'Mariana, me molesta ___ (tener) que repetir la lista tres veces.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Mariana, me molesta tener que repetir la lista tres veces'] },
+            { prompt: 'La tía prefiere que los mariachis ___ (tocar) en el patio porque no quiere que nadie pise las flores.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La tía prefiere que los mariachis toquen en el patio porque no quiere que nadie pise las flores'] },
+            { prompt: 'Necesito que me ___ (ayudar, tú) a inflar los globos esta tarde.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Necesito que me ayudes a inflar los globos esta tarde', 'Necesito que tú me ayudes a inflar los globos esta tarde'] },
+            { prompt: 'Tengo miedo de que el pastel no ___ (caber) en el refrigerador de la tía.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Tengo miedo de que el pastel no quepa en el refrigerador de la tía'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'No todo está mal: piensa antes de corregir.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Mariana quiere que sus primos traigan las fotos.', ok: true, why: 'Otra persona hace la acción: que + subjuntivo.' },
+            { sentence: 'Les aconsejo llegar antes de las seis.', ok: true, why: 'Con «aconsejar» también se admite el infinitivo, aunque la persona sea otra.' },
+            { sentence: 'Rodrigo espera que él pueda dar el primer brindis.', ok: false, options: ['Rodrigo espera que puede dar el primer brindis.', 'Rodrigo espera de poder dar el primer brindis.', 'Rodrigo espera poder dar el primer brindis.'], answer: 2, why: 'El que espera y el que brinda son la misma persona.' },
+            { sentence: 'Quiero mis hermanos vengan temprano.', ok: false, options: ['Quiero mis hermanos venir temprano.', 'Quiero que mis hermanos vengan temprano.', 'Quiero que mis hermanos vienen temprano.'], answer: 1, why: 'Falta un nexo y hay que mirar quién hace cada acción.' },
+            { sentence: 'Es mejor que no decir nada a mamá.', ok: false, options: ['Es mejor que no decimos nada a mamá.', 'Es mejor de no decir nada a mamá.', 'Es mejor no decir nada a mamá.'], answer: 2, why: 'No se nombra a nadie: la recomendación es general.' },
+            { sentence: 'Me alegra que puedes quedarte hasta el domingo.', ok: false, options: ['Me alegra que puedas quedarte hasta el domingo.', 'Me alegra que poder quedarte hasta el domingo.', 'Me alegra puedes quedarte hasta el domingo.'], answer: 0, why: 'Hay una emoción y una segunda persona distinta: revisa el modo.' },
+          ] },
+        ] },
       ],
     },
     {

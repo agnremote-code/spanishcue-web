@@ -252,6 +252,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno elige una noticia breve de esta semana y escribe dos frases de columna sobre ella con formas de dos colores distintos.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Pregúntate qué opina quien habla.', blocks: [
+          { kind: 'choice', title: 'La actitud detrás de la forma', items: [
+            { prompt: 'Gonzalo cuenta, harto: «Pido cita a las ocho y la app ___ y se cierra».', options: ['viene', 'va', 'anda'], answer: 1, why: 'Algo irritante e inesperado se narra con un verbo de movimiento seguido de «y» y otro verbo en el mismo tiempo.' },
+            { prompt: '«Después de tres intentos, Paula acabó ___ a la ventanilla en persona.»', options: ['a ir', 'por ido', 'yendo'], answer: 2, why: 'La perífrasis del desenlace no previsto se construye con una forma no personal que indica proceso.' },
+            { prompt: '«El concejal llegó ___ que las colas eran "una experiencia vecinal".»', options: ['a afirmar', 'afirmando', 'y afirmar'], answer: 0, why: 'Se presenta el punto más extremo de una escala: preposición e infinitivo.' },
+            { prompt: '«No deja ___ ser curioso que la app falle justo los lunes.»', options: ['a', 'de', 'en'], answer: 1, why: 'Es una fórmula fija para ironizar con suavidad: recuerda cómo se une «dejar» al infinitivo.' },
+            { prompt: '«La concejalía da la incidencia por ___, aunque sigue sin funcionar.»', options: ['resolver', 'resolviendo', 'resuelta'], answer: 2, why: 'Con «dar por», lo que sigue es un participio que concuerda con el sustantivo.' },
+            { prompt: '«Te ___ dicho que no prometas fechas en la radio.»', options: ['tengo', 'ando', 'voy'], answer: 0, why: 'Es un reproche por algo repetido: busca el auxiliar que acumula las veces anteriores.' },
+            { prompt: 'Leonor, con sorna: «___ mucha tecnología, pero sin papel no te atienden».', options: ['Sería habido', 'Habrá', 'Fuera a haber'], answer: 1, why: 'Se concede algo en el presente con un tiempo de futuro y después se rebate.' },
+            { prompt: '«Ramiro hace como que no ___ nada de las quejas.»', options: ['supiera', 'sepa', 'sabe'], answer: 2, why: 'La construcción de fingimiento lleva el modo que afirma el contenido.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Misma persona, mismo tiempo.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Estaba a punto de confirmar la cita cuando la pantalla ___ (ir y + apagarse, indefinido).', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Estaba a punto de confirmar la cita cuando la pantalla fue y se apagó'] },
+            { prompt: 'El portavoz no dejó de ___ (repetir) que todo funcionaba, mientras la cola ___ (seguir, gerundio con «seguir»: crecer, imperfecto).', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El portavoz no dejó de repetir que todo funcionaba, mientras la cola seguía creciendo'] },
+            { prompt: '___ (resultar, presente) que la app «facilísima» pide tres contraseñas, y encima hay que imprimir el justificante.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Resulta que la app «facilísima» pide tres contraseñas, y encima hay que imprimir el justificante', 'Resulta que la app facilísima pide tres contraseñas, y encima hay que imprimir el justificante'] },
+            { prompt: 'El informe viene ___ (a + reconocer) que la aplicación no estaba lista cuando se anunció.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El informe viene a reconocer que la aplicación no estaba lista cuando se anunció'] },
+            { prompt: 'Los vecinos ___ (andar, presente + preguntar, gerundio) por qué nadie contesta al teléfono de atención.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Los vecinos andan preguntando por qué nadie contesta al teléfono de atención'] },
+            { prompt: 'Ahorra la captura de pantalla, no ___ (ir a, presente de subjuntivo de «ir») a ser que el concejal diga que nunca hubo error.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Ahorra la captura de pantalla, no vaya a ser que el concejal diga que nunca hubo error'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Ironía, sí; exageración, no.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'El sistema iba a ser facilísimo, según el concejal; llevamos tres semanas sin poder entrar.', ok: true, why: 'El imperfecto de «ir a» recoge una predicción ajena que no se ha cumplido.' },
+            { sentence: 'Mi vecina cogió y se plantó en el ayuntamiento sin cita.', ok: true, why: 'Ambos verbos van en el mismo tiempo y persona: relato coloquial de una decisión repentina.' },
+            { sentence: 'El técnico va y ha reiniciado el servidor en plena hora punta.', ok: false, options: ['El técnico va y reiniciado el servidor en plena hora punta.', 'El técnico va y reinicia el servidor en plena hora punta.', 'El técnico va a y reinicia el servidor en plena hora punta.'], answer: 1, why: 'En esta perífrasis los dos verbos tienen que coincidir en tiempo.' },
+            { sentence: 'Ramiro no hace más de prometer mejoras y nadie las ve.', ok: false, options: ['Ramiro no hace más prometer mejoras y nadie las ve.', 'Ramiro no hace más a prometer mejoras y nadie las ve.', 'Ramiro no hace más que prometer mejoras y nadie las ve.'], answer: 2, why: 'La crítica por insistencia usa una comparación fija antes del infinitivo.' },
+            { sentence: 'La concejalía da por terminado las pruebas de la aplicación.', ok: false, options: ['La concejalía da por terminadas las pruebas de la aplicación.', 'La concejalía da por terminando las pruebas de la aplicación.', 'La concejalía da para terminado las pruebas de la aplicación.'], answer: 0, why: 'El participio tiene que concordar con aquello que se declara acabado.' },
+            { sentence: 'Hace como que esté escuchando, pero mira el móvil.', ok: false, options: ['Hace como que estuviera escuchar, pero mira el móvil.', 'Hace como que está escuchando, pero mira el móvil.', 'Hace como de que esté escuchando, pero mira el móvil.'], answer: 1, why: 'La expresión de fingimiento introduce una oración en el modo que presenta los hechos.' },
+          ] },
+        ] },
       ],
     },
     {

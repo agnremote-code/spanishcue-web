@@ -265,6 +265,38 @@ export const lesson: LiveLesson = {
             { context: 'Tu compañera duda entre dos opciones y te pregunta.', prompt: 'Si fuera tú, ___ la opción más pequeña.', options: ['elegiría', 'elija', 'eligiera'], answer: 0, why: 'Consejo como hipótesis: si fuera tú → condicional.', en: 'A colleague can’t decide between two options and asks you. Give advice as if you were her.' },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Posible o imaginado?', blocks: [
+          { kind: 'choice', title: 'Planes reales e hipótesis', items: [
+            { prompt: 'Si ___ un huerto, plantaría tomates y albahaca.', options: ['tendría', 'tenga', 'tuviera'], answer: 2, why: 'Es una situación imaginada y detrás de «si» no va el condicional.' },
+            { prompt: 'Si mañana no ___, pintamos la valla.', options: ['llueve', 'lloverá', 'llovería'], answer: 0, why: 'El plan se ve posible y la condición va en presente.' },
+            { prompt: 'Si mi empresa me lo permitiera, ___ cuatro días a la semana.', options: ['trabajaré', 'trabajaría', 'trabaje'], answer: 1, why: 'La condición está imaginada, así que la consecuencia va en el mismo mundo.' },
+            { prompt: 'Si ___ el alquiler, tendremos que buscar otro local.', options: ['subiría', 'subirá', 'sube'], answer: 2, why: 'El futuro de la consecuencia indica que la condición se ve probable.' },
+            { prompt: '¿Qué harías si ___ el puesto en otra ciudad?', options: ['te ofrecieran', 'te ofrecerían', 'te ofrecen'], answer: 0, why: 'La pregunta plantea algo imaginado, con verbo en la tercera persona.' },
+            { prompt: 'Nosotros ___ el coche si no usáramos tanto el fin de semana.', options: ['venderemos', 'venderíamos', 'vendiéramos'], answer: 1, why: 'Es la consecuencia de una hipótesis.' },
+            { prompt: 'Si usted ___ unos minutos, le explico la propuesta.', options: ['tendría', 'tuviese', 'tiene'], answer: 2, why: 'La consecuencia está en presente y la condición es real.' },
+            { prompt: 'Si ___ posible elegir, viviríamos cerca de la playa.', options: ['sería', 'fuera', 'será'], answer: 1, why: 'Hay que imaginar, y el verbo es irregular en el pasado.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Condición y consecuencia en el mismo mundo.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Si yo ___ más paciencia, daría clases a niños. (tener)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si yo tuviera más paciencia, daría clases a niños.', 'Si tuviera más paciencia, daría clases a niños.', 'Si yo tuviese más paciencia, daría clases a niños.', 'Si tuviese más paciencia, daría clases a niños.'] },
+            { prompt: 'Nosotros ___ una mascota si el casero lo permitiera. (adoptar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Nosotros adoptaríamos una mascota si el casero lo permitiera.', 'Adoptaríamos una mascota si el casero lo permitiera.'] },
+            { prompt: 'Si los vecinos ___ de acuerdo, pondremos placas solares este año; ya casi todos dicen que sí. (estar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si los vecinos están de acuerdo, pondremos placas solares este año; ya casi todos dicen que sí.'] },
+            { prompt: 'Si pudiéramos cerrar en agosto, ___ un mes y ___ la tienda a la vuelta. (nosotros: descansar, pintar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si pudiéramos cerrar en agosto, descansaríamos un mes y pintaríamos la tienda a la vuelta.'] },
+            { prompt: 'Yo que tú no ___ ese contrato si no ___ claras las condiciones. (firmar, estar; hipótesis)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Yo que tú no firmaría ese contrato si no estuvieran claras las condiciones.', 'Yo que tú no firmaría ese contrato si no estuviesen claras las condiciones.'] },
+            { prompt: 'Si ___ a la jefa, ¿le ___ que necesitamos otra persona en el equipo? (tú: ver hoy, posible; decir)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si ves a la jefa, ¿le dirás que necesitamos otra persona en el equipo?', 'Si ves a la jefa, ¿le dices que necesitamos otra persona en el equipo?'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Vigila lo que va después de «si».', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Si hubiera un tren directo, iría a verte cada mes.', ok: true, why: 'Correcta: hipótesis con su consecuencia en condicional.' },
+            { sentence: 'Si tendríamos un salón grande, haríamos la fiesta en casa.', ok: false, options: ['Si tengamos un salón grande, haríamos la fiesta en casa.', 'Si tuviéramos un salón grande, haríamos la fiesta en casa.', 'Si tuviéramos un salón grande, hacemos la fiesta en casa.'], answer: 1, why: 'Detrás de «si» no va el condicional.' },
+            { sentence: 'Si mi hermano supiera cocinar, invita a todos.', ok: false, options: ['Si mi hermano supiera cocinar, invitaría a todos.', 'Si mi hermano sabría cocinar, invitaría a todos.', 'Si mi hermano supiera cocinar, invite a todos.'], answer: 0, why: 'La consecuencia tiene que estar en el mismo mundo que la condición.' },
+            { sentence: 'Si te parece bien, empezamos la reunión a las diez.', ok: true, why: 'Correcta: condición posible y consecuencia real.' },
+            { sentence: 'Si venga el técnico, le enseñamos la avería.', ok: false, options: ['Si vendrá el técnico, le enseñamos la avería.', 'Si vendría el técnico, le enseñamos la avería.', 'Si viene el técnico, le enseñamos la avería.'], answer: 2, why: 'Para algo posible, la condición no va en presente de subjuntivo.' },
+            { sentence: 'Aceptaría la oferta si pagarían mejor.', ok: false, options: ['Aceptaría la oferta si pagaría mejor.', 'Aceptaría la oferta si pagaran mejor.', 'Aceptaría la oferta si paguen mejor.'], answer: 1, why: 'El orden cambia, pero la regla para la condición es la misma.' },
+          ] },
+        ] },
       ],
     },
     {

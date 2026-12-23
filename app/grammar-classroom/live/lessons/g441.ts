@@ -253,6 +253,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno cuenta algo que salió mejor o peor de lo que esperaba esta semana y algo que alguien le dejó hacer «como quisiera».' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Primero decide: ¿conocido, abierto o irreal?', blocks: [
+          { kind: 'choice', title: 'Manera y comparación en la obra', items: [
+            { prompt: 'El electricista dejó los cables tal como ___ el esquema que Marina firmó en marzo.', options: ['mostraba', 'muestre', 'mostrara'], answer: 0, why: 'El esquema existía y estaba firmado: manera conocida, contada en pasado.' },
+            { prompt: 'Cuando llegue la carpintera, instala los estantes como ella te ___.', options: ['explica', 'explique', 'explicaba'], answer: 1, why: 'La explicación todavía no ha ocurrido: manera futura y sin conocer.' },
+            { prompt: 'Reformar el pozo resultó mucho menos complicado ___ temíamos.', options: ['que', 'del que', 'de lo que'], answer: 2, why: 'Comparas un adjetivo con un temor expresado con verbo, sin nombre delante.' },
+            { prompt: 'Julia encargó más baldosas ___ hacían falta, por si alguna se rompía.', options: ['de las que', 'del que', 'de la que'], answer: 0, why: 'El artículo concuerda con el nombre comparado, femenino plural.' },
+            { prompt: 'Desde que se jubiló, el padre de Marina opina sobre la obra como si ___ toda la vida de albañil.', options: ['habría trabajado', 'había trabajado', 'hubiera trabajado'], answer: 2, why: 'No es verdad y lo imaginado es anterior: piensa en el tiempo compuesto del subjuntivo.' },
+            { prompt: 'La abuela siempre regaba las macetas según le ___ su propia madre.', options: ['había enseñado', 'haya enseñado', 'enseñe'], answer: 0, why: 'Es algo real que ocurrió antes de la costumbre: modo de los hechos conocidos.' },
+            { prompt: 'Don Ernesto barre la calle cada mañana igual que si ___ de su sala.', options: ['se trata', 'se tratara', 'se trataría'], answer: 1, why: 'La calle no es su sala: comparación contraria a la realidad.' },
+            { prompt: 'Marina quiere que el comedor quede como a sus hijos les ___.', options: ['gustará', 'gusta', 'guste'], answer: 2, why: 'Los niños todavía no han opinado: la manera sigue abierta.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Lee la pista entre paréntesis y escribe toda la frase.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Mañana Rodrigo pintará el zaguán como Marina ___ (decidir) esta noche.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Mañana Rodrigo pintará el zaguán como Marina decida esta noche.'] },
+            { prompt: 'Los albañiles levantaron el muro tal y como les ___ (indicar, Julia) la semana pasada.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Los albañiles levantaron el muro tal y como les indicó Julia la semana pasada.', 'Los albañiles levantaron el muro tal y como les indicó Julia la semana pasada', 'Los albañiles levantaron el muro tal y como les había indicado Julia la semana pasada.', 'Los albañiles levantaron el muro tal y como Julia les indicó la semana pasada.', 'Los albañiles levantaron el muro tal y como Julia les había indicado la semana pasada.'] },
+            { prompt: 'La escalera está en peor estado ___ (lo que) nos habían contado los antiguos inquilinos.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La escalera está en peor estado de lo que nos habían contado los antiguos inquilinos.'] },
+            { prompt: 'Aunque solo lleva un mes aquí, el aprendiz usa las herramientas como si ___ (ser, él) carpintero desde niño.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Aunque solo lleva un mes aquí, el aprendiz usa las herramientas como si fuera carpintero desde niño.', 'Aunque solo lleva un mes aquí, el aprendiz usa las herramientas como si fuese carpintero desde niño.', 'Aunque solo lleva un mes aquí, el aprendiz usa las herramientas como si él fuera carpintero desde niño.'] },
+            { prompt: 'Rodrigo nos pidió que guardáramos las puertas antiguas como mejor ___ (poder, nosotros).', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Rodrigo nos pidió que guardáramos las puertas antiguas como mejor pudiéramos.', 'Rodrigo nos pidió que guardáramos las puertas antiguas como mejor pudiésemos.'] },
+            { prompt: 'Este mes hemos recibido más facturas ___ (artículo + que) podemos pagar de una sola vez.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Este mes hemos recibido más facturas de las que podemos pagar de una sola vez.', 'Este mes hemos recibido más facturas de las que podemos pagar de una vez.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Algunas frases están bien. Cambia solo lo que de verdad falla.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Coloca el espejo de la manera que te resulte más práctica, que la que se peina ahí eres tú.', ok: true, why: 'Correcta: la otra persona todavía no ha elegido, así que la manera está abierta.' },
+            { sentence: 'El jardín nos costó mucho menos que habíamos imaginado.', ok: false, options: ['El jardín nos costó mucho menos del que habíamos imaginado.', 'El jardín nos costó mucho menos de lo que habíamos imaginado.', 'El jardín nos costó mucho menos como habíamos imaginado.'], answer: 1, why: 'Detrás viene una oración y falta un sustantivo para concordar.' },
+            { sentence: 'Instalaron la antena sin que el dueño les dio permiso.', ok: false, options: ['Instalaron la antena sin que el dueño les diera permiso.', 'Instalaron la antena sin que el dueño les daría permiso.', 'Instalaron la antena sin que el dueño les había dado permiso.'], answer: 0, why: 'Este nexo nunca admite indicativo ni condicional, y la acción está en pasado.' },
+            { sentence: 'La restauradora trata cada azulejo como si sería una joya.', ok: false, options: ['La restauradora trata cada azulejo como si es una joya.', 'La restauradora trata cada azulejo como si sea una joya.', 'La restauradora trata cada azulejo como si fuera una joya.'], answer: 2, why: 'Tras esta comparación imaginaria no caben el condicional ni el presente.' },
+            { sentence: 'Al final sobraron más ladrillos de los que habíamos calculado.', ok: true, why: 'Correcta: el artículo concuerda con «ladrillos» y el cálculo fue real.' },
+            { sentence: 'El mes que viene amueblaremos el patio según nos permitirá el presupuesto.', ok: false, options: ['El mes que viene amueblaremos el patio según nos permitiría el presupuesto.', 'El mes que viene amueblaremos el patio según nos permita el presupuesto.', 'El mes que viene amueblaremos el patio según nos permitiera el presupuesto.'], answer: 1, why: 'Depende de algo futuro que todavía no se sabe y la frase principal mira al mañana.' },
+          ] },
+        ] },
       ],
     },
     {

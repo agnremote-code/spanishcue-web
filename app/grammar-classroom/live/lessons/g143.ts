@@ -239,6 +239,38 @@ export const lesson: LiveLesson = {
             { prompt: 'Somos muy amigos.', instruction: 'Empieza con «En la escuela…».', accept: ['En la escuela éramos muy amigos', 'En la escuela nosotros éramos muy amigos'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Piensa: ¿describes, cuentas un hábito o una acción en desarrollo?', blocks: [
+          { kind: 'choice', title: 'Cómo eran las cosas antes', items: [
+            { prompt: 'Mi abuelo ___ bigote y gafas redondas.', options: ['llevaba', 'llevó', 'lleva'], answer: 0, why: 'Describes el aspecto de una persona en el pasado.' },
+            { prompt: 'De joven, yo ___ en bicicleta a todas partes.', options: ['iva', 'fui', 'iba'], answer: 2, why: 'Es un hábito y este verbo es irregular en este tiempo.' },
+            { prompt: 'Antes nosotros ___ cartas a mano.', options: ['escribiábamos', 'escribíamos', 'escribíamus'], answer: 1, why: 'Hábito del pasado; fíjate en la tilde.' },
+            { prompt: 'Cuando sonó el timbre, los niños ___.', options: ['dormían', 'durmieron', 'duermen'], answer: 0, why: 'La acción ya estaba en desarrollo.' },
+            { prompt: 'Las calles del centro ___ estrechas y ruidosas.', options: ['fueron', 'eran', 'son'], answer: 1, why: 'Es una descripción de un lugar en el pasado.' },
+            { prompt: 'En casa de mi tía siempre ___ un olor a café.', options: ['habían', 'hubo', 'había'], answer: 2, why: 'El verbo de existencia no tiene plural aquí y la palabra «siempre» indica repetición.' },
+            { prompt: 'Tú ___ muy tímido de pequeño, ¿verdad?', options: ['estuviste', 'eras', 'eres'], answer: 1, why: 'Se describe el carácter en una etapa.' },
+            { prompt: 'Mientras mi padre cocinaba, yo ___ la mesa.', options: ['ponía', 'poníaba', 'pongo'], answer: 0, why: 'Dos acciones en desarrollo a la vez.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase completa en imperfecto.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'De niña, Lara ___ con sus primos cada verano y ___ en el río. (jugar, bañarse)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['De niña, Lara jugaba con sus primos cada verano y se bañaba en el río'] },
+            { prompt: 'Antes mis padres ___ en un piso que no ___ ascensor. (vivir, tener)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Antes mis padres vivían en un piso que no tenía ascensor'] },
+            { prompt: 'Cuando nosotros ___ estudiantes, ___ pizza todos los viernes. (ser, pedir)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Cuando nosotros éramos estudiantes, pedíamos pizza todos los viernes', 'Cuando éramos estudiantes, pedíamos pizza todos los viernes'] },
+            { prompt: '___ las once de la noche y ___ mucho viento. (ser, hacer)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Eran las once de la noche y hacía mucho viento'] },
+            { prompt: 'Mientras yo ___ el informe, mi compañero ___ por teléfono. (escribir, hablar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Mientras yo escribía el informe, mi compañero hablaba por teléfono', 'Mientras escribía el informe, mi compañero hablaba por teléfono'] },
+            { prompt: 'Desde mi ventana ___ el mar y ___ los barcos. (yo: ver; los barcos: pasar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Desde mi ventana veía el mar y pasaban los barcos', 'Desde mi ventana yo veía el mar y pasaban los barcos'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Revisa las formas: -aba, -ía y los tres irregulares.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Mi primer trabajo era aburrido, pero pagaban bien.', ok: true, why: 'Correcta: dos descripciones de una etapa del pasado.' },
+            { sentence: 'Antes yo teniba el pelo muy largo.', ok: false, options: ['Antes yo tenía el pelo muy largo.', 'Antes yo tuve el pelo muy largo.', 'Antes yo tienía el pelo muy largo.'], answer: 0, why: 'Los verbos en -er forman este pasado de otra manera y sin cambiar la raíz.' },
+            { sentence: 'Todos los días mi hermano comiba en la escuela.', ok: false, options: ['Todos los días mi hermano comaba en la escuela.', 'Todos los días mi hermano comía en la escuela.', 'Todos los días mi hermano comió en la escuela.'], answer: 1, why: 'Los verbos en -er usan otra terminación y es un hábito.' },
+            { sentence: 'Mientras esperaba el bus, leía las noticias.', ok: true, why: 'Correcta: dos acciones en desarrollo al mismo tiempo.' },
+            { sentence: 'De pequeños, nosotros éramos muy traviesos y siempre rompabamos algo.', ok: false, options: ['De pequeños, nosotros éramos muy traviesos y siempre rompemos algo.', 'De pequeños, nosotros éramos muy traviesos y siempre rompíanos algo.', 'De pequeños, nosotros éramos muy traviesos y siempre rompíamos algo.'], answer: 2, why: 'El verbo termina en -er: revisa su terminación para «nosotros».' },
+            { sentence: 'Cuando tuve ocho años, mi casa tenía un patio.', ok: false, options: ['Cuando tenía ocho años, mi casa tuve un patio.', 'Cuando tenía ocho años, mi casa tenía un patio.', 'Cuando tuvía ocho años, mi casa tenía un patio.'], answer: 1, why: 'La edad es una descripción, no un hecho puntual.' },
+          ] },
+        ] },
       ],
     },
     {

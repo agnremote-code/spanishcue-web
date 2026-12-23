@@ -259,6 +259,38 @@ export const lesson: LiveLesson = {
             { prompt: 'Tengo fe en mi equipo.', instruction: 'Usa «confiar».', accept: ['Confío en mi equipo'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Recuerda qué preposición pide cada verbo.', blocks: [
+          { kind: 'choice', title: 'Trabajo, planes y confianza', items: [
+            { prompt: 'Todavía no he decidido si me mudo: depende ___ sueldo que me ofrezcan.', options: ['en el', 'del', 'al'], answer: 1, why: 'El verbo pide la misma preposición con un nombre.' },
+            { prompt: 'Mi hija se ha dado cuenta ___ que ya no necesita gafas para leer.', options: ['de', 'en', 'a'], answer: 0, why: 'La preposición se conserva delante de la oración.' },
+            { prompt: 'Siempre confío ___ mis vecinos para regar las plantas.', options: ['de', 'a', 'en'], answer: 2, why: 'El verbo expresa confianza y lleva su propia preposición.' },
+            { prompt: 'Creo ___ el restaurante cierra los lunes.', options: ['de que', 'que', 'en que'], answer: 1, why: 'Este verbo no lleva preposición con un nombre.' },
+            { prompt: '¿___ te acuerdas cuando oyes esa canción?', options: ['Qué', 'En qué', 'De qué'], answer: 2, why: 'La preposición se coloca delante de la palabra interrogativa.' },
+            { prompt: 'El médico insiste en que mi padre ___ menos sal.', options: ['coma', 'come', 'comer'], answer: 0, why: 'Alguien pide algo a otra persona.' },
+            { prompt: 'Me acordé de ___ la puerta antes de salir.', options: ['que cerrar', 'cerrando', 'cerrar'], answer: 2, why: 'El sujeto es el mismo en los dos verbos: basta una forma sencilla.' },
+            { prompt: 'Depende de que ___ vuelos baratos en mayo.', options: ['hay', 'haya', 'habrá'], answer: 1, why: 'Con este verbo, la condición va en un modo concreto.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase completa con la preposición y el modo correctos.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Al llegar al aeropuerto, me di cuenta ___ había dejado el pasaporte en casa. (verbo con preposición)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Al llegar al aeropuerto, me di cuenta de que había dejado el pasaporte en casa', 'Al llegar al aeropuerto, me di cuenta de que me había dejado el pasaporte en casa'] },
+            { prompt: 'Mi socia insiste ___ cambiemos de proveedor antes de enero. (insistir)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Mi socia insiste en que cambiemos de proveedor antes de enero'] },
+            { prompt: '___ depende que aprueben la hipoteca? (preposición + interrogativo, cosa)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['¿De qué depende que aprueben la hipoteca?'] },
+            { prompt: 'No te preocupes: confío ___ resolver el problema esta tarde. (yo lo resuelvo)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No te preocupes: confío en resolver el problema esta tarde', 'No te preocupes: confío en poder resolver el problema esta tarde'] },
+            { prompt: 'Aunque pienso ___ tienes razón, todo depende ___ presupuesto. (pensar; de + el)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Aunque pienso que tienes razón, todo depende del presupuesto'] },
+            { prompt: 'Insisto ___ paguemos a medias, porque me acuerdo ___ pagaste tú la última vez. (insistir; acordarse)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Insisto en que paguemos a medias, porque me acuerdo de que pagaste tú la última vez', 'Insisto en que paguemos a medias, porque me acuerdo de que tú pagaste la última vez'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Busca queísmos, dequeísmos y preposiciones cambiadas.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Me acuerdo perfectamente de que ese día llovía.', ok: true, why: 'Correcta: «acordarse de que» + indicativo para un hecho.' },
+            { sentence: 'Estoy seguro de que se dio cuenta que mentíamos.', ok: false, options: ['Estoy seguro que se dio cuenta que mentíamos.', 'Estoy seguro de que se dio cuenta de que mentíamos.', 'Estoy seguro de que se dio cuenta en que mentíamos.'], answer: 1, why: 'Ese verbo conserva su preposición delante de una oración.' },
+            { sentence: 'Muchos opinan de que el alquiler es demasiado caro.', ok: false, options: ['Muchos opinan en que el alquiler es demasiado caro.', 'Muchos opinan a que el alquiler es demasiado caro.', 'Muchos opinan que el alquiler es demasiado caro.'], answer: 2, why: 'El verbo «opinar» no pide preposición delante de la oración.' },
+            { sentence: '¿En quién confías cuando tienes un problema?', ok: true, why: 'Correcta: la preposición va delante del interrogativo.' },
+            { sentence: 'Depende de que llueve o no para salir en bici.', ok: false, options: ['Depende de que llueva o no para salir en bici.', 'Depende que llueva o no para salir en bici.', 'Depende en que llueva o no para salir en bici.'], answer: 0, why: 'Después de este verbo con oración, la condición no se presenta como un hecho.' },
+            { sentence: 'El profesor insiste de entregar el trabajo a tiempo.', ok: false, options: ['El profesor insiste a entregar el trabajo a tiempo.', 'El profesor insiste entregar el trabajo a tiempo.', 'El profesor insiste en entregar el trabajo a tiempo.'], answer: 2, why: 'Cada verbo tiene su preposición, y esta no es la suya.' },
+          ] },
+        ] },
       ],
     },
     {

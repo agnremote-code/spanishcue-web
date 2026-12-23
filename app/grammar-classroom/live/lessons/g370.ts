@@ -249,6 +249,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno cuenta su día de ayer en tres frases: una con «alguien», una con «no… nadie» o «nadie…» y una con «no… nada».' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Cosas y personas.', blocks: [
+          { kind: 'choice', title: 'Un día en Casa Jacaranda', items: [
+            { prompt: '¿___ puede ayudarme con la maleta?', options: ['Algo', 'Alguien', 'Nadie'], answer: 1, why: 'Preguntas por una persona, sin saber quién.' },
+            { prompt: 'La nevera está vacía: no hay ___ para desayunar.', options: ['algo', 'nadie', 'nada'], answer: 2, why: 'Cero cosas, y ya tienes «no» delante del verbo.' },
+            { prompt: 'Llamé a la puerta, pero no contestó ___.', options: ['alguien', 'nadie', 'nada'], answer: 1, why: 'Cero personas en una frase negativa.' },
+            { prompt: 'Huele muy bien: en la cocina están preparando ___.', options: ['algo', 'alguien', 'nada'], answer: 0, why: 'Es una cosa que existe, pero no sabes cuál.' },
+            { prompt: '___ quiere ir al museo, así que no compro entradas.', options: ['Nada', 'Alguien', 'Nadie'], answer: 2, why: 'Cero personas, delante del verbo y sin «no».' },
+            { prompt: 'En la calle vi ___ que vende flores muy baratas.', options: ['a alguien', 'alguien', 'a algo'], answer: 0, why: 'Es una persona y es el objeto del verbo «ver».' },
+            { prompt: 'Perdón, señora, no escuché ___. ¿Puede repetirlo?', options: ['algo', 'nadie', 'nada'], answer: 2, why: 'No se trata de una persona y la frase ya es negativa.' },
+            { prompt: '¿Hay ___ interesante en la televisión esta noche?', options: ['alguien', 'algo', 'ningún'], answer: 1, why: 'Pregunta abierta sobre una cosa.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase completa.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'He mirado en toda la habitación, pero no encuentro ___ . (cero cosas)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['He mirado en toda la habitación, pero no encuentro nada'] },
+            { prompt: '___ sabe dónde está la llave del patio. (cero personas)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Nadie sabe dónde está la llave del patio'] },
+            { prompt: 'Si necesitas ___ , pregunta a ___ de la recepción. (una cosa; una persona)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si necesitas algo, pregunta a alguien de la recepción'] },
+            { prompt: 'Anoche no ___ . (venir, nadie)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Anoche no vino nadie'] },
+            { prompt: 'No conocemos ___ en este barrio, pero tampoco necesitamos nada. (personas: cero)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No conocemos a nadie en este barrio, pero tampoco necesitamos nada'] },
+            { prompt: '___ dejó un sobre para usted y no quiso decir ___ . (persona desconocida; cero cosas)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Alguien dejó un sobre para usted y no quiso decir nada'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Personas, cosas y el «no».', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Vino nadie a la clase de salsa del hotel.', ok: false, options: ['No vino nadie a la clase de salsa del hotel.', 'Nadie no vino a la clase de salsa del hotel.', 'No vino alguien a la clase de salsa del hotel.'], answer: 0, why: 'Cuando la palabra negativa va detrás del verbo, algo falta delante.' },
+            { sentence: '¿Alguien quiere algo de la farmacia?', ok: true, why: 'Correcto: pregunta abierta con una persona y una cosa.' },
+            { sentence: 'No llamé nadie desde que llegué a Oaxaca.', ok: false, options: ['No llamé a nada desde que llegué a Oaxaca.', 'Llamé a nadie desde que llegué a Oaxaca.', 'No llamé a nadie desde que llegué a Oaxaca.'], answer: 2, why: 'La persona que recibe la acción necesita una preposición.' },
+            { sentence: 'En el restaurante hay a alguien que canta boleros.', ok: false, options: ['En el restaurante hay a alguno que canta boleros.', 'En el restaurante hay alguien que canta boleros.', 'En el restaurante hay algo que canta boleros.'], answer: 1, why: 'Con «hay» no se usa la preposición personal.' },
+            { sentence: 'No quiero tomar nada antes de la excursión.', ok: true, why: 'Correcto: «no» delante del verbo y la palabra negativa después.' },
+            { sentence: 'Nadie de la cocina saben preparar ese mole.', ok: false, options: ['Nadie de la cocina no sabe preparar ese mole.', 'Nada de la cocina sabe preparar ese mole.', 'Nadie de la cocina sabe preparar ese mole.'], answer: 2, why: 'El sujeto negativo de persona lleva el verbo en singular.' },
+          ] },
+        ] },
       ],
     },
     {

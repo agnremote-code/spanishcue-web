@@ -266,6 +266,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno cuenta un percance real dos veces: una para suavizarlo ante un amigo y otra para asumirlo ante un jefe o un cliente.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Busca la cosa que manda en el verbo y la persona afectada.', blocks: [
+          { kind: 'choice', title: '¿Quién hizo qué, sin querer?', items: [
+            { prompt: 'Al bajar del taxi, a don Ramiro ___ los lentes.', options: ['se le cayó', 'se le cayeron', 'se lo cayeron'], answer: 1, why: 'El objeto está en plural y hay una persona afectada con «a».' },
+            { prompt: 'No encuentro mi carné: creo que ___ en el hotel.', options: ['me se quedó', 'se me quedaron', 'se me quedó'], answer: 2, why: 'Es un solo objeto olvidado en un sitio; cuida también el orden.' },
+            { prompt: 'Chicos, ¿___ traer los parlantes de repuesto?', options: ['se les olvidó', 'se les olvidaron', 'se los olvidó'], answer: 0, why: 'Lo olvidado es una acción y se habla a varias personas con «ustedes».' },
+            { prompt: 'A mis compañeras ___ la paciencia con tanta espera.', options: ['se le acabó', 'se les acabó', 'se les acabaron'], answer: 1, why: 'Las afectadas son varias, pero lo que termina es una sola cosa.' },
+            { prompt: 'Llegamos tarde porque ___ dos llantas en la carretera.', options: ['nos reventamos', 'se nos reventó', 'se nos reventaron'], answer: 2, why: 'El percance afecta a dos cosas y nadie lo hizo adrede.' },
+            { prompt: 'Si ___ los nombres de los invitados, revisa la lista de la puerta.', options: ['se te olvida', 'se te olvidan', 'te se olvidan'], answer: 1, why: 'Los sustantivos en plural gobiernan el verbo.' },
+            { prompt: 'Con la emoción del brindis, a la novia ___ unas lágrimas.', options: ['se la escaparon', 'se le escapó', 'se le escaparon'], answer: 2, why: 'Hay varias cosas y la persona se marca con el pronombre indirecto.' },
+            { prompt: 'Camilo ___ la factura y la guardó en su bolsillo a propósito.', options: ['se le dobló', 'dobló', 'se lo dobló'], answer: 1, why: 'La frase dice que fue intencional.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Cuéntalo como un percance, con la persona entre paréntesis.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Con tantas prisas, ___ (olvidarse, a mí) confirmar el menú con la cocina.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Con tantas prisas, se me olvidó confirmar el menú con la cocina.'] },
+            { prompt: 'Cuando Natalia abrió la caja, ___ (romperse, a ella) las velas que habíamos comprado.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Cuando Natalia abrió la caja, se le rompieron las velas que habíamos comprado.'] },
+            { prompt: 'Felipe dice que ___ (apagarse, a él) el equipo en mitad del discurso.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Felipe dice que se le apagó el equipo en mitad del discurso.', 'Felipe dice que se le apagó el equipo en la mitad del discurso.'] },
+            { prompt: 'Si no cargas el celular ahora, ___ (acabarse, a ti) la batería durante la cena.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si no cargas el celular ahora, se te acabará la batería durante la cena.', 'Si no cargas el celular ahora, se te va a acabar la batería durante la cena.', 'Si no cargas el celular ahora, se te acaba la batería durante la cena.'] },
+            { prompt: 'A los señores de la mesa dos ___ (perderse) las tarjetas con sus nombres.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['A los señores de la mesa dos se les perdieron las tarjetas con sus nombres.'] },
+            { prompt: 'Perdónenos: ___ (pasar, a nosotros) por completo que usted no comía mariscos.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Perdónenos: se nos pasó por completo que usted no comía mariscos.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Revisa el pronombre, el número y si la acción puede ocurrir sola.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Se me hizo tarde y no pude despedirme del cliente.', ok: true, why: 'Correcta: es una expresión fija para explicar un retraso sin querer.' },
+            { sentence: 'A la chef se le quemó las dos tortas.', ok: false, options: ['A la chef se les quemó las dos tortas.', 'A la chef se la quemaron las dos tortas.', 'A la chef se le quemaron las dos tortas.'], answer: 2, why: 'Lo que sufre el percance está en plural.' },
+            { sentence: 'A nosotros se olvidó apagar las luces del salón.', ok: false, options: ['A nosotros se nos olvidó apagar las luces del salón.', 'A nosotros nos olvidó apagar las luces del salón.', 'A nosotros se nos olvidaron apagar las luces del salón.'], answer: 0, why: 'Con «a nosotros» falta repetir a la persona delante del verbo.' },
+            { sentence: 'A Paula se le ocurrió cambiar las mesas de sitio.', ok: true, why: 'Correcta: la idea es un infinitivo y la persona lleva su pronombre.' },
+            { sentence: 'Se me firmó sin querer un contrato equivocado.', ok: false, options: ['Se me firmé sin querer un contrato equivocado.', 'Firmé sin querer un contrato equivocado.', 'Se me firmaron sin querer un contrato equivocado.'], answer: 1, why: 'Esa acción necesita a alguien que la haga; no ocurre por sí sola.' },
+            { sentence: '¿Te se perdió el gafete de la entrada?', ok: false, options: ['¿Se te perdieron el gafete de la entrada?', '¿Se te perdió el gafete de la entrada?', '¿Te perdiste se el gafete de la entrada?'], answer: 1, why: 'Cuando aparecen dos pronombres, hay un orden fijo.' },
+          ] },
+        ] },
       ],
     },
     {

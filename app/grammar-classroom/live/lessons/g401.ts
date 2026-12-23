@@ -239,6 +239,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno dice tres frases sobre una compra o una decisión real con tres formas distintas: «aunque…», «a pesar de…» y «… Aun así, …».' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mezcla todo lo que sabes.', blocks: [
+          { kind: 'choice', title: 'Obstáculos y decisiones en el apartamento nuevo', items: [
+            { prompt: '___ no hay ascensor, Irene está feliz con su decisión.', options: ['Aunque', 'Pero', 'Porque'], answer: 0, why: 'Lo que viene es un obstáculo real y la frase sigue con el resultado.' },
+            { prompt: 'La cocina es muy pequeña; ___, Irene cocina para sus amigos.', options: ['aunque', 'a pesar de', 'aun así'], answer: 2, why: 'Después de la pausa llega un resultado inesperado y con coma.' },
+            { prompt: 'Gabriel llegó puntual a pesar ___ tráfico del sábado.', options: ['de el', 'del', 'el'], answer: 1, why: 'Mira la preposición que acompaña a esta expresión y el artículo masculino.' },
+            { prompt: 'A pesar de que la señora Molina ___ prisa, contestó todas las preguntas.', options: ['tener', 'tenga', 'tenía'], answer: 2, why: 'Con esta expresión y otro sujeto hace falta un verbo conjugado en indicativo.' },
+            { prompt: 'El barrio es un poco ruidoso, ___ el dormitorio es muy tranquilo.', options: ['pero', 'aunque', 'a pesar de'], answer: 0, why: 'Lo que sigue no es el obstáculo, sino lo que se opone a la primera idea.' },
+            { prompt: '___ Irene no tiene coche, el dueño le ha ofrecido una plaza de aparcamiento.', options: ['Sin embargo', 'A pesar de', 'Aunque'], answer: 2, why: 'Sigue una frase completa con verbo y el conector va al principio.' },
+            { prompt: 'A pesar de ___ poco, Irene guarda algo de dinero cada mes.', options: ['gana', 'ganar', 'que gana'], answer: 1, why: 'El sujeto de las dos partes es el mismo y no aparece «que».' },
+            { prompt: 'El estudio está a diez minutos a pie, ___ Irene a veces va en bici.', options: ['a pesar de', 'aunque', 'como'], answer: 1, why: 'Aquí se añade al final una reserva sobre lo que acabas de decir.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Frases largas: mira bien cada parte.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Aunque Gabriel ___ (ser) arquitecto, no quiso dar su opinión sobre el precio.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Aunque Gabriel es arquitecto, no quiso dar su opinión sobre el precio', 'Aunque Gabriel era arquitecto, no quiso dar su opinión sobre el precio'] },
+            { prompt: 'A pesar de ___ (vivir) en un cuarto piso, Irene sube la compra sin quejarse.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['A pesar de vivir en un cuarto piso, Irene sube la compra sin quejarse'] },
+            { prompt: 'El sofá no cabe por la puerta. ___ (contraste, después de punto), Gabriel no se rinde.', instruction: 'Escribe las dos ideas con un conector de contraste.', accept: ['El sofá no cabe por la puerta. Sin embargo, Gabriel no se rinde', 'El sofá no cabe por la puerta; sin embargo, Gabriel no se rinde', 'El sofá no cabe por la puerta. Aun así, Gabriel no se rinde', 'El sofá no cabe por la puerta. No obstante, Gabriel no se rinde'] },
+            { prompt: 'Aunque ayer ___ (llover) todo el día, Irene fue a comprar las cortinas.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Aunque ayer llovió todo el día, Irene fue a comprar las cortinas', 'Aunque ayer llovía todo el día, Irene fue a comprar las cortinas'] },
+            { prompt: 'A pesar de que la ventana ___ (dar) a un patio, el salón tiene mucha luz.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['A pesar de que la ventana da a un patio, el salón tiene mucha luz'] },
+            { prompt: 'Irene está contenta con el apartamento, aunque todavía no ___ (tener) internet.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Irene está contenta con el apartamento, aunque todavía no tiene internet'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'No todo está mal: piensa antes de corregir.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Aunque el balcón es estrecho, caben dos sillas.', ok: true, why: 'Concesiva al principio con coma e indicativo.' },
+            { sentence: 'El piso está lejos del metro; sin embargo, está cerca del autobús.', ok: true, why: 'Conector con la puntuación adecuada.' },
+            { sentence: 'Aunque el precio, Irene firma hoy.', ok: false, options: ['Aunque del precio, Irene firma hoy.', 'A pesar el precio, Irene firma hoy.', 'A pesar del precio, Irene firma hoy.'], answer: 2, why: 'Después viene solo un nombre, sin ningún verbo.' },
+            { sentence: 'A pesar de que estar lejos, Gabriel la visita cada semana.', ok: false, options: ['A pesar de estar lejos, Gabriel la visita cada semana.', 'A pesar que estar lejos, Gabriel la visita cada semana.', 'Aunque estar lejos, Gabriel la visita cada semana.'], answer: 0, why: 'Con infinitivo sobra una de las palabras.' },
+            { sentence: 'Aunque me gusta la cocina, pero es muy pequeña.', ok: false, options: ['Aunque me gusta la cocina, sin embargo es muy pequeña.', 'Aunque me gusta la cocina, aun así pero es muy pequeña.', 'Aunque me gusta la cocina, es muy pequeña.'], answer: 2, why: 'Ya hay un conector de obstáculo al principio: el segundo sobra.' },
+            { sentence: 'Irene no tiene muebles, aunque así duerme en su nueva casa.', ok: false, options: ['Irene no tiene muebles, aunque así, duerme en su nueva casa.', 'Irene no tiene muebles; aun así, duerme en su nueva casa.', 'Irene no tiene muebles; aunque así, duerme en su nueva casa.'], answer: 1, why: 'Revisa qué conector expresa resultado inesperado y cómo se puntúa.' },
+          ] },
+        ] },
       ],
     },
     {

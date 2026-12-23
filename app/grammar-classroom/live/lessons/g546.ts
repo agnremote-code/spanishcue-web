@@ -223,6 +223,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno redacta de palabra tres normas de cartel para una biblioteca y las dice después como órdenes a personas concretas, con imperativo.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Nombre, instrucción, orden o respuesta?', blocks: [
+          { kind: 'choice', title: '¿Infinitivo, gerundio u orden?', items: [
+            { prompt: '___ de madrugada es la única forma de ver el amanecer desde la cumbre.', options: ['Salir', 'Saliendo', 'El saliendo'], answer: 0, why: 'La forma verbal hace de sujeto de la oración.' },
+            { prompt: 'Gracias por ___ la leña esta tarde.', options: ['habiendo subido', 'haber subido', 'subiendo'], answer: 1, why: 'Tras preposición, y la acción ya terminó.' },
+            { prompt: '(Cartel en la puerta) ___ las botas antes de entrar.', options: ['Quitando', 'Quitado', 'Quitarse'], answer: 2, why: 'Es una instrucción general para quien lea.' },
+            { prompt: 'El ___ del viento no me dejó dormir.', options: ['silbar', 'silbando', 'silbado'], answer: 0, why: 'Con artículo, la forma verbal funciona como nombre.' },
+            { prompt: 'Nuria, Beto, se hace tarde: ¡___!', options: ['durmiendo', 'a dormir', 'dormir a'], answer: 1, why: 'Es una orden enérgica oral con preposición.' },
+            { prompt: '—¿Has lavado tu taza? —¿Yo, ___ la última? ¡Si ha sido Beto!', options: ['ensuciando', 'ensuciado', 'dejar sucia'], answer: 2, why: 'Es un eco incrédulo de lo que le acusan.' },
+            { prompt: 'Ese constante ___ de la puerta pone nervioso a cualquiera.', options: ['chirriar', 'chirriando', 'chirriado'], answer: 0, why: 'Detrás de un demostrativo y un adjetivo va la forma que actúa como sustantivo.' },
+            { prompt: '—¡No trajimos linterna! —¡___ antes de salir!', options: ['Comprobado', 'Haberlo comprobado', 'Comprobando'], answer: 1, why: 'Es un reproche por algo que ya no se hizo.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase entera con el infinitivo bien usado.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: '___ con la mochila tan pesada es agotador, sobre todo al final. (caminar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Caminar con la mochila tan pesada es agotador, sobre todo al final.'] },
+            { prompt: '¡Qué frío! ¡___ más ropa, que te lo advertí! (haber + traer)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['¡Qué frío! ¡Haber traído más ropa, que te lo advertí!'] },
+            { prompt: 'Después de ___ tanto, Beto se durmió sin cenar. (andar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Después de andar tanto, Beto se durmió sin cenar.'] },
+            { prompt: 'No me gusta nada ese ___ por todo que tienes últimamente. (quejarse)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No me gusta nada ese quejarse por todo que tienes últimamente.'] },
+            { prompt: 'Aurelio señaló el cartel: «No ___ comida en las literas». (dejar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Aurelio señaló el cartel: «No dejar comida en las literas».'] },
+            { prompt: 'Mi plan para mañana es muy sencillo: ___ junto a la chimenea y leer. (quedarse, yo)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Mi plan para mañana es muy sencillo: quedarme junto a la chimenea y leer.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Gerundio donde hay infinitivo: búscalo.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Empujar la puerta con fuerza.', ok: true, why: 'Instrucción general de cartel con infinitivo.' },
+            { sentence: 'Ducharse ahora mismo, Beto, que hueles a humo.', ok: false, options: ['Dúchate ahora mismo, Beto, que hueles a humo.', 'Duchando ahora mismo, Beto, que hueles a humo.', 'El ducharse ahora mismo, Beto, que hueles a humo.'], answer: 0, why: 'Se ordena a una persona concreta: el cartel no sirve.' },
+            { sentence: 'El madrugando es lo peor de la montaña.', ok: false, options: ['El madrugar es lo peor de la montaña.', 'El madrugado es lo peor de la montaña.', 'Lo madrugando es lo peor de la montaña.'], answer: 0, why: 'Con artículo delante, esa forma verbal resulta imposible.' },
+            { sentence: 'A mi parecer, deberíamos esperar a que despeje.', ok: true, why: '«Parecer» es aquí un infinitivo convertido en nombre.' },
+            { sentence: 'Antes de acostándose, apaguen la estufa.', ok: false, options: ['Antes de acostarse, apaguen la estufa.', 'Antes de se acostar, apaguen la estufa.', 'Antes acostándose, apaguen la estufa.'], answer: 0, why: 'Tras preposición va otra forma verbal.' },
+            { sentence: '¡Haberme avisar de que no quedaban mantas!', ok: false, options: ['¡Haberme avisado de que no quedaban mantas!', '¡Haber me avisar de que no quedaban mantas!', '¡Habiendo avisado de que no quedaban mantas!'], answer: 0, why: 'El reproche se forma con el auxiliar y otra forma no personal.' },
+          ] },
+        ] },
       ],
     },
     {

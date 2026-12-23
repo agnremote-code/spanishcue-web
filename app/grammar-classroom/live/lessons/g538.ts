@@ -259,6 +259,38 @@ export const lesson: LiveLesson = {
             { prompt: 'Cuando le dieron el premio, Laura no pudo decir nada.', instruction: 'Usa quedarse sin palabras. Empieza con «Cuando le dieron el premio».', accept: ['Cuando le dieron el premio, Laura se quedó sin palabras', 'Cuando le dieron el premio, se quedó sin palabras'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mira la causa del cambio y la palabra que sigue.', blocks: [
+          { kind: 'choice', title: '¿Qué verbo de cambio?', items: [
+            { prompt: 'Después de veinte años de guardias, Clara ___ jefa de enfermería.', options: ['llegó a ser', 'se volvió', 'se puso'], answer: 0, why: 'Es la meta de una carrera larga y con esfuerzo.' },
+            { prompt: 'El taller del padre de Mateo ___ una empresa con quince empleados.', options: ['se hizo en', 'se ha convertido en', 'se ha puesto'], answer: 1, why: 'Una cosa acaba siendo otra y después viene un nombre con artículo.' },
+            { prompt: 'Raúl, ¿por qué ___ rojo cuando Irene ha contado tus travesuras?', options: ['te has hecho', 'te has vuelto', 'te has puesto'], answer: 2, why: 'Es una reacción del cuerpo que dura un momento.' },
+            { prompt: 'Desde que le robaron dos veces, el vecino de Diego ___ un hombre muy desconfiado.', options: ['se ha vuelto', 'se ha convertido', 'se ha puesto'], answer: 0, why: 'Ha cambiado su carácter y delante del nombre va «un», sin preposición.' },
+            { prompt: 'Lucía ___ veterinaria después de estudiar cinco años fuera.', options: ['se puso', 'se hizo', 'se volvió en'], answer: 1, why: 'Es una profesión elegida y estudiada.' },
+            { prompt: 'Desde enero, la antigua profesora de Lengua ___ directora del centro; lo anunció el periódico local.', options: ['se queda', 'se pone', 'pasa a ser'], answer: 2, why: 'Es un cambio de cargo, contado de forma neutra, como en una noticia.' },
+            { prompt: 'Cuando cerró la fábrica, el padre de Gabriel ___ sin trabajo.', options: ['se quedó', 'se hizo', 'se volvió'], answer: 0, why: 'Es el resultado de un hecho: algo que ha perdido.' },
+            { prompt: 'Diego pensaba volver en un año, pero con el tiempo Canadá ___ su hogar.', options: ['se volvió a', 'se convirtió en', 'se puso'], answer: 1, why: 'Un lugar pasa a ser otra cosa para él; fíjate mucho: detrás hay un nombre.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Cuenta el cambio con la frase entera.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Con los años, mi primo ___ un hombre muy paciente. (volverse, pretérito perfecto)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Con los años, mi primo se ha vuelto un hombre muy paciente.'] },
+            { prompt: 'Cuando terminó la carrera, Andrea ___ abogada y abrió su despacho. (hacerse, indefinido)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Cuando terminó la carrera, Andrea se hizo abogada y abrió su despacho.'] },
+            { prompt: 'El viejo cine del pueblo ___ un centro cultural que ahora visitan miles de personas. (convertirse, indefinido)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El viejo cine del pueblo se convirtió en un centro cultural que ahora visitan miles de personas.'] },
+            { prompt: 'Aunque nadie lo esperaba, Raúl ___ director de una escuela de teatro. (llegar a ser, indefinido)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Aunque nadie lo esperaba, Raúl llegó a ser director de una escuela de teatro.'] },
+            { prompt: 'Cuando vimos las fotos antiguas, todos ___ muy emocionados. (ponerse, indefinido, nosotros)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Cuando vimos las fotos antiguas, todos nos pusimos muy emocionados.', 'Cuando vimos las fotos antiguas, nosotros todos nos pusimos muy emocionados.'] },
+            { prompt: 'Vámonos ya, que ___ tarde y el último autobús sale pronto. (hacerse, presente continuo)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Vámonos ya, que se está haciendo tarde y el último autobús sale pronto.', 'Vámonos ya, que está haciéndose tarde y el último autobús sale pronto.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'No todos los cambios se cuentan igual.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Mi abuelo se quedó ciego, pero sigue leyendo con un audiolibro.', ok: true, why: '«Quedarse ciego» expresa un resultado duradero.' },
+            { sentence: 'Con el éxito de su canal, Gabriel se volvió en una persona muy famosa.', ok: false, options: ['Con el éxito de su canal, Gabriel se volvió una persona muy famosa.', 'Con el éxito de su canal, Gabriel se convirtió una persona muy famosa.', 'Con el éxito de su canal, Gabriel volvió una persona muy famosa.'], answer: 0, why: 'Este verbo de cambio de carácter o condición no lleva preposición.' },
+            { sentence: 'Cuando oyó su nombre en el sorteo, Susana se hizo muy nerviosa.', ok: false, options: ['Cuando oyó su nombre en el sorteo, Susana se volvió en muy nerviosa.', 'Cuando oyó su nombre en el sorteo, Susana se puso muy nerviosa.', 'Cuando oyó su nombre en el sorteo, Susana se convirtió muy nerviosa.'], answer: 1, why: 'Es una reacción rápida y pasajera a una noticia.' },
+            { sentence: 'Irene volvió a la escuela como directora y llegó a ser muy querida.', ok: true, why: '«Volver» es regresar y «llegar a ser» cuenta el final de un proceso.' },
+            { sentence: 'Pablo se convirtió vegetariano por razones de salud.', ok: false, options: ['Pablo se puso vegetariano por razones de salud.', 'Pablo se quedó vegetariano por razones de salud.', 'Pablo se hizo vegetariano por razones de salud.'], answer: 2, why: 'Se trata de una decisión personal y detrás no hay artículo.' },
+            { sentence: 'La antigua cafetería volvió una biblioteca preciosa.', ok: false, options: ['La antigua cafetería se convirtió en una biblioteca preciosa.', 'La antigua cafetería se convirtió una biblioteca preciosa.', 'La antigua cafetería se puso una biblioteca preciosa.'], answer: 0, why: 'El verbo sin pronombre significa regresar; aquí un lugar se transforma.' },
+          ] },
+        ] },
       ],
     },
     {

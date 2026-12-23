@@ -280,6 +280,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno cuenta algo que tuvo que hacer en una mudanza o una reforma real y hace una deducción sobre los antiguos dueños de su casa.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Decide si se impone, se supone o se calcula.', blocks: [
+          { kind: 'choice', title: 'Deber, deducir y calcular en la obra', items: [
+            { prompt: 'La luz del vecino está apagada y no hay ruido: ___ estar durmiendo.', options: ['hay que', 'debe de', 'ha que'], answer: 1, why: 'Se interpreta una pista sin certeza total.' },
+            { prompt: 'El año que viene ___ cambiar toda la instalación eléctrica.', options: ['habrán que', 'tendrá de', 'habrá que'], answer: 2, why: 'Necesidad sin sujeto, en futuro y siempre en singular.' },
+            { prompt: 'Según el reglamento, los propietarios ___ avisar antes de empezar una reforma.', options: ['deben', 'deben que', 'hay que'], answer: 0, why: 'Es una norma con un sujeto concreto y sin suposición.' },
+            { prompt: 'Las dos ofertas ___ ser iguales: solo cambia el plazo.', options: ['vienen de', 'vienen a', 'viene a'], answer: 1, why: 'Significa «más o menos son», con un sujeto plural.' },
+            { prompt: 'El pintor no contestó ayer: ___ quedarse sin batería.', options: ['hubo que', 'debería', 'debió de'], answer: 2, why: 'Se hace una suposición sobre un momento pasado.' },
+            { prompt: '¡Qué maleta tan pesada! ___ llevar piedras dentro.', options: ['Tiene que', 'Hay que', 'Ha que'], answer: 0, why: 'La deducción es muy segura y hay un sujeto singular.' },
+            { prompt: 'Para entrar en el sótano, antes ___ agacharse porque la puerta era bajísima.', options: ['habían que', 'había que', 'debía de'], answer: 1, why: 'Necesidad general en el pasado, sin nadie concreto como sujeto.' },
+            { prompt: 'Ha sido un error tirar esas partituras: ___ preguntar antes.', options: ['debes de haber', 'debiste de', 'deberías haber'], answer: 2, why: 'Es un reproche por algo que no se hizo.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Usa la perífrasis que se indica.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Si queremos terminar en junio, los albañiles ___ (tener que) empezar la cocina ya.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si queremos terminar en junio, los albañiles tienen que empezar la cocina ya.'] },
+            { prompt: 'Como no contesta nadie, la familia del tercero ___ (deber de + haber salido).', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Como no contesta nadie, la familia del tercero debe de haber salido.'] },
+            { prompt: 'Aunque el piso sea pequeño, ___ (haber que, futuro) pensar muy bien dónde poner cada mueble.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Aunque el piso sea pequeño, habrá que pensar muy bien dónde poner cada mueble.'] },
+            { prompt: 'Entre materiales y mano de obra, las dos ventanas ___ (venir a) salir por el mismo precio que la puerta.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Entre materiales y mano de obra, las dos ventanas vienen a salir por el mismo precio que la puerta.'] },
+            { prompt: 'Irene, ___ (deber, condicional, tú) dormir más: llevas tres noches revisando planos.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Irene, deberías dormir más: llevas tres noches revisando planos.'] },
+            { prompt: 'Para que no suban los ruidos, los obreros ___ (haber de, presente) respetar el horario de descanso.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Para que no suban los ruidos, los obreros han de respetar el horario de descanso.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Revisa la preposición, el número y la forma del verbo.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Por el ruido que hacen, arriba deben de estar arrastrando muebles.', ok: true, why: 'Correcta: es una suposición a partir de lo que se oye.' },
+            { sentence: 'Ayer hubieron muchas cosas que limpiar antes de pintar.', ok: false, options: ['Ayer habían muchas cosas que limpiar antes de pintar.', 'Ayer hubo muchas cosas que limpiar antes de pintar.', 'Ayer hubimos muchas cosas que limpiar antes de pintar.'], answer: 1, why: 'El verbo de existencia no concuerda con lo que viene detrás.' },
+            { sentence: 'En este edificio se hay que separar la basura.', ok: false, options: ['En este edificio hay de separar la basura.', 'En este edificio ha que separar la basura.', 'En este edificio hay que separar la basura.'], answer: 2, why: 'La construcción ya es impersonal y sobra una palabra delante.' },
+            { sentence: 'Has de saber que la pared del fondo sostiene el piso de arriba.', ok: true, why: 'Correcta: es una fórmula algo formal para una obligación o advertencia.' },
+            { sentence: 'Deben de haber varias grietas detrás del papel.', ok: false, options: ['Deben haber varias grietas detrás del papel.', 'Debe de haber varias grietas detrás del papel.', 'Tienen que haber varias grietas detrás del papel.'], answer: 1, why: 'El verbo que indica existencia contagia su número al auxiliar.' },
+            { sentence: 'Tenemos de llamar al fontanero antes de que se caiga el techo.', ok: false, options: ['Tenemos que llamar al fontanero antes de que se caiga el techo.', 'Hemos que llamar al fontanero antes de que se caiga el techo.', 'Hay de llamar al fontanero antes de que se caiga el techo.'], answer: 0, why: 'La preposición no corresponde a ese verbo auxiliar.' },
+          ] },
+        ] },
       ],
     },
     {

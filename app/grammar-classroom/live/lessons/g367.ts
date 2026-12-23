@@ -247,6 +247,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno enseña una foto real del móvil (o la describe) en tres frases: un lugar con donde, un momento con cuando y una frase con «lo que más me gusta…».' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Lugar, momento o idea.', blocks: [
+          { kind: 'choice', title: 'Diez años de historia', items: [
+            { prompt: 'Esta es la iglesia ___ se casaron mis abuelos.', options: ['donde', 'que', 'lo que'], answer: 0, why: 'Antes hay un lugar y la frase significa «en ese lugar».' },
+            { prompt: 'El museo ___ visitamos ayer cierra los lunes.', options: ['donde', 'en que', 'que'], answer: 2, why: 'Aquí el lugar es lo que se visita: la frase no significa «en».' },
+            { prompt: '___ no entiendo es por qué cerraron el café.', options: ['Que', 'Lo que', 'El que'], answer: 1, why: 'No hay ningún nombre antes y hablas de una cosa o una idea.' },
+            { prompt: 'El año ___ nació nuestra hija cambiamos de ciudad.', options: ['donde', 'en que', 'lo que'], answer: 1, why: 'El nombre anterior es de tiempo, no de lugar.' },
+            { prompt: 'La playa en ___ nos bañamos está a diez minutos.', options: ['el que', 'lo que', 'la que'], answer: 2, why: 'El artículo concuerda con el lugar.' },
+            { prompt: 'En verano, ___ terminan las clases, vamos al pueblo.', options: ['donde', 'cuando', 'lo que'], answer: 1, why: 'El momento ya está nombrado y entre comas añades información.' },
+            { prompt: 'Raúl no sabe ___ quiere regalarle a Elena.', options: ['lo que', 'que la', 'donde'], answer: 0, why: 'Falta un nombre: se trata de «la cosa» que todavía no decide.' },
+            { prompt: 'El mercado en ___ compramos fruta abre temprano.', options: ['la que', 'lo que', 'el que'], answer: 2, why: 'Mira el género del lugar que va antes.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Completa con lugar, momento o idea.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'El hospital ___ nació Raúl ya no existe. (lugar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El hospital donde nació Raúl ya no existe', 'El hospital en el que nació Raúl ya no existe', 'El hospital en que nació Raúl ya no existe'] },
+            { prompt: '___ me gusta de Elena es que siempre escucha. (la cosa que más)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Lo que más me gusta de Elena es que siempre escucha'] },
+            { prompt: 'Nunca olvidaré el día ___ adoptamos a nuestro perro. (tiempo)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Nunca olvidaré el día que adoptamos a nuestro perro', 'Nunca olvidaré el día en que adoptamos a nuestro perro', 'Nunca olvidaré el día en el que adoptamos a nuestro perro'] },
+            { prompt: 'La oficina ___ trabajo ahora está lejos, y ___ más me cansa es el metro. (lugar; idea)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La oficina donde trabajo ahora está lejos, y lo que más me cansa es el metro', 'La oficina en la que trabajo ahora está lejos, y lo que más me cansa es el metro', 'La oficina en que trabajo ahora está lejos, y lo que más me cansa es el metro'] },
+            { prompt: 'En 2019, ___ Raúl le pidió matrimonio, hacía mucho frío. (momento)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['En 2019, cuando Raúl le pidió matrimonio, hacía mucho frío'] },
+            { prompt: 'Haz ___ quieras, pero no llegues tarde a la sesión de fotos. (la cosa que)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Haz lo que quieras, pero no llegues tarde a la sesión de fotos'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Lugar, momento o nada.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'El gimnasio que hago yoga está al lado de mi casa.', ok: false, options: ['El gimnasio cuando hago yoga está al lado de mi casa.', 'El gimnasio lo que hago yoga está al lado de mi casa.', 'El gimnasio donde hago yoga está al lado de mi casa.'], answer: 2, why: 'La frase significa «en el gimnasio»: hace falta la palabra de lugar.' },
+            { sentence: 'Lo que más echo de menos de mi pueblo es el silencio.', ok: true, why: 'Correcto: sin nombre antes, se usa la forma neutra.' },
+            { sentence: 'Que me dijiste ayer me dejó preocupada.', ok: false, options: ['El que me dijiste ayer me dejó preocupada.', 'Lo que me dijiste ayer me dejó preocupada.', 'Donde me dijiste ayer me dejó preocupada.'], answer: 1, why: 'Hablas de una idea sin nombre delante: falta una palabra neutra al principio.' },
+            { sentence: 'La habitación en el que dormimos tenía vistas al mar.', ok: false, options: ['La habitación en lo que dormimos tenía vistas al mar.', 'La habitación que dormimos tenía vistas al mar.', 'La habitación en la que dormimos tenía vistas al mar.'], answer: 2, why: 'El artículo del relativo concuerda con «habitación».' },
+            { sentence: 'La casa que compraron mis padres tiene un jardín enorme.', ok: true, why: 'Correcto: la casa es lo que compraron, no el lugar donde pasa algo.' },
+            { sentence: 'Recuerdo el verano cuando aprendí a nadar.', ok: false, options: ['Recuerdo el verano en que aprendí a nadar.', 'Recuerdo el verano donde aprendí a nadar.', 'Recuerdo el verano lo que aprendí a nadar.'], answer: 0, why: 'Después de un nombre de tiempo con artículo, lo natural no es la palabra interrogativa de momento.' },
+          ] },
+        ] },
       ],
     },
     {

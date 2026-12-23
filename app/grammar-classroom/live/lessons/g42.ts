@@ -213,6 +213,38 @@ export const lesson: LiveLesson = {
             { prompt: 'Veo una ventana. La ventana está abierta.', instruction: 'Cambia todo a plural.', accept: ['Veo unas ventanas. Las ventanas están abiertas', 'Veo unas ventanas Las ventanas están abiertas'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Sabemos cuál es?', blocks: [
+          { kind: 'choice', title: '¿Un, una, el o la?', items: [
+            { prompt: 'Hoy tengo ___ reunión nueva.', options: ['la', 'un', 'una'], answer: 2, why: 'Primera mención. El sustantivo es femenino y singular.' },
+            { prompt: 'Mira: ___ luna está preciosa hoy.', options: ['Una', 'La', 'El'], answer: 1, why: 'Es única: todos sabemos cuál es. El sustantivo es femenino.' },
+            { prompt: 'En el bolso tengo ___ paraguas pequeño.', options: ['el', 'una', 'un'], answer: 2, why: 'Primera mención y objeto masculino.' },
+            { prompt: 'Busco a ___ directora de la escuela.', options: ['la', 'una', 'el'], answer: 0, why: 'Solo hay una persona con ese cargo y es una mujer.' },
+            { prompt: 'En la plaza hay ___ árboles muy altos.', options: ['los', 'unos', 'unas'], answer: 1, why: 'Con «hay», presentas algo nuevo. El sustantivo es masculino y plural.' },
+            { prompt: 'Veo un perro y un niño. ___ niño juega con una pelota.', options: ['Un', 'El', 'La'], answer: 1, why: 'Segunda mención: ya sabemos quién es.' },
+            { prompt: 'Quiero comprar ___ flores para mi madre.', options: ['unas', 'unos', 'la'], answer: 0, why: 'Son flores cualquiera. El sustantivo es femenino y plural.' },
+            { prompt: '¿Dónde están ___ llaves de mi casa?', options: ['unas', 'los', 'las'], answer: 2, why: 'Son unas concretas, femeninas y en plural.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Mira si es la primera vez.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'En mi oficina hay ___ (primera vez) impresora nueva.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['En mi oficina hay una impresora nueva'] },
+            { prompt: 'Tengo un coche. ___ (ya lo conocemos) coche es verde.', instruction: 'Escribe las dos frases.', accept: ['Tengo un coche. El coche es verde'] },
+            { prompt: 'Julia compra ___ (primera vez, plural) cuadernos en la tienda.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Julia compra unos cuadernos en la tienda'] },
+            { prompt: 'Sergio cierra ___ (las dos personas saben cuáles) ventanas porque hace frío.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Sergio cierra las ventanas porque hace frío'] },
+            { prompt: 'Hay ___ (primera vez) hotel cerca y ___ (ese mismo) hotel es barato.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Hay un hotel cerca y el hotel es barato'] },
+            { prompt: 'Necesito ___ (cualquiera) silla porque ___ (la de siempre) silla de Ana está rota.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Necesito una silla porque la silla de Ana está rota'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Piensa en el género y el número.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'En la mesa hay el vaso de agua y no sé de quién es.', ok: false, options: ['En la mesa hay los vaso de agua y no sé de quién es.', 'En la mesa hay un vaso de agua y no sé de quién es.', 'En la mesa hay una vaso de agua y no sé de quién es.'], answer: 1, why: 'Detrás de «hay» presentamos algo nuevo. Mira también el género.' },
+            { sentence: 'El museo abre hoy a las diez.', ok: true, why: 'Correcto: es un museo que conocemos.' },
+            { sentence: 'Ana tiene un hija y un hijo.', ok: false, options: ['Ana tiene una hija y un hijo.', 'Ana tiene la hija y un hijo.', 'Ana tiene un hija y una hijo.'], answer: 0, why: 'El género del artículo cambia según la persona.' },
+            { sentence: 'Compro unas naranjas y un pan.', ok: true, why: 'Correcto: son cosas nuevas y cada artículo concuerda.' },
+            { sentence: 'Las problemas son difíciles.', ok: false, options: ['La problemas son difíciles.', 'Unas problemas son difíciles.', 'Los problemas son difíciles.'], answer: 2, why: 'Este sustantivo acaba en -a, pero es masculino.' },
+            { sentence: '¿Tienes un número de teléfono de Sergio?', ok: false, options: ['¿Tienes el número de teléfono de Sergio?', '¿Tienes una número de teléfono de Sergio?', '¿Tienes los número de teléfono de Sergio?'], answer: 0, why: 'Es un dato concreto, que pertenece a una persona determinada.' },
+          ] },
+        ] },
       ],
     },
     {

@@ -248,6 +248,38 @@ export const lesson: LiveLesson = {
             { text: 'Los asistentes salieron y luego, días después, revisaron la lista.', answer: 'cambia', why: 'Invierte el orden y añade un intervalo.' },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Qué pasó justo antes?', blocks: [
+          { kind: 'choice', title: 'Secuencias formales e históricas', items: [
+            { prompt: 'Apenas ___ el último testigo, el juez suspendió la sesión.', options: ['hubo declarado', 'había declarar', 'hubiera declarado'], answer: 0, why: 'Es una acción completa justo antes de otra, en prosa formal.' },
+            { prompt: 'Tan pronto como los embajadores ___ sus cartas, comenzó la recepción.', options: ['hubo presentado', 'hubieron presentado', 'hubieron presentados'], answer: 1, why: 'El auxiliar concuerda con el sujeto plural y el participio no cambia.' },
+            { prompt: 'Cuando yo ___ la carta, salí sin despedirme de nadie.', options: ['hubo leído', 'hubiera leído', 'hube leído'], answer: 2, why: 'El sujeto es la primera persona y el hecho es real.' },
+            { prompt: 'En un mensaje de hoy a una amiga, lo natural es: «Apenas ___, te escribí».', options: ['hube aterrizado', 'aterricé', 'aterrizaba'], answer: 1, why: 'En la lengua actual esa secuencia se dice con un tiempo simple.' },
+            { prompt: 'En el siglo pasado, así que ___ la noticia, el pueblo entero salió a la plaza.', options: ['hubo corrido', 'hubo corriendo', 'hubieron corrido'], answer: 0, why: 'Es un sujeto singular en una secuencia inmediata.' },
+            { prompt: '«Luego que hubieron puesto la mesa, se sentaron» equivale hoy a «___ la mesa, se sentaron».', options: ['Mientras ponían', 'Antes de poner', 'Nada más poner'], answer: 2, why: 'La reformulación debe mantener el orden y la rapidez.' },
+            { prompt: '___ varios aplausos antes del discurso.', options: ['Hubieron', 'Hubo', 'Hubieron habido'], answer: 1, why: 'Aquí el verbo presenta la existencia de algo y no es auxiliar.' },
+            { prompt: 'Después de que el rey ___ el documento, los nobles abandonaron la sala.', options: ['hubo sellado', 'haya sellado', 'hubiere sellado'], answer: 0, why: 'Se cuenta un hecho pasado, completado antes de otro.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Hubo + participio y después indefinido.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Apenas ___ el sol, los campesinos salieron hacia la ciudad. (ponerse, estilo literario)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Apenas se hubo puesto el sol, los campesinos salieron hacia la ciudad.'] },
+            { prompt: 'Cuando los dos generales ___ el tratado, ordenaron retirar las tropas. (firmar, estilo histórico)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Cuando los dos generales hubieron firmado el tratado, ordenaron retirar las tropas.'] },
+            { prompt: 'Tan pronto como ___ el telegrama, mi abuela tomó el primer tren. (ver)', instruction: 'Di en español actual: «Tan pronto como hubo visto el telegrama, mi abuela tomó el primer tren».', accept: ['Tan pronto como vio el telegrama, mi abuela tomó el primer tren.'] },
+            { prompt: 'Nada más ___ la cena, pidió la palabra. (terminar)', instruction: 'Explica con palabras de hoy: «Cuando hubo terminado la cena, pidió la palabra».', accept: ['Nada más terminar la cena, pidió la palabra.'] },
+            { prompt: 'Cuando los socios llegaron, el secretario ___ el acta. (redactar ya)', instruction: 'Destaca que la acción ya estaba completa.', accept: ['Cuando los socios llegaron, el secretario ya había redactado el acta.', 'Cuando los socios llegaron, el secretario había redactado ya el acta.'] },
+            { prompt: 'Luego que yo ___ mi declaración, el abogado me ___ que podía irme. (terminar, estilo formal; decir)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Luego que yo hube terminado mi declaración, el abogado me dijo que podía irme.', 'Luego que hube terminado mi declaración, el abogado me dijo que podía irme.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Lee el orden y el registro.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Así que hubieron descargado las mercancías, el barco zarpó.', ok: true, why: 'Correcta: auxiliar en plural, participio invariable y después indefinido.' },
+            { sentence: 'Apenas hubo abrió la puerta, entraron los periodistas.', ok: false, options: ['Apenas hubo abrido la puerta, entraron los periodistas.', 'Apenas hubo abierto la puerta, entraron los periodistas.', 'Apenas hubo abriendo la puerta, entraron los periodistas.'], answer: 1, why: 'Tras el auxiliar va un participio, y este es irregular.' },
+            { sentence: 'Hubieron varios heridos en el derrumbe.', ok: false, options: ['Habían habido varios heridos en el derrumbe.', 'Hubo varios heridos en el derrumbe.', 'Hubieron habido varios heridos en el derrumbe.'], answer: 1, why: 'El verbo de existencia va en singular.' },
+            { sentence: 'Cuando los invitados hubo salido, apagaron las luces.', ok: false, options: ['Cuando los invitados hubieron salido, apagaron las luces.', 'Cuando los invitados hubieron salidos, apagaron las luces.', 'Cuando los invitados hubiste salido, apagaron las luces.'], answer: 0, why: 'El auxiliar tiene que concordar con el sujeto.' },
+            { sentence: 'En cuanto el orador bajó del estrado, lo rodearon los periodistas.', ok: true, why: 'Correcta: es la forma actual de expresar la inmediatez.' },
+            { sentence: 'Versión actual de «Apenas hubo pagado, se marchó»: «Se marchó antes de pagar».', ok: false, options: ['Versión actual de «Apenas hubo pagado, se marchó»: «Mientras pagaba, se marchó».', 'Versión actual de «Apenas hubo pagado, se marchó»: «En cuanto pagó, se marchó».', 'Versión actual de «Apenas hubo pagado, se marchó»: «Se marchará cuando pague».'], answer: 1, why: 'El orden original es primero una acción y enseguida la otra.' },
+          ] },
+        ] },
       ],
     },
     {

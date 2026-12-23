@@ -249,6 +249,38 @@ export const lesson: LiveLesson = {
             { prompt: 'Ellos leen novelas.', instruction: 'Escribe la frase con yo.', accept: ['Yo leo novelas', 'Leo novelas'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mira quién hace la acción y las palabras de tiempo.', blocks: [
+          { kind: 'choice', title: 'Rutina, ahora y cosas que son así', items: [
+            { prompt: 'Mi vecino ___ al gimnasio los martes.', options: ['va', 'voy', 'van'], answer: 0, why: 'Es una sola persona y hablas de él.' },
+            { prompt: 'Yo ___ de la oficina a las seis.', options: ['sales', 'sale', 'salgo'], answer: 2, why: 'Con «yo», este verbo tiene una forma especial.' },
+            { prompt: 'Mi mujer y yo ___ la tele por la noche.', options: ['ven', 'vemos', 'veo'], answer: 1, why: 'El grupo incluye «yo».' },
+            { prompt: '¿Tú ___ café con leche?', options: ['bebes', 'bebe', 'bebéis'], answer: 0, why: 'La pregunta es para una persona: «tú».' },
+            { prompt: 'En México ___ español.', options: ['hablamos', 'hablan', 'habla'], answer: 1, why: 'Es un hecho general sobre la gente de un país.' },
+            { prompt: 'Ahora mis padres ___ en el jardín.', options: ['estamos', 'está', 'están'], answer: 2, why: 'Son dos personas y pasa en este momento.' },
+            { prompt: 'Yo nunca ___ la cena. Cocina mi pareja.', options: ['hace', 'hago', 'haces'], answer: 1, why: 'La persona es «yo» y el verbo es especial.' },
+            { prompt: 'El supermercado ___ a las diez de la noche.', options: ['cierra', 'cierran', 'cierro'], answer: 0, why: 'El sujeto es un lugar, en singular.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase completa con el verbo en presente.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Los domingos yo ___ tarde y ___ en la cama. (levantarse, leer)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Los domingos yo me levanto tarde y leo en la cama', 'Los domingos me levanto tarde y leo en la cama'] },
+            { prompt: 'Mi hermano ___ en un banco y ___ en el centro. (trabajar, vivir)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Mi hermano trabaja en un banco y vive en el centro'] },
+            { prompt: 'Nosotros ___ en casa porque el restaurante ___ caro. (comer, ser)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Nosotros comemos en casa porque el restaurante es caro', 'Comemos en casa porque el restaurante es caro'] },
+            { prompt: '¿Tú ___ los sábados o descansas? (trabajar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['¿Tú trabajas los sábados o descansas?', '¿Trabajas los sábados o descansas?'] },
+            { prompt: 'Yo ___ hijos, pero ___ dos perros. (no, tener; tener)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Yo no tengo hijos, pero tengo dos perros', 'No tengo hijos, pero tengo dos perros'] },
+            { prompt: 'Mis padres ___ a mi casa y yo ___ la comida. (venir, hacer)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Mis padres vienen a mi casa y yo hago la comida', 'Mis padres vienen a mi casa y hago la comida'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Revisa la persona, los verbos especiales y el lugar de «no».', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Mi compañera sale a las tres.', ok: true, why: 'Correcta: «salir» en la forma de «ella» es regular.' },
+            { sentence: 'Yo hace deporte los jueves.', ok: false, options: ['Yo hago deporte los jueves.', 'Yo haces deporte los jueves.', 'Yo hacemos deporte los jueves.'], answer: 0, why: 'Con «yo», este verbo cambia de una manera especial.' },
+            { sentence: 'Tus amigos vive muy lejos.', ok: false, options: ['Tus amigos vivimos muy lejos.', 'Tus amigos viven muy lejos.', 'Tus amigos vives muy lejos.'], answer: 1, why: 'El sujeto son varias personas y tú no estás.' },
+            { sentence: 'No como carne nunca.', ok: true, why: 'Correcta: «no» va antes del verbo y «nunca» puede ir al final.' },
+            { sentence: 'Mi hija va no al colegio hoy.', ok: false, options: ['Mi hija va al no colegio hoy.', 'Mi hija va al colegio no hoy.', 'Mi hija no va al colegio hoy.'], answer: 2, why: 'La palabra de negación tiene un lugar fijo.' },
+            { sentence: 'Marcos y yo estudian inglés.', ok: false, options: ['Marcos y yo estudia inglés.', 'Marcos y yo estudiamos inglés.', 'Marcos y yo estudias inglés.'], answer: 1, why: 'El grupo te incluye: piensa en «nosotros».' },
+          ] },
+        ] },
       ],
     },
     {

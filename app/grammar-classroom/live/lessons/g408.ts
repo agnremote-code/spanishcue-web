@@ -273,6 +273,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno cuenta un cambio en su vida con cuatro frases: algo que acaba de hacer, algo que dejó de hacer, algo que llegó a hacer y algo que acabó haciendo sin planearlo.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mezcla todo lo que sabes.', blocks: [
+          { kind: 'choice', title: 'El último programa de Raquel', items: [
+            { prompt: 'Raquel ___ despedirse en directo: los vecinos siguen emocionados.', options: ['deja de', 'acaba de', 'no para'], answer: 1, why: 'Es una acción muy reciente vista desde ahora.' },
+            { prompt: 'Cuando Hugo llegó, el técnico ___ salir.', options: ['acababa de', 'acaba de', 'deja de'], answer: 0, why: 'Es una acción reciente dentro de una historia en pasado.' },
+            { prompt: 'En cuanto ___ grabar la entrevista, te llamo.', options: ['deje', 'pare a', 'termine de'], answer: 2, why: 'Se trata de completar una tarea y el verbo va en subjuntivo tras «en cuanto».' },
+            { prompt: 'Raquel nunca ___ conocer a su primer oyente en persona.', options: ['dejó de', 'llegó a', 'acabó de'], answer: 1, why: 'Es algo que nunca alcanzó a pasar.' },
+            { prompt: 'Hugo, no ___ saludar a doña Carmen mañana.', options: ['acabes', 'dejes', 'dejes de'], answer: 2, why: 'Es una forma amable de insistir en que lo haga.' },
+            { prompt: 'Antes de la jubilación, Raquel pensó en ___ la radio para siempre.', options: ['dejar', 'dejar de', 'acabar de'], answer: 0, why: 'Se habla de abandonar un lugar o trabajo: detrás va un nombre.' },
+            { prompt: 'Al final, todos ___ bailando en la puerta de la radio.', options: ['dejaron', 'pararon', 'acabaron'], answer: 2, why: 'Es un resultado no planeado, seguido de gerundio.' },
+            { prompt: 'El jefe no ___ terminar la frase: todos aplaudieron.', options: ['dejó de', 'le dejó', 'paró de'], answer: 1, why: 'Aquí se habla de permitir a alguien.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Frases largas: mira bien cada parte.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Hugo está nervioso porque ___ (acabar) de ver el guion nuevo.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Hugo está nervioso porque acaba de ver el guion nuevo'] },
+            { prompt: 'Cuando ___ (terminar, tú) de ordenar los discos, apaga las luces del estudio.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Cuando termines de ordenar los discos, apaga las luces del estudio', 'Cuando tú termines de ordenar los discos, apaga las luces del estudio'] },
+            { prompt: 'En marzo, Raquel ___ (dejar) de fumar y desde entonces respira mejor.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['En marzo, Raquel dejó de fumar y desde entonces respira mejor'] },
+            { prompt: 'Los vecinos no ___ (parar) de llamar durante la despedida.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Los vecinos no pararon de llamar durante la despedida', 'Los vecinos no paraban de llamar durante la despedida'] },
+            { prompt: 'Raquel dice que ___ (llegar, ella) a presentar tres programas a la vez.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Raquel dice que llegó a presentar tres programas a la vez', 'Raquel dice que ella llegó a presentar tres programas a la vez'] },
+            { prompt: 'Hugo dudaba mucho, pero ___ (acabar) aceptando el horario de la mañana.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Hugo dudaba mucho, pero acabó aceptando el horario de la mañana', 'Hugo dudaba mucho, pero acabó por aceptar el horario de la mañana'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'No todo está mal: piensa antes de corregir.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Acabo de enterarme de la fiesta.', ok: true, why: 'Pasado reciente en presente.' },
+            { sentence: 'No dejes de probar el pastel de Carmen.', ok: true, why: 'Recomendación insistente con «no dejes de».' },
+            { sentence: 'Raquel acaba de saludó a los oyentes.', ok: false, options: ['Raquel acaba saludar a los oyentes.', 'Raquel acaba de saludar a los oyentes.', 'Raquel acabó de saludó a los oyentes.'], answer: 1, why: 'Después de la preposición va la forma no conjugada.' },
+            { sentence: 'Hugo dejó fumar el año pasado.', ok: false, options: ['Hugo dejó a fumar el año pasado.', 'Hugo paró a fumar el año pasado.', 'Hugo dejó de fumar el año pasado.'], answer: 2, why: 'Para abandonar un hábito falta una palabra.' },
+            { sentence: 'Acababa de llegar al estudio hace un minuto, y ahora estoy listo.', ok: false, options: ['Acabo de llegar al estudio hace un minuto, y ahora estoy listo.', 'Acabé de llegar al estudio hace un minuto, y ahora estoy listo.', 'Acabaré de llegar al estudio hace un minuto, y ahora estoy listo.'], answer: 0, why: 'La acción es reciente y se cuenta desde el presente.' },
+            { sentence: 'Los oyentes no paran a escribir mensajes.', ok: false, options: ['Los oyentes no paran escribir mensajes.', 'Los oyentes no dejan escribir mensajes.', 'Los oyentes no paran de escribir mensajes.'], answer: 2, why: 'Revisa la preposición que acompaña a este verbo.' },
+          ] },
+        ] },
       ],
     },
     {

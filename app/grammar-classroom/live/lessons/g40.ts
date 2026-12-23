@@ -292,6 +292,38 @@ export const lesson: LiveLesson = {
             { prompt: 'El lápiz está en la mesa.', instruction: 'Cambia «el lápiz» a plural.', accept: ['Los lápices están en la mesa', 'Los lápices están sobre la mesa'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mezcla todo lo que sabes.', blocks: [
+          { kind: 'choice', title: 'La oficina de Laura', items: [
+            { prompt: 'En la caja hay dos ___.', options: ['lápizes', 'lápices', 'lápiz'], answer: 1, why: 'Hay dos: la z cambia antes de la terminación del plural.' },
+            { prompt: '___ actividad de la tarde es muy corta.', options: ['La', 'El', 'Los'], answer: 0, why: 'Las palabras que terminan en -dad son femeninas.' },
+            { prompt: 'Diego busca ___ mapa del metro.', options: ['la', 'las', 'el'], answer: 2, why: 'Es una excepción: termina en -a, pero es masculino.' },
+            { prompt: 'En la sala hay tres ___.', options: ['ordenadors', 'ordenadores', 'ordenador'], answer: 1, why: 'Termina en consonante: mira cómo se forma el plural.' },
+            { prompt: 'Laura compra ___ cuadernos para la reunión.', options: ['unas', 'un', 'unos'], answer: 2, why: 'El nombre es masculino y plural.' },
+            { prompt: '___ foto de mi equipo está en la mesa.', options: ['La', 'El', 'Los'], answer: 0, why: 'Es una excepción: termina en -o, pero es femenina.' },
+            { prompt: 'No tengo ___ reloj.', options: ['una', 'unas', 'un'], answer: 2, why: 'Es masculino y singular.' },
+            { prompt: 'Las ___ de la oficina no funcionan.', options: ['luzes', 'luces', 'luz'], answer: 1, why: 'Hay más de una: la z cambia.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Frases largas: mira bien cada parte.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: '___ (el) lápices están en la caja de Diego.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Los lápices están en la caja de Diego'] },
+            { prompt: 'Hay tres ___ (reunión) esta semana.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Hay tres reuniones esta semana'] },
+            { prompt: 'En la oficina hay ___ (un) mesas nuevas.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['En la oficina hay unas mesas nuevas'] },
+            { prompt: '___ (el) problema de la luz es pequeño.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El problema de la luz es pequeño'] },
+            { prompt: 'Necesito dos ___ (papel) y un bolígrafo para la nota.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Necesito dos papeles y un bolígrafo para la nota'] },
+            { prompt: '___ (el) manos de Laura están frías.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Las manos de Laura están frías'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'No todo está mal: piensa antes de corregir.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Los problemas de hoy son fáciles.', ok: true, why: '«Problema» es masculino, también en plural.' },
+            { sentence: 'La foto de Diego es muy bonita.', ok: true, why: '«Foto» es femenino.' },
+            { sentence: 'El canción es muy bonita.', ok: false, options: ['Los canción es muy bonita.', 'La canción es muy bonita.', 'Unos canción es muy bonita.'], answer: 1, why: 'Las palabras en -ción tienen otro género.' },
+            { sentence: 'Hay dos hotel cerca de la oficina.', ok: false, options: ['Hay dos hotels cerca de la oficina.', 'Hay dos hotelos cerca de la oficina.', 'Hay dos hoteles cerca de la oficina.'], answer: 2, why: 'Termina en consonante: mira el plural.' },
+            { sentence: 'Unos cajas están en la sala.', ok: false, options: ['Unas cajas están en la sala.', 'Una cajas están en la sala.', 'Un cajas están en la sala.'], answer: 0, why: 'El artículo tiene que concordar con el nombre.' },
+            { sentence: 'La mapa está en el escritorio.', ok: false, options: ['Las mapa está en el escritorio.', 'Una mapa está en el escritorio.', 'El mapa está en el escritorio.'], answer: 2, why: 'Es una palabra rebelde: no sigue la regla de la -a.' },
+          ] },
+        ] },
       ],
     },
     {

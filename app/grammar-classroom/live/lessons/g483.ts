@@ -243,6 +243,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Si sobra tiempo: tu alumno toma un párrafo de una noticia traducida (de una web o de su propio trabajo), cuenta las pasivas con ser y decide cuáles se quedan, cuáles pasan a activa y cuáles a se.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿De qué se habla y qué es nuevo?', blocks: [
+          { kind: 'choice', title: 'Elegir la construcción · Choosing the structure', items: [
+            { prompt: 'El nuevo quirófano es enorme. ___ con fondos europeos.', options: ['Construyó', 'Se construyeron', 'Fue construido'], answer: 2, why: 'El quirófano sigue siendo el tema y aún no hay agente expreso.', en: 'The new operating theatre is huge. It was built with European funds.' },
+            { prompt: 'En este hospital ___ a los pacientes por su nombre.', options: ['se llaman', 'se llama', 'son llamados'], answer: 1, why: 'Con una persona precedida de preposición, el verbo no concuerda.', en: 'At this hospital patients are called by their names.' },
+            { prompt: '___ que mañana habrá huelga de celadores, pero yo no lo he confirmado.', options: ['Se dicen', 'Es dicho', 'Dicen'], answer: 2, why: 'Tercera persona que deja fuera al hablante y no nombra a nadie.', en: 'They say there will be a porters’ strike tomorrow, but I haven’t confirmed it.' },
+            { prompt: 'En urgencias ___ muchas pruebas innecesarias.', options: ['se piden', 'se pide', 'son pedido'], answer: 0, why: 'El sustantivo, sin preposición, decide el número del verbo.', en: 'Many unnecessary tests are requested in A&E.' },
+            { prompt: '___ quien avisó al médico de guardia: la paciente estaba sola.', options: ['Fue avisado un vecino', 'Se avisó un vecino', 'Fue un vecino'], answer: 2, why: 'La novedad es la persona y la oración ya contiene el relativo.', en: 'It was a neighbour who alerted the duty doctor: the patient was alone.' },
+            { prompt: 'Las historias clínicas ___ en formato digital desde enero.', options: ['se guarda', 'se guardan', 'guardan a'], answer: 1, why: 'El sujeto pasivo es plural y el agente no interesa.', en: 'Medical records have been stored digitally since January.' },
+            { prompt: 'Cuando trabajas de noche, ___ sin darte cuenta de la hora.', options: ['se acaba', 'acabas', 'eres acabado'], answer: 1, why: 'El interlocutor se usa con valor general.', en: 'When you work nights, you end up losing track of time without noticing.' },
+            { prompt: 'La paciente del 12 pidió el alta. ___ la atendió esa misma tarde.', options: ['La jefa de planta', 'Fue atendida por la jefa de planta y', 'Por la jefa de planta se'], answer: 0, why: 'El pronombre del verbo ya recoge a la paciente como tema.', en: 'The patient in room 12 asked to be discharged. The ward chief saw her that afternoon.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Mira la concordancia y la preposición.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'En la planta de maternidad ___ (se: recibir, presente) a las familias de tres a cinco, y ___ (se: prohibir) las visitas en el quirófano.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['En la planta de maternidad se recibe a las familias de tres a cinco, y se prohíben las visitas en el quirófano'] },
+            { prompt: 'Ayer ___ (se: inaugurar) las nuevas salas, que ___ (financiar: pasiva con «ser») por la diputación.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Ayer se inauguraron las nuevas salas, que fueron financiadas por la diputación'] },
+            { prompt: '___ (3.ª plural impersonal: llamar) del laboratorio hace un rato y ___ (preguntar) por ti.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Llamaron del laboratorio hace un rato y preguntaron por ti', 'Han llamado del laboratorio hace un rato y han preguntado por ti', 'Hace un rato llamaron del laboratorio y preguntaron por ti'] },
+            { prompt: 'Cuando ___ (una: ser) nueva en el hospital, ___ (una: perderse) por los pasillos.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Cuando una es nueva en el hospital, se pierde por los pasillos'] },
+            { prompt: 'A los pacientes mayores ___ (se: atender) antes, y los análisis urgentes ___ (se: entregar) en una hora.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['A los pacientes mayores se les atiende antes, y los análisis urgentes se entregan en una hora', 'A los pacientes mayores se les atiende antes y los análisis urgentes se entregan en una hora', 'A los pacientes mayores se los atiende antes, y los análisis urgentes se entregan en una hora'] },
+            { prompt: 'El proyecto ___ (aprobar: pasiva con «ser», indefinido) en marzo y se espera que las obras ___ (empezar) en verano.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El proyecto fue aprobado en marzo y se espera que las obras empiecen en verano'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Vigila los calcos y la concordancia.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Se necesitan voluntarios para acompañar a los pacientes ingresados.', ok: true, why: 'Correcta: el sustantivo plural es el sujeto y concuerda con el verbo.' },
+            { sentence: 'Es esperado que la lista de espera baje en otoño.', ok: false, options: ['Se espera que la lista de espera baje en otoño.', 'Es esperada que la lista de espera baje en otoño.', 'Se esperan que la lista de espera baje en otoño.'], answer: 0, why: 'La pasiva perifrástica con una oración como sujeto suena a calco.' },
+            { sentence: 'Se buscan a dos celadores para el turno de noche.', ok: false, options: ['Son buscados a dos celadores para el turno de noche.', 'Se busca dos celadores a para el turno de noche.', 'Se busca a dos celadores para el turno de noche.'], answer: 2, why: 'Cuando el objeto es persona y lleva preposición, el verbo queda en singular.' },
+            { sentence: 'A nosotros nos informaron del cambio por correo.', ok: true, why: 'Correcta: tercera persona plural que no precisa quién informa.' },
+            { sentence: 'En el hospital se venden café y bocadillos hasta las diez, y también son vendidos periódicos.', ok: false, options: ['En el hospital se vende café y bocadillos hasta las diez, y también es vendido periódicos.', 'En el hospital se venden café y bocadillos hasta las diez, y también periódicos.', 'En el hospital son vendidos café y bocadillos hasta las diez, y también se vende periódicos.'], answer: 1, why: 'No conviene cambiar de construcción en mitad de una enumeración.' },
+            { sentence: 'Fue pedido a los familiares que apagaran el teléfono.', ok: false, options: ['Fueron pedidos los familiares que apagaran el teléfono.', 'Se pidieron a los familiares que apagaran el teléfono.', 'Se pidió a los familiares que apagaran el teléfono.'], answer: 2, why: 'Lo pedido es una oración entera, y eso descarta la pasiva con participio.' },
+          ] },
+        ] },
       ],
     },
     {

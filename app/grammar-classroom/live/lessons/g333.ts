@@ -244,6 +244,38 @@ export const lesson: LiveLesson = {
             { prompt: 'Rosa trabaja con Carmen y Pablo.', instruction: 'Cambia «Carmen y Pablo» por un pronombre. (with them)', accept: ['Rosa trabaja con ellos', 'Trabaja con ellos', 'Ella trabaja con ellos'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Qué preposición va delante?', blocks: [
+          { kind: 'choice', title: '¿Mí, ti, él o conmigo?', items: [
+            { prompt: 'Este paquete es para ___: lo pedí ayer.', options: ['yo', 'me', 'mí'], answer: 2, why: 'Después de «para», la primera persona cambia.' },
+            { prompt: 'Si vas al parque, voy ___.', options: ['con ti', 'contigo', 'con tú'], answer: 1, why: 'La preposición y la persona forman una palabra.' },
+            { prompt: '¿Quieres venir a cenar ___ esta noche?', options: ['con mí', 'con yo', 'conmigo'], answer: 2, why: 'La persona que habla, unida a la preposición.' },
+            { prompt: 'Mi hermana no está; hablamos de ___.', options: ['la', 'ella', 'le'], answer: 1, why: 'Después de una preposición va el pronombre de sujeto.' },
+            { prompt: 'Sin ___, la fiesta no es igual, Rubén.', options: ['tú', 'ti', 'te'], answer: 1, why: 'Después de «sin», la segunda persona cambia.' },
+            { prompt: 'El regalo de boda es de todos ___.', options: ['nos', 'nosotros', 'nuestros'], answer: 1, why: 'Forma del grupo después de una preposición.' },
+            { prompt: 'Mis abuelos viven cerca: comemos con ___ los domingos.', options: ['los', 'les', 'ellos'], answer: 2, why: 'Se refiere a dos personas y va después de la preposición.' },
+            { prompt: 'Señora Ortiz, ¿esta carta es para ___?', options: ['ti', 'usted', 'le'], answer: 1, why: 'Hablas con respeto a una persona.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Planes completos con los pronombres.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'El ramo es para ___. (mi madre: ella)', instruction: 'Escribe la frase completa.', accept: ['El ramo es para ella'] },
+            { prompt: '¿Vienes ___ al médico? (con + yo)', instruction: 'Escribe la pregunta completa.', accept: ['Vienes conmigo al médico'] },
+            { prompt: 'Hoy no puedo ir ___. (con + tú)', instruction: 'Escribe la frase completa.', accept: ['Hoy no puedo ir contigo'] },
+            { prompt: 'Las entradas son para ___ y para ___. (yo, tú)', instruction: 'Escribe la frase completa.', accept: ['Las entradas son para mí y para ti', 'Las entradas son para ti y para mí'] },
+            { prompt: 'Mis hijos quieren jugar ___, pero yo trabajo. (con + yo)', instruction: 'Escribe la frase completa.', accept: ['Mis hijos quieren jugar conmigo pero yo trabajo', 'Mis hijos quieren jugar conmigo pero trabajo'] },
+            { prompt: 'Sin ___ no empezamos: ustedes tienen las llaves. (ustedes)', instruction: 'Escribe la frase completa.', accept: ['Sin ustedes no empezamos ustedes tienen las llaves'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Algunas están bien. Mira la tilde y la forma.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: '¿Este café es para ti o para yo?', ok: false, options: ['¿Este café es para ti o para mí?', '¿Este café es para tú o para mí?', '¿Este café es para ti o para me?'], answer: 0, why: 'Después de «para» no se usa esa forma.' },
+            { sentence: 'Voy contigo a la estación.', ok: true, why: 'Correcta: con + tú forma una palabra.' },
+            { sentence: 'Lucas quiere trabajar con mí.', ok: false, options: ['Lucas quiere trabajar con yo.', 'Lucas quiere trabajar conmigo.', 'Lucas quiere trabajar con me.'], answer: 1, why: 'Las dos palabras forman una sola.' },
+            { sentence: 'No puedo vivir sin ellos.', ok: true, why: 'Correcta: preposición + pronombre.' },
+            { sentence: 'La tarta la hicieron para te.', ok: false, options: ['La tarta la hicieron para tú.', 'La tarta la hicieron para contigo.', 'La tarta la hicieron para ti.'], answer: 2, why: 'Después de la preposición va otra forma de segunda persona.' },
+            { sentence: 'El profesor habla mucho de con ella.', ok: false, options: ['El profesor habla mucho de ella.', 'El profesor habla mucho de la ella.', 'El profesor habla mucho ella de con.'], answer: 0, why: 'Sobra una preposición: solo hace falta una.' },
+          ] },
+        ] },
       ],
     },
     {

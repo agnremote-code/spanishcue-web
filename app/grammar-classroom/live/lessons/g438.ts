@@ -257,6 +257,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno cuenta algo que no le sale por más que lo intenta y algo que hace siempre, por muy ocupado que esté.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Hecho, posibilidad o intensidad?', blocks: [
+          { kind: 'choice', title: 'Conceder sin ceder', items: [
+            { prompt: 'Por ___ que Rubén repita los números, su madre no cambia de idea.', options: ['muy', 'más', 'muchas'], answer: 1, why: 'Acompaña directamente a una acción, sin nombre ni adjetivo detrás.' },
+            { prompt: 'A pesar de que ayer ___ todo el día, vendimos más pan que nunca.', options: ['llueva', 'llovió', 'lloviera'], answer: 1, why: 'Es un hecho pasado que se afirma.' },
+            { prompt: 'Por muy tarde que ___ mañana, el horno estará encendido.', options: ['llegues', 'llegas', 'llegarás'], answer: 0, why: 'Hablamos de una circunstancia futura con intensidad.' },
+            { prompt: 'Por ___ harina que compre, en diciembre siempre me falta.', options: ['mucho', 'muy', 'mucha'], answer: 2, why: 'Debe concordar con el nombre que viene después.' },
+            { prompt: '___ sabiendo que perdía dinero, el abuelo seguía regalando magdalenas.', options: ['Aun', 'Por muy', 'Si bien'], answer: 0, why: 'Va delante de un gerundio con valor concesivo.' },
+            { prompt: 'Aun cuando la cadena nos ___ un sueldo fijo, no sé si aceptaría.', options: ['garantiza', 'garantizaría', 'garantizara'], answer: 2, why: 'Equivale a «incluso si» con una hipótesis poco probable.' },
+            { prompt: 'Lola firmará el pedido ___ a que la contable tiene dudas.', options: ['por', 'pese', 'aun'], answer: 1, why: 'Es la variante culta de «a pesar de».' },
+            { prompt: 'Nuestro pan es más caro, ___ nadie se queja porque dura tres días.', options: ['por más que', 'por muy', 'si bien'], answer: 2, why: 'En posición final, presenta un hecho que matiza lo anterior.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Mira el modo y la palabra que intensifica.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Por mucho que el comprador ___ (insistir), Lola no piensa vender.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Por mucho que el comprador insista, Lola no piensa vender.'] },
+            { prompt: 'Por muy cansados que ___ (estar, nosotros), mañana abriremos a las seis.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Por muy cansados que estemos, mañana abriremos a las seis.', 'Por muy cansados que estemos, mañana nosotros abriremos a las seis.'] },
+            { prompt: 'A pesar de que mi padre ya no ___ (trabajar) aquí, los clientes todavía preguntan por él.', instruction: 'Es un hecho: usa indicativo.', accept: ['A pesar de que mi padre ya no trabaja aquí, los clientes todavía preguntan por él.'] },
+            { prompt: 'Por más veces que lo ___ (yo, intentar), el croissant no me sale como a mi madre.', instruction: 'Es un hecho repetido: usa indicativo.', accept: ['Por más veces que lo intento, el croissant no me sale como a mi madre.', 'Por más veces que lo intente, el croissant no me sale como a mi madre.'] },
+            { prompt: 'Si bien la oferta ___ (ser) generosa, las condiciones ___ (parecer) poco claras.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si bien la oferta es generosa, las condiciones parecen poco claras.', 'Si bien la oferta era generosa, las condiciones parecían poco claras.'] },
+            { prompt: 'Por muchos descuentos que ___ (ofrecer) la cafetería de enfrente, nuestros clientes no ___ (irse, futuro).', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Por muchos descuentos que ofrezca la cafetería de enfrente, nuestros clientes no se irán.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Modo y forma del conector.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Por poco que ganemos, seguiremos abriendo los domingos.', ok: true, why: 'Correcto: concesiva intensiva con subjuntivo.' },
+            { sentence: 'Por muy buenas ofertas que hacen mañana, diremos que no.', ok: false, options: ['Por muy buenas ofertas que hagan mañana, diremos que no.', 'Por muy buenas ofertas que harán mañana, diremos que no.', 'Por muy buenas ofertas que hacían mañana, diremos que no.'], answer: 0, why: 'Es una circunstancia futura e hipotética.' },
+            { sentence: 'Por mucho harina que usemos, el precio no sube.', ok: false, options: ['Por muy harina que usemos, el precio no sube.', 'Por muchas harina que usemos, el precio no sube.', 'Por mucha harina que usemos, el precio no sube.'], answer: 2, why: 'La palabra que intensifica concuerda con el nombre.' },
+            { sentence: 'A pesar de que estaba enferma, Lola bajó a amasar.', ok: true, why: 'Correcto: hecho pasado con indicativo.' },
+            { sentence: 'Aun sé que es arriesgado, voy a rechazar la oferta.', ok: false, options: ['Aun sabiendo que es arriesgado, voy a rechazar la oferta.', 'Aun que sé que es arriesgado, voy a rechazar la oferta.', 'Aun saber que es arriesgado, voy a rechazar la oferta.'], answer: 0, why: 'Este conector corto necesita una forma no personal detrás.' },
+            { sentence: 'A pesar de la masa necesita horas, la preparamos cada noche.', ok: false, options: ['A pesar que la masa necesita horas, la preparamos cada noche.', 'A pesar de que la masa necesita horas, la preparamos cada noche.', 'A pesar la masa necesita horas, la preparamos cada noche.'], answer: 1, why: 'Cuando sigue un verbo conjugado, a la locución le falta una palabra.' },
+          ] },
+        ] },
       ],
     },
     {

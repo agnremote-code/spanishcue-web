@@ -277,6 +277,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno elige uno de los tres proyectos y lo defiende en tres frases: una opinión con «creo que», una opinión negada sobre otro proyecto con «no creo que» y una propuesta con «propongo que».' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Afirmas, niegas o propones?', blocks: [
+          { kind: 'choice', title: 'Opinar, razonar y proponer', items: [
+            { prompt: 'Marta: «Me parece que las tres ideas ___ sentido».', options: ['tengan', 'tener', 'tienen'], answer: 2, why: 'Es una opinión afirmativa.' },
+            { prompt: 'Diego: «No creo que los mayores ___ solos con el ordenador».', options: ['puedan', 'pueden', 'podrán'], answer: 0, why: 'La opinión está negada.' },
+            { prompt: 'Rubén: «Sugiero que ___ abrir un sábado al mes para probar».', options: ['intentamos', 'intentaremos', 'intentemos'], answer: 2, why: 'Es una propuesta dirigida al grupo.' },
+            { prompt: 'Carmen: «La sala infantil es pequeña; ___, las estanterías están rotas».', options: ['en cambio', 'además', 'sino'], answer: 1, why: 'Se suma otro argumento en la misma dirección.' },
+            { prompt: 'Marta: «Es mejor ___ hoy las ideas y votar el viernes».', options: ['que escuchamos', 'escuchemos', 'escuchar'], answer: 2, why: 'Es una valoración general, sin sujeto concreto.' },
+            { prompt: 'Héctor: «___ el dinero es poco, habrá que elegir bien».', options: ['Como', 'Así que', 'Aunque'], answer: 0, why: 'La razón va al principio de la frase.' },
+            { prompt: 'Carmen: «Es verdad que abrir los sábados ayuda, ___ cuesta personal».', options: ['sino', 'pero', 'así que'], answer: 1, why: 'Primero se concede y después se objeta.' },
+            { prompt: 'Diego: «Si el taller ___ bien, lo repetiremos en primavera».', options: ['funcionará', 'funciona', 'funcione'], answer: 1, why: 'Condición real de futuro.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Elige el modo por lo que haces al hablar.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'No me parece que abrir más horas ___ (resolver) el problema de espacio.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No me parece que abrir más horas resuelva el problema de espacio.'] },
+            { prompt: 'Propongo que ___ (nosotros, preguntar) a los usuarios antes de gastar el dinero.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Propongo que preguntemos a los usuarios antes de gastar el dinero.'] },
+            { prompt: 'Es importante que la directora ___ (explicar) el resultado y que todos lo ___ (aceptar).', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Es importante que la directora explique el resultado y que todos lo acepten.'] },
+            { prompt: 'Yo ___ (elegir, condicional) la sala infantil porque ___ (haber) muchas familias en el barrio.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Yo elegiría la sala infantil porque hay muchas familias en el barrio.', 'Yo elegiría la sala infantil porque hay muchas familias en el barrio'] },
+            { prompt: 'Creo que el taller ___ (ser) útil, aunque ___ (costar) más que las otras opciones.', instruction: 'Los dos verbos en presente.', accept: ['Creo que el taller es útil, aunque cuesta más que las otras opciones.'] },
+            { prompt: 'Si no ___ (nosotros, decidir) esta semana, ___ (perder) la ayuda del ayuntamiento.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si no decidimos esta semana, perderemos la ayuda del ayuntamiento.', 'Si no decidimos esta semana, vamos a perder la ayuda del ayuntamiento.', 'Si no decidimos esta semana, perdemos la ayuda del ayuntamiento.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Modo y conector.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Está claro que necesitamos más voluntarios.', ok: true, why: 'Correcto: se afirma algo y va en indicativo.' },
+            { sentence: 'No creo que Carmen está de acuerdo con nosotros.', ok: false, options: ['No creo que Carmen esté de acuerdo con nosotros.', 'No creo que Carmen estará de acuerdo con nosotros.', 'No creo Carmen esté de acuerdo con nosotros.'], answer: 0, why: 'La duda o negación de una opinión cambia el modo.' },
+            { sentence: 'Me parece que el presupuesto sea suficiente para los ordenadores.', ok: false, options: ['Me parece que el presupuesto ser suficiente para los ordenadores.', 'Me parece de que el presupuesto sea suficiente para los ordenadores.', 'Me parece que el presupuesto es suficiente para los ordenadores.'], answer: 2, why: 'Fíjate: nadie niega nada en esta opinión.' },
+            { sentence: 'Te entiendo, pero yo lo veo de otra manera.', ok: true, why: 'Correcto: fórmula para discrepar con educación.' },
+            { sentence: 'Es necesario que escuchar a los niños.', ok: false, options: ['Es necesario escuchar a los niños.', 'Es necesario que escuchamos a los niños.', 'Es necesario de escuchar a los niños.'], answer: 0, why: 'Sin un sujeto concreto, sobra una palabra.' },
+            { sentence: 'No queremos cerrar la biblioteca antes, pero abrirla más.', ok: false, options: ['No queremos cerrar la biblioteca antes, además abrirla más.', 'No queremos cerrar la biblioteca antes, sino abrirla más.', 'No queremos cerrar la biblioteca antes, sino que abrirla más.'], answer: 1, why: 'La segunda idea corrige la primera y lleva infinitivo.' },
+          ] },
+        ] },
       ],
     },
     {

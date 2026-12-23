@@ -270,6 +270,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno da tres instrucciones para un acto que conoce (una boda, una mudanza, un examen) con «en caso de», «de + infinitivo» y un gerundio, y dice una frase en la que prefiere mantener «si».' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Busca quién hace la acción y cuándo.', blocks: [
+          { kind: 'choice', title: 'Condiciones sin «si» · Conditions without “si”', items: [
+            { prompt: 'De ___ así de rápido las inscripciones, habrá que cerrar el plazo el viernes.', options: ['siguiendo', 'siga', 'seguir'], answer: 2, why: 'Detrás de esa preposición va una forma verbal que no cambia.', en: 'If registrations carry on this fast, we’ll have to close them on Friday.' },
+            { prompt: 'De haber ___ a tiempo los programas, ahora no estaríamos fotocopiando.', options: ['llegar', 'llegado', 'llegando'], answer: 1, why: 'El auxiliar necesita detrás una forma concreta del verbo.', en: 'If the programmes had arrived in time, we wouldn’t be photocopying now.' },
+            { prompt: '___ por la escalera de atrás, se llega antes al salón de actos.', options: ['De subido', 'Al subirán', 'Subiendo'], answer: 2, why: 'Expresa el modo o la condición con una sola forma del verbo.', en: 'If you go up the back stairs, you get to the main hall sooner.' },
+            { prompt: 'En caso de ___ la acreditación, pida otra en la recepción.', options: ['perder', 'pierda', 'perdido'], answer: 0, why: 'Detrás de la locución, sin «que», no va un verbo conjugado.', en: 'If you lose your badge, ask for another at reception.' },
+            { prompt: 'De ___ usted antes de las diez, podrá asistir a la inauguración.', options: ['llega', 'llegara', 'llegar'], answer: 2, why: 'El sujeto va detrás y el verbo no se conjuga.', en: 'If you arrive before ten, you can attend the opening.' },
+            { prompt: 'Sin ___ Carmen, no se habría conseguido la sala grande.', options: ['insista', 'insistir', 'insistiera'], answer: 1, why: 'La preposición no puede llevar detrás un verbo conjugado si no hay «que».', en: 'Without Carmen insisting, we wouldn’t have got the big room.' },
+            { prompt: 'De habérnoslo ___ la semana pasada, habríamos contratado intérpretes.', options: ['decir', 'dicho', 'diciendo'], answer: 1, why: 'Va con «haber», aunque lleve pronombres pegados.', en: 'If they had told us last week, we’d have hired interpreters.' },
+            { prompt: 'De no ___ por el retraso del autobús, la mesa habría empezado a las nueve.', options: ['ser', 'sería', 'fuera'], answer: 0, why: 'Fórmula fija: la preposición y la negación van seguidas de la forma base.', en: 'If it weren’t for the bus delay, the panel would have started at nine.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Reconoce la condición y ponla en su forma.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'De ___ (saber, yo) que venía tanta gente, habría pedido más sillas. (con «haber»)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['De haber sabido que venía tanta gente, habría pedido más sillas', 'De haber yo sabido que venía tanta gente, habría pedido más sillas'] },
+            { prompt: 'De ___ (confirmar, ellos) su asistencia antes del lunes, les reservaremos asiento en primera fila.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['De confirmar su asistencia antes del lunes, les reservaremos asiento en primera fila', 'De confirmar ellos su asistencia antes del lunes, les reservaremos asiento en primera fila'] },
+            { prompt: '___ (mirar, tú: gerundio) el plano de la entrada, encontrarás la sala sin preguntar a nadie.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Mirando el plano de la entrada, encontrarás la sala sin preguntar a nadie'] },
+            { prompt: 'En caso de que Raúl no ___ (poder) venir, Nuria se ocupará de recibir a los ponentes.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['En caso de que Raúl no pueda venir, Nuria se ocupará de recibir a los ponentes'] },
+            { prompt: 'De ___ (haber, impersonal) traducción simultánea, habríamos tenido el doble de público extranjero. (pasado)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['De haber habido traducción simultánea, habríamos tenido el doble de público extranjero'] },
+            { prompt: 'Sin ___ (firmar) antes la hoja de voluntarios, Gabriel no podrá recoger su camiseta.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Sin firmar antes la hoja de voluntarios, Gabriel no podrá recoger su camiseta', 'Sin haber firmado antes la hoja de voluntarios, Gabriel no podrá recoger su camiseta'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Fíjate en el orden y en la preposición.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'De habérmelo pedido ayer, te habría traducido el resumen.', ok: true, why: 'Correcta: los pronombres van unidos al infinitivo «haber».' },
+            { sentence: 'De lloviendo mañana, la feria del libro se hará en el claustro.', ok: false, options: ['De llover mañana, la feria del libro se hará en el claustro.', 'De llueve mañana, la feria del libro se hará en el claustro.', 'Si lloviendo mañana, la feria del libro se hará en el claustro.'], answer: 0, why: 'Tras esa preposición, la condición no admite gerundio ni verbo conjugado.' },
+            { sentence: 'De Raúl haber avisado, habríamos cambiado el horario.', ok: false, options: ['De Raúl hubiera avisado, habríamos cambiado el horario.', 'De que Raúl habría avisado, habríamos cambiado el horario.', 'De haber avisado Raúl, habríamos cambiado el horario.'], answer: 2, why: 'Con sujeto expreso, fíjate en su posición respecto al verbo.' },
+            { sentence: 'Teniendo la acreditación, usted puede entrar en todas las salas.', ok: true, why: 'Correcta: el gerundio expresa la condición y comparte sujeto con el verbo principal.' },
+            { sentence: 'En caso de tienen dudas, consulten a los voluntarios de chaleco verde.', ok: false, options: ['En caso tener dudas, consulten a los voluntarios de chaleco verde.', 'En caso de tener dudas, consulten a los voluntarios de chaleco verde.', 'En caso de que tener dudas, consulten a los voluntarios de chaleco verde.'], answer: 1, why: 'La locución sin «que» lleva detrás la forma base del verbo.' },
+            { sentence: 'De no haber recibido el correo, avísenos cuanto antes, o habríamos tenido problemas.', ok: false, options: ['De no recibido el correo, avísenos cuanto antes, o tendremos problemas.', 'De no habiendo recibido el correo, avísenos cuanto antes, o tendremos problemas.', 'De no haber recibido el correo, avísenos cuanto antes, o tendremos problemas.'], answer: 2, why: 'Es una instrucción formal: la segunda parte mira al futuro.' },
+          ] },
+        ] },
       ],
     },
     {

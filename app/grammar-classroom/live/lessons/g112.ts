@@ -266,6 +266,38 @@ export const lesson: LiveLesson = {
             { prompt: 'Las personas del equipo están contentas.', instruction: 'Empieza con «La gente del equipo…».', accept: ['La gente del equipo está contenta'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mira el nombre: el participio y el adjetivo van como él.', blocks: [
+          { kind: 'choice', title: 'Estados, grupos y comparaciones en la vida diaria', items: [
+            { prompt: 'Volvimos tarde y encontramos la farmacia ___.', options: ['cerrado', 'cerrar', 'cerrada'], answer: 2, why: 'Describe cómo estaba el local: mira su género.' },
+            { prompt: 'Mi familia ___ muy unida.', options: ['están', 'está', 'estamos'], answer: 1, why: 'El nombre habla de varias personas, pero gramaticalmente es uno.' },
+            { prompt: 'El tren es más rápido ___ el autobús.', options: ['que', 'como', 'de'], answer: 0, why: 'La frase empieza con «más».' },
+            { prompt: 'Este sofá es tan cómodo ___ tu cama.', options: ['que', 'de', 'como'], answer: 2, why: 'La comparación empieza con «tan»: es de igualdad.' },
+            { prompt: 'El examen ya está ___.', options: ['hecho', 'hacido', 'hecha'], answer: 0, why: 'El verbo «hacer» tiene un participio irregular y «examen» es masculino.' },
+            { prompt: 'Los billetes ya están ___ en el móvil.', options: ['guardado', 'guardados', 'guardadas'], answer: 1, why: 'El nombre es «billetes»: masculino plural.' },
+            { prompt: 'Con la conexión nueva, el internet de casa es ___ que antes.', options: ['mejor', 'más mejor', 'más bueno'], answer: 0, why: 'Para la calidad hay una sola palabra comparativa.' },
+            { prompt: 'Las dos habitaciones son ___ de luminosas.', options: ['tan', 'más', 'igual'], answer: 2, why: 'Fíjate en la palabra «de» que va después.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase completa. Cuidado con los participios irregulares.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'La taza está ___ y las copas también están ___. (romper)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La taza está rota y las copas también están rotas'] },
+            { prompt: 'La gente del gimnasio ___ muy simpática y ___ preparada para ayudar. (ser, estar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La gente del gimnasio es muy simpática y está preparada para ayudar'] },
+            { prompt: 'Aunque las tiendas están ___, el mercado sigue ___. (abrir, abrir)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Aunque las tiendas están abiertas, el mercado sigue abierto'] },
+            { prompt: 'Mi piso nuevo es ___ grande ___ el anterior, pero es más tranquilo. (menos… que)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Mi piso nuevo es menos grande que el anterior, pero es más tranquilo'] },
+            { prompt: 'Las recetas de mi abuela están ___ a mano y son ___ buenas como las del restaurante. (escribir, tan)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Las recetas de mi abuela están escritas a mano y son tan buenas como las del restaurante'] },
+            { prompt: 'El equipo ___ muy ___ porque el proyecto está ___. (estar, contento, terminar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El equipo está muy contento porque el proyecto está terminado'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Revisa concordancia, participios y comparaciones.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'La puerta del garaje está abierta.', ok: true, why: 'Correcta: «abrir» tiene un participio irregular y concuerda con «puerta».' },
+            { sentence: 'Las facturas ya están pagados.', ok: false, options: ['Las facturas ya están pagada.', 'Las facturas ya está pagados.', 'Las facturas ya están pagadas.'], answer: 2, why: 'El participio tiene que ir como «facturas».' },
+            { sentence: 'La gente de la oficina quieren un horario flexible.', ok: false, options: ['La gente de la oficina quiere un horario flexible.', 'La gente de la oficina queremos un horario flexible.', 'La gente de la oficina queréis un horario flexible.'], answer: 0, why: 'El sujeto es un nombre colectivo singular.' },
+            { sentence: 'Hoy el café está tan caliente como ayer.', ok: true, why: 'Correcta: comparación de igualdad con «tan… como».' },
+            { sentence: 'Los muebles del salón están hacidos de madera.', ok: false, options: ['Los muebles del salón están hecho de madera.', 'Los muebles del salón están hechos de madera.', 'Los muebles del salón están hacido de madera.'], answer: 1, why: 'El participio de este verbo es irregular.' },
+            { sentence: 'Este mapa es más útil como la aplicación.', ok: false, options: ['Este mapa es más útil que la aplicación.', 'Este mapa es más útil de la aplicación.', 'Este mapa es útil más como la aplicación.'], answer: 0, why: 'Con «más» la segunda parte se introduce con otra palabra.' },
+          ] },
+        ] },
       ],
     },
     {

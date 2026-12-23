@@ -263,6 +263,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno cuenta un proyecto suyo con cuatro frases: cuánto tiempo lleva con él, cómo va avanzando, qué problema viene arrastrando y cómo acabó una parte.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Antes de elegir, decide: tiempo, avance, rumor o cambio de fase.', blocks: [
+          { kind: 'choice', title: 'Cómo avanza la acción', items: [
+            { prompt: 'Antes de mudarse, Marina ___ diez años trabajando en una agencia de viajes.', options: ['llevaba', 'llevó', 'ha llevado'], answer: 0, why: 'Es una duración hasta un punto del pasado, sin cerrar la mirada.' },
+            { prompt: 'Ya están los invitados: ___ sirviendo el café mientras saco las tostadas.', options: ['vente', 've', 'anda a'], answer: 1, why: 'Es una orden para empezar poco a poco una tarea.' },
+            { prompt: 'Últimamente los turistas ___ preguntando por casas con chimenea; lo noto en cada correo desde el otoño.', options: ['vienen', 'vienen a', 'acaban de'], answer: 0, why: 'Proceso repetido desde un punto del pasado hasta hoy.' },
+            { prompt: 'El carpintero ___ buscando madera vieja por todos los pueblos.', options: ['anda a', 'lleva a', 'anda'], answer: 2, why: 'La búsqueda se hace aquí y allá, sin plazo.' },
+            { prompt: 'Llevamos dos inviernos ___ encender la caldera vieja.', options: ['no', 'sin', 'por no'], answer: 1, why: 'El tiempo pasa y la acción no se hace.' },
+            { prompt: 'Cuando vio la primera reserva, Daniel se ___ a llorar de alegría.', options: ['rompió', 'echó', 'acabó'], answer: 1, why: 'Es un arranque repentino, con pronombre delante.' },
+            { prompt: 'Discutimos el color de las puertas y ___ pintándolas de azul.', options: ['terminamos', 'dejamos de', 'volvimos a'], answer: 0, why: 'Se cuenta el desenlace de un proceso.' },
+            { prompt: 'Las obras del camino ___ avanzando poco a poco; cada semana hay un tramo nuevo.', options: ['están a', 'llevan a', 'van'], answer: 2, why: 'El progreso es gradual y no hay ninguna medida de tiempo acumulado.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase completa con el verbo en la forma que corresponda.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'El año que viene, por estas fechas, ___ (llevar, nosotros) un año alojando viajeros.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El año que viene, por estas fechas, llevaremos un año alojando viajeros.'] },
+            { prompt: 'Aunque ya es medianoche, Marina ___ (seguir) contestando los correos de los primeros huéspedes.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Aunque ya es medianoche, Marina sigue contestando los correos de los primeros huéspedes.'] },
+            { prompt: 'Desde que se jubiló, doña Remedios ___ (andar) contando historias de la casa por la plaza.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Desde que se jubiló, doña Remedios anda contando historias de la casa por la plaza.'] },
+            { prompt: 'El banco nos ___ (venir + avisar, presente) desde hace meses de que el presupuesto se ha quedado corto.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El banco nos viene avisando desde hace meses de que el presupuesto se ha quedado corto.'] },
+            { prompt: 'Estuvimos a punto de ___ (vender) la casa cuando supimos cuánto costaba el tejado.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Estuvimos a punto de vender la casa cuando supimos cuánto costaba el tejado.'] },
+            { prompt: 'Si no encuentran otro albañil, ___ (terminar + hacer, ellos, futuro) la reforma con sus propias manos.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si no encuentran otro albañil, terminarán haciendo la reforma con sus propias manos.', 'Si no encuentran otro albañil, ellos terminarán haciendo la reforma con sus propias manos.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Revisa la forma que sigue a cada verbo y el tiempo en que va.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Ve haciendo la lista de la compra mientras yo aparco.', ok: true, why: 'Correcta: la orden invita a empezar poco a poco.' },
+            { sentence: 'Llevo tres horas a lijar las ventanas y no siento los brazos.', ok: false, options: ['Llevo tres horas de lijar las ventanas y no siento los brazos.', 'Llevo tres horas lijando las ventanas y no siento los brazos.', 'Llevo a lijar tres horas las ventanas y no siento los brazos.'], answer: 1, why: 'Tras la cantidad de tiempo va una forma no personal sin preposición.' },
+            { sentence: 'La gente del pueblo anda diciendo que habrá una piscina.', ok: true, why: 'Correcta: es un rumor que circula aquí y allá.' },
+            { sentence: 'La semana pasada llevamos cinco días durmiendo en el salón.', ok: false, options: ['La semana pasada hemos llevado cinco días durmiendo en el salón.', 'La semana pasada llevaremos cinco días durmiendo en el salón.', 'La semana pasada estuvimos cinco días durmiendo en el salón.'], answer: 2, why: 'Es un periodo ya cerrado y ese verbo no lo admite así.' },
+            { sentence: 'El perro del vecino rompió de ladrar a las tres de la mañana.', ok: false, options: ['El perro del vecino rompió con ladrar a las tres de la mañana.', 'El perro del vecino rompió a ladrar a las tres de la mañana.', 'El perro del vecino rompió ladrando a las tres de la mañana.'], answer: 1, why: 'El inicio brusco lleva otra preposición.' },
+            { sentence: 'La factura de la luz va a subiendo cada mes.', ok: false, options: ['La factura de la luz va subiendo cada mes.', 'La factura de la luz va a subido cada mes.', 'La factura de la luz va de subiendo cada mes.'], answer: 0, why: 'Sobra una palabra entre el verbo auxiliar y el gerundio.' },
+          ] },
+        ] },
       ],
     },
     {

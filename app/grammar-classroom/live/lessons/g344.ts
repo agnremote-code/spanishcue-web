@@ -238,6 +238,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno mira la habitación donde están y dice tres frases: qué hay, dónde está una cosa y cómo es la habitación.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mira la palabra antes del nombre.', blocks: [
+          { kind: 'choice', title: '¿Hay, está, es o una pregunta?', items: [
+            { prompt: 'Al lado de la cama ___ una mesita con un reloj.', options: ['está', 'hay', 'es'], answer: 1, why: 'Se presenta una cosa nueva, con «una».' },
+            { prompt: 'El gimnasio del edificio ___ en el sótano.', options: ['hay', 'es', 'está'], answer: 2, why: 'Es una cosa concreta y se dice su lugar.' },
+            { prompt: 'Las paredes del comedor ___ blancas.', options: ['son', 'hay', 'es'], answer: 0, why: 'Se describe una característica de las paredes, en plural.' },
+            { prompt: '¿___ es la llave del garaje? — Es de Carmen.', options: ['Dónde', 'De quién', 'Cuántas'], answer: 1, why: 'La respuesta es la persona propietaria.' },
+            { prompt: 'En la cocina ___ tres vasos limpios.', options: ['están', 'son', 'hay'], answer: 2, why: 'Con un número, se presenta una cantidad.' },
+            { prompt: '___ botas de la entrada son de mi hermano.', options: ['Este', 'Estas', 'Esta'], answer: 1, why: 'Botas es femenino plural.' },
+            { prompt: 'La ventana del pasillo ___ abierta; hace frío.', options: ['es', 'hay', 'está'], answer: 2, why: 'Es su estado ahora.' },
+            { prompt: '¿___ sillas hay en el balcón?', options: ['Cuántos', 'Cuántas', 'Cuánto'], answer: 1, why: 'La palabra concuerda con «sillas».' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase completa con la palabra justa.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'En mi barrio ___ un parque muy bonito y ___ cerca de mi casa. (hay, estar)', instruction: 'Escribe la frase completa.', accept: ['En mi barrio hay un parque muy bonito y está cerca de mi casa'] },
+            { prompt: 'Las llaves de Daniel ___ en la mesa del salón, no en la cocina. (estar)', instruction: 'Escribe la frase completa.', accept: ['Las llaves de Daniel están en la mesa del salón, no en la cocina'] },
+            { prompt: 'Mi apartamento ___ pequeño, pero ___ dos balcones. (ser, hay)', instruction: 'Escribe la frase completa.', accept: ['Mi apartamento es pequeño, pero hay dos balcones'] },
+            { prompt: '¿___ la farmacia más cercana? (pregunta de lugar)', instruction: 'Escribe la pregunta completa.', accept: ['¿Dónde está la farmacia más cercana?'] },
+            { prompt: '¿___ la mochila azul que está en la silla? (propietario)', instruction: 'Escribe la pregunta completa con «de quién».', accept: ['¿De quién es la mochila azul que está en la silla?'] },
+            { prompt: 'Daniel, ___ gata está en ___ habitación, debajo de la cama. (la gata de Carmen: mi; habitación de Daniel: tu)', instruction: 'Escribe la frase completa con los dos posesivos.', accept: ['Daniel, mi gata está en tu habitación, debajo de la cama'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Revisa «hay», «estar», «ser» y el número.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'En el salón está un sillón rojo.', ok: false, options: ['En el salón es un sillón rojo.', 'En el salón hay un sillón rojo.', 'En el salón son un sillón rojo.'], answer: 1, why: 'Se presenta una cosa nueva con «un».' },
+            { sentence: 'La cocina es grande y está al lado del comedor.', ok: true, why: 'Correcta: «ser» para cómo es y «estar» para dónde.' },
+            { sentence: '¿Dónde hay mi paraguas?', ok: false, options: ['¿Dónde es mi paraguas?', '¿Dónde está mi paraguas?', '¿Dónde son mi paraguas?'], answer: 1, why: 'El paraguas es tuyo y concreto: pide el verbo de lugar.' },
+            { sentence: 'Hay cinco cojines; están en el sofá grande.', ok: true, why: 'Correcta: primero la cantidad y después el lugar de una cosa ya conocida.' },
+            { sentence: 'Las ventanas del dormitorio está cerradas.', ok: false, options: ['Las ventanas del dormitorio son cerradas.', 'Las ventanas del dormitorio están cerradas.', 'Las ventanas del dormitorio hay cerradas.'], answer: 1, why: 'El sujeto es plural y habla de un estado.' },
+            { sentence: '¿Cuántos habitaciones hay en tu casa?', ok: false, options: ['¿Cuánto habitaciones hay en tu casa?', '¿Cuántas habitaciones hay en tu casa?', '¿Cuánta habitaciones hay en tu casa?'], answer: 1, why: 'La pregunta concuerda con el género y el número del nombre.' },
+          ] },
+        ] },
       ],
     },
     {

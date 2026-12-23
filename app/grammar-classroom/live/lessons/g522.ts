@@ -269,6 +269,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno elige un mensaje real que haya enviado esta semana y lo reescribe para un destinatario con más distancia o más poder.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Piensa en quién recibe el mensaje.', blocks: [
+          { kind: 'choice', title: 'La dosis según la relación', items: [
+            { prompt: 'Valeria, a la clienta: «Quería comentarle que quizá ___ adelantar el café del segundo día».', options: ['convenga de', 'convendría', 'conviniera'], answer: 1, why: 'La sugerencia se rebaja con el tiempo que presenta una posibilidad en la oración principal.' },
+            { prompt: 'Héctor pide cobrar más. Respuesta que rechaza sin romper: «Le agradezco el detalle, pero ___».', options: ['eso no lo pago y punto', 'usted sabrá lo que hace', 'no nos es posible asumir ese cargo; ¿podríamos repartirlo?'], answer: 2, why: 'Falta una negativa suavizada que vaya seguida de una salida para la otra parte.' },
+            { prompt: 'Rodrigo quiere criticar un informe sin señalar a nadie: «___ revisar las cifras de asistencia».', options: ['Habría que', 'Tienes que', 'Debiste'], answer: 0, why: 'La forma impersonal no nombra al responsable.' },
+            { prompt: '«¿Te importaría que ___ la reunión a las cinco?»', options: ['pasamos', 'pasáramos', 'pasaremos'], answer: 1, why: 'Después de «importar que» en condicional se necesita el modo y el tiempo correspondientes.' },
+            { prompt: 'Paloma insiste en servir más comida: «¡Anda, un poquito más, que no has comido nada!». Es una cortesía ___.', options: ['que amenaza con ironía', 'de distancia', 'que valora al invitado con insistencia'], answer: 2, why: 'En muchos contextos de confianza, ofrecer varias veces es una muestra de atención.' },
+            { prompt: 'Para disentir de la doctora: «Tiene usted razón en que la sala es cómoda, ___ queda lejos del comedor».', options: ['pero', 'sino', 'sino que'], answer: 0, why: 'Se concede primero y después se contrapone, sin corregir ni negar nada.' },
+            { prompt: 'Héctor, amigo de años, escribe de repente: «Estimada señora Ochoa: quedo a su entera disposición». Probablemente busca ___.', options: ['acercarse más', 'marcar distancia o enfado', 'felicitarla'], answer: 1, why: 'Un aumento brusco de formalidad en una relación de confianza tiene un efecto contrario al habitual.' },
+            { prompt: '«A lo mejor yo no lo ___ bien: el montaje empieza el viernes.»', options: ['explicara', 'explicaría', 'expliqué'], answer: 2, why: 'Se asume la responsabilidad de algo ya ocurrido, con indicativo.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Cortesía con razones.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Si no es molestia, ¿___ (usted, poder, condicional) confirmarnos el número de comensales antes del jueves?', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si no es molestia, ¿podría confirmarnos el número de comensales antes del jueves?', 'Si no es molestia, ¿podría usted confirmarnos el número de comensales antes del jueves?', 'Si no es molestia, ¿nos podría confirmar el número de comensales antes del jueves?'] },
+            { prompt: 'Quería pedirte que ___ (tú, revisar, imperfecto de subjuntivo) el programa antes de que lo ___ (ver) la doctora.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Quería pedirte que revisaras el programa antes de que lo viera la doctora', 'Quería pedirte que revisases el programa antes de que lo viese la doctora', 'Quería pedirte que revisaras el programa antes de que lo vea la doctora'] },
+            { prompt: 'Puede que el proveedor ___ (haber, pretérito perfecto de subjuntivo: tener) un problema, así que no estaría de más llamarlo.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Puede que el proveedor haya tenido un problema, así que no estaría de más llamarlo'] },
+            { prompt: 'Le agradecemos la invitación, pero lamentablemente no ___ (nosotros, poder, condicional) asistir; quizá en la próxima edición.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Le agradecemos la invitación, pero lamentablemente no podríamos asistir; quizá en la próxima edición'] },
+            { prompt: 'Seguramente fui yo quien no ___ (dejar, indefinido) claro el horario, así que ahora mismo se lo ___ (yo, enviar, presente).', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Seguramente fui yo quien no dejó claro el horario, así que ahora mismo se lo envío', 'Seguramente fui yo quien no dejé claro el horario, así que ahora mismo se lo envío'] },
+            { prompt: 'No me importaría que ___ (nosotros, repartirse, imperfecto de subjuntivo) las llamadas, si a ti te ___ (venir, presente) bien.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No me importaría que nos repartiéramos las llamadas, si a ti te viene bien', 'No me importaría que nos repartiésemos las llamadas, si a ti te viene bien'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Protege sin mentir.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Gracias por la propuesta; me encantaría, pero esa semana estoy fuera. ¿Lo vemos en mayo?', ok: true, why: 'Rechazo por pasos: agradecimiento, razón y alternativa.' },
+            { sentence: 'En la tabla de gastos se ha colado un error; si le parece, lo corregimos juntos.', ok: true, why: 'Critica el hecho con una construcción impersonal y propone una solución.' },
+            { sentence: '¿Sería tan amable de que me envía el plano de la sala?', ok: false, options: ['¿Sería tan amable de que me enviaría el plano de la sala?', '¿Sería tan amable de enviarme el plano de la sala?', '¿Sería tan amable en que me envía el plano de la sala?'], answer: 1, why: 'Cuando las dos acciones las hace la misma persona, basta la forma no personal del verbo.' },
+            { sentence: 'No estaría de más que revisamos el contrato con calma.', ok: false, options: ['No estaría de más que revisaremos el contrato con calma.', 'No estaría de más de revisamos el contrato con calma.', 'No estaría de más que revisáramos el contrato con calma.'], answer: 2, why: 'La fórmula de sugerencia en condicional pide subjuntivo en pasado.' },
+            { sentence: 'Queríamos a preguntarle si ya ha visto el presupuesto.', ok: false, options: ['Queríamos preguntarle si ya ha visto el presupuesto.', 'Queríamos de preguntarle si ya ha visto el presupuesto.', 'Queríamos preguntarle que si ya habría visto el presupuesto.'], answer: 0, why: 'El verbo de deseo se une al infinitivo sin nada en medio.' },
+            { sentence: 'Entiendo tu postura, pero tienes ni idea de logística.', ok: false, options: ['Entiendo tu postura, pero no tienes ni idea de logística.', 'Entiendo tu postura, pero creo que no hemos calculado los tiempos de montaje.', 'Entiendo tu postura, pero como siempre te equivocas en los tiempos.'], answer: 1, why: 'Tras reconocer la opinión ajena, discute un hecho concreto sin juzgar a nadie.' },
+          ] },
+        ] },
       ],
     },
     {

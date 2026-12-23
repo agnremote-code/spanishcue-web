@@ -247,6 +247,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno describe a tres personas de su vida con tres estructuras distintas: «quien…», «la persona con la que…» y un dato extra entre comas.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mezcla todo lo que sabes.', blocks: [
+          { kind: 'choice', title: 'La excursión al molino de Valdelagua', items: [
+            { prompt: 'El señor ___ guarda las llaves del molino es don Ramiro.', options: ['quien', 'el cual', 'que'], answer: 2, why: 'Es una frase que especifica quién, sin preposición delante.' },
+            { prompt: '___ quiera quedarse a comer, que avise a Julián.', options: ['Quien', 'Que', 'Cual'], answer: 0, why: 'No hay un nombre antes: equivale a «la persona que».' },
+            { prompt: 'La mochila en ___ llevo el mapa es roja.', options: ['el que', 'quien', 'la que'], answer: 2, why: 'Cosa femenina después de preposición.' },
+            { prompt: 'Los compañeros con ___ fui a Perú vienen también.', options: ['quien', 'quienes', 'que'], answer: 1, why: 'Son personas en plural después de una preposición.' },
+            { prompt: 'El molino, ___ fue construido en 1790, está restaurado.', options: ['quien', 'el cual', 'la cual'], answer: 1, why: 'Es un comentario entre comas sobre una cosa masculina.' },
+            { prompt: 'Julián, ___ es el secretario, confirma las plazas.', options: ['quien', 'el cual que', 'quienes'], answer: 0, why: 'Comentario entre comas sobre una sola persona.' },
+            { prompt: '___ no traigan botas tendrán problemas en el camino.', options: ['Quien', 'El que', 'Los que'], answer: 2, why: 'El verbo está en plural.' },
+            { prompt: 'Ese es el sendero por ___ bajamos al río.', options: ['quien', 'el que', 'la que'], answer: 1, why: 'Cosa masculina después de preposición.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Frases largas: mira bien cada parte.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'La señora con ___ (relativo, persona) hablé nos abre el molino el sábado.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La señora con quien hablé nos abre el molino el sábado', 'La señora con la que hablé nos abre el molino el sábado'] },
+            { prompt: 'El pueblo en ___ (relativo, lugar) nació Nerea está detrás de esa montaña.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El pueblo en el que nació Nerea está detrás de esa montaña', 'El pueblo en que nació Nerea está detrás de esa montaña'] },
+            { prompt: '___ (la persona que, una palabra) organizó la visita al molino no puede venir este sábado.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Quien organizó la visita al molino no puede venir este sábado'] },
+            { prompt: 'Los socios, ___ (relativo) llevan años en el club, conocen bien la ruta.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Los socios, que llevan años en el club, conocen bien la ruta', 'Los socios, quienes llevan años en el club, conocen bien la ruta', 'Los socios, los cuales llevan años en el club, conocen bien la ruta'] },
+            { prompt: 'El día en ___ (relativo, tiempo) fuimos al molino llovió toda la mañana.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El día en que fuimos al molino llovió toda la mañana', 'El día en el que fuimos al molino llovió toda la mañana'] },
+            { prompt: 'Las botas de ___ (artículo + relativo) te hablé están en la tienda de la plaza.', instruction: 'Escribe la frase completa con el artículo y el relativo que concuerdan.', accept: ['Las botas de las que te hablé están en la tienda de la plaza'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'No todo está mal: piensa antes de corregir.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Alicia es la amiga con quien Inés viajó a Perú.', ok: true, why: 'Preposición + quien para una persona.' },
+            { sentence: 'El que llegue tarde paga el café.', ok: true, why: 'Forma correcta para decir «cualquiera que».' },
+            { sentence: 'El guía quien nos acompaña habla mapuche.', ok: false, options: ['El guía quienes nos acompaña habla mapuche.', 'El guía que nos acompaña habla mapuche.', 'El guía el que quien nos acompaña habla mapuche.'], answer: 1, why: 'En una frase especificativa sin preposición no sirve este relativo de persona.' },
+            { sentence: 'Este es el compañero con que siempre camino.', ok: false, options: ['Este es el compañero con el que siempre camino.', 'Este es el compañero con quien que siempre camino.', 'Este es el compañero que siempre camino con.'], answer: 0, why: 'Después de preposición y hablando de personas, falta algo.' },
+            { sentence: 'Las socias con quien hablé vienen mañana.', ok: false, options: ['Las socias con quienes hablé vienen mañana.', 'Las socias con quienes que hablé vienen mañana.', 'Las socias con el que hablé vienen mañana.'], answer: 0, why: 'Revisa el número del relativo.' },
+            { sentence: 'El molino al cual fue restaurado está junto al río.', ok: false, options: ['El molino al que fue restaurado está junto al río.', 'El molino a quien fue restaurado está junto al río.', 'El molino que fue restaurado está junto al río.'], answer: 2, why: 'Aquí el relativo es el sujeto y no lleva preposición.' },
+          ] },
+        ] },
       ],
     },
     {

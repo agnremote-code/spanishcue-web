@@ -266,6 +266,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno elige una noticia de esta semana y la cuenta tres veces: afirmando, con reserva y con una insinuación. Tú dices cuál de las tres podría defender ante un periodista.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Elige el peldaño exacto.', blocks: [
+          { kind: 'choice', title: 'Cuánto me comprometo', items: [
+            { prompt: 'Pilar pregunta por las cuentas: «No está claro que el acta ___ completa».', options: ['está', 'esté', 'estará'], answer: 1, why: 'Al negar la certeza, cambia el modo de la subordinada.' },
+            { prompt: '«Todo indica que la cooperativa ___ dinero el año pasado.»', options: ['perdiera', 'pierda', 'perdió'], answer: 2, why: 'La fórmula presenta una inferencia a partir de indicios y la afirma.' },
+            { prompt: '«No cabe excluir que el precio del aceite ___ a bajar.»', options: ['vuelva', 'vuelve', 'volverá'], answer: 0, why: 'Solo se deja abierta una posibilidad.' },
+            { prompt: 'Mercedes, sin pruebas directas, habla de un socio imputado: «El dinero fue ___ desviado a otra cuenta».', options: ['indudablemente', 'presuntamente', 'presumiblemente'], answer: 1, why: 'Es el adverbio que se usa para hechos que otros imputan y aún no se han demostrado.' },
+            { prompt: '«___, Luis llevaba las cuentas él solo; así figura en los tres informes firmados.»', options: ['A priori', 'En principio', 'A todas luces'], answer: 2, why: 'El hablante presenta el dato como evidente porque tiene documentos.' },
+            { prompt: '«___ al presidente le interesa que no se hable del molino.» (Suposición prudente, con pruebas débiles.)', options: ['Cabe pensar que', 'Es indudable que', 'No cabe duda de que'], answer: 0, why: 'Hace falta una fórmula de inferencia, no de certeza.' },
+            { prompt: '«Las cuentas ___ estar publicadas desde enero: lo exigen los estatutos.»', options: ['deben de', 'deben', 'puede que'], answer: 1, why: 'Se trata de una obligación, no de una suposición.' },
+            { prompt: 'Rodrigo, en tono de insinuación: «___ quién se beneficia de estas elecciones anticipadas».', options: ['Es evidente', 'Me consta', 'Habría que preguntarse'], answer: 2, why: 'Se busca sugerir sin afirmar nada.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Atención al modo tras negar.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'No digo que Luis ___ (haber, pretérito perfecto: falsear) las cifras, pero habría que ver quién las revisó.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No digo que Luis haya falseado las cifras, pero habría que ver quién las revisó'] },
+            { prompt: 'Es indudable que la junta ___ (conocer, imperfecto) el problema, porque lo trató en dos reuniones.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Es indudable que la junta conocía el problema, porque lo trató en dos reuniones'] },
+            { prompt: 'No es descartable que la asamblea ___ (aplazarse, presente de subjuntivo) si no llega el informe a tiempo.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No es descartable que la asamblea se aplace si no llega el informe a tiempo'] },
+            { prompt: 'Nada indica que el anterior secretario ___ (actuar, imperfecto de subjuntivo) de mala fe, aunque firmó sin leer.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Nada indica que el anterior secretario actuara de mala fe, aunque firmó sin leer', 'Nada indica que el anterior secretario actuase de mala fe, aunque firmó sin leer'] },
+            { prompt: 'Que yo ___ (saber), nadie ha tasado la parcela, y en principio la venta ___ (votarse, futuro) en junio.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Que yo sepa, nadie ha tasado la parcela, y en principio la venta se votará en junio', 'Que yo sepa, nadie ha tasado la parcela, y en principio la venta se vota en junio'] },
+            { prompt: 'Me limito a ___ (constatar) que el precio se fijó antes de que los socios ___ (poder, imperfecto de subjuntivo) opinar.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Me limito a constatar que el precio se fijó antes de que los socios pudieran opinar', 'Me limito a constatar que el precio se fijó antes de que los socios pudiesen opinar'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Reserva sin vaguedad.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Todo indica que la candidatura de Mercedes ha reunido bastantes apoyos.', ok: true, why: 'Fórmula de inferencia afirmativa con indicativo: compromiso alto pero no absoluto.' },
+            { sentence: 'No voy a entrar en los viajes del presidente, ni en quién los pagó.', ok: true, why: 'Es una preterición bien construida: nombra lo que dice que va a callar.' },
+            { sentence: 'No es imposible que el tesorero tiene razón en este punto.', ok: false, options: ['No es imposible que el tesorero tendrá razón en este punto.', 'No es imposible que el tesorero tenga razón en este punto.', 'No es imposible de que el tesorero tiene razón en este punto.'], answer: 1, why: 'La doble negación solo concede una posibilidad: fíjate en el modo.' },
+            { sentence: 'Es evidente que las cuentas estén mal presentadas.', ok: false, options: ['Es evidente que las cuentas estuvieran mal presentadas.', 'Es evidente de que las cuentas estén mal presentadas.', 'Es evidente que las cuentas están mal presentadas.'], answer: 2, why: 'La expresión de certeza afirma el contenido.' },
+            { sentence: 'En un principio, mañana votaremos a las diez, salvo que falte quórum.', ok: false, options: ['En principio, mañana votaremos a las diez, salvo que falte quórum.', 'A priori, mañana habríamos votado a las diez, salvo que falte quórum.', 'A todas luces, mañana votaremos a las diez, salvo que falte quórum.'], answer: 0, why: 'Se anuncia un plan provisional; la locución usada aquí habla del comienzo de algo.' },
+            { sentence: 'Nada hace pensar que la junta ha ocultado otra deuda.', ok: false, options: ['Nada hace pensar que la junta habrá ocultado otra deuda.', 'Nada hace pensar que la junta haya ocultado otra deuda.', 'Nada hace pensar de que la junta ha ocultado otra deuda.'], answer: 1, why: 'Cuando se niega la inferencia, la subordinada deja de afirmarse.' },
+          ] },
+        ] },
       ],
     },
     {

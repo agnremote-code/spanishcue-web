@@ -237,6 +237,38 @@ export const lesson: LiveLesson = {
             { prompt: 'Llegar a casa, abrir la ventana, sentarse.', instruction: 'Escribe una secuencia en pasado con ella.', accept: ['Llegó a casa, abrió la ventana y se sentó', 'Ella llegó a casa, abrió la ventana y se sentó', 'Primero llegó a casa, después abrió la ventana y se sentó', 'Llegó a casa abrió la ventana y se sentó'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mira la palabra de tiempo: es un momento cerrado.', blocks: [
+          { kind: 'choice', title: 'Qué pasó: fin de semana, viajes y trabajo', items: [
+            { prompt: 'Anoche mi hija ___ tres horas seguidas.', options: ['dormió', 'duerme', 'durmió'], answer: 2, why: 'Este verbo cambia la vocal en tercera persona.' },
+            { prompt: 'El mes pasado nosotros ___ un coche de segunda mano.', options: ['compraremos', 'compramos', 'compráis'], answer: 1, why: 'Es un momento cerrado y el grupo te incluye.' },
+            { prompt: 'Ayer mis compañeros no ___ venir a la cena.', options: ['pudieron', 'podieron', 'pueden'], answer: 0, why: 'Es un irregular fuerte, en plural.' },
+            { prompt: '¿___ tú las noticias ayer por la noche?', options: ['Veíste', 'Vio', 'Viste'], answer: 2, why: 'La pregunta es para «tú» y es un momento cerrado.' },
+            { prompt: 'El lunes el profesor nos ___ los exámenes.', options: ['dio', 'dieron', 'da'], answer: 0, why: 'Este verbo corto no lleva tilde en el pasado.' },
+            { prompt: 'La semana pasada yo ___ demasiado en la oficina.', options: ['trabajó', 'trabajé', 'trabajaré'], answer: 1, why: 'Habla de ti y necesita la tilde que marca el pasado.' },
+            { prompt: 'En 2023 mi primo se ___ a Valencia.', options: ['mudó', 'mudé', 'muda'], answer: 0, why: 'Es una sola persona y una fecha cerrada.' },
+            { prompt: 'El sábado ellos ___ una fiesta sorpresa.', options: ['hacieron', 'hacen', 'hicieron'], answer: 2, why: 'Irregular fuerte y sujeto plural.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase completa en indefinido.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Ayer yo ___ a las siete y ___ a correr por el parque. (levantarse, salir)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Ayer yo me levanté a las siete y salí a correr por el parque', 'Ayer me levanté a las siete y salí a correr por el parque'] },
+            { prompt: 'El año pasado mis padres ___ un viaje y ___ muchas fotos. (hacer, sacar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El año pasado mis padres hicieron un viaje y sacaron muchas fotos'] },
+            { prompt: 'Anoche ___ al teatro y después ___ en un bar. (nosotros: ir, cenar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Anoche fuimos al teatro y después cenamos en un bar'] },
+            { prompt: 'Ayer ___ tarde al trabajo y mi jefa no ___ nada. (yo: llegar; ella: decir)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Ayer llegué tarde al trabajo y mi jefa no dijo nada', 'Ayer yo llegué tarde al trabajo y mi jefa no dijo nada'] },
+            { prompt: 'Carlos ___ cinco años en Londres y después ___ a Bogotá. (vivir, volver)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Carlos vivió cinco años en Londres y después volvió a Bogotá'] },
+            { prompt: '¿Dónde ___ tú las llaves cuando ___ a casa? (poner, llegar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['¿Dónde pusiste tú las llaves cuando llegaste a casa?', '¿Dónde pusiste las llaves cuando llegaste a casa?'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Revisa las tildes, los irregulares y el tiempo.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Mis vecinos estuvieron en Grecia en agosto.', ok: true, why: 'Correcta: «estar» es irregular y «agosto» es un período cerrado.' },
+            { sentence: 'El otro día yo tuvo un problema con el móvil.', ok: false, options: ['El otro día yo tení un problema con el móvil.', 'El otro día yo tengo un problema con el móvil.', 'El otro día yo tuve un problema con el móvil.'], answer: 2, why: 'La forma no coincide con «yo» y no lleva tilde.' },
+            { sentence: 'Anoche mi marido hació la cena.', ok: false, options: ['Anoche mi marido hizo la cena.', 'Anoche mi marido haceó la cena.', 'Anoche mi marido hace la cena.'], answer: 0, why: 'Este verbo tiene una raíz irregular y cambia una consonante.' },
+            { sentence: 'Primero llamó y luego entró.', ok: true, why: 'Correcta: dos acciones seguidas, con tilde en tercera persona.' },
+            { sentence: 'Ayer empezé el curso de cocina.', ok: false, options: ['Ayer empezó yo el curso de cocina.', 'Ayer empecé el curso de cocina.', 'Ayer empezí el curso de cocina.'], answer: 1, why: 'Para mantener el sonido, una letra cambia en la forma de «yo».' },
+            { sentence: 'El viernes pasado mis amigos vinieron y comimos juntos ayer.', ok: false, options: ['El viernes pasado mis amigos vinieron y comimos juntos.', 'El viernes pasado mis amigos vienen y comimos juntos ayer.', 'El viernes pasado mis amigos vinieron y comemos juntos ayer.'], answer: 0, why: 'No pueden mezclarse dos momentos distintos para la misma comida.' },
+          ] },
+        ] },
       ],
     },
     {

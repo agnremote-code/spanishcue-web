@@ -260,6 +260,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno elige tres lugares de su barrio y dice una frase de cada uno: el más…, el mejor / el peor y -ísimo. Tú reaccionas con «¡Qué…!».' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'El número uno o «muy, muy».', blocks: [
+          { kind: 'choice', title: 'Paseo por Puerto Alba', items: [
+            { prompt: 'El faro es la construcción ___ antigua de Puerto Alba.', options: ['muy', 'tan', 'más'], answer: 2, why: 'Comparas con todo un grupo y ya tienes el artículo delante.' },
+            { prompt: 'La Taberna Azul es ___ restaurante de la zona: nunca hay mesa.', options: ['el más mejor', 'el mejor', 'el mejores'], answer: 1, why: 'El adjetivo irregular ya significa «más bueno» y el nombre es singular.' },
+            { prompt: 'El paseo de la tarde fue ___: volvimos agotados.', options: ['muy larguísimo', 'larguísimo', 'largísimo'], answer: 1, why: 'Sin comparar, con la terminación intensa; cuida la ortografía de la g.' },
+            { prompt: 'Es la playa más tranquila ___ la región.', options: ['que', 'en que', 'de'], answer: 2, why: 'El grupo del superlativo se introduce con una preposición concreta.' },
+            { prompt: 'Marcos tiene dos hijos. ___ se llama Leo y tiene quince años.', options: ['El más mayor de edad', 'El mayor', 'Lo mayor'], answer: 1, why: 'Hablas de la edad de una persona, con el artículo correcto.' },
+            { prompt: '¡___ vista tan bonita desde el puente!', options: ['Qué', 'Cómo', 'Cual'], answer: 0, why: 'Es una exclamación y esa palabra lleva tilde.' },
+            { prompt: 'Estos churros están ___.', options: ['riquísimo', 'ricísimos', 'riquísimos'], answer: 2, why: 'El adjetivo concuerda en plural y cambia la escritura de la c.' },
+            { prompt: 'Enero y febrero son ___ meses para navegar: hay mucho viento.', options: ['los peores', 'los peor', 'las peores'], answer: 0, why: 'El superlativo irregular concuerda en número y «mes» es masculino.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe el superlativo.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'El barrio de la Marina es ___ de la ciudad. (bonito, más)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El barrio de la Marina es el más bonito de la ciudad'] },
+            { prompt: 'Esta mochila pesa mucho: es ___ . (pesado, -ísimo)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Esta mochila pesa mucho: es pesadísima'] },
+            { prompt: 'Casa Lola tiene ___ croquetas ___ puerto. (bueno, superlativo irregular; de + el)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Casa Lola tiene las mejores croquetas del puerto'] },
+            { prompt: 'La calle de las Flores es corta, pero es ___ del casco antiguo. (alegre, más)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La calle de las Flores es corta, pero es la más alegre del casco antiguo'] },
+            { prompt: '¡___ ! Nunca había visto unas olas tan grandes. (exclamación: impresionante)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['¡Qué impresionante! Nunca había visto unas olas tan grandes'] },
+            { prompt: 'El hotel es ___ , pero las habitaciones son ___ . (viejo, -ísimo; cómodo, -ísimo)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El hotel es viejísimo, pero las habitaciones son comodísimas'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Grupo, intensidad o exclamación.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Esta es la heladería más famosa que la ciudad.', ok: false, options: ['Esta es la heladería famosísima de la ciudad más.', 'Esta es la heladería más famosa de la ciudad.', 'Esta es la más heladería famosa que la ciudad.'], answer: 1, why: 'El grupo al que pertenece algo no se introduce como en una comparación de dos.' },
+            { sentence: 'El guardia del museo fue amabilísimo con nosotros.', ok: true, why: 'Correcto: «amable» cambia a una forma con -b- antes de la terminación intensa.' },
+            { sentence: 'El agua de la fuente está muy fresquísima.', ok: false, options: ['El agua de la fuente está muy fresquísimo.', 'El agua de la fuente está más fresquísima.', 'El agua de la fuente está fresquísima.'], answer: 2, why: 'La terminación intensa ya contiene la idea de «muy».' },
+            { sentence: 'Sofía conoce los mejor rincones del puerto.', ok: false, options: ['Sofía conoce los mejores rincones del puerto.', 'Sofía conoce los más mejores rincones del puerto.', 'Sofía conoce las mejores rincones del puerto.'], answer: 0, why: 'El adjetivo irregular también tiene plural, y «rincón» es masculino.' },
+            { sentence: '¡Qué tranquila está la plaza a esta hora!', ok: true, why: 'Correcto: exclamación con tilde, adjetivo concordado y signos de apertura y cierre.' },
+            { sentence: 'El tren es la forma más rápido de llegar al aeropuerto.', ok: false, options: ['El tren es el forma más rápido de llegar al aeropuerto.', 'El tren es la forma más rápida que llegar al aeropuerto.', 'El tren es la forma más rápida de llegar al aeropuerto.'], answer: 2, why: 'El adjetivo concuerda con «forma».' },
+          ] },
+        ] },
       ],
     },
     {

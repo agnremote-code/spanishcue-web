@@ -282,6 +282,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno toma un correo suyo real (o un texto de trabajo) y busca dos repeticiones que pueda eliminar sin crear dudas.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Qué se ha callado y qué lo sustituye?', blocks: [
+          { kind: 'choice', title: 'Sin repetir · Without repeating', items: [
+            { prompt: 'Tenemos tres propuestas; el equipo prefiere ___ de la izquierda.', options: ['el', 'lo', 'la'], answer: 2, why: 'El sustantivo omitido es femenino singular.', en: 'We have three proposals; the team prefers the one on the left.' },
+            { prompt: '—¿Te han enviado algún contrato? —No, no me han enviado ___.', options: ['ningún', 'ninguno', 'uno nada'], answer: 1, why: 'Sin el sustantivo detrás, el indefinido usa su forma completa.', en: 'Have they sent you any contract? No, they haven’t sent me any.' },
+            { prompt: 'Irene no puede asistir a la reunión, y Gonzalo ___.', options: ['también', 'tampoco no', 'tampoco'], answer: 2, why: 'Se suma una segunda negación.', en: 'Irene can’t attend the meeting, and neither can Gonzalo.' },
+            { prompt: '—¿Crees que la editorial aceptará el plazo? —Me temo ___.', options: ['que no', 'no', 'de no'], answer: 0, why: 'La respuesta resume una oración negativa entera.', en: 'Do you think the publisher will accept the deadline? I’m afraid not.' },
+            { prompt: '—¿Es complicado el nuevo programa? —___ es, al principio.', options: ['La', 'Le', 'Lo'], answer: 2, why: 'El atributo se sustituye siempre por la forma neutra.', en: 'Is the new programme complicated? It is, at first.' },
+            { prompt: 'Nuria prometió revisar las notas y aún no ___.', options: ['lo ha sido', 'lo ha hecho', 'la ha estado'], answer: 1, why: 'Se sustituye una acción completa.', en: 'Nuria promised to check the notes and hasn’t done it yet.' },
+            { prompt: 'Hugo entregó la traducción y Elena el índice; ___, a tiempo y el segundo con retraso.', options: ['lo primero', 'el primero', 'el uno primero'], answer: 1, why: 'Se remite a uno de los dos nombres según su orden de mención.', en: 'Hugo handed in the translation and Elena the index; the former on time and the latter late.' },
+            { prompt: 'A mí no me convence la portada, pero a Gonzalo ___.', options: ['sí', 'también', 'tampoco'], answer: 0, why: 'Se afirma lo contrario de lo que se acaba de negar.', en: 'The cover doesn’t convince me, but it does convince Gonzalo.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Omite lo que ya se sabe.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Este corrector trabaja en inglés; ___ (artículo, en femenino) del despacho de al lado trabaja en francés. (se habla de una correctora)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Este corrector trabaja en inglés; la del despacho de al lado trabaja en francés'] },
+            { prompt: 'Irene quería revisar el texto, pero no ___ (poder, pretérito indefinido).', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Irene quería revisar el texto, pero no pudo', 'Irene quería revisar el texto, pero no lo pudo hacer', 'Irene quería revisar el texto, pero no pudo hacerlo'] },
+            { prompt: 'El primer informe es largo; el ___ (ordinal: 2.º), en cambio, ___ (ser) muy breve.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El primer informe es largo; el segundo, en cambio, es muy breve'] },
+            { prompt: '—¿Has pagado las facturas? —Las del mes pasado ___ (afirmación: sí), pero las de este, todavía ___ (negación: no).', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['—¿Has pagado las facturas? —Las del mes pasado sí, pero las de este, todavía no'] },
+            { prompt: 'Los clientes parecen satisfechos y, de hecho, ___ (pronombre neutro) ___ (estar).', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Los clientes parecen satisfechos y, de hecho, lo están'] },
+            { prompt: 'Nuria firmó con la editorial; ___ (palabra que remite a lo anterior) acuerdo ___ (incluir, presente) una cláusula de confidencialidad.', instruction: 'Escribe la frase completa y señala el acuerdo del que hablas con una sola palabra.', accept: ['Nuria firmó con la editorial; dicho acuerdo incluye una cláusula de confidencialidad', 'Nuria firmó con la editorial; este acuerdo incluye una cláusula de confidencialidad', 'Nuria firmó con la editorial; ese acuerdo incluye una cláusula de confidencialidad'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'No todo lo que se calla está mal.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Gonzalo pidió una semana más; Irene, dos.', ok: true, why: 'Correcta: la coma marca el verbo que se omite.' },
+            { sentence: '—¿Eres la traductora? —Sí, la soy.', ok: false, options: ['—¿Eres la traductora? —Sí, lo soy.', '—¿Eres la traductora? —Sí, ella soy.', '—¿Eres la traductora? —Sí, le soy.'], answer: 0, why: 'El atributo se retoma con una forma invariable.' },
+            { sentence: 'Si Hugo no entrega el índice, Nuria lo hace tampoco.', ok: false, options: ['Si Hugo no entrega el índice, Nuria también no.', 'Si Hugo no entrega el índice, Nuria no lo sí.', 'Si Hugo no entrega el índice, Nuria tampoco.'], answer: 2, why: 'Basta con el sujeto y la palabra de polaridad.' },
+            { sentence: 'De los dos diccionarios, me quedo con el más reciente.', ok: true, why: 'Correcta: el artículo sustituye al sustantivo ya mencionado.' },
+            { sentence: 'Elena tiene un portátil viejo y quiere comprarse un nuevo.', ok: false, options: ['Elena tiene un portátil viejo y quiere comprarse el uno nuevo.', 'Elena tiene un portátil viejo y quiere comprarse uno nuevo.', 'Elena tiene un portátil viejo y quiere comprarse unos nuevos.'], answer: 1, why: 'Sin sustantivo, el indefinido masculino usa su forma plena.' },
+            { sentence: '—¿Va a venir el cliente? —Yo espero de que sí.', ok: false, options: ['—¿Va a venir el cliente? —Yo espero sí.', '—¿Va a venir el cliente? —Yo espero a que sí.', '—¿Va a venir el cliente? —Yo espero que sí.'], answer: 2, why: 'Ese verbo no rige preposición ante la respuesta resumida.' },
+          ] },
+        ] },
       ],
     },
     {

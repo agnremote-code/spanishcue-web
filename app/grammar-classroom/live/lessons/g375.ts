@@ -254,6 +254,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno elige a una persona famosa de su país o de su familia y la describe en cuatro frases: cómo es, qué lleva normalmente, qué lleva en una foto concreta y cómo está en esa foto.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Cómo es, cómo está, qué lleva.', blocks: [
+          { kind: 'choice', title: 'En la estación', items: [
+            { prompt: 'Mi nuevo compañero ___ muy serio, pero muy amable.', options: ['está', 'lleva', 'es'], answer: 2, why: 'Hablas del carácter.' },
+            { prompt: 'Hoy Irene ___ una falda negra y una blusa blanca.', options: ['es', 'lleva', 'está'], answer: 1, why: 'Es la ropa que tiene puesta.' },
+            { prompt: 'Después del gimnasio, Hugo ___ muy cansado.', options: ['es', 'está', 'lleva'], answer: 1, why: 'Es un estado de este momento.' },
+            { prompt: 'El niño ___ el pelo negro y los ojos grandes.', options: ['es', 'está', 'tiene'], answer: 2, why: 'Son partes del cuerpo, con nombre detrás.' },
+            { prompt: '¡Hace un año que no te veo! ¡Qué cambiada ___!', options: ['eres', 'estás', 'llevas'], answer: 1, why: 'Notas un cambio respecto a antes.' },
+            { prompt: 'La profesora ___ joven y bastante alta.', options: ['es', 'está', 'lleva'], answer: 0, why: 'Es la descripción normal de una persona.' },
+            { prompt: 'Marta, hoy ___ los labios pintados de rojo. ¿Vas a una fiesta?', options: ['eres', 'estás', 'llevas'], answer: 2, why: 'Dices lo que tiene encima hoy.' },
+            { prompt: 'Raúl ___ más gordo que en la foto, ¿no?', options: ['está', 'tiene', 'lleva'], answer: 0, why: 'Comparas con antes: es un cambio que ves.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Describe a la persona.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Mi padre ___ alto, pero hoy ___ muy cansado. (carácter físico; estado)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Mi padre es alto, pero hoy está muy cansado', 'Mi padre es alto, pero hoy él está muy cansado'] },
+            { prompt: 'Lucía ___ gafas porque no ve bien de lejos. (ropa y accesorios)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Lucía lleva gafas porque no ve bien de lejos'] },
+            { prompt: 'Mi hermana ___ los ojos azules y ___ una chaqueta verde. (cuerpo; ropa)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Mi hermana tiene los ojos azules y lleva una chaqueta verde'] },
+            { prompt: 'Antes Hugo ___ muy tranquilo, pero hoy ___ nervioso. (carácter antes: imperfecto de ser; estado hoy)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Antes Hugo era muy tranquilo, pero hoy está nervioso'] },
+            { prompt: '¡Qué guapos ___ ! ¿Van a una boda? (estar, ustedes)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['¡Qué guapos están! ¿Van a una boda?', '¡Qué guapos están ustedes! ¿Van a una boda?'] },
+            { prompt: 'No la reconozco: ahora ___ el pelo corto y ___ muy delgada. (peinado; cambio)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No la reconozco: ahora lleva el pelo corto y está muy delgada', 'No la reconozco: ahora tiene el pelo corto y está muy delgada'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Ser, estar, llevar o tener.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'El chico de la foto es con barba y gorra.', ok: false, options: ['El chico de la foto está con barba y es gorra.', 'El chico de la foto lleva barba y gorra.', 'El chico de la foto es barba y gorra.'], answer: 1, why: 'Para lo que alguien tiene encima hay un verbo específico.' },
+            { sentence: 'Mi abuelo tiene el pelo blanco y es muy simpático.', ok: true, why: 'Correcto: cuerpo con tener y carácter con ser.' },
+            { sentence: 'Hoy Paula es muy guapa con ese vestido.', ok: false, options: ['Hoy Paula lleva muy guapa con ese vestido.', 'Hoy Paula tiene muy guapa con ese vestido.', 'Hoy Paula está muy guapa con ese vestido.'], answer: 2, why: 'Hablas de cómo la ves en este momento.' },
+            { sentence: 'Irene lleva los ojos marrones.', ok: false, options: ['Irene tiene los ojos marrones.', 'Irene está los ojos marrones.', 'Irene es los ojos marrones.'], answer: 0, why: 'Los ojos no son ropa ni accesorio.' },
+            { sentence: 'Después de la reunión, todos estamos muy serios.', ok: true, why: 'Correcto: un estado de ahora.' },
+            { sentence: 'Raúl está un chico alto y rubio.', ok: false, options: ['Raúl lleva un chico alto y rubio.', 'Raúl tiene un chico alto y rubio.', 'Raúl es un chico alto y rubio.'], answer: 2, why: 'Delante de un nombre que identifica a la persona se usa otro verbo.' },
+          ] },
+        ] },
       ],
     },
     {

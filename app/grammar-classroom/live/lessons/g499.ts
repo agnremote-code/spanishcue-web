@@ -259,6 +259,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Si sobra tiempo: tu alumno toma un párrafo neutro de un correo suyo y lo convierte en un audio para un amigo; después dice qué recurso no usaría nunca en el correo original.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Cuéntalo con vida, pero con medida.', blocks: [
+          { kind: 'choice', title: 'Más mensajes de la escalera', items: [
+            { prompt: 'Le pedí silencio y ___ puso la música más alta.', options: ['va y', 'fue a', 'va que'], answer: 0, why: 'La estructura narrativa expresiva une dos verbos conjugados con una conjunción.' },
+            { prompt: '___ lo simpático que es Paco, me extraña que no saludara.', options: ['Para', 'Con', 'De'], answer: 1, why: 'El grado sirve aquí de contraste con la sorpresa posterior.' },
+            { prompt: '___ distraída que está Merche, se ha dejado las llaves puestas.', options: ['De', 'Con', 'Por'], answer: 0, why: 'El grado aparece como causa de lo que pasa y se introduce con una sola preposición.' },
+            { prompt: 'Perdimos el autobús, ___ que salimos con tiempo.', options: ['total', 'encima de', 'y eso'], answer: 2, why: 'Introduce una circunstancia que contradice lo esperado.' },
+            { prompt: 'El ascensor no funciona, la luz se ha ido y, ___, llueve.', options: ['o sea', 'encima', 'pues nada'], answer: 1, why: 'Se añade otra desgracia a las anteriores.' },
+            { prompt: '___ no me avisaron de la reunión; si lo sé, voy.', options: ['Encima que', 'Como que', 'Es que'], answer: 2, why: 'Sirve para justificarse o dar una explicación.' },
+            { prompt: '___, que al final nadie pagó la factura.', options: ['Total', 'Encima', 'Como'], answer: 0, why: 'Resume una historia y da el desenlace.' },
+            { prompt: '¡___ que me avisas cuando ya se ha inundado todo!', options: ['Como', 'Si yo', 'Anda'], answer: 2, why: 'Es una exclamación irónica de reproche.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase completa con el recurso coloquial.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Con lo ___ que estábamos, nadie quería salir de casa. (cansado, nosotros)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Con lo cansados que estábamos, nadie quería salir de casa.', 'Con lo cansadas que estábamos, nadie quería salir de casa.'] },
+            { prompt: 'Como ___ a dejar la basura en el rellano, llamo a la administradora. (volver, tú)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Como vuelvas a dejar la basura en el rellano, llamo a la administradora.', 'Como vuelvas a dejar la basura en el rellano, llamaré a la administradora.'] },
+            { prompt: 'Me dijo que no le importaba y, al final, ___ y se quejó a todo el edificio. (ir, indefinido)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Me dijo que no le importaba y, al final, fue y se quejó a todo el edificio.'] },
+            { prompt: 'Si yo te ___ las reuniones que he aguantado en este edificio… (contar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si yo te contara las reuniones que he aguantado en este edificio…', 'Si yo te contase las reuniones que he aguantado en este edificio…'] },
+            { prompt: 'No ha venido a la junta, y ___ que él la convocó. (conector contrario a lo esperado)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No ha venido a la junta, y eso que él la convocó.'] },
+            { prompt: 'De ___ que es, el vecino del segundo ni se enteró del incendio. (despistado)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['De despistado que es, el vecino del segundo ni se enteró del incendio.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Dos están bien.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Fue y le dijo al casero que no pensaba pagar.', ok: true, why: 'Relato expresivo en pasado con los dos verbos conjugados: correcta.' },
+            { sentence: '¡Con lo bien que cocina tu abuela!', ok: true, why: 'Frase suspendida que sugiere sorpresa o queja: correcta.' },
+            { sentence: 'Con lo tarde que sea, todavía no ha vuelto.', ok: false, options: ['Con lo tarde que fue, todavía no ha vuelto.', 'Con lo tarde que siendo, todavía no ha vuelto.', 'Con lo tarde que es, todavía no ha vuelto.'], answer: 2, why: 'El grado se refiere a un hecho real del momento: no hace falta subjuntivo.' },
+            { sentence: 'Ayer no salí, y eso que tenía fiebre: me quedé en la cama.', ok: false, options: ['Ayer no salí, y es que tenía fiebre: me quedé en la cama.', 'Ayer no salí, y eso es que tenía fiebre: me quedé en la cama.', 'Ayer no salí, y eso de que tenía fiebre: me quedé en la cama.'], answer: 0, why: 'El conector elegido expresa contraste; aquí se quiere explicar la causa.' },
+            { sentence: 'Como no me devolverás el taladro, no te dejo la escalera.', ok: false, options: ['Como no me devolvías el taladro, no te dejo la escalera.', 'Como no me devuelvas el taladro, no te dejo la escalera.', 'Como no me devolverías el taladro, no te dejo la escalera.'], answer: 1, why: 'Es una amenaza condicionada a algo que todavía puede pasar.' },
+            { sentence: 'De lista que es Paco, no se le escapa ni un detalle.', ok: false, options: ['De listo que es Paco, no se le escapa ni un detalle.', 'De lista que es a Paco, no se le escapa ni un detalle.', 'De el listo que es Paco, no se le escapa ni un detalle.'], answer: 0, why: 'El adjetivo concuerda con la persona de la que se habla.' },
+          ] },
+        ] },
       ],
     },
     {

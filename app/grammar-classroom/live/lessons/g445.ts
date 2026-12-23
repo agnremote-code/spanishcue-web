@@ -252,6 +252,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno dice dos normas reales de su trabajo o de su edificio con «cualquiera que…» o «cualquier + nombre + que…», y una costumbre que mantiene «haga el tiempo que haga».' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Es algo desconocido, una concesión o algo ya identificado?', blocks: [
+          { kind: 'choice', title: 'Cualquiera, donde sea y pase lo que pase', items: [
+            { prompt: 'El coordinador admite a ___ persona que quiera echar una mano.', options: ['cualquiera', 'quienquiera', 'cualquier'], answer: 2, why: 'Va delante de un sustantivo, así que se usa la forma apocopada.' },
+            { prompt: 'Quienquiera que ___ las llaves de la caseta, que llame a Rocío.', options: ['tenga', 'tiene', 'tendrá'], answer: 0, why: 'No se sabe quién es esa persona.' },
+            { prompt: '___ donde vayas en esta sierra, encontrarás restos del incendio.', options: ['Vas', 'Vayas', 'Irás'], answer: 1, why: 'Es una concesión que repite el verbo en el mismo modo a ambos lados.' },
+            { prompt: 'Para regar los plantones, usa ___ sea: un cubo, una botella o una olla.', options: ['quien', 'donde', 'lo que'], answer: 2, why: 'Se habla de una cosa sin concretar.' },
+            { prompt: '¿Conoces a alguien que ___ conducir la camioneta con remolque?', options: ['sabe', 'sepa', 'sabrá'], answer: 1, why: 'Se busca a una persona que quizá no exista.' },
+            { prompt: 'Ignacio señaló la zona donde ___ plantar las encinas la semana pasada.', options: ['había que', 'haya que', 'hubiera que'], answer: 0, why: 'El lugar ya está decidido y es real.' },
+            { prompt: 'Por mucho que protestara Gabriel, fuera como ___, había que subir los sacos.', options: ['sea', 'es', 'fuera'], answer: 2, why: 'En un relato pasado, los dos verbos van en el mismo tiempo.' },
+            { prompt: 'Los perros van con su dueño adondequiera que él ___.', options: ['va', 'vaya', 'irá'], answer: 1, why: 'Es una norma general sobre un destino desconocido.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Completa con el verbo entre paréntesis y escribe la frase entera.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: '___ (cualquiera) que encuentre una botella vacía, que la meta en la bolsa azul.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Cualquiera que encuentre una botella vacía, que la meta en la bolsa azul.'] },
+            { prompt: '___ (decir, tus compañeros) lo que digan, tu trabajo de hoy ha sido estupendo.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Digan lo que digan tus compañeros, tu trabajo de hoy ha sido estupendo.'] },
+            { prompt: 'Aunque nos duelan las piernas, terminaremos la última hilera cueste lo que ___ (costar).', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Aunque nos duelan las piernas, terminaremos la última hilera cueste lo que cueste.'] },
+            { prompt: 'No queda ningún árbol en la ladera que no ___ (sufrir, perfecto) daños con el fuego.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No queda ningún árbol en la ladera que no haya sufrido daños con el fuego.'] },
+            { prompt: 'Lidia guardaba las listas de inscritos ___ (estar, ella) donde estuviera, incluso de vacaciones.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Lidia guardaba las listas de inscritos estuviera donde estuviera, incluso de vacaciones.', 'Lidia guardaba las listas de inscritos estuviese donde estuviese, incluso de vacaciones.'] },
+            { prompt: 'Si mañana llueve, nos reuniremos donde ___ (indicar, Ignacio) cuando llegue.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si mañana llueve, nos reuniremos donde indique Ignacio cuando llegue.', 'Si mañana llueve, nos reuniremos donde Ignacio indique cuando llegue.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Decide si el hablante conoce o no aquello de lo que habla.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Venga quien venga a la jornada, habrá guantes para todos.', ok: true, why: 'Correcta: la repetición del verbo indica que la identidad no importa.' },
+            { sentence: 'Cualquier que pise los brotes tendrá que volver a plantarlos.', ok: false, options: ['Cualquier quien pise los brotes tendrá que volver a plantarlos.', 'Cualquiera que pisa los brotes tendrá que volver a plantarlos.', 'Cualquiera que pise los brotes tendrá que volver a plantarlos.'], answer: 2, why: 'Sin sustantivo detrás no se acorta, y la persona es hipotética.' },
+            { sentence: 'Haga el calor que hace, no olvides la gorra.', ok: false, options: ['Haga el calor que haga, no olvides la gorra.', 'Hace el calor que haga, no olvides la gorra.', 'Haga el calor que hará, no olvides la gorra.'], answer: 0, why: 'La estructura concesiva exige el mismo verbo y modo en las dos partes.' },
+            { sentence: 'El señor que nos prestó las azadas vive junto a la fuente.', ok: true, why: 'Correcta: se habla de alguien concreto que ya actuó, así que va el indicativo.' },
+            { sentence: 'Necesito voluntarios que tienen carné de conducir, si es que queda alguno.', ok: false, options: ['Necesito voluntarios quienes tengan carné de conducir, si es que queda alguno.', 'Necesito voluntarios que tengan carné de conducir, si es que queda alguno.', 'Necesito voluntarios que tendrán carné de conducir, si es que queda alguno.'], answer: 1, why: 'El propio final muestra que quizá esas personas no existan.' },
+            { sentence: 'Dondequiera que te pondrás, deja dos metros entre hoyo y hoyo.', ok: false, options: ['Dondequiera que te pones, deja dos metros entre hoyo y hoyo.', 'Dondequiera te pongas, deja dos metros entre hoyo y hoyo.', 'Dondequiera que te pongas, deja dos metros entre hoyo y hoyo.'], answer: 2, why: 'Se refiere a un lugar futuro sin decidir y el nexo no puede perder ninguna palabra.' },
+          ] },
+        ] },
       ],
     },
     {

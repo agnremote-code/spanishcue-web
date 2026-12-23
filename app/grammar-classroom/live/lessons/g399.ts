@@ -253,6 +253,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno dice tres cosas que hace esta semana y para qué: una con «para + infinitivo», una con «para que + subjuntivo» y una con «salgo / voy a + infinitivo».' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mezcla todo lo que sabes.', blocks: [
+          { kind: 'choice', title: 'Objetivos en el huerto La Semilla', items: [
+            { prompt: 'Traigo guantes ___ no hacerme daño con las ramas.', options: ['para que', 'para', 'por que'], answer: 1, why: 'La misma persona trae los guantes y quiere protegerse.' },
+            { prompt: 'Marina pone carteles para que la gente ___ dónde está el huerto.', options: ['sabe', 'sepa', 'saber'], answer: 1, why: 'Una persona hace algo y otras consiguen el objetivo.' },
+            { prompt: '¿Para qué ___ tantas botellas vacías, Gabriel?', options: ['guardas', 'guardes', 'guardar'], answer: 0, why: 'Es una pregunta directa sobre la finalidad.' },
+            { prompt: 'Cerramos la puerta de noche para que no ___ animales.', options: ['entran', 'entrar', 'entren'], answer: 2, why: 'Los que entrarían no somos nosotros.' },
+            { prompt: 'Los vecinos bajan al huerto ___ tomates.', options: ['que recojan', 'a recoger', 'recoger'], answer: 1, why: 'Después de un verbo de movimiento hay una preposición concreta antes del infinitivo.' },
+            { prompt: 'Hablen más despacio a fin de que todos ___ la explicación.', options: ['entienden', 'entender', 'entiendan'], answer: 2, why: 'El conector formal de finalidad pide el mismo modo que «para que».' },
+            { prompt: 'Escribimos al barrio con el objetivo de ___ nuevos voluntarios.', options: ['encontrar', 'que encontramos', 'encontramos'], answer: 0, why: 'Detrás de la preposición no cambia el sujeto: nosotros escribimos y buscamos.' },
+            { prompt: 'Ordena las macetas de manera que todas ___ luz.', options: ['reciben', 'recibir', 'reciban'], answer: 2, why: 'La frase expresa la intención de una orden, no un resultado.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Frases largas: mira bien cada parte.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Te dejo la llave para que ___ (poder) entrar cuando yo no esté.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Te dejo la llave para que puedas entrar cuando yo no esté'] },
+            { prompt: 'Gabriel viene temprano ___ (ayudar) a Marina con las mesas.', instruction: 'Escribe la frase completa con la preposición correcta.', accept: ['Gabriel viene temprano a ayudar a Marina con las mesas', 'Gabriel viene temprano para ayudar a Marina con las mesas'] },
+            { prompt: 'Ponemos una sombrilla para que las personas mayores no ___ (tener) tanto calor.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Ponemos una sombrilla para que las personas mayores no tengan tanto calor'] },
+            { prompt: 'El huerto recoge el agua de lluvia para ___ (gastar) menos en verano.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El huerto recoge el agua de lluvia para gastar menos en verano'] },
+            { prompt: 'Marina repite las normas a fin de que nadie ___ (pisar) las fresas.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Marina repite las normas a fin de que nadie pise las fresas'] },
+            { prompt: '¿Sabes para qué ___ (servir) esta red tan fina?', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['¿Sabes para qué sirve esta red tan fina?'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'No todo está mal: piensa antes de corregir.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Abrimos los domingos para que las familias puedan visitarnos.', ok: true, why: 'Sujetos distintos: para que + subjuntivo.' },
+            { sentence: 'Salgo a comprar tierra.', ok: true, why: 'Movimiento + «a» + infinitivo: correcta.' },
+            { sentence: 'Te lo explico para que no te equivocas.', ok: false, options: ['Te lo explico para que no equivocarte.', 'Te lo explico para no te equivoques.', 'Te lo explico para que no te equivoques.'], answer: 2, why: 'Es otra persona la que se beneficia: mira el modo.' },
+            { sentence: 'Lucía ahorra para que comprar un invernadero.', ok: false, options: ['Lucía ahorra para que compra un invernadero.', 'Lucía ahorra para comprar un invernadero.', 'Lucía ahorra por comprar un invernadero para que.'], answer: 1, why: 'La que ahorra y la que compra son la misma persona.' },
+            { sentence: 'Vengo que plante los pimientos contigo.', ok: false, options: ['Vengo que planto los pimientos contigo.', 'Vengo plantar los pimientos contigo.', 'Vengo a plantar los pimientos contigo.'], answer: 2, why: 'Con un verbo de movimiento y el mismo sujeto falta una preposición.' },
+            { sentence: 'Hablamos con la junta a fin que nos den permiso.', ok: false, options: ['Hablamos con la junta a fin de que nos den permiso.', 'Hablamos con la junta a fin de nos den permiso.', 'Hablamos con la junta al fin que nos dan permiso.'], answer: 0, why: 'Este conector formal está incompleto.' },
+          ] },
+        ] },
       ],
     },
     {

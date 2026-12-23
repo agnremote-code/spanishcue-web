@@ -250,6 +250,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno cuenta una norma real de su trabajo o de su comunidad de vecinos con «los que…» y «quien…», y después habla de las personas concretas que la incumplieron la última vez.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Se sabe quién es o podría ser cualquiera?', blocks: [
+          { kind: 'choice', title: '¿Identificado o posible? · Identified or possible?', items: [
+            { prompt: 'La biblioteca regalará un libro a quien ___ el primer relato de la próxima edición.', options: ['entrega', 'entregó', 'entregue'], answer: 2, why: 'La persona todavía no existe para el hablante.', en: 'The library will give a book to whoever hands in the first story next year.' },
+            { prompt: 'Los jurados que ___ ayer a la reunión ya tienen los finalistas.', options: ['vengan', 'vinieron', 'vinieran'], answer: 1, why: 'La marca temporal señala a personas concretas y conocidas.', en: 'The judges who came to yesterday’s meeting already have the finalists.' },
+            { prompt: 'No conozco a nadie que ___ escribir un buen final sin reescribirlo.', options: ['sabe', 'sabrá', 'sepa'], answer: 2, why: 'Se niega que exista tal persona.', en: 'I don’t know anyone who can write a good ending without rewriting it.' },
+            { prompt: 'Es el relato más extraño que ___ en todos mis años de jurado.', options: ['haya leído', 'leería', 'leyera'], answer: 0, why: 'Superlativo que mira desde hoy toda la experiencia del hablante.', en: 'It is the strangest story I have read in all my years as a judge.' },
+            { prompt: 'Quien mucho abarca poco ___.', options: ['apriete', 'apretara', 'aprieta'], answer: 2, why: 'Es un refrán: su forma está fijada.', en: 'He who grasps at too much holds little.' },
+            { prompt: 'Valeria buscaba a alguien que ___ diseñar el cartel, y todavía no lo ha encontrado.', options: ['podía', 'pudiera', 'puede'], answer: 1, why: 'La persona buscada no está identificada y el verbo principal es pasado.', en: 'Valeria was looking for someone who could design the poster.' },
+            { prompt: 'Sea cual ___ la decisión del jurado, se anunciará el viernes.', options: ['es', 'sea', 'será'], answer: 1, why: 'Fórmula concesiva que repite el mismo verbo en el mismo modo.', en: 'Whatever the jury decides, it will be announced on Friday.' },
+            { prompt: 'La señora que ___ el primer premio el año pasado este año preside el jurado.', options: ['ganó', 'gane', 'ganara'], answer: 0, why: 'Se habla de una persona real y ya conocida.', en: 'The woman who won first prize last year chairs the jury this year.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Fíjate en el referente y en el tiempo del verbo principal.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Los autores que ya ___ (enviar) su texto no tienen que hacer nada; los que todavía no lo hayan hecho tienen hasta el lunes.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Los autores que ya han enviado su texto no tienen que hacer nada; los que todavía no lo hayan hecho tienen hasta el lunes', 'Los autores que ya enviaron su texto no tienen que hacer nada; los que todavía no lo hayan hecho tienen hasta el lunes'] },
+            { prompt: 'Quienquiera que ___ (firmar) con seudónimo tendrá que incluir sus datos en un sobre aparte.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Quienquiera que firme con seudónimo tendrá que incluir sus datos en un sobre aparte'] },
+            { prompt: 'La directora anunció que publicarían los cuentos que más ___ (gustar) al público.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La directora anunció que publicarían los cuentos que más gustaran al público', 'La directora anunció que publicarían los cuentos que más gustasen al público'] },
+            { prompt: 'No hay ni un solo finalista que no ___ (haber participado) antes, aunque sí hay uno que nunca ha ganado.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No hay ni un solo finalista que no haya participado antes, aunque sí hay uno que nunca ha ganado'] },
+            { prompt: 'Haz lo que te ___ (parecer) mejor, pero no toques lo que ya ___ (aprobar, nosotros) ayer.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Haz lo que te parezca mejor, pero no toques lo que ya aprobamos ayer', 'Haz lo que te parezca mejor, pero no toques lo que ya aprobamos nosotros ayer'] },
+            { prompt: 'Necesitamos una sala donde ___ (caber) todos los que ___ (querer) asistir a la entrega.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Necesitamos una sala donde quepan todos los que quieran asistir a la entrega', 'Necesitamos una sala en la que quepan todos los que quieran asistir a la entrega', 'Necesitamos una sala donde quepan todos los que quieran asistir a la entrega de premios'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Antes de corregir, pregúntate quién es el referente.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'El que avisa no es traidor, así que te aviso: el jurado no leerá textos fuera de plazo.', ok: true, why: 'Correcta: en el refrán el indicativo está fijado y la advertencia es real.' },
+            { sentence: 'No existe ningún reglamento que contenta a todos los participantes.', ok: false, options: ['No existe ningún reglamento que contente a todos los participantes.', 'No existe ningún reglamento que contentará a todos los participantes.', 'No existe ningún reglamento que contentaría a todos los participantes.'], answer: 0, why: 'Se niega la existencia del antecedente.' },
+            { sentence: 'Las personas que quieren asistir el año que viene deberán inscribirse, si es que alguien quiere.', ok: false, options: ['Las personas que querrán asistir el año que viene deberán inscribirse, si es que alguien quiere.', 'Las personas que querían asistir el año que viene deberán inscribirse, si es que alguien quiere.', 'Las personas que quieran asistir el año que viene deberán inscribirse, si es que alguien quiere.'], answer: 2, why: 'El final de la frase muestra que no se sabe si esas personas existen.' },
+            { sentence: 'Ya tengo aquí los tres textos que seleccionó el jurado el martes.', ok: true, why: 'Correcta: son textos concretos, ya elegidos.' },
+            { sentence: 'Es la mejor entrega de premios que asistí en mi vida.', ok: false, options: ['Es la mejor entrega de premios que he asistido en mi vida.', 'Es la mejor entrega de premios a la que he asistido en mi vida.', 'Es la mejor entrega de premios a la que asista en mi vida.'], answer: 1, why: 'Falta la preposición que pide el verbo, y «en mi vida» llega hasta hoy.' },
+            { sentence: 'Cualquier relato que llegaría después de las doce quedará excluido.', ok: false, options: ['Cualquier relato que llega después de las doce quedará excluido.', 'Cualquier relato que llegará después de las doce quedará excluido.', 'Cualquier relato que llegue después de las doce quedará excluido.'], answer: 2, why: 'Es una norma sobre casos futuros que quizá no se den.' },
+          ] },
+        ] },
       ],
     },
     {

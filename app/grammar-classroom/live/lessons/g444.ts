@@ -265,6 +265,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno cuenta un viaje o un evento que salió regular: tres hechos encadenados con «, lo que», «, por lo que» y «, con lo cual», y un comentario final con «No te imaginas lo… que…».' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Pregúntate a qué se refiere cada hueco.', blocks: [
+          { kind: 'choice', title: 'Hechos, ideas y énfasis en la casa rural', items: [
+            { prompt: 'El proveedor no trajo el pan, ___ tuvimos que hornearlo nosotros.', options: ['lo cual', 'por lo que', 'lo que'], answer: 1, why: 'Lo segundo es consecuencia de lo primero y el sujeto es «nosotros».' },
+            { prompt: 'Una huésped se ofreció a fregar los platos, ___ me dejó sin palabras.', options: ['que', 'lo cual', 'el cual'], answer: 1, why: 'Se retoma la acción entera, no un sustantivo.' },
+            { prompt: 'En esta casa cada cual desayuna ___ le apetece.', options: ['lo que', 'lo cual', 'que'], answer: 0, why: 'No hay antecedente: equivale a «aquellas cosas».' },
+            { prompt: 'Hay que ver lo ___ que duermen los clientes con el silencio de la sierra.', options: ['tranquilas', 'tranquilo', 'tranquilos'], answer: 2, why: 'El adjetivo concuerda con las personas de la frase.' },
+            { prompt: 'Los niños dejaron la puerta abierta, ___ se coló el gato en la despensa.', options: ['de lo que', 'con lo cual', 'para lo que'], answer: 1, why: 'Del hecho anterior sale una consecuencia directa.' },
+            { prompt: '¿Sabes ___ que se va a construir un hotel enorme en el valle? Yo no me lo creo.', options: ['esto', 'lo', 'eso de'], answer: 2, why: 'Se cita un rumor con distancia y duda.' },
+            { prompt: 'Raúl no paga las facturas a tiempo, ___ Elena está más que harta.', options: ['de lo que', 'lo que', 'a lo cual'], answer: 0, why: 'El adjetivo «harta» pide una preposición concreta delante.' },
+            { prompt: 'No te imaginas lo ___ que canta Gonzalo después de cenar.', options: ['bueno', 'bien', 'buena'], answer: 1, why: 'La palabra modifica al verbo, así que no cambia de género.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Une o completa con «lo» o «aquello» y la forma necesaria.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'El coche de Gonzalo no arrancaba, ___ (con + lo cual) tuvieron que quedarse otra noche.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El coche de Gonzalo no arrancaba, con lo cual tuvieron que quedarse otra noche.'] },
+            { prompt: 'Cuando vuelvas al pueblo, haz ___ (lo que + querer, tú) con las tierras de tus padres.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Cuando vuelvas al pueblo, haz lo que quieras con las tierras de tus padres.', 'Cuando vuelvas al pueblo, haz con las tierras de tus padres lo que quieras.'] },
+            { prompt: 'Elena no se esperaba lo ___ (caro) que iba a salir la caldera nueva.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Elena no se esperaba lo cara que iba a salir la caldera nueva.'] },
+            { prompt: 'Antes de irse, los senderistas recogieron las habitaciones, ___ (lo que) les estaremos siempre agradecidos.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Antes de irse, los senderistas recogieron las habitaciones, por lo que les estaremos siempre agradecidos.'] },
+            { prompt: 'El abuelo apenas hablaba de ___ (aquello que) vivió durante la guerra.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El abuelo apenas hablaba de aquello que vivió durante la guerra.'] },
+            { prompt: 'Marta publicó una reseña muy dura sin avisarnos, ___ (lo cual) nos dolió más que las tres estrellas.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Marta publicó una reseña muy dura sin avisarnos, lo cual nos dolió más que las tres estrellas.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Fíjate en el antecedente y en la concordancia.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Nevó durante toda la tarde, por lo que nadie pudo bajar al pueblo.', ok: true, why: 'Correcta: el nexo introduce la consecuencia de la nevada.' },
+            { sentence: 'El grupo cenó sin protestar, que me pareció todo un detalle.', ok: false, options: ['El grupo cenó sin protestar, el cual me pareció todo un detalle.', 'El grupo cenó sin protestar, lo cual me pareció todo un detalle.', 'El grupo cenó sin protestar, la cual me pareció todo un detalle.'], answer: 1, why: 'Se valora un hecho completo, así que hace falta la forma neutra.' },
+            { sentence: 'Lo cual más me gusta de la sierra es el olor a leña.', ok: false, options: ['El cual más me gusta de la sierra es el olor a leña.', 'Cual más me gusta de la sierra es el olor a leña.', 'Lo que más me gusta de la sierra es el olor a leña.'], answer: 2, why: 'No hay ninguna frase previa para retomar.' },
+            { sentence: 'Te sorprendería lo sucios que quedó la cocina.', ok: false, options: ['Te sorprendería lo sucia que quedó la cocina.', 'Te sorprendería la sucia que quedó la cocina.', 'Te sorprendería lo sucio que quedó la cocina.'], answer: 0, why: 'El adjetivo debe concordar con la habitación; el artículo no varía.' },
+            { sentence: 'Haré todo lo que pueda para que la reseña no nos quite reservas.', ok: true, why: 'Correcta: todavía no se sabe cuánto se podrá, así que va el subjuntivo.' },
+            { sentence: 'Se me olvidó encender la estufa, a la que hizo un frío terrible en el salón.', ok: false, options: ['Se me olvidó encender la estufa, lo que hizo un frío terrible en el salón.', 'Se me olvidó encender la estufa, el cual hizo un frío terrible en el salón.', 'Se me olvidó encender la estufa, por lo que hizo un frío terrible en el salón.'], answer: 2, why: 'El salón frío es el efecto del olvido: busca un nexo de consecuencia neutro.' },
+          ] },
+        ] },
       ],
     },
     {

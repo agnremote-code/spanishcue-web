@@ -273,6 +273,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno elige un párrafo de un texto de su especialidad y le quita toda la puntuación. Tú lo puntúas en voz alta, signo a signo, y tu alumno compara con el original y justifica cada diferencia.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Distingue niveles.', blocks: [
+          { kind: 'choice', title: 'Dónde va la frontera', items: [
+            { prompt: 'En «El volumen reúne once capítulos… todos han sido revisados», entre las dos partes va ___.', options: ['una coma', 'una raya', 'punto y coma'], answer: 2, why: 'Dos oraciones completas, muy relacionadas, ninguna unida por nexo.' },
+            { prompt: 'En «Faltan tres cosas… el índice, los mapas y el prólogo», en el hueco va ___.', options: ['una coma', 'punto y coma', 'dos puntos'], answer: 2, why: 'La primera parte anuncia una serie con un número.' },
+            { prompt: 'En «Planos, actas, contratos… todo se perdió en la riada», en el hueco va ___.', options: ['dos puntos', 'punto y coma', 'una coma'], answer: 0, why: 'La serie va delante y después viene la palabra que la resume.' },
+            { prompt: 'En «Cuando terminó la sequía… el cabildo redujo los turnos», en el hueco va ___.', options: ['una coma', 'punto y coma', 'dos puntos'], answer: 0, why: 'Lo anterior es temporal y depende de lo que sigue.' },
+            { prompt: 'En «Escribió: “¿Quién limpiará la acequia?”», detrás de las comillas de cierre va ___.', options: ['nada más', 'un punto', 'una coma'], answer: 1, why: 'Aunque la cita acabe en interrogación, el enunciado completo necesita su propio cierre.' },
+            { prompt: 'Una frase termina en «molinos, huertas, etc.». Después de «etc.» se añade ___.', options: ['puntos suspensivos', 'otro punto', 'nada'], answer: 2, why: 'La abreviatura ya lleva su punto y la idea de serie abierta.' },
+            { prompt: 'Para añadir «de la acequia mayor» dentro de unas palabras citadas de otra persona se usan ___.', options: ['corchetes', 'paréntesis', 'rayas'], answer: 0, why: 'Es un añadido ajeno al texto que se cita.' },
+            { prompt: 'Dentro de una cita entre comillas angulares hay otra cita, que se marca con comillas ___.', options: ['simples', 'inglesas', 'angulares'], answer: 1, why: 'Sigue el orden establecido: piensa en el segundo nivel.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Signos en su sitio.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Gabriel pide ___ (número que anuncia la serie) cosas: más tiempo, dos mapas y una ayudante.', instruction: 'Escribe la frase completa con las palabras que faltan y todos los signos.', accept: ['Gabriel pide tres cosas: más tiempo, dos mapas y una ayudante'] },
+            { prompt: 'El primer capítulo está terminado; el segundo, ___ (negar «ya terminado»: con «todavía»).', instruction: 'Escribe la frase completa con las palabras que faltan y todos los signos.', accept: ['El primer capítulo está terminado; el segundo, todavía no'] },
+            { prompt: 'El cabildo pagó las obras; ___ (conector de oposición: sin), los vecinos siguieron quejándose durante años.', instruction: 'Escribe la frase completa con las palabras que faltan y todos los signos.', accept: ['El cabildo pagó las obras; sin embargo, los vecinos siguieron quejándose durante años'] },
+            { prompt: 'El cronista ___ (resumir, presente) así la crisis: «Faltó el agua y sobraron los pleitos».', instruction: 'Escribe la frase completa con las palabras que faltan y todos los signos.', accept: ['El cronista resume así la crisis: «Faltó el agua y sobraron los pleitos»'] },
+            { prompt: 'La acequia mayor —la única que ___ (sobrevivir, presente)— todavía riega las huertas del norte.', instruction: 'Escribe la frase completa con las palabras que faltan y todos los signos.', accept: ['La acequia mayor —la única que sobrevive— todavía riega las huertas del norte'] },
+            { prompt: 'No se conserva ningún plano anterior a 1650: el archivo ___ (arder, indefinido) ese año.', instruction: 'Escribe la frase completa con las palabras que faltan y todos los signos.', accept: ['No se conserva ningún plano anterior a 1650: el archivo ardió ese año'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Menos, a veces, es más.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Revisaron las actas de 1592, muy dañadas; las de 1610, incompletas, y las de 1655.', ok: true, why: 'Elementos con comas internas separados por punto y coma, y coma ante la «y» final.' },
+            { sentence: '¿Cuándo se cerró la red?, ¿por qué?', ok: true, why: 'Dos preguntas breves seguidas, separadas por coma y con minúscula en la segunda.' },
+            { sentence: 'Los autores del capítulo quinto son: Lucía y Gabriel.', ok: false, options: ['Los autores del capítulo quinto son; Lucía y Gabriel.', 'Los autores del capítulo quinto son dos: Lucía y Gabriel.', 'Los autores del capítulo quinto, son: Lucía y Gabriel.'], answer: 1, why: 'Ningún signo debe separar el verbo de lo que lo completa, salvo que algo anuncie antes la serie.' },
+            { sentence: 'El informe dice: que faltan fondos para la edición.', ok: false, options: ['El informe dice lo siguiente: «Faltan fondos para la edición».', 'El informe dice; que faltan fondos para la edición.', 'El informe dice, que faltan fondos para la edición.'], answer: 0, why: 'Se mezclan el estilo directo y el indirecto: o se cita textualmente o no se pone ningún signo ante la oración.' },
+            { sentence: 'La acequia se cegó, sin embargo, el molino siguió funcionando.', ok: false, options: ['La acequia se cegó sin embargo el molino, siguió funcionando.', 'La acequia se cegó: sin embargo el molino siguió, funcionando.', 'La acequia se cegó; el molino, sin embargo, siguió funcionando.'], answer: 2, why: 'Entre dos oraciones completas no basta una coma, aunque haya un conector.' },
+            { sentence: 'Aunque el presupuesto es escaso; publicaremos los veinte mapas.', ok: false, options: ['El presupuesto es escaso; aun así, publicaremos los veinte mapas.', 'Aunque el presupuesto es escaso: publicaremos los veinte mapas.', 'Aunque, el presupuesto es escaso publicaremos los veinte mapas.'], answer: 0, why: 'La primera parte no puede sostenerse sola si empieza por una conjunción subordinante.' },
+          ] },
+        ] },
       ],
     },
     {

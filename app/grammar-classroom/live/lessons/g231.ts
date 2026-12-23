@@ -264,6 +264,38 @@ export const lesson: LiveLesson = {
             { prompt: 'Llevé los vasos a la tienda y me dieron servilletas.', instruction: 'Usa «cambiar… por…».', accept: ['Cambié los vasos por servilletas'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Causa, objetivo, plazo o precio?', blocks: [
+          { kind: 'choice', title: 'Motivos, objetivos y recorridos', items: [
+            { prompt: 'El vuelo se retrasó ___ la niebla.', options: ['para', 'por', 'a'], answer: 1, why: 'La niebla es la causa.' },
+            { prompt: 'Estoy ahorrando ___ hacer un curso de cerámica.', options: ['para', 'por', 'de'], answer: 0, why: 'Lo que sigue es el objetivo de la acción.' },
+            { prompt: 'Este sobre es ___ la directora; dáselo en mano.', options: ['por', 'a causa de', 'para'], answer: 2, why: 'Ella va a recibirlo.' },
+            { prompt: 'Para ir a la estación, el autobús pasa ___ el puente viejo.', options: ['para', 'por', 'hacia a'], answer: 1, why: 'Es el recorrido, no el destino final.' },
+            { prompt: 'El mecánico promete tener el coche listo ___ el miércoles.', options: ['para', 'por', 'desde'], answer: 0, why: 'Se fija una fecha límite.' },
+            { prompt: 'Me ofrecieron mil euros ___ el piano.', options: ['para', 'de', 'por'], answer: 2, why: 'Es lo que se da a cambio de algo.' },
+            { prompt: 'Felicidades ___ tu nuevo trabajo.', options: ['para', 'de', 'por'], answer: 2, why: 'Se explica el motivo de la felicitación.' },
+            { prompt: 'Habla despacio ___ que todos te entiendan.', options: ['por', 'para', 'con'], answer: 1, why: 'Se expresa una finalidad con subjuntivo.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Pregúntate qué quieres decir.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Mi vecino me dio las gracias ___ regar sus plantas. (motivo)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Mi vecino me dio las gracias por regar sus plantas.'] },
+            { prompt: 'He traído unos bombones ___ tus padres. (destinatario)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['He traído unos bombones para tus padres.'] },
+            { prompt: 'Cambié el turno del sábado ___ el del domingo para ir a una boda. (intercambio)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Cambié el turno del sábado por el del domingo para ir a una boda.'] },
+            { prompt: 'Salimos temprano ___ llegar antes de que cierre la oficina y volvimos ___ la costa. (objetivo; recorrido)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Salimos temprano para llegar antes de que cierre la oficina y volvimos por la costa.'] },
+            { prompt: 'La piscina está cerrada ___ obras, así que este mes voy al gimnasio ___ mantenerme en forma. (causa; objetivo)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La piscina está cerrada por obras, así que este mes voy al gimnasio para mantenerme en forma.'] },
+            { prompt: 'Necesito las fotos ___ el viernes, porque las voy a imprimir ___ mi abuela. (plazo; destinatario)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Necesito las fotos para el viernes, porque las voy a imprimir para mi abuela.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Revisa cada preposición.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Te llamo para que no te olvides de la cita.', ok: true, why: 'Correcta: finalidad con «que» y subjuntivo.' },
+            { sentence: 'Perdimos el tren para el tráfico.', ok: false, options: ['Perdimos el tren por el tráfico.', 'Perdimos el tren de el tráfico.', 'Perdimos el tren para que el tráfico.'], answer: 0, why: 'El tráfico explica por qué pasó.' },
+            { sentence: 'Estudio enfermería por ayudar a la gente en el futuro, ese es mi objetivo.', ok: false, options: ['Estudio enfermería a ayudar a la gente en el futuro, ese es mi objetivo.', 'Estudio enfermería para ayudar a la gente en el futuro, ese es mi objetivo.', 'Estudio enfermería por que ayudar a la gente en el futuro, ese es mi objetivo.'], answer: 1, why: 'La frase mira hacia delante y dice la finalidad.' },
+            { sentence: 'Compramos la mesa por treinta euros en un mercadillo.', ok: true, why: 'Correcta: indica el precio.' },
+            { sentence: 'El informe tiene que estar terminado por que lo revise la jefa.', ok: false, options: ['El informe tiene que estar terminado por lo revise la jefa.', 'El informe tiene que estar terminado para lo revise la jefa.', 'El informe tiene que estar terminado para que lo revise la jefa.'], answer: 2, why: 'Es una finalidad con verbo conjugado.' },
+            { sentence: 'Paseamos para el parque toda la tarde, sin ir a ningún sitio.', ok: false, options: ['Paseamos por el parque toda la tarde, sin ir a ningún sitio.', 'Paseamos hacia a el parque toda la tarde, sin ir a ningún sitio.', 'Paseamos a el parque toda la tarde, sin ir a ningún sitio.'], answer: 0, why: 'Se habla del lugar por donde se mueven, no de un destino.' },
+          ] },
+        ] },
       ],
     },
     {

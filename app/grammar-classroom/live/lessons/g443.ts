@@ -265,6 +265,38 @@ export const lesson: LiveLesson = {
             { prompt: 'Programa: «Rubén, cuyo hermano es actor, leerá sus poemas».', instruction: 'Dilo como en una conversación, con «que tiene». (Spoken version.)', accept: ['Rubén, que tiene un hermano actor, leerá sus poemas.', 'Rubén, que tiene un hermano que es actor, leerá sus poemas.'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mira el nombre que va detrás del hueco.', blocks: [
+          { kind: 'choice', title: 'Posesión en el festival', items: [
+            { prompt: 'La cronista ___ columnas lee medio pueblo presentará el acto inaugural.', options: ['cuyo', 'cuya', 'cuyas'], answer: 2, why: 'Concuerda con lo poseído, «columnas», no con la persona.' },
+            { prompt: 'El teatro, ___ escenario han pasado grandes compañías, celebra cien años.', options: ['por cuyo', 'por cuya', 'cuyo'], answer: 0, why: 'El verbo «pasar» exige su preposición y el lugar es masculino singular.' },
+            { prompt: 'Invitaron a un ensayista ___ opiniones siempre provocan debate.', options: ['cuyos', 'cuyas', 'cuya'], answer: 1, why: 'El nombre poseído es femenino y plural.' },
+            { prompt: 'El impresor, a ___ hijos conocemos desde la escuela, hará los carteles gratis.', options: ['cuya', 'cuyo', 'cuyos'], answer: 2, why: 'Se conoce a los hijos: fíjate en su género y número.' },
+            { prompt: 'No sé ___ son los paraguas que quedaron junto a la tarima.', options: ['cuyos', 'de quién', 'que su'], answer: 1, why: 'Es una pregunta indirecta: se busca al propietario.' },
+            { prompt: 'La narradora ___ voz escuchaste en el anuncio se llama Jacinta.', options: ['cuya', 'cuyo', 'que su'], answer: 0, why: 'El poseído es femenino singular y la norma no admite el posesivo tras el relativo.' },
+            { prompt: 'El jurado puede declarar desierto el premio, en ___ caso el dinero irá a la biblioteca.', options: ['cuya', 'cuyo', 'cuyos'], answer: 1, why: 'La fórmula remite a toda la situación y concuerda con «caso».' },
+            { prompt: 'Es una revista ___ portadas colabora Nuria desde hace años.', options: ['en cuyos', 'cuyas', 'en cuyas'], answer: 2, why: 'Ella colabora dentro de ellas: hace falta preposición, y el nombre es femenino.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Une las ideas con la forma de posesión adecuada.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'La traductora, ___ (cuyo) versiones han recibido varios premios, vive en Oaxaca.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La traductora, cuyas versiones han recibido varios premios, vive en Oaxaca.'] },
+            { prompt: 'Buscamos al fotógrafo ___ (con + cuyo) imágenes se hizo la exposición del año pasado.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Buscamos al fotógrafo con cuyas imágenes se hizo la exposición del año pasado.'] },
+            { prompt: 'El barrio, ___ (en + cuyo) calles aprendió a escribir Rubén, hoy tiene su propia biblioteca.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El barrio, en cuyas calles aprendió a escribir Rubén, hoy tiene su propia biblioteca.'] },
+            { prompt: 'Amparo dará las gracias a la maestra ___ (a + cuyo) consejos debe su primer cuento.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Amparo dará las gracias a la maestra a cuyos consejos debe su primer cuento.'] },
+            { prompt: 'La cooperativa, ___ (sin + cuyo) ayuda no habríamos instalado las carpas, servirá el café.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La cooperativa, sin cuya ayuda no habríamos instalado las carpas, servirá el café.'] },
+            { prompt: 'Firmará ejemplares un autor ___ (sobre + cuyo) vida se ha rodado un documental que se estrena el viernes.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Firmará ejemplares un autor sobre cuya vida se ha rodado un documental que se estrena el viernes.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Revisa la concordancia, la preposición y el artículo.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'El ayuntamiento, en cuyo patio ensaya el coro, presta también las sillas.', ok: true, why: 'Correcta: el ensayo ocurre en el patio y la forma concuerda con «patio».' },
+            { sentence: 'Conocí a una dibujante cuyo acuarelas me dejaron sin palabras.', ok: false, options: ['Conocí a una dibujante cuya acuarelas me dejaron sin palabras.', 'Conocí a una dibujante cuyas las acuarelas me dejaron sin palabras.', 'Conocí a una dibujante cuyas acuarelas me dejaron sin palabras.'], answer: 2, why: 'La concordancia va con lo poseído, que es femenino plural, y no lleva artículo.' },
+            { sentence: 'Este es el escritor cuya la biografía aparece en la página tres.', ok: false, options: ['Este es el escritor cuya biografía aparece en la página tres.', 'Este es el escritor cuyo biografía aparece en la página tres.', 'Este es el escritor que la biografía aparece en la página tres.'], answer: 0, why: 'Entre este relativo y el nombre no cabe ningún artículo.' },
+            { sentence: 'La escuela cuyos alumnos hablamos ayer participará en el desfile.', ok: false, options: ['La escuela cuyos alumnos que hablamos ayer participará en el desfile.', 'La escuela de cuyos alumnos hablamos ayer participará en el desfile.', 'La escuela de cuyas alumnos hablamos ayer participará en el desfile.'], answer: 1, why: 'El verbo «hablar» necesita su preposición delante del relativo.' },
+            { sentence: 'Vendrá Elisa, que su blog de reseñas tiene miles de lectores.', ok: false, options: ['Vendrá Elisa, cuya blog de reseñas tiene miles de lectores.', 'Vendrá Elisa, de quién blog de reseñas tiene miles de lectores.', 'Vendrá Elisa, cuyo blog de reseñas tiene miles de lectores.'], answer: 2, why: 'La norma escrita rechaza juntar relativo y posesivo; el nombre es masculino singular.' },
+            { sentence: 'Es una antología de la que todavía no conozco el índice.', ok: true, why: 'Correcta: es la alternativa conversacional para hablar de una parte o posesión.' },
+          ] },
+        ] },
       ],
     },
     {

@@ -239,6 +239,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno compara su vida de hace cinco años (five years ago) con su vida de ahora en cuatro frases: una con antes, una con todavía, una con ya no y una con ayer.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Primero la pregunta: ¿ha pasado o sigue?', blocks: [
+          { kind: 'choice', title: 'Ya, todavía, ya no, antes', items: [
+            { prompt: 'Son las diez y mi hijo ___ se despertó: sigue dormido.', options: ['ya', 'todavía no', 'ya no'], answer: 1, why: 'El niño duerme, pero esperas que despierte.' },
+            { prompt: 'Antes fumaba mucho, pero ___ fumo: lo dejé en enero.', options: ['ya no', 'todavía', 'todavía no'], answer: 0, why: 'Antes era verdad; hoy la situación terminó.' },
+            { prompt: 'Mi abuela tiene noventa años y ___ cocina para toda la familia.', options: ['ya no', 'todavía no', 'todavía'], answer: 2, why: 'La situación de antes continúa.' },
+            { prompt: '—¿Terminaste el informe? —Sí, ___ lo terminé.', options: ['todavía', 'ya no', 'ya'], answer: 2, why: 'La respuesta afirmativa confirma que pasó.' },
+            { prompt: '___ por la tarde llovió mucho en el centro.', options: ['Ayer', 'Antes de', 'Todavía'], answer: 0, why: 'Es un día concreto que ya terminó.' },
+            { prompt: 'En la universidad, ___ estudiábamos en la biblioteca cada noche; ahora estudio en casa.', options: ['ayer', 'antes', 'ya no'], answer: 1, why: 'Habla de una época distinta, con imperfecto.' },
+            { prompt: '—¿Sigues en el mismo trabajo? —No, ___ trabajo allí.', options: ['todavía', 'aún', 'ya no'], answer: 2, why: 'La situación terminó.' },
+            { prompt: '___ compramos las entradas; hay que hacerlo hoy.', options: ['Ya', 'Todavía no', 'Ya no'], answer: 1, why: 'Aún falta hacerlo y se espera.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase completa con la palabra que falta.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Hace una hora que espero y el técnico ___ llegó. (negación con expectativa)', instruction: 'Escribe la frase completa.', accept: ['Hace una hora que espero y el técnico todavía no llegó', 'Hace una hora que espero y el técnico aún no llegó'] },
+            { prompt: 'Mi hermana vivía en Puebla, pero ___ vive allí porque se mudó. (antes sí, ahora no)', instruction: 'Escribe la frase completa.', accept: ['Mi hermana vivía en Puebla, pero ya no vive allí porque se mudó'] },
+            { prompt: '¿___ hiciste la compra o voy yo? (pregunta por algo esperado)', instruction: 'Escribe la pregunta completa.', accept: ['¿Ya hiciste la compra o voy yo?'] },
+            { prompt: 'Sofía tiene sesenta años y ___ corre todos los días. (continúa)', instruction: 'Escribe la frase completa.', accept: ['Sofía tiene sesenta años y todavía corre todos los días', 'Sofía tiene sesenta años y aún corre todos los días'] },
+            { prompt: '___ mis amigos vivían cerca; ahora están en otras ciudades. (otra época)', instruction: 'Escribe la frase completa.', accept: ['Antes mis amigos vivían cerca; ahora están en otras ciudades'] },
+            { prompt: 'Anteayer ___ a Rodrigo, pero hoy todavía no me ha contestado. (llamar, yo)', instruction: 'Escribe la frase completa con el indefinido.', accept: ['Anteayer llamé a Rodrigo, pero hoy todavía no me ha contestado', 'Anteayer yo llamé a Rodrigo, pero hoy todavía no me ha contestado'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Comprueba la palabra y el tiempo verbal.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'El banco abrió a las ocho y son las once: todavía está abierto no.', ok: false, options: ['El banco abrió a las ocho y son las once: no ya está abierto.', 'El banco abrió a las ocho y son las once: todavía está abierto.', 'El banco abrió a las ocho y son las once: todavía no está abierto ya.'], answer: 1, why: 'La situación continúa y la palabra va delante del verbo.' },
+            { sentence: 'Ya no tomo leche: me sienta mal.', ok: true, why: 'Correcta: antes sí y ahora no.' },
+            { sentence: '—¿Ya comiste? —No, ya no.', ok: false, options: ['—¿Ya comiste? —No, todavía.', '—¿Ya comiste? —No, no ya.', '—¿Ya comiste? —No, todavía no.'], answer: 2, why: 'La respuesta negativa a esa pregunta indica que se espera.' },
+            { sentence: 'Antes mi padre trabaja de taxista.', ok: false, options: ['Antes mi padre trabajará de taxista.', 'Antes mi padre trabajando de taxista.', 'Antes mi padre trabajaba de taxista.'], answer: 2, why: 'Con una época pasada se usa el imperfecto.' },
+            { sentence: 'Anoche no dormí bien y todavía tengo sueño.', ok: true, why: 'Correcta: indefinido para anoche y situación que continúa.' },
+            { sentence: 'Ayer vamos al mercado con mi vecina.', ok: false, options: ['Ayer fuimos al mercado con mi vecina.', 'Ayer iremos al mercado con mi vecina.', 'Ayer hemos ido al mercado con mi vecina.'], answer: 0, why: 'Un día concreto terminado pide el indefinido.' },
+          ] },
+        ] },
       ],
     },
     {

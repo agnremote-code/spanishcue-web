@@ -258,6 +258,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno inventa dos frases de la abuela con laísmo y las «traduce» a la voz del narrador.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Directo o indirecto? Haz la pasiva.', blocks: [
+          { kind: 'choice', title: 'El pronombre según la norma · The pronoun the norm expects', items: [
+            { prompt: 'A la editora ___ regalaron un ramo al terminar la feria.', options: ['le', 'la', 'lo'], answer: 0, why: 'La persona recibe algo: hay otro objeto directo en la frase.', en: 'They gave the editor a bouquet at the end of the fair.' },
+            { prompt: 'A la editora ___ felicitaron delante de todos.', options: ['le', 'lo', 'la'], answer: 2, why: 'Admite pasiva: quien recibe felicitaciones es objeto directo.', en: 'They congratulated the editor in front of everyone.' },
+            { prompt: 'Los contratos ___ firmamos antes de Navidad.', options: ['les', 'los', 'las'], answer: 1, why: 'Objeto directo de cosa, masculino plural.', en: 'We signed the contracts before Christmas.' },
+            { prompt: 'A mis primas ___ encanta leer en voz alta.', options: ['las', 'los', 'les'], answer: 2, why: 'Verbo de afección: quien siente es indirecto.', en: 'My cousins love reading aloud.' },
+            { prompt: '¿Esto que dices? Ya ___ sabía desde hace meses.', options: ['lo', 'le', 'la'], answer: 0, why: 'Se refiere a una idea entera.', en: 'What you’re saying? I’ve known it for months.' },
+            { prompt: 'Señor Vidal, el taxi ___ espera en la puerta.', options: ['les', 'se', 'le'], answer: 2, why: 'Cortesía con «usted» en singular: la norma lo admite aquí.', en: 'Mr Vidal, the taxi is waiting for you at the door.' },
+            { prompt: 'A la traductora ___ enviaron las pruebas por mensajero.', options: ['la', 'le', 'lo'], answer: 1, why: 'La cosa enviada es lo directo: la persona solo la recibe.', en: 'They sent the translator the proofs by courier.' },
+            { prompt: 'A Sonia y a Marta ___ invité a la presentación.', options: ['les', 'las', 'los'], answer: 1, why: 'Persona femenina plural, objeto directo: sin variantes admitidas.', en: 'I invited Sonia and Marta to the launch.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Elige el pronombre que pide la norma.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'A mi abuela no ___ (pronombre) convencieron, aunque ___ (pronombre) explicaron todo dos veces.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['A mi abuela no la convencieron, aunque le explicaron todo dos veces'] },
+            { prompt: 'El manuscrito ___ (pronombre) dejé a la correctora y ella ___ (pronombre) devolvió con notas.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El manuscrito se lo dejé a la correctora y ella me lo devolvió con notas'] },
+            { prompt: 'A los becarios ___ (pronombre) vimos agotados, así que ___ (pronombre) dimos la tarde libre.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['A los becarios los vimos agotados, así que les dimos la tarde libre'] },
+            { prompt: 'Señora Arranz, si quiere, ___ (yo: llamar, futuro, a usted) mañana y ___ (yo: contar, futuro) las novedades.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Señora Arranz, si quiere, la llamaré mañana y le contaré las novedades', 'Señora Arranz, si quiere, la llamaré mañana y le contaré a usted las novedades', 'Señora Arranz, si quiere, le llamaré mañana y le contaré las novedades'] },
+            { prompt: 'A Julián ___ (pronombre) pidieron un prólogo y él ___ (pronombre) escribió en una noche.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['A Julián le pidieron un prólogo y él lo escribió en una noche'] },
+            { prompt: 'A las traductoras ___ (pronombre) avisé ayer de que ___ (pronombre) pagaríamos a final de mes.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['A las traductoras las avisé ayer de que les pagaríamos a final de mes'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Admitido no es lo mismo que correcto en todo.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'A don Ernesto le vimos muy recuperado.', ok: true, why: 'Correcta: la norma admite este leísmo con un hombre en singular.' },
+            { sentence: 'La di las gracias a la impresora por la rapidez.', ok: false, options: ['Lo di las gracias a la impresora por la rapidez.', 'Las di las gracias a la impresora por la rapidez.', 'Le di las gracias a la impresora por la rapidez.'], answer: 2, why: '«Las gracias» ya es el objeto directo; la persona es otra cosa.' },
+            { sentence: 'Las cartas les guardé en una caja.', ok: false, options: ['Las cartas las guardé en una caja.', 'Las cartas los guardé en una caja.', 'Las cartas le guardé en una caja.'], answer: 0, why: 'Son cosas y reciben la acción directamente.' },
+            { sentence: 'A Rodrigo y a Elena les saludó el autor con un abrazo.', ok: false, options: ['A Rodrigo y a Elena las saludó el autor con un abrazo.', 'A Rodrigo y a Elena lo saludó el autor con un abrazo.', 'A Rodrigo y a Elena los saludó el autor con un abrazo.'], answer: 2, why: 'En plural y con un grupo mixto, la norma no recomienda esa forma.' },
+            { sentence: 'Le gustó tanto la portada a la autora que la enmarcó.', ok: true, why: 'Correcta: «gustar» pide el indirecto, y la portada es el directo de «enmarcó».' },
+            { sentence: 'A la jefa lo preocupa el retraso de la imprenta.', ok: false, options: ['A la jefa les preocupa el retraso de la imprenta.', 'A la jefa le preocupa el retraso de la imprenta.', 'A la jefa se preocupa el retraso de la imprenta.'], answer: 1, why: 'Quien siente la preocupación es complemento indirecto.' },
+          ] },
+        ] },
       ],
     },
     {

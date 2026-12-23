@@ -275,6 +275,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno compara dos opciones reales de su vida (dos barrios, dos cursos, dos trabajos) con cuatro frases: «si» + presente, condicional, una posibilidad y «es mejor… que…».' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Busca la pista antes de elegir.', blocks: [
+          { kind: 'choice', title: 'Comparar antes de decidir', items: [
+            { prompt: 'Si el piso de Monterrey ___ caro, buscaré uno compartido.', options: ['es', 'sería', 'sea'], answer: 0, why: 'Condición real: detrás de la conjunción va un tiempo sencillo de indicativo.' },
+            { prompt: 'En tu lugar, yo ___ el contrato con calma.', options: ['lea', 'leer', 'leería'], answer: 2, why: 'Es un consejo poniéndote en el lugar de la otra persona.' },
+            { prompt: 'Puede que el estudio ___ un periodo de prueba.', options: ['pida', 'pide', 'pedirá'], answer: 0, why: 'La expresión de posibilidad inicial exige un modo concreto.' },
+            { prompt: 'A lo mejor Sergio ___ con nosotros a la mudanza.', options: ['venir', 'viniendo', 'viene'], answer: 2, why: 'Esta expresión de duda va con indicativo.' },
+            { prompt: 'Sería mejor ___ con tu mamá antes de firmar.', options: ['que hablas', 'hablar', 'hablarás'], answer: 1, why: 'Después de la valoración no hay un sujeto nuevo ni «que».' },
+            { prompt: 'Quedarte en la agencia es mejor ___ mudarte sin saber el sueldo.', options: ['de', 'como', 'que'], answer: 2, why: 'Falta la palabra habitual para unir los dos términos de una comparación.' },
+            { prompt: 'Si no te convence la oferta, ___ que no sin miedo.', options: ['di', 'dirías', 'digas'], answer: 0, why: 'La consecuencia es una instrucción de tú.' },
+            { prompt: 'Prefiero la agencia ___ un estudio donde no conozco a nadie.', options: ['que de', 'a', 'como'], answer: 1, why: 'Con este verbo, la segunda opción se introduce con una preposición.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Modo y tiempo, según la pista.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Si me ___ (ellos, ofrecer) trabajar desde casa dos días, ___ (yo, aceptar) sin dudarlo.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si me ofrecen trabajar desde casa dos días, aceptaré sin dudarlo.', 'Si me ofrecen trabajar desde casa dos días, acepto sin dudarlo.', 'Si me ofrecen trabajar desde casa dos días, voy a aceptar sin dudarlo.', 'Si me ofrecen trabajar desde casa dos días, yo aceptaré sin dudarlo.'] },
+            { prompt: 'Lo más probable es que Luisa ___ (querer) saber la respuesta antes de que acabe la semana.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Lo más probable es que Luisa quiera saber la respuesta antes de que acabe la semana.'] },
+            { prompt: 'Yo que tú, ___ (preguntar) cuánto cuesta vivir allí antes de decidir.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Yo que tú, preguntaría cuánto cuesta vivir allí antes de decidir.'] },
+            { prompt: 'Lo malo es que en Monterrey no ___ (tú, tener) familia; lo bueno es que ___ (ganar, condicional) más.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Lo malo es que en Monterrey no tienes familia; lo bueno es que ganarías más.'] },
+            { prompt: 'Es mejor que tú ___ (dormir) bien esta noche y ___ (decidir) mañana.', instruction: 'Los dos verbos en subjuntivo.', accept: ['Es mejor que tú duermas bien esta noche y decidas mañana.', 'Es mejor que duermas bien esta noche y decidas mañana.'] },
+            { prompt: 'Si ___ (tú, tener) dudas con el sueldo, ___ (escribir, imperativo) al estudio hoy mismo.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si tienes dudas con el sueldo, escribe al estudio hoy mismo.', 'Si tienes dudas con el sueldo, escríbele al estudio hoy mismo.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Condición, consejo y probabilidad.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Puede que no haya otra oportunidad como esta.', ok: true, why: 'Correcto: posibilidad con subjuntivo.' },
+            { sentence: 'Si tendré tiempo, visitaré el estudio en persona.', ok: false, options: ['Si tenga tiempo, visitaré el estudio en persona.', 'Si tengo tiempo, visitaré el estudio en persona.', 'Si tendría tiempo, visitaré el estudio en persona.'], answer: 1, why: 'La parte de la condición no admite futuro.' },
+            { sentence: 'En tu lugar, yo pido el sueldo por escrito mañana mismo.', ok: false, options: ['En tu lugar, yo pediría el sueldo por escrito mañana mismo.', 'En tu lugar, yo pida el sueldo por escrito mañana mismo.', 'En tu lugar, yo pedir el sueldo por escrito mañana mismo.'], answer: 0, why: 'El consejo desde el lugar del otro usa el tiempo de la hipótesis.' },
+            { sentence: 'Quizás Paula venga a verme en mayo.', ok: true, why: 'Correcto: esta expresión admite los dos modos.' },
+            { sentence: 'Es mejor que esperas la respuesta de Luisa.', ok: false, options: ['Es mejor que esperarás la respuesta de Luisa.', 'Es mejor de que esperas la respuesta de Luisa.', 'Es mejor que esperes la respuesta de Luisa.'], answer: 2, why: 'Una valoración con sujeto propio pide otro modo.' },
+            { sentence: 'Allí tendré un sueldo mejor, pero no quiero ir.', ok: false, options: ['Allí tendría un sueldo mejor, pero no quiero ir.', 'Allí tenga un sueldo mejor, pero no quiero ir.', 'Allí tener un sueldo mejor, pero no quiero ir.'], answer: 0, why: 'No piensa ir: la situación solo se imagina.' },
+          ] },
+        ] },
       ],
     },
     {

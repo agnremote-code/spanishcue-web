@@ -258,6 +258,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno cuenta una promesa que le hicieron y no se cumplió («Me dijeron que… en cuanto…, pero…») y un plan que tiene ahora («Una vez que…»).' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Desde dónde miras el futuro?', blocks: [
+          { kind: 'choice', title: 'Cuando todavía no ha pasado', items: [
+            { prompt: 'En cuanto ___ el visado, te aviso.', options: ['tendré', 'tenga', 'tengo'], answer: 1, why: 'Es un momento futuro todavía incierto.' },
+            { prompt: 'El agente dijo que soltaría las cajas cuando ___ el impuesto.', options: ['pagáramos', 'paguemos', 'pagaríamos'], answer: 0, why: 'Es un futuro visto desde el pasado.' },
+            { prompt: 'Cada vez que Inés ___ a México, pierde una maleta.', options: ['viaje', 'viajará', 'viaja'], answer: 2, why: 'Describe una costumbre.' },
+            { prompt: 'Podéis usar el camerino mientras lo ___ limpio. (condición)', options: ['dejéis', 'dejáis', 'dejaréis'], answer: 0, why: 'Aquí significa «con la condición de que».' },
+            { prompt: 'Rodrigo quería confirmar la sala antes de que Inés ___ los billetes.', options: ['compraba', 'compraría', 'comprara'], answer: 2, why: 'Después de este conector el modo es siempre el mismo, y el marco es pasado.' },
+            { prompt: 'Ensayaremos sin decorado hasta que la aduana lo ___.', options: ['devolverá', 'devuelva', 'devuelve'], answer: 1, why: 'El límite es un momento futuro que no se conoce.' },
+            { prompt: '___ entrar en el teatro, Lola reconoció el olor a pintura.', options: ['Cuando', 'En cuanto', 'Al'], answer: 2, why: 'Lo que sigue es un infinitivo.' },
+            { prompt: 'Los de Madrid cenan a las diez, ___ los de Guadalajara prefieren antes.', options: ['mientras que', 'hasta que', 'una vez que'], answer: 0, why: 'Aquí se contrastan dos costumbres.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Temporal, modo y punto de vista.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Cuando ___ (nosotros, aterrizar) en México, Rodrigo ya ___ (estar, futuro) esperándonos.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Cuando aterricemos en México, Rodrigo ya estará esperándonos.', 'Cuando aterricemos en México, Rodrigo ya nos estará esperando.', 'Cuando nosotros aterricemos en México, Rodrigo ya estará esperándonos.'] },
+            { prompt: 'El productor prometió que pagaría los hoteles tan pronto como ___ (llegar) la subvención.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El productor prometió que pagaría los hoteles tan pronto como llegara la subvención.', 'El productor prometió que pagaría los hoteles tan pronto como llegase la subvención.'] },
+            { prompt: 'No firmes nada hasta que yo ___ (leer) el contrato, aunque te ___ (ellos, meter) prisa.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['No firmes nada hasta que yo lea el contrato, aunque te metan prisa.', 'No firmes nada hasta que lea el contrato, aunque te metan prisa.'] },
+            { prompt: 'Siempre que ___ (nosotros, estrenar) en una ciudad nueva, Inés ___ (invitar) a cenar.', instruction: 'Es una costumbre.', accept: ['Siempre que estrenamos en una ciudad nueva, Inés invita a cenar.'] },
+            { prompt: 'Lola se fue del ensayo antes de que ___ (terminar) la última escena y nadie se dio cuenta.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Lola se fue del ensayo antes de que terminara la última escena y nadie se dio cuenta.', 'Lola se fue del ensayo antes de que terminase la última escena y nadie se dio cuenta.'] },
+            { prompt: 'Nada más ___ (recibir, infinitivo) los permisos, Inés llamó a toda la compañía para contárselo.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Nada más recibir los permisos, Inés llamó a toda la compañía para contárselo.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Futuro incierto, hecho o costumbre.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Apenas se apagaron las luces, sonó un móvil.', ok: true, why: 'Correcto: hecho pasado con indicativo.' },
+            { sentence: 'Cuando tendremos el decorado, haremos fotos.', ok: false, options: ['Cuando tenemos el decorado, haremos fotos.', 'Cuando tendríamos el decorado, haremos fotos.', 'Cuando tengamos el decorado, haremos fotos.'], answer: 2, why: 'En una temporal de futuro no se usa el futuro de indicativo.' },
+            { sentence: 'Inés dijo que ensayaríamos en cuanto lleguemos, pero eso fue hace un mes.', ok: false, options: ['Inés dijo que ensayaríamos en cuanto llegáramos, pero eso fue hace un mes.', 'Inés dijo que ensayaríamos en cuanto llegaríamos, pero eso fue hace un mes.', 'Inés dijo que ensayaríamos en cuanto llegamos a llegar, pero eso fue hace un mes.'], answer: 0, why: 'Es un futuro del pasado, ya cerrado.' },
+            { sentence: 'Mientras no haya contrato, no anunciaremos el teatro.', ok: true, why: 'Correcto: condición temporal futura.' },
+            { sentence: 'Antes de que te vas, firma este papel.', ok: false, options: ['Antes de que te irás, firma este papel.', 'Antes de que te vayas, firma este papel.', 'Antes de que te ibas, firma este papel.'], answer: 1, why: 'Este conector no admite indicativo nunca.' },
+            { sentence: 'Después de que ensayar, fuimos a cenar.', ok: false, options: ['Después que de ensayar, fuimos a cenar.', 'Después de que ensayando, fuimos a cenar.', 'Después de ensayar, fuimos a cenar.'], answer: 2, why: 'Con infinitivo sobra una palabra.' },
+          ] },
+        ] },
       ],
     },
     {

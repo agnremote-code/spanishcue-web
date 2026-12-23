@@ -96,7 +96,7 @@ export const lesson: LiveLesson = {
           ], note: 'Estas palabras son **excepciones**: la regla general es -s después de vocal y -es después de consonante.' },
           { kind: 'choice', title: 'Comprueba · Check', items: [
             { prompt: 'una luz → dos…', options: ['luces', 'luzes', 'luzs'], answer: 0, why: 'z → c + es: luces.', en: 'a light → two…' },
-            { prompt: 'la reunión → las…', options: ['reunións', 'reuniones', 'reuniónes'], answer: 1, why: 'Consonante (n) + es, y la tilde desaparece: reuniones.', en: 'the meeting → the…' },
+            { prompt: 'la reunión → las…', options: ['reunións', 'reuniones', 'reunionses'], answer: 1, why: 'Consonante (n) + es, y la tilde desaparece: reuniones.', en: 'the meeting → the…' },
             { prompt: 'el lunes → los…', options: ['lunes', 'luneses', 'lunés'], answer: 0, why: '«Lunes» no cambia en plural: los lunes.', en: 'Monday → Mondays' },
           ] },
         ] },
@@ -254,6 +254,38 @@ export const lesson: LiveLesson = {
             { prompt: 'una carpeta gris', instruction: 'Escribe el grupo en plural, con «unas». (Use “unas”.)', accept: ['unas carpetas grises'] },
             { prompt: 'la reunión pequeña', instruction: 'Escribe el grupo en plural. (Write it in the plural.)', accept: ['las reuniones pequeñas'] },
             { prompt: 'three black markers', instruction: 'Escribe el grupo en español. (marker = marcador, black = negro)', accept: ['tres marcadores negros'] },
+          ] },
+        ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mira la última letra.', blocks: [
+          { kind: 'choice', title: '¿Uno o varios?', items: [
+            { prompt: 'En la cocina hay dos ___.', options: ['microondass', 'microondas', 'microondaes'], answer: 1, why: 'La palabra ya termina en s y la última sílaba no es fuerte.' },
+            { prompt: 'Necesitamos tres ___ para el pasillo.', options: ['luces', 'luzes', 'luzs'], answer: 0, why: 'La z cambia antes de añadir la terminación.' },
+            { prompt: 'Hoy tengo dos ___ por la tarde.', options: ['reunionses', 'reunions', 'reuniones'], answer: 2, why: 'Termina en consonante; además, la tilde desaparece.' },
+            { prompt: 'Las sillas del comedor son ___.', options: ['verde', 'verdes', 'verdees'], answer: 1, why: 'El adjetivo concuerda: termina en vocal.' },
+            { prompt: '___ hoteles del centro son caros.', options: ['El', 'Las', 'Los'], answer: 2, why: '«Hotel» es masculino y aquí hay varios.' },
+            { prompt: 'Compro ___ toallas para el baño.', options: ['unas', 'unos', 'una'], answer: 0, why: 'Varias cosas sin concretar, en femenino.' },
+            { prompt: 'Mis vecinos tienen dos perros ___.', options: ['grande', 'grandes', 'granda'], answer: 1, why: 'El grupo está en plural y el adjetivo termina en -e.' },
+            { prompt: 'En el museo hay muchos ___ antiguos.', options: ['relojs', 'relojes', 'reloj'], answer: 1, why: 'Termina en consonante: la palabra gana una sílaba.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Todo el grupo en plural.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'dos ___ (una mesa blanca, en plural)', instruction: 'Escribe el grupo completo en plural.', accept: ['dos mesas blancas'] },
+            { prompt: 'Los ___ (el tren azul sale tarde, en plural)', instruction: 'Escribe toda la frase en plural.', accept: ['Los trenes azules salen tarde'] },
+            { prompt: 'Las ___ (la actriz francesa es joven, en plural)', instruction: 'Escribe toda la frase en plural.', accept: ['Las actrices francesas son jóvenes'] },
+            { prompt: 'Los lunes tengo dos ___ (una clase difícil, en plural)', instruction: 'Escribe toda la frase.', accept: ['Los lunes tengo dos clases difíciles'] },
+            { prompt: 'dos ___ y dos ___ (un sillón cómodo y una lámpara gris, en plural)', instruction: 'Escribe los dos grupos en plural.', accept: ['dos sillones cómodos y dos lámparas grises'] },
+            { prompt: 'Estas ___ (esta ciudad tiene un parque precioso, en plural)', instruction: 'Escribe toda la frase en plural.', accept: ['Estas ciudades tienen unos parques preciosos', 'Estas ciudades tienen parques preciosos'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Busca el error en el grupo.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Los papeles importante están en el cajón.', ok: false, options: ['Los papeles importantes están en el cajón.', 'Los papels importantes están en el cajón.', 'Las papeles importantes están en el cajón.'], answer: 0, why: 'El adjetivo también tiene que concordar en número.' },
+            { sentence: 'Mis primos son españoles.', ok: true, why: 'Correcta: español → españoles.' },
+            { sentence: 'Hay dos autobuses roja en la parada.', ok: false, options: ['Hay dos autobús rojos en la parada.', 'Hay dos autobuses rojos en la parada.', 'Hay dos autobuses rojas en la parada.'], answer: 1, why: 'El adjetivo sigue el género y el número del nombre.' },
+            { sentence: 'Los miércoles trabajo en casa.', ok: true, why: 'Correcta: «miércoles» no cambia en plural.' },
+            { sentence: 'Compramos cinco panes integral.', ok: false, options: ['Compramos cinco pans integrales.', 'Compramos cinco pan integrales.', 'Compramos cinco panes integrales.'], answer: 2, why: 'Nombre y adjetivo terminan en consonante y van en plural.' },
+            { sentence: 'Las niñas tienen los ojos marrón.', ok: false, options: ['Las niñas tienen los ojos marrones.', 'Las niñas tienen las ojos marrones.', 'Las niñas tienen los ojos marróns.'], answer: 0, why: 'El color también va en plural.' },
           ] },
         ] },
       ],

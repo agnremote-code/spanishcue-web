@@ -264,6 +264,38 @@ export const lesson: LiveLesson = {
             { text: 'El tercer párrafo no retoma el segundo: salta del comercio a la vivienda sin ningún puente.', answer: 'tesis', why: 'Evalúa la progresión temática y la cohesión entre párrafos.' },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Tesis, objeción, fuente y registro.', blocks: [
+          { kind: 'choice', title: 'El ensayo, línea a línea', items: [
+            { prompt: 'El casco antiguo pierde vecinos; de ahí que el Ateneo ___ un debate abierto.', options: ['propone', 'proponga', 'propondrá'], answer: 1, why: 'La locución que introduce la consecuencia pide un modo concreto, aunque el hecho sea real.' },
+            { prompt: 'El cupo se anunció con antelación, de modo que nadie ___ sorprendido: es la consecuencia que de hecho se produjo.', options: ['se vio', 'se viera', 'se vea'], answer: 0, why: 'La frase aclara que se trata de un resultado ya ocurrido, no de un propósito.' },
+            { prompt: 'Conviene repartir las visitas de modo que la plaza no ___ colapsada a mediodía.', options: ['queda', 'quedó', 'quede'], answer: 2, why: 'Aquí hay intención, no resultado: eso decide el modo.' },
+            { prompt: 'Es cierto que las reservas ordenan las colas; ___, no evitan que suban los alquileres.', options: ['por ende', 'no obstante', 'de ahí que'], answer: 1, why: 'La segunda parte limita lo que se acaba de conceder.' },
+            { prompt: 'Los datos ___ una relación entre los pisos turísticos y el precio del alquiler, aunque no permiten hablar todavía de causa.', options: ['apuntan a', 'demuestran', 'zanjan'], answer: 0, why: 'El final de la frase pide un verbo prudente.' },
+            { prompt: 'Carvajal escribe que «limitar […] no es prohibir». Los corchetes señalan que Lorena ___ parte de la cita.', options: ['ha inventado', 'ha omitido', 'ha traducido'], answer: 1, why: 'Es el signo convencional para marcar que falta un fragmento del original.' },
+            { prompt: 'El turismo aporta empleo y vida; ___, concentra beneficios en muy pocas manos.', options: ['es decir', 'por ende', 'ahora bien'], answer: 2, why: 'Se introduce una restricción al argumento favorable, ni una aclaración ni una consecuencia.' },
+            { prompt: 'No es descartable que la tasa ___ parte de las excursiones de un día.', options: ['desanime', 'desanima', 'desanimará'], answer: 0, why: 'La expresión inicial presenta solo una posibilidad.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la oración completa: el modo delata la intención.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Es cierto que el cupo ___ molestias; no obstante, protege el derecho a vivir en el centro. (causar, presente)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Es cierto que el cupo causa molestias; no obstante, protege el derecho a vivir en el centro.'] },
+            { prompt: 'Los alquileres no dejan de subir; de ahí que muchos jóvenes ___ a la periferia. (mudarse, presente)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Los alquileres no dejan de subir; de ahí que muchos jóvenes se muden a la periferia.'] },
+            { prompt: 'Por mucho que los comerciantes ___ las pérdidas, sin vecinos el barrio no tiene futuro. (temer, presente)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Por mucho que los comerciantes teman las pérdidas, sin vecinos el barrio no tiene futuro.'] },
+            { prompt: 'Admitamos que el cupo ___ imperfecto; aun así, es mejor que no hacer nada. (ser, presente de subjuntivo)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Admitamos que el cupo sea imperfecto; aun así, es mejor que no hacer nada.'] },
+            { prompt: 'El Ateneo pide que las cifras se ___ cada año, de modo que cualquiera pueda comprobarlas. (publicar, presente)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El Ateneo pide que las cifras se publiquen cada año, de modo que cualquiera pueda comprobarlas.'] },
+            { prompt: 'Si el informe hubiera probado la causa, Lorena no ___ con tanta cautela. (escribir, condicional simple)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si el informe hubiera probado la causa, Lorena no escribiría con tanta cautela.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Algunas pruebas están limpias. No corrijas por corregir.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'No cabe duda de que la saturación existe; lo discutible es cómo remediarla.', ok: true, why: '«No cabe duda de que» afirma con indicativo y el punto y coma separa bien las dos ideas.' },
+            { sentence: 'La tasa encarece la visita; empero de ello, puede frenar algunas excursiones.', ok: false, options: ['La tasa encarece la visita; por ende, puede frenar algunas excursiones.', 'La tasa encarece la visita; amén de ello, puede frenar algunas excursiones.', 'La tasa encarece la visita; si bien, puede frenar algunas excursiones.'], answer: 0, why: 'La segunda idea es una consecuencia de la primera; además, «empero» no admite ese complemento.' },
+            { sentence: 'No cabe duda que la vivienda es el centro del problema.', ok: false, options: ['No cabe duda de que la vivienda sea el centro del problema.', 'No cabe duda de que la vivienda es el centro del problema.', 'No cabe duda en que la vivienda es el centro del problema.'], answer: 1, why: 'El nombre «duda» pide una preposición ante la subordinada, y la seguridad va en indicativo.' },
+            { sentence: 'El cupo —discutible, sin duda— tiene una virtud: obliga a contar.', ok: true, why: 'El inciso se abre y se cierra con rayas pegadas a las palabras que encierra, y los dos puntos anuncian la virtud.' },
+            { sentence: 'A nivel de vivienda, el cupo apenas tendrá efectos.', ok: false, options: ['En lo que respecta a la vivienda, el cupo apenas tendrá efectos.', 'A nivel a la vivienda, el cupo apenas tendrá efectos.', 'En base a la vivienda, el cupo apenas tendrá efectos.'], answer: 0, why: 'La norma culta reserva esa locución para alturas o jerarquías; aquí se trata de un ámbito o tema.' },
+            { sentence: 'Es descartable que el cupo, por sí solo, abarate los alquileres: algunos barrios quizá lo noten.', ok: false, options: ['No es descartable que el cupo, por sí solo, abarate los alquileres: algunos barrios quizá lo noten.', 'Es indudable que el cupo, por sí solo, abarate los alquileres: algunos barrios quizá lo noten.', 'Es descartable de que el cupo, por sí solo, abarate los alquileres: algunos barrios quizá lo noten.'], answer: 0, why: 'La segunda parte admite la posibilidad, así que la primera la está negando sin querer.' },
+          ] },
+        ] },
       ],
     },
     {

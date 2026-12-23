@@ -233,6 +233,38 @@ export const lesson: LiveLesson = {
             { prompt: 'Ya he hecho la tarea.', instruction: 'Escribe lo contrario con «todavía no».', accept: ['Todavía no he hecho la tarea', 'No he hecho la tarea todavía'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Forma «haber» y el participio. Cuidado con los irregulares.', blocks: [
+          { kind: 'choice', title: 'Novedades, experiencias y resultados', items: [
+            { prompt: 'Esta semana mis vecinos ___ la casa de color verde.', options: ['ha pintado', 'han pintado', 'hemos pintado'], answer: 1, why: 'El sujeto está en plural y no te incluye.' },
+            { prompt: '¿Alguna vez ___ en globo? A mí me encantaría.', options: ['has subido', 'has subida', 'ha subido'], answer: 0, why: 'Se habla con una sola persona, de «tú», y el participio no cambia.' },
+            { prompt: 'Todavía no ___ el vídeo que me mandaste.', options: ['he veído', 'ha visto', 'he visto'], answer: 2, why: 'El participio de este verbo es irregular y hablas de ti.' },
+            { prompt: 'Mi madre ya ___ del médico.', options: ['ha volvido', 'ha vuelto', 'han vuelto'], answer: 1, why: 'Es una sola persona y el participio es irregular.' },
+            { prompt: '¡Mira! Alguien ___ un paraguas en la silla.', options: ['ha dejada', 'he dejado', 'ha dejado'], answer: 2, why: '«Alguien» es tercera persona singular.' },
+            { prompt: 'Nosotros ___ en Cuba dos veces.', options: ['hemos estado', 'habemos estado', 'han estado'], answer: 0, why: 'Mira la forma de «haber» para «nosotros».' },
+            { prompt: 'Hoy no ___ nada porque tengo dolor de estómago.', options: ['he comida', 'comido he', 'he comido'], answer: 2, why: 'Primero el auxiliar y después el participio sin cambios.' },
+            { prompt: 'Este año mis sobrinas ___ a tocar el piano.', options: ['han empezadas', 'han empezado', 'ha empezado'], answer: 1, why: 'El participio no concuerda con el sujeto; el auxiliar, sí.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase completa en pretérito perfecto.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Hoy yo ___ con mi jefe, pero todavía no ___ la respuesta. (hablar, recibir)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Hoy yo he hablado con mi jefe, pero todavía no he recibido la respuesta', 'Hoy he hablado con mi jefe, pero todavía no he recibido la respuesta'] },
+            { prompt: '¿___ alguna vez un premio? (tú, ganar)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['¿Has ganado alguna vez un premio?', '¿Has ganado tú alguna vez un premio?'] },
+            { prompt: 'Mis padres ___ el billete y ya ___ la maleta. (comprar, hacer)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Mis padres han comprado el billete y ya han hecho la maleta'] },
+            { prompt: 'Esta mañana nosotros ___ tarde y ___ el autobús. (salir, perder)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Esta mañana nosotros hemos salido tarde y hemos perdido el autobús', 'Esta mañana hemos salido tarde y hemos perdido el autobús'] },
+            { prompt: 'Ana ___ que no puede venir porque se le ___ el coche. (decir, romper)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Ana ha dicho que no puede venir porque se le ha roto el coche'] },
+            { prompt: 'Este año todavía no ___ ningún libro, pero ___ muchas series. (yo: leer, ver)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Este año todavía no he leído ningún libro, pero he visto muchas series'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Revisa el auxiliar, el participio y el tiempo de la frase.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Ya hemos abierto la tienda.', ok: true, why: 'Correcta: «abrir» tiene un participio irregular.' },
+            { sentence: 'Mi compañero ha escribido la carta.', ok: false, options: ['Mi compañero ha escrita la carta.', 'Mi compañero ha escrito la carta.', 'Mi compañero han escrito la carta.'], answer: 1, why: 'El participio de este verbo es irregular.' },
+            { sentence: 'Lucía y yo han visitado el museo esta mañana.', ok: false, options: ['Lucía y yo ha visitado el museo esta mañana.', 'Lucía y yo he visitado el museo esta mañana.', 'Lucía y yo hemos visitado el museo esta mañana.'], answer: 2, why: 'El auxiliar tiene que coincidir con un grupo que te incluye.' },
+            { sentence: '¿Todavía no has desayunado?', ok: true, why: 'Correcta: «todavía no» va antes de «haber» y del participio.' },
+            { sentence: 'Ellas han llegadas ya a la oficina.', ok: false, options: ['Ellas ya han llegado a la oficina.', 'Ellas ya han llegadas a la oficina.', 'Ellas ya ha llegado a la oficina.'], answer: 0, why: 'Con «haber», el participio no tiene femenino ni plural.' },
+            { sentence: 'El verano pasado he viajado a Perú.', ok: false, options: ['El verano pasado he viajada a Perú.', 'El verano pasado viajo a Perú.', 'El verano pasado viajé a Perú.'], answer: 2, why: 'La fecha es un tiempo ya cerrado: piensa en otro pasado.' },
+          ] },
+        ] },
       ],
     },
     {

@@ -435,6 +435,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, juego de los objetos: tú tomas un objeto de la mesa y preguntas «¿Me lo prestás?», «¿Es tuyo?», «¿Se lo doy a tu hermano?». Tu alumno responde siempre con pronombres, sin repetir el nombre del objeto.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Quién? ¿Qué? ¿A quién? ¿A sí mismo?', blocks: [
+          { kind: 'choice', title: 'Todos los pronombres', items: [
+            { prompt: 'Sofía compra flores y ___ pone en la mesa.', options: ['las', 'les', 'los'], answer: 0, why: 'Sustituye a un nombre femenino plural, objeto directo.' },
+            { prompt: 'El casero llamó y yo ___ expliqué el problema.', options: ['lo', 'le', 'se'], answer: 1, why: 'El casero recibe la explicación: complemento indirecto.' },
+            { prompt: 'Nico ___ ducha antes de cocinar.', options: ['le', 'lo', 'se'], answer: 2, why: 'La acción recae sobre el mismo sujeto.' },
+            { prompt: '¿Esta taza es para ___, Nico? Vos decís que sí.', options: ['ti', 'vos', 'tú'], answer: 1, why: 'Con voseo, tras preposición se usa una forma concreta.' },
+            { prompt: 'Las sábanas nuevas, ¿___ las trajiste? (a mí)', options: ['me', 'mí', 'yo'], answer: 0, why: 'Es el pronombre átono de primera persona.' },
+            { prompt: 'Sofía quiere ver el piso de arriba: ¿puede ___ hoy? (el piso, a ella)', options: ['mostrarlo se', 'mostrárselo', 'se mostrarlo'], answer: 1, why: 'Con infinitivo se pegan los dos y se cambia «le».' },
+            { prompt: 'Nico, me voy al súper. ¿Venís ___?', options: ['conmigo', 'con mí', 'con yo'], answer: 0, why: 'Es la forma especial de «con» más primera persona.' },
+            { prompt: 'Esta es mi habitación y aquella es ___. (de ti)', options: ['la tu', 'la tuya', 'tuyo'], answer: 1, why: 'Sin repetir el nombre femenino.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Pronombres en su sitio y con tilde si hace falta.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'La cuenta de la luz llegó ayer y ___ a Nico. (mandar + se + la, indefinido, yo)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La cuenta de la luz llegó ayer y se la mandé a Nico.', 'La cuenta de la luz llegó ayer y yo se la mandé a Nico.'] },
+            { prompt: 'Sofía no encuentra sus gafas y está ___ por todo el piso. (buscar + las)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Sofía no encuentra sus gafas y está buscándolas por todo el piso.'] },
+            { prompt: '¿Los vasos? ___, por favor, que ya llegan los amigos. (limpiar, vos, afirmativo)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['¿Los vasos? Limpialos, por favor, que ya llegan los amigos.'] },
+            { prompt: 'Nico y yo ___ muy bien aunque somos muy distintos. (llevarse, presente, nosotros)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Nico y yo nos llevamos muy bien aunque somos muy distintos.'] },
+            { prompt: 'Cuando el portero tiene un paquete, ___ entrega a la vecina de al lado. (se + lo, presente)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Cuando el portero tiene un paquete, se lo entrega a la vecina de al lado.'] },
+            { prompt: 'El sofá está sucio: mañana ___ a limpiar. (lo, ir, nosotros, pronombre antes)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El sofá está sucio: mañana lo vamos a limpiar.', 'El sofá está sucio: mañana nosotros lo vamos a limpiar.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Algunas están bien. Mira el lugar de cada pronombre.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Se lo dije a mis padres ayer por teléfono.', ok: true, why: 'Ante «lo», el indirecto de tercera persona toma la forma «se».' },
+            { sentence: 'No llamame a las tres de la mañana, por favor.', ok: false, options: ['No me llames a las tres de la mañana, por favor.', 'No llámeme a las tres de la mañana, por favor.', 'No llames me a las tres de la mañana, por favor.'], answer: 0, why: 'En la orden negativa el pronombre cambia de lugar y el verbo de forma.' },
+            { sentence: 'A Sofía la gusta mucho el barrio.', ok: false, options: ['A Sofía le gusta mucho el barrio.', 'A Sofía se gusta mucho el barrio.', 'A Sofía gusta la mucho el barrio.'], answer: 0, why: 'Con este verbo, la persona recibe un pronombre indirecto.' },
+            { sentence: '¿Me prestás tu bici? La mía está rota.', ok: true, why: '«La mía» evita repetir el nombre femenino.' },
+            { sentence: 'Voy a dormirme tarde y después me despierto a las seis con ti.', ok: false, options: ['Voy a dormirme tarde y después me despierto a las seis contigo.', 'Voy a dormirme tarde y después me despierto a las seis con tú.', 'Voy a dormirme tarde y después me despierto a las seis con te.'], answer: 0, why: 'Hay una forma especial de la preposición «con» para la segunda persona.' },
+            { sentence: 'El libro que te hablé está en mi cuarto.', ok: false, options: ['El libro de que te hablé está en mi cuarto.', 'El libro del que te hablé está en mi cuarto.', 'El libro quien te hablé está en mi cuarto.'], answer: 1, why: 'El verbo pide una preposición, y entre esta y el relativo va un artículo.' },
+          ] },
+        ] },
       ],
     },
     {

@@ -275,6 +275,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno resume en tres líneas una conversación real de esta semana (en el trabajo, con la familia) con un verbo de resumen, una pregunta y una petición en estilo indirecto.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Cita, resume y marca la distancia.', blocks: [
+          { kind: 'choice', title: 'La crónica del pleno', items: [
+            { prompt: 'Robles declaró ayer que el nuevo mercado ___ en junio.', options: ['abriría', 'abra', 'abriera'], answer: 0, why: 'Con el verbo introductor en pasado, un plan posterior se expresa con la forma del futuro visto desde entonces.' },
+            { prompt: 'Una comerciante quiso saber ___ habría zona de carga.', options: ['que', 'si', 'de si'], answer: 1, why: 'La pregunta original pide una confirmación o una negación; la subordinada necesita la conjunción propia de ese tipo de pregunta.' },
+            { prompt: 'El técnico pidió que nadie ___ en la acera durante las obras.', options: ['aparcara', 'aparca', 'aparcaría'], answer: 0, why: 'Es una petición contada en pasado: hace falta subjuntivo en el tiempo correspondiente.' },
+            { prompt: 'Según fuentes del sector, la empresa ___ rechazado dos ofertas.', options: ['haya', 'hubiera de', 'habría'], answer: 2, why: 'Se informa de un hecho pasado sin confirmar.' },
+            { prompt: 'Como señala la autora, «la calle sin coches ___ al barrio la vida que había perdido».', options: ['devolviera', 'ha devuelto', 'devolver'], answer: 1, why: 'Es una cita literal que se presenta como un hecho: se necesita un verbo conjugado en indicativo.' },
+            { prompt: 'Gil explicó que los comerciantes ___ preocupados desde enero.', options: ['estén', 'estar', 'estaban'], answer: 2, why: 'Se cuenta una situación que ya existía cuando habló: no hay orden ni deseo.' },
+            { prompt: 'Un asistente preguntó ___ costaría el proyecto.', options: ['cuánto', 'que cuánto si', 'si cuánto'], answer: 0, why: 'En la interrogativa indirecta basta con la palabra interrogativa, con su tilde.' },
+            { prompt: 'Castell ___ que la obra fuera a afectar a los taxis y dio tres argumentos.', options: ['afirmó', 'confirmó', 'descartó'], answer: 2, why: 'El subjuntivo de la subordinada solo encaja con un verbo que rechaza la idea.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Pasa la cita al estilo indirecto.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Robles dijo ayer que ___ el calendario. (publicar; palabras originales: «Publicaremos el calendario»)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Robles dijo ayer que publicarían el calendario.'] },
+            { prompt: 'La vecina preguntó dónde ___ los contenedores. (poner; palabras originales: «¿Dónde pondrán los contenedores?»)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La vecina preguntó dónde pondrían los contenedores.'] },
+            { prompt: 'Gil pidió que no ___ la calle en diciembre. (cerrar; palabras originales: «No cierren la calle en diciembre»)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Gil pidió que no cerraran la calle en diciembre.', 'Gil pidió que no cerrasen la calle en diciembre.'] },
+            { prompt: 'Castell comentó que ___ el informe. (leer; palabras originales: «He leído el informe»)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Castell comentó que había leído el informe.'] },
+            { prompt: 'El concejal preguntó ___ alguna propuesta. (tener; palabras originales: «¿Tienen alguna propuesta?»)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El concejal preguntó si tenían alguna propuesta.'] },
+            { prompt: 'Robles advirtió de que quien ___ en la zona de obras ___ una multa. (aparcar, pagar; palabras originales: «Quien aparque en la zona de obras pagará una multa»)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Robles advirtió de que quien aparcara en la zona de obras pagaría una multa.', 'Robles advirtió de que quien aparcase en la zona de obras pagaría una multa.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Dos son correctas.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'El alcalde aseguró que habría más autobuses a partir de abril.', ok: true, why: 'El condicional expresa un futuro contado desde el pasado: correcto.' },
+            { sentence: 'La asociación quiso saber si se iban a mantener las terrazas.', ok: true, why: 'La pregunta de sí o no se introduce con la conjunción adecuada.' },
+            { sentence: 'Una vecina preguntó que cuántos árboles se iban a talar.', ok: false, options: ['Una vecina preguntó cuántos árboles se iban a talar.', 'Una vecina preguntó de cuántos árboles se iban a talar.', 'Una vecina preguntó que cuantos árboles se iban a talar.'], answer: 0, why: 'En el texto formal, la palabra interrogativa basta para introducir la pregunta indirecta.' },
+            { sentence: 'Castell pidió que se estudia otra ruta para el reparto.', ok: false, options: ['Castell pidió que se estudiaría otra ruta para el reparto.', 'Castell pidió que se estudiara otra ruta para el reparto.', 'Castell pidió de que se estudia otra ruta para el reparto.'], answer: 1, why: 'Una petición exige un modo distinto del indicativo.' },
+            { sentence: 'Robles afirmó que: «La plaza estará lista en otoño».', ok: false, options: ['Robles afirmó: «La plaza estará lista en otoño».', 'Robles afirmó que, «La plaza estará lista en otoño».', 'Robles afirmó de que: «La plaza estará lista en otoño».'], answer: 0, why: 'La cita directa va tras dos puntos, sin mezclarla con la construcción indirecta.' },
+            { sentence: 'Gil señaló que «no estamos en contra del plan».', ok: false, options: ['Gil señaló que no estamos en contra del plan.', 'Gil señaló de que «no estaban en contra del plan».', 'Gil señaló que no estaban en contra del plan.'], answer: 2, why: 'No se mezcla la persona de las palabras originales con la construcción indirecta.' },
+          ] },
+        ] },
       ],
     },
     {

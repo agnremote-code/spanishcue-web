@@ -249,6 +249,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Si sobra tiempo: tu alumno toma una noticia breve de un diario de su país y la transforma en titular (se), en mensaje a un amigo (activa) y en frase de informe (ser + participio).' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Piensa primero en el tipo de texto y después en la concordancia.', blocks: [
+          { kind: 'choice', title: 'La forma justa para cada texto', items: [
+            { prompt: '(Aviso en la puerta del archivo.) ___ cajas de fotos en préstamo.', options: ['Se presta', 'Se prestan', 'Son prestadas a'], answer: 1, why: 'El sujeto es un plural sin preposición y el texto es un aviso.' },
+            { prompt: '(Nota sobre el personal.) Desde marzo ___ a tres reporteras en la sección local.', options: ['se han contratado', 'han sido contratadas', 'se ha contratado'], answer: 2, why: 'La preposición delante de las personas fija el número del verbo.' },
+            { prompt: '(Crónica histórica.) El puerto ___ por un terremoto a comienzos del siglo XX.', options: ['fue dañado', 'se dañó', 'se dañaron'], answer: 0, why: 'Se menciona al causante con «por».' },
+            { prompt: '(Receta.) Cuando hierve el agua, ___ los fideos y se baja el fuego.', options: ['se echa', 'se echan', 'son echados'], answer: 1, why: 'El verbo debe ajustarse al alimento, en plural, como en cualquier instrucción.' },
+            { prompt: '(Informe.) En el barrio ___ mal desde que cortaron la luz.', options: ['se duermen', 'es dormido', 'se duerme'], answer: 2, why: 'No hay ningún sustantivo que pueda ser sujeto.' },
+            { prompt: '(Rosa, hablando en la oficina.) Oye, me ___ la bicicleta en la puerta del diario.', options: ['fue robada', 'robaron', 'se robó por alguien'], answer: 1, why: 'En la charla diaria, sin saber quién fue, se usa el verbo en plural sin sujeto.' },
+            { prompt: '(Comunicado.) La medida ___ por unanimidad en el concejo.', options: ['se aprobaron', 'fueron aprobada', 'fue aprobada'], answer: 2, why: 'Concuerda con «la medida»; lo que sigue indica cómo, no quién.' },
+            { prompt: '(Cartel en la redacción.) ___ pide silencio durante la grabación del pódcast.', options: ['Se', 'Son', 'Han'], answer: 0, why: 'Falta la palabra que convierte la petición en impersonal.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Reescribe el dato con la estructura indicada.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'En este barrio ___ (vender, se + presente) empanadas y se arreglan zapatos.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['En este barrio se venden empanadas y se arreglan zapatos.'] },
+            { prompt: 'Según la policía, anoche ___ (detener, se + pretérito) a dos sospechosos cerca del muelle.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Según la policía, anoche se detuvo a dos sospechosos cerca del muelle.'] },
+            { prompt: 'Las pruebas del funicular ___ (realizar, ser + pretérito) por un equipo de ingenieras.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Las pruebas del funicular fueron realizadas por un equipo de ingenieras.'] },
+            { prompt: 'Si no ___ (entregar, se + presente) las notas antes de las seis, la edición sale tarde.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si no se entregan las notas antes de las seis, la edición sale tarde.'] },
+            { prompt: 'Cuando ___ (ser, se) nuevo en el oficio, se hacen muchas preguntas.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Cuando se es nuevo en el oficio, se hacen muchas preguntas.'] },
+            { prompt: 'A los suscriptores ___ (les + informar, se + futuro) de los cambios por correo.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['A los suscriptores se les informará de los cambios por correo.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Antes de publicar, revisa número, preposición y agente.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Se buscan a voluntarias para repartir el periódico.', ok: false, options: ['Se busca a voluntarias para repartir el periódico.', 'Se buscan voluntarias a para repartir el periódico.', 'Son buscadas a voluntarias para repartir el periódico.'], answer: 0, why: 'Con personas precedidas de preposición no hay sujeto que mande en el número.' },
+            { sentence: 'En la portada se publicarán las fotos ganadoras del concurso.', ok: true, why: 'Correcta: el verbo concuerda con «las fotos» y no hace falta decir quién publica.' },
+            { sentence: 'La nueva estación fue inaugurado por el intendente.', ok: false, options: ['La nueva estación fue inaugurados por el intendente.', 'La nueva estación fue inaugurada por el intendente.', 'La nueva estación se inaugurada por el intendente.'], answer: 1, why: 'El participio con «ser» tiene género y número, como un adjetivo.' },
+            { sentence: 'Se cree que el funicular volverá a llenarse de turistas.', ok: true, why: 'Correcta: ante una oración con «que», el verbo queda en singular.' },
+            { sentence: 'Las entrevistas se grabaron por Ignacio el martes.', ok: false, options: ['Las entrevistas se grabó por Ignacio el martes.', 'Las entrevistas se grabaron a Ignacio el martes.', 'Las entrevistas las grabó Ignacio el martes.'], answer: 2, why: 'Si importa quién lo hizo, esta construcción no admite bien nombrarlo.' },
+            { sentence: 'En verano se salen más tarde de la redacción.', ok: false, options: ['En verano se sale más tardes de la redacción.', 'En verano son salidos más tarde de la redacción.', 'En verano se sale más tarde de la redacción.'], answer: 2, why: 'El verbo «salir» no tiene aquí ningún sujeto con el que concordar.' },
+          ] },
+        ] },
       ],
     },
     {

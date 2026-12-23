@@ -259,6 +259,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno dicta una frase oral con un tema suelto sobre su ciudad («Mi barrio, cuando…»). Tú la escribes en la pizarra y tu alumno la reescribe dos veces: como cita literal, intacta, y como frase de informe.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Comentario, dislocación o anacoluto?', blocks: [
+          { kind: 'choice', title: 'Más frases del informe', items: [
+            { prompt: '«A los jubilados del puerto, el ayuntamiento ___ ha prometido una placa.»', options: ['los', 'se', 'les'], answer: 2, why: 'El complemento indirecto adelantado se duplica con un pronombre que concuerda con él.' },
+            { prompt: '«Las cintas del archivo ___ guarda Irene en una caja metálica.»', options: ['las', 'les', 'lo'], answer: 0, why: 'El objeto directo adelantado pide un pronombre del mismo género y número.' },
+            { prompt: '«El censo, que yo ___, no incluye a los temporeros.»', options: ['sé de', 'sepa', 'supiera'], answer: 1, why: 'Es la fórmula fija que limita la afirmación al conocimiento del hablante.' },
+            { prompt: '«El astillero cerró, ___ lo recuerda Rosario, en pleno invierno.»', options: ['según', 'conforme a que', 'de acuerdo'], answer: 0, why: 'Se atribuye un dato a la memoria de una persona con una preposición sola.' },
+            { prompt: '«La fiesta era, por ___ decirlo, el único descanso del año.»', options: ['tanto', 'eso', 'así'], answer: 2, why: 'Es una expresión parentética que suaviza una palabra elegida.' },
+            { prompt: '«A mí, ese olor a sal todavía ___ pone nostálgico.»', options: ['yo', 'me', 'mi'], answer: 1, why: 'El tema adelantado con preposición se repite con un pronombre átono.' },
+            { prompt: '«Los contenedores ___ descargaban hombres sin casco.»', options: ['les', 'lo', 'los'], answer: 2, why: 'El tema es el objeto directo plural y masculino del verbo.' },
+            { prompt: '«El muelle, dicho sea de ___, ya no admite barcos grandes.»', options: ['paso', 'pasar', 'pasada'], answer: 0, why: 'Es la fórmula que introduce un comentario al margen.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la versión para el informe, con el pronombre necesario.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'A las vecinas de la calle Mayor, el censo no ___ menciona. (pronombre de objeto directo)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['A las vecinas de la calle Mayor, el censo no las menciona.'] },
+            { prompt: 'Al capataz, la plantilla ___ guardaba mucho rencor. (pronombre de complemento indirecto)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Al capataz, la plantilla le guardaba mucho rencor.'] },
+            { prompt: 'El cierre de la conservera, según ___ en las actas, afectó a toda la comarca. (constar, presente)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El cierre de la conservera, según consta en las actas, afectó a toda la comarca.'] },
+            { prompt: 'Las grúas, ___ las desmontaron en 1993. (pronombre de objeto directo; dislocación correcta)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Las grúas las desmontaron en 1993.'] },
+            { prompt: 'Los testimonios, por lo que ___, se grabaron en dos fines de semana. (ver, yo; comentario)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Los testimonios, por lo que veo, se grabaron en dos fines de semana.'] },
+            { prompt: 'Mi abuela ___ pagaban menos que a los hombres. (sujeto oral convertido en complemento: escribe «A mi abuela»)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['A mi abuela le pagaban menos que a los hombres.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Dos frases pueden quedarse como están.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Las redes, las remendaban las mujeres en la puerta de casa.', ok: true, why: 'El objeto adelantado se duplica con su pronombre: está bien formado.' },
+            { sentence: 'El puerto pesquero, a decir verdad, ya no era rentable.', ok: true, why: 'El comentario intercalado va entre comas y no rompe la frase.' },
+            { sentence: 'Los operarios del turno de noche, la dirección no les avisó.', ok: false, options: ['Los operarios del turno de noche, la dirección no les avisaron.', 'Los operarios del turno de noche, la dirección no avisó.', 'La dirección no avisó a los operarios del turno de noche.'], answer: 2, why: 'El tema suelto no lleva preposición: en el informe hay que integrarlo en la oración.' },
+            { sentence: 'A los pescadores, la subida del gasóleo los afectó y les dejaron de salir al mar.', ok: false, options: ['A los pescadores, la subida del gasóleo los afectó y dejaron de salir al mar.', 'A los pescadores, la subida del gasóleo los afectó y se les dejaron de salir al mar.', 'A los pescadores, la subida del gasóleo afectó y los dejaron de salir al mar.'], answer: 0, why: 'En la segunda oración cambia el sujeto y sobra un pronombre.' },
+            { sentence: 'Rosario, que en los años setenta, y su hermana trabajaban juntas.', ok: false, options: ['Rosario, que en los años setenta y su hermana trabajaban juntas.', 'En los años setenta, Rosario y su hermana trabajaban juntas.', 'Rosario y su hermana, que en los años setenta, trabajaban juntas.'], answer: 1, why: 'La relativa se abre y nunca se termina: la frase cambia de plan a medio camino.' },
+            { sentence: 'El barrio, como se sabe que cambió mucho, no lo describimos otra vez.', ok: false, options: ['El barrio, como se sabe, cambió mucho; no lo describimos otra vez.', 'El barrio, como se sabe de que cambió mucho, no lo describimos otra vez.', 'Como se sabe que el barrio cambió mucho, no describimos lo otra vez.'], answer: 0, why: 'El comentario no lleva conjunción ni convierte la información principal en subordinada.' },
+          ] },
+        ] },
       ],
     },
     {

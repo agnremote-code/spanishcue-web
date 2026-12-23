@@ -249,6 +249,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno reacciona a tres hechos reales de su casa o su barrio: uno con «me alegra que», uno con «estoy harto/a de que» y uno con «¡qué raro que…!».' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mezcla todo lo que sabes.', blocks: [
+          { kind: 'choice', title: 'Reacciones en el departamento', items: [
+            { prompt: 'Me preocupa que Bea ___ tan poco cuando trabaja de noche.', options: ['duerme', 'duerma', 'dormir'], answer: 1, why: 'Una emoción por lo que hace otra persona: que + subjuntivo.' },
+            { prompt: 'Estoy cansado de ___ los platos de todo el mundo.', options: ['lavar', 'que lave', 'lavo'], answer: 0, why: 'La misma persona está cansada y hace la acción: no hay «que».' },
+            { prompt: 'Siento que esta casa ___ más tranquila desde que llegó Iván.', options: ['estar', 'esté', 'está'], answer: 2, why: 'Aquí «siento que» significa «noto que»: es una percepción.' },
+            { prompt: 'A Sara le molesta que la gente ___ la puerta abierta.', options: ['deja', 'deje', 'dejar'], answer: 1, why: 'Molestia por una acción de otros: subjuntivo.' },
+            { prompt: '¡Qué raro que el dueño no ___ el teléfono hoy!', options: ['contesta', 'contestar', 'conteste'], answer: 2, why: 'Es una reacción con «¡Qué… que!»: pide subjuntivo.' },
+            { prompt: 'Me ___ que ustedes cocinen los domingos.', options: ['gusta', 'gustan', 'gusto'], answer: 0, why: 'El sujeto es toda la frase con «que»: el verbo va en singular.' },
+            { prompt: 'Me da rabia que el internet ___ cada noche.', options: ['falla', 'fallar', 'falle'], answer: 2, why: '«Me da rabia que» expresa una reacción: el verbo siguiente no va en indicativo.' },
+            { prompt: 'Iván está contento porque el alquiler no ___ este año.', options: ['suba', 'sube', 'subir'], answer: 1, why: 'Con «porque» se da una información, no una reacción con «que».' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Frases largas: mira bien cada parte.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Me alegra que ___ (quedarse, tú) un año más en este departamento.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Me alegra que te quedes un año más en este departamento', 'Me alegra que tú te quedes un año más en este departamento'] },
+            { prompt: 'A Bea le da miedo que su gato ___ (salir) a la calle cuando ella no está.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['A Bea le da miedo que su gato salga a la calle cuando ella no está'] },
+            { prompt: 'Lamento que no ___ (poder, ustedes) venir a la comida del sábado.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Lamento que no puedan venir a la comida del sábado', 'Lamento que ustedes no puedan venir a la comida del sábado', 'Lamento que no puedan ustedes venir a la comida del sábado'] },
+            { prompt: 'Me encanta ___ (llegar) a casa y oler el café que prepara Iván.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Me encanta llegar a casa y oler el café que prepara Iván'] },
+            { prompt: 'Estamos encantados de que Bea ___ (tener) una oferta tan buena en Guadalajara.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Estamos encantados de que Bea tenga una oferta tan buena en Guadalajara', 'Nosotros estamos encantados de que Bea tenga una oferta tan buena en Guadalajara'] },
+            { prompt: 'Nos sorprende que los vecinos nuevos ___ (ser) tan silenciosos, porque los anteriores hacían fiestas.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Nos sorprende que los vecinos nuevos sean tan silenciosos, porque los anteriores hacían fiestas'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'No todo está mal: piensa antes de corregir.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Me da pena que Bea se mude a otra ciudad.', ok: true, why: 'Emoción por lo que hace otra persona: que + subjuntivo.' },
+            { sentence: 'Estoy contenta de vivir con ustedes.', ok: true, why: 'La misma persona siente y vive: infinitivo.' },
+            { sentence: 'Me molesta que el vecino aparca delante de la puerta.', ok: false, options: ['Me molesta que el vecino aparcar delante de la puerta.', 'Me molesta que el vecino aparque delante de la puerta.', 'Me molesta el vecino aparque delante de la puerta.'], answer: 1, why: 'Después de una emoción con «que», revisa el modo del verbo.' },
+            { sentence: 'Me preocupan que no haya agua caliente.', ok: false, options: ['Me preocupan que no hay agua caliente.', 'Me preocupo que no haya agua caliente.', 'Me preocupa que no haya agua caliente.'], answer: 2, why: 'Lo que preocupa es toda una situación, y eso cuenta como una sola cosa.' },
+            { sentence: 'Sara está harta de que limpiar el baño sola.', ok: false, options: ['Sara está harta de limpiar el baño sola.', 'Sara está harta que limpia el baño sola.', 'Sara está harta de que limpie ella misma el baño sola.'], answer: 0, why: 'Quien está harta y quien limpia son la misma persona.' },
+            { sentence: '¡Qué suerte que tienes un balcón con tanto sol!', ok: false, options: ['¡Qué suerte que tener un balcón con tanto sol!', '¡Qué suerte de que tienes un balcón con tanto sol!', '¡Qué suerte que tengas un balcón con tanto sol!'], answer: 2, why: 'La exclamación de reacción pide el mismo modo que las emociones.' },
+          ] },
+        ] },
       ],
     },
     {

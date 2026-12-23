@@ -29,6 +29,13 @@ export const plain = (text: string) => text.replace(/\*\*([^*]+)\*\*/g, '$1').re
 export const UI_EN: Readonly<Record<string, string>> = {
   '✓ Correcto.': '✓ Correct.', 'Todavía no.': 'Not yet.', 'Mostrar respuestas': 'Show answers', 'Ocultar respuestas': 'Hide answers',
   'Vuelve a leer la frase y prueba otra opción.': 'Read the sentence again and try another option.',
+  'Vuelve a leer la frase y piensa en lo que significa.': 'Read the sentence again and think about what it means.',
+  'Lee la respuesta completa y piensa en lo que quiere decir la persona.': 'Read the whole reply and think about what the person means.',
+  'Hay un error. Lee la frase despacio, palabra por palabra.': 'There is a mistake. Read the sentence slowly, word by word.',
+  'Revisa el verbo y las palabras que lo rodean.': 'Check the verb and the words around it.',
+  'Escucha otra vez y piensa en el mensaje completo.': 'Listen again and think about the whole message.',
+  'Escucha otra vez esa parte y prueba otra opción.': 'Listen to that part again and try another option.',
+  'Fácil': 'Easy', 'Media': 'Medium', 'Difícil': 'Hard',
   'Está bien': 'It is correct', 'Tiene un error': 'It has a mistake', '¿Cómo se corrige?': 'How do you correct it?',
   'Esa corrección no resuelve el problema. Prueba otra.': 'That correction does not fix the problem. Try another one.',
   'Toca las palabras en orden.': 'Tap the words in order.', 'Deshacer': 'Undo', 'Empezar de nuevo': 'Start again',

@@ -239,6 +239,38 @@ export const lesson: LiveLesson = {
             { prompt: 'Te vistes en casa.', instruction: 'Escribe la frase con yo. (I)', accept: ['Me visto en casa', 'Yo me visto en casa'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿La acción es para ti o para otra persona?', blocks: [
+          { kind: 'choice', title: '¿Con pronombre o sin pronombre?', items: [
+            { prompt: 'Mi marido ___ a las seis para ir al gimnasio.', options: ['levanta', 'se levanta', 'se levantan'], answer: 1, why: 'La acción recae en él mismo.' },
+            { prompt: 'Nosotros ___ tarde los fines de semana.', options: ['nos acuestamos', 'se acostamos', 'nos acostamos'], answer: 2, why: 'En la forma del grupo la raíz no cambia.' },
+            { prompt: '¿Tú ___ antes o después del desayuno?', options: ['te duchas', 'se duchas', 'te ducha'], answer: 0, why: 'El pronombre concuerda con la persona a quien preguntas.' },
+            { prompt: 'La enfermera ___ al paciente a las ocho.', options: ['se despierta', 'despierta', 'me despierta'], answer: 1, why: 'La acción la recibe otra persona.' },
+            { prompt: 'Mis hijos ___ solos desde los cinco años.', options: ['se visten a', 'nos vestimos', 'se visten'], answer: 2, why: 'La acción es sobre ellos mismos.' },
+            { prompt: 'Yo no ___ las gafas para leer.', options: ['me pongo', 'me pono', 'se pongo'], answer: 0, why: 'La forma de «yo» de este verbo lleva una g.' },
+            { prompt: 'Vosotros ___ muy temprano, ¿no?', options: ['os despertamos', 'os despertáis', 'os despiertáis'], answer: 1, why: 'Varias personas en España: la raíz no cambia.' },
+            { prompt: 'Antes de dormir, Elena ___ los dientes.', options: ['se lavan', 'se lava', 'lava se'], answer: 1, why: 'El pronombre va delante y la persona es ella.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Tu rutina en frases completas.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Yo ___ a las siete menos cuarto. (levantarse)', instruction: 'Escribe la frase completa.', accept: ['Me levanto a las siete menos cuarto', 'Yo me levanto a las siete menos cuarto'] },
+            { prompt: 'Mi compañero no ___ por la mañana. (ducharse)', instruction: 'Escribe la frase completa.', accept: ['Mi compañero no se ducha por la mañana'] },
+            { prompt: '¿A qué hora ___ ustedes? (acostarse)', instruction: 'Escribe la pregunta completa.', accept: ['A qué hora se acuestan ustedes', 'A qué hora ustedes se acuestan'] },
+            { prompt: 'Nosotros ___ y después desayunamos. (vestirse)', instruction: 'Escribe la frase completa.', accept: ['Nosotros nos vestimos y después desayunamos', 'Nos vestimos y después desayunamos'] },
+            { prompt: 'Yo ___ a las cinco, pero no ___ hasta las cinco y media. (despertarse, levantarse)', instruction: 'Escribe la frase completa.', accept: ['Me despierto a las cinco pero no me levanto hasta las cinco y media', 'Yo me despierto a las cinco pero no me levanto hasta las cinco y media'] },
+            { prompt: 'Tú ___ a tu hijo y después ___ tú. (acostar, acostarse)', instruction: 'Escribe la frase completa.', accept: ['Tú acuestas a tu hijo y después te acuestas tú', 'Acuestas a tu hijo y después te acuestas tú', 'Tú acuestas a tu hijo y después tú te acuestas'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Revisa pronombre y raíz.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Yo me acosto a las doce.', ok: false, options: ['Yo me acuesto a las doce.', 'Yo me acueste a las doce.', 'Yo se acuesto a las doce.'], answer: 0, why: 'En la primera persona la raíz cambia.' },
+            { sentence: 'Pablo se levanta temprano todos los días.', ok: true, why: 'Correcta: él + se.' },
+            { sentence: 'Nosotros se duchamos en el gimnasio.', ok: false, options: ['Nosotros os duchamos en el gimnasio.', 'Nosotros nos duchamos en el gimnasio.', 'Nosotros nos duchan en el gimnasio.'], answer: 1, why: 'El pronombre no corresponde a la persona.' },
+            { sentence: 'Mis padres no levantan se tarde.', ok: false, options: ['Mis padres no levantan tarde se.', 'Mis padres se no levantan tarde.', 'Mis padres no se levantan tarde.'], answer: 2, why: 'El pronombre va antes del verbo, después de la negación.' },
+            { sentence: 'La abuela viste al bebé antes de salir.', ok: true, why: 'Correcta: viste a otra persona, sin pronombre.' },
+            { sentence: '¿Te despertas sin alarma?', ok: false, options: ['¿Te despiertas sin alarma?', '¿Se despiertas sin alarma?', '¿Te despierta sin alarma tú?'], answer: 0, why: 'La raíz de este verbo cambia con «tú».' },
+          ] },
+        ] },
       ],
     },
     {

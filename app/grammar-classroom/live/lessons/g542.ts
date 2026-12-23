@@ -213,6 +213,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno explica cómo hace tres cosas: cocinar, conducir o caminar, y hablar español. Una frase con -mente, una con bien o mal, una con «con + nombre».' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Adjetivo o adverbio? Mira qué describe.', blocks: [
+          { kind: 'choice', title: '¿Cómo lo hace?', items: [
+            { prompt: 'Nico aparca ___ porque tiene miedo de golpear el otro coche.', options: ['lenta', 'lentamente', 'lento mente'], answer: 1, why: 'Describe la manera de hacer la acción: parte del femenino.' },
+            { prompt: 'Elena habla muy ___ y Nico entiende todo.', options: ['claramente', 'claro mente', 'claramenta'], answer: 0, why: 'Se forma con el femenino y la terminación, en una sola palabra.' },
+            { prompt: 'Hoy Nico ha conducido muy ___: no ha cometido ni un error.', options: ['bueno', 'buena', 'bien'], answer: 2, why: 'El adverbio de «bueno» es una palabra distinta.' },
+            { prompt: 'El examinador escribe las notas y Nico espera ___.', options: ['nerviosamente', 'nervioso mente', 'nerviosomente'], answer: 0, why: 'La terminación se añade a la forma femenina.' },
+            { prompt: 'Frena ___ cuando veas a un peatón.', options: ['suavamente', 'suavemente', 'suavomente'], answer: 1, why: 'El adjetivo termina en -e y no cambia de género.' },
+            { prompt: 'Nico sale de la autoescuela ___ y contento.', options: ['rápidamente', 'rápida mente', 'rápidomente'], answer: 0, why: 'Necesitas el adverbio escrito junto y con la tilde del adjetivo.' },
+            { prompt: 'Elena le explica la rotonda ___ y despacio.', options: ['pacientamente', 'paciente', 'pacientemente'], answer: 2, why: 'Describe cómo explica; el adjetivo de origen acaba en -e.' },
+            { prompt: 'Por favor, conduce ___ cuando llueve.', options: ['cuidado', 'con cuidado', 'de cuidadoso'], answer: 1, why: 'Detrás del verbo hace falta una expresión de manera.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Forma el adverbio y escribe la frase entera.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Nico pone el intermitente ___ antes de girar. (tranquilo, adverbio en -mente)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Nico pone el intermitente tranquilamente antes de girar.'] },
+            { prompt: 'Elena corrige los errores ___ y con una sonrisa. (amable)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Elena corrige los errores amablemente y con una sonrisa.'] },
+            { prompt: 'Nico aprende ___ porque practica todos los días. (rápido)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Nico aprende rápidamente porque practica todos los días.', 'Nico aprende rápido porque practica todos los días.'] },
+            { prompt: 'El coche delante de nosotros frena y gira ___. (brusco)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El coche delante de nosotros frena y gira bruscamente.'] },
+            { prompt: 'Si duermes mal, no puedes conducir ___ ni con seguridad. (bueno)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Si duermes mal, no puedes conducir bien ni con seguridad.'] },
+            { prompt: 'Nico mira los espejos lenta y ___ antes de salir. (cuidadoso)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Nico mira los espejos lenta y cuidadosamente antes de salir.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Ojo con la tilde y con el femenino.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Felizmente, no hay tráfico esta mañana.', ok: true, why: '«Felizmente» valora toda la frase y va al principio.' },
+            { sentence: 'Elena escucha pacientamente a sus alumnos.', ok: false, options: ['Elena escucha pacientemente a sus alumnos.', 'Elena escucha paciente mente a sus alumnos.', 'Elena escucha pacientomente a sus alumnos.'], answer: 0, why: 'El adjetivo de origen tiene la misma forma para masculino y femenino.' },
+            { sentence: 'Nico habla muy rápidomente en el examen.', ok: false, options: ['Nico habla muy rápidomentes en el examen.', 'Nico habla muy rápidamente en el examen.', 'Nico habla muy rapidez en el examen.'], answer: 1, why: 'La terminación del adverbio se añade a la forma femenina del adjetivo.' },
+            { sentence: 'Aparca despacio y sin prisa.', ok: true, why: '«Despacio» ya es adverbio: no lleva terminación.' },
+            { sentence: 'Mi padre conduce muy bueno.', ok: false, options: ['Mi padre conduce muy bien.', 'Mi padre conduce muy buena.', 'Mi padre conduce muy buenamente.'], answer: 0, why: 'Se valora la acción de conducir, no a la persona.' },
+            { sentence: 'Nico responde serio y educadamente.', ok: false, options: ['Nico responde seria y educadamente.', 'Nico responde seriamente y educada.', 'Nico responde serio y educadomente.'], answer: 0, why: 'Cuando hay dos, el primero pierde la terminación pero mantiene una forma concreta del adjetivo.' },
+          ] },
+        ] },
       ],
     },
     {

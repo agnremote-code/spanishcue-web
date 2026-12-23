@@ -257,6 +257,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno toma un texto real suyo (un correo de trabajo, un informe, un trabajo de clase) y busca dos subordinadas con «cuando» que se puedan reducir. Tú compruebas el tipo de verbo y la concordancia.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Concuerda, y quién hace qué?', blocks: [
+          { kind: 'choice', title: 'Resumir sin perder el sentido · Condense without losing meaning', items: [
+            { prompt: '___ las obras, los lectores volvieron a sus salas de siempre.', options: ['Terminados', 'Terminadas', 'Terminando'], answer: 1, why: 'La forma concuerda con el sustantivo que la acompaña.', en: 'Once the works were finished, readers returned to their usual rooms.' },
+            { prompt: '___ el discurso de la directora, comenzó el concierto.', options: ['Concluido', 'Concluida', 'Concluir'], answer: 0, why: 'Fíjate en el género y el número del sustantivo.', en: 'After the director’s speech, the concert began.' },
+            { prompt: 'Tras ___ de las obras, se reanudó el préstamo.', options: ['finalizadas', 'que finalizaron', 'la finalización'], answer: 2, why: 'Detrás de esa preposición va un grupo nominal.', en: 'After the works were completed, lending resumed.' },
+            { prompt: 'Una vez que ___ las nuevas mesas, abriremos la sala de estudio.', options: ['llegadas', 'lleguen', 'llegarán'], answer: 1, why: 'Con «que» hace falta un verbo conjugado y se habla del futuro.', en: 'Once the new tables arrive, we will open the study room.' },
+            { prompt: '___ los permisos, el ingeniero pudo empezar la reforma.', options: ['Obtenidas', 'Obteniendo', 'Obtenidos'], answer: 2, why: 'Concordancia con un sustantivo masculino plural.', en: 'Having obtained the permits, the engineer could start the renovation.' },
+            { prompt: '___ la primera visita guiada, los vecinos hicieron muchas preguntas.', options: ['Durante', 'Una vez que', 'Terminando'], answer: 0, why: 'Detrás solo hay un grupo nominal, sin verbo.', en: 'During the first guided tour, the neighbours asked many questions.' },
+            { prompt: '___ las dudas, el Concejo aprobó el presupuesto por unanimidad.', options: ['Resueltos', 'Resolviendo', 'Resueltas'], answer: 2, why: 'La forma irregular también concuerda.', en: 'With the doubts settled, the Council passed the budget unanimously.' },
+            { prompt: 'Al ___ la biblioteca, los niños corrieron a la sala infantil.', options: ['abierta', 'abrir', 'abriendo'], answer: 1, why: 'Detrás de esa contracción solo cabe la forma base del verbo.', en: 'When the library opened, the children ran to the children’s room.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Concuerda el participio con su propio sustantivo.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: '___ (entregar) las llaves del edificio, la directora agradeció al equipo su paciencia.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Entregadas las llaves del edificio, la directora agradeció al equipo su paciencia'] },
+            { prompt: 'Una vez ___ (hacer) la limpieza y ___ (colocar) los muebles, se podrá abrir al público.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Una vez hecha la limpieza y colocados los muebles, se podrá abrir al público'] },
+            { prompt: 'Tras ___ (haber) escuchado a los vecinos, el alcalde anunció que ___ (ampliar, él: condicional) el horario.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Tras haber escuchado a los vecinos, el alcalde anunció que ampliaría el horario'] },
+            { prompt: '___ (ver) los resultados de la encuesta, el equipo decidió abrir también los domingos.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Vistos los resultados de la encuesta, el equipo decidió abrir también los domingos'] },
+            { prompt: 'Cuando ___ (instalar, ellos) los ordenadores, empezarán los talleres para mayores.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Cuando instalen los ordenadores, empezarán los talleres para mayores'] },
+            { prompt: '___ (poner) la primera piedra hace ya tres años, muchos vecinos creían que la obra no acabaría nunca.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Puesta la primera piedra hace ya tres años, muchos vecinos creían que la obra no acabaría nunca'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Una absoluta necesita su propio sustantivo.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Dicho esto, pasamos a las preguntas de los asistentes.', ok: true, why: 'Correcta: es una construcción fija con participio de «decir».' },
+            { sentence: 'Firmado las actas, los concejales abandonaron la sala.', ok: false, options: ['Firmados las actas, los concejales abandonaron la sala.', 'Firmadas las actas, los concejales abandonaron la sala.', 'Firmando las actas, los concejales abandonaron la sala.'], answer: 1, why: 'Fíjate en el género y el número de lo que se firma.' },
+            { sentence: 'Llegada a la biblioteca, el ingeniero inspeccionó el tejado.', ok: false, options: ['Llegadas a la biblioteca, el ingeniero inspeccionó el tejado.', 'Llegada el ingeniero a la biblioteca, inspeccionó el tejado.', 'Una vez en la biblioteca, el ingeniero inspeccionó el tejado.'], answer: 2, why: 'Esa forma no puede referirse a un sujeto masculino.' },
+            { sentence: 'Superados los problemas de humedad, la colección antigua volvió a su sitio.', ok: true, why: 'Correcta: la forma concuerda con «los problemas».' },
+            { sentence: 'Una vez las obras terminaron, se organizará una fiesta.', ok: false, options: ['Una vez que terminen las obras, se organizará una fiesta.', 'Una vez las obras terminando, se organizará una fiesta.', 'Una vez las obras terminarán, se organizará una fiesta.'], answer: 0, why: 'El resultado es futuro: revisa el nexo y el modo del verbo.' },
+            { sentence: 'Tras la aprobar del presupuesto, se publicó la convocatoria.', ok: false, options: ['Tras la aprobada del presupuesto, se publicó la convocatoria.', 'Tras la aprobando del presupuesto, se publicó la convocatoria.', 'Tras la aprobación del presupuesto, se publicó la convocatoria.'], answer: 2, why: 'Después del artículo hace falta un sustantivo.' },
+          ] },
+        ] },
       ],
     },
     {

@@ -234,6 +234,38 @@ export const lesson: LiveLesson = {
             { prompt: 'Ana y Irene: amigas desde el colegio.', instruction: 'Escribe una frase con «Ana es» + vieja + amiga. (Ana is a long-time friend.)', accept: ['Ana es una vieja amiga', 'Ana es una vieja amiga de Irene'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Piensa: ¿describe o valora?', blocks: [
+          { kind: 'choice', title: '¿Dónde va el adjetivo?', items: [
+            { prompt: 'En el salón hay ___.', options: ['una redonda mesa', 'una mesa redonda', 'redonda una mesa'], answer: 1, why: 'Es la forma: ese adjetivo clasifica y va detrás.' },
+            { prompt: 'Mi piso está en ___.', options: ['un barrio tranquilo', 'un tranquilo de barrio', 'tranquilo un barrio'], answer: 0, why: 'Describe cómo es: primero el nombre.' },
+            { prompt: '¡La fiesta en la azotea fue ___ idea!', options: ['una grande', 'un gran', 'una gran'], answer: 2, why: 'Delante de un nombre singular, el adjetivo se acorta. «Idea» es femenino.' },
+            { prompt: 'Marta es ___: estudiamos juntas hace veinte años.', options: ['una amiga vieja', 'una vieja amiga', 'una amiga anciana'], answer: 1, why: 'La amistad es de muchos años; no habla de su edad.' },
+            { prompt: 'El casero es un señor ___ de ochenta años.', options: ['muy mayor', 'muy gran', 'muy primero'], answer: 0, why: 'Hablamos de la edad de una persona, con respeto.' },
+            { prompt: 'Hoy es ___ para la mudanza: hay huelga de transporte.', options: ['un día malo', 'un malo día', 'un mal día'], answer: 2, why: 'Es una valoración y va antes, en su forma corta.' },
+            { prompt: 'No hay más plazas: esta es ___ libre.', options: ['una plaza única', 'la única plaza', 'única la plaza'], answer: 1, why: 'Significa que no hay otra: va delante.' },
+            { prompt: 'Compramos ___ para el baño.', options: ['un blanco espejo', 'un espejo blanco', 'un espejo de blanco'], answer: 1, why: 'El color siempre separa una cosa de otra.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Casa completa: cada adjetivo en su sitio.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Alquilo ___ cerca del río. (un estudio · pequeño)', instruction: 'Escribe la frase completa con el adjetivo en su sitio.', accept: ['Alquilo un estudio pequeño cerca del río'] },
+            { prompt: 'La vecina del quinto es ___. (una señora · japonés)', instruction: 'Escribe la frase completa con el adjetivo correcto.', accept: ['La vecina del quinto es una señora japonesa'] },
+            { prompt: 'Tenemos ___ y una cocina moderna. (un salón · grande, delante)', instruction: 'Escribe la frase completa. El adjetivo va delante.', accept: ['Tenemos un gran salón y una cocina moderna'] },
+            { prompt: 'En esta casa hay ___ y ___. (una puerta · verde / un jardín · bonito)', instruction: 'Escribe la frase completa con el adjetivo después del nombre.', accept: ['En esta casa hay una puerta verde y un jardín bonito'] },
+            { prompt: 'Antes vivía en Lima, pero ahora tengo ___. (nuevo · un piso: otro, diferente)', instruction: 'Escribe la frase completa. Significa «otro piso».', accept: ['Antes vivía en Lima pero ahora tengo un nuevo piso'] },
+            { prompt: 'Es ___ para una familia con niños. (bueno · un edificio)', instruction: 'Escribe la frase completa. El adjetivo va delante.', accept: ['Es un buen edificio para una familia con niños'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Lee y decide: ¿está bien colocado?', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Mi hermana tiene un italiano coche.', ok: false, options: ['Mi hermana tiene un coche italiano.', 'Mi hermana tiene italiano un coche.', 'Mi hermana tiene un italiano de coche.'], answer: 0, why: 'La nacionalidad va detrás del nombre.' },
+            { sentence: 'El dormitorio tiene una ventana grande.', ok: true, why: 'Correcta: el tamaño va detrás.' },
+            { sentence: 'Es una grande oportunidad para nosotros.', ok: false, options: ['Es una gran de oportunidad para nosotros.', 'Es una gran oportunidad para nosotros.', 'Es un gran oportunidad para nosotros.'], answer: 1, why: 'Delante del nombre singular se usa la forma corta, y «oportunidad» es femenino.' },
+            { sentence: 'Vivimos en un bueno edificio antiguo.', ok: false, options: ['Vivimos en una buen edificio antiguo.', 'Vivimos en un buena edificio antiguo.', 'Vivimos en un buen edificio antiguo.'], answer: 2, why: 'Delante de masculino singular este adjetivo pierde su -o.' },
+            { sentence: 'Tu abuelo es un señor mayor muy amable.', ok: true, why: 'Correcta: «mayor» es una forma amable de hablar de la edad.' },
+            { sentence: 'Pablo busca un piso con una blanca cocina.', ok: false, options: ['Pablo busca un piso con una cocina blanca.', 'Pablo busca un piso con blanca una cocina.', 'Pablo busca un piso con una cocina blanco.'], answer: 0, why: 'El color va después y concuerda en femenino.' },
+          ] },
+        ] },
       ],
     },
     {

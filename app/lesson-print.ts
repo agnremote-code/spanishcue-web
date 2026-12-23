@@ -1,4 +1,5 @@
 import type { Block, ChoiceItem, LiveLesson } from "./grammar-classroom/live/types";
+import { optionOrders } from "./grammar-classroom/live/order";
 
 /**
  * Printable copy of a purchased class (Ale's phase 4, 2026-12-01). The server renders plain HTML from
@@ -15,9 +16,11 @@ const letters = "abcdefgh";
 type Key = string[];
 
 function choiceItems(items: ChoiceItem[], key: Key) {
-  return `<ol class="items">${items.map(item => {
+  // Same order as the class on screen.
+  const orders = optionOrders(items.map(item => ({ text: item.prompt, options: item.options, answer: item.answer })));
+  return `<ol class="items">${items.map((item, n) => {
     key.push(`${inline(item.prompt)} → ${inline(item.options[item.answer] ?? "")}`);
-    return `<li>${item.context ? `<small>${inline(item.context)}</small><br>` : ""}${inline(item.prompt)}<div class="opts">${item.options.map((o, i) => `<span>${letters[i]}) ${inline(o)}</span>`).join("")}</div></li>`;
+    return `<li>${item.context ? `<small>${inline(item.context)}</small><br>` : ""}${inline(item.prompt)}<div class="opts">${orders[n].map((o, i) => `<span>${letters[i]}) ${inline(item.options[o])}</span>`).join("")}</div></li>`;
   }).join("")}</ol>`;
 }
 

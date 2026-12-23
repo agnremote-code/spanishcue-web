@@ -253,6 +253,38 @@ export const lesson: LiveLesson = {
             { text: 'Si pagas la matrícula, recibirás el carné.', answer: 'pierde', why: 'Mantiene la condición, pero no destaca la anterioridad ni el carácter general.' },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Qué tiene que estar hecho antes?', blocks: [
+          { kind: 'choice', title: 'Circulares, testamentos y paráfrasis', items: [
+            { prompt: '«El heredero que ___ cumplido treinta años podrá administrar la finca.» (testamento antiguo)', options: ['hubiere', 'habrá de haber', 'habría'], answer: 0, why: 'Es una condición eventual que debe estar cumplida antes.' },
+            { prompt: '«Cuando los alumnos ___ sus láminas, el profesor las expondrá.» (circular antigua)', options: ['hubiere entregado', 'hubieren entregado', 'hubieren entregados'], answer: 1, why: 'El auxiliar concuerda con el sujeto y el participio no cambia.' },
+            { prompt: 'Paráfrasis actual de «Quien hubiere visto el incendio»: «Quien ___ el incendio».', options: ['habría visto', 'habrá veído', 'haya visto'], answer: 2, why: 'Hay que mantener la eventualidad y la acción completa.' },
+            { prompt: 'Paráfrasis actual de «Si el socio no hubiere pagado»: «Si el socio no ___».', options: ['ha pagado', 'haya pagado', 'habría pagado'], answer: 0, why: 'Tras «si», el español actual usa el indicativo.' },
+            { prompt: '«Si ___ ganado el premio, habría viajado a Roma.» (condición pasada que no se cumplió)', options: ['hubiere', 'hubiera', 'haya'], answer: 1, why: 'Aquí ya se sabe que la condición no ocurrió.' },
+            { prompt: '«El que ___ escrito la mejor memoria recibirá una medalla.»', options: ['habrá de', 'hubieres', 'hubiere'], answer: 2, why: 'El sujeto es una tercera persona singular en una convocatoria antigua.' },
+            { prompt: '«Cuando ___ resuelto las dudas, firmaréis el acta.» (vosotros, texto antiguo)', options: ['hubieren', 'hubiereis', 'hubiéremos'], answer: 1, why: 'El auxiliar concuerda con la persona indicada entre paréntesis.' },
+            { prompt: 'En un correo de hoy: «Avísame cuando ___ los billetes».', options: ['hubieres sacado', 'habrás sacado', 'hayas sacado'], answer: 2, why: 'En un mensaje actual no se usa la forma antigua.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Hubiere + participio invariable.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'La viuda que no ___ contraído nuevo matrimonio conservará la casa. (haber)', instruction: 'Escribe la frase completa del texto antiguo con la forma en -re.', accept: ['La viuda que no hubiere contraído nuevo matrimonio conservará la casa.'] },
+            { prompt: 'Si los aspirantes no ___ el depósito, perderán su plaza. (hacer: forma compuesta)', instruction: 'Escribe la frase completa del texto antiguo con la forma en -re.', accept: ['Si los aspirantes no hubieren hecho el depósito, perderán su plaza.'] },
+            { prompt: 'Quien ___ los libros recibirá la fianza. (devolver)', instruction: 'Di en español actual: «Quien hubiere devuelto los libros recibirá la fianza».', accept: ['Quien haya devuelto los libros recibirá la fianza.'] },
+            { prompt: 'Si el inquilino ___ un cristal, lo repondrá. (romper)', instruction: 'Di en español actual: «Si el inquilino hubiere roto un cristal, lo repondrá».', accept: ['Si el inquilino ha roto un cristal, lo repondrá.'] },
+            { prompt: 'Primero ___ la campana y después se cerrarán las puertas. (tener que sonar)', instruction: 'Explica con palabras de hoy: «Cuando hubiere sonado la campana, se cerrarán las puertas».', accept: ['Primero tiene que sonar la campana y después se cerrarán las puertas.', 'Primero debe sonar la campana y después se cerrarán las puertas.'] },
+            { prompt: 'Aquel que ___ a la junta y no ___ su voto, no podrá protestar después. (asistir, emitir: forma compuesta)', instruction: 'Escribe la frase completa del texto antiguo con la forma en -re.', accept: ['Aquel que hubiere asistido a la junta y no hubiere emitido su voto, no podrá protestar después.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Explica sin cambiar el orden ni el sentido.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'En una ficha: «La circular de 1910 pedía haber entregado el cuaderno antes de recibir la copia».', ok: true, why: 'Correcta: aclara la época y conserva el orden.' },
+            { sentence: 'Transcripción: «Quienes hubieren puestos sus obras en la sala recibirán un diploma».', ok: false, options: ['Transcripción: «Quienes hubiere puesto sus obras en la sala recibirán un diploma».', 'Transcripción: «Quienes hubieren ponido sus obras en la sala recibirán un diploma».', 'Transcripción: «Quienes hubieren puesto sus obras en la sala recibirán un diploma».'], answer: 2, why: 'El auxiliar concuerda y el participio queda sin cambios.' },
+            { sentence: 'Paráfrasis: «Cuando habrán revisado las obras, se abrirá la exposición».', ok: false, options: ['Paráfrasis: «Cuando hayan revisado las obras, se abrirá la exposición».', 'Paráfrasis: «Cuando habrían revisado las obras, se abrirá la exposición».', 'Paráfrasis: «Mientras revisen las obras, se abrirá la exposición».'], answer: 0, why: 'Tras «cuando» con idea de futuro va subjuntivo, con la acción ya completa.' },
+            { sentence: 'Paráfrasis: «Quien hubiera pagado la cuota podrá votar mañana».', ok: false, options: ['Paráfrasis: «Quien habrá pagado la cuota podrá votar mañana».', 'Paráfrasis: «Quien haya pagado la cuota podrá votar mañana».', 'Paráfrasis: «Quien habría pagado la cuota podrá votar mañana».'], answer: 1, why: 'La condición todavía puede cumplirse y debe estar completa.' },
+            { sentence: '«Si alguien hubiere encontrado las llaves, las entregará en portería.»', ok: true, why: 'Correcta: condición eventual completada antes de la consecuencia.' },
+            { sentence: 'Ficha: «La forma “hubiere llegado” cuenta que la persona ya llegó».', ok: false, options: ['Ficha: «La forma “hubiere llegado” cuenta que la persona nunca llegó».', 'Ficha: «La forma “hubiere llegado” anuncia que la persona llegará seguro».', 'Ficha: «La forma “hubiere llegado” plantea que la persona pueda haber llegado para entonces».'], answer: 2, why: 'La forma no afirma ni niega el hecho: presenta una posibilidad.' },
+          ] },
+        ] },
       ],
     },
     {

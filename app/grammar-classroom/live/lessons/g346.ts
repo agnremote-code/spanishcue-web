@@ -243,6 +243,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno dice una frase con cada uno de los ocho participios especiales sobre su día o su semana.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Recuerda las formas especiales.', blocks: [
+          { kind: 'choice', title: 'Elige el participio y el auxiliar', items: [
+            { prompt: 'Esta mañana mi vecino ha ___ el coche delante de mi garaje. (poner)', options: ['ponido', 'poner', 'puesto'], answer: 2, why: 'Es uno de los verbos con forma propia en -to.' },
+            { prompt: '¿Ya ___ tú la contraseña nueva a la oficina? (decir)', options: ['has dicho', 'ha dicho', 'has decido'], answer: 0, why: 'La persona es «tú» y el verbo tiene forma especial.' },
+            { prompt: 'Mis hijos ___ todos los juguetes del armario. (sacar)', options: ['han sacando', 'han sacado', 'ha sacado'], answer: 1, why: 'El sujeto es plural y el verbo termina en -ar.' },
+            { prompt: 'En esta semana no ___ tiempo de ir al gimnasio. (tener, yo)', options: ['he tenidos', 'han tenido', 'he tenido'], answer: 2, why: 'Hablas de ti y el participio no cambia.' },
+            { prompt: 'La cafetera ya no funciona: alguien la ___. (romper)', options: ['ha rompido', 'ha roto', 'ha rota'], answer: 1, why: 'Con haber, el verbo especial no concuerda con nadie.' },
+            { prompt: 'Hoy Marta y yo ___ el nuevo cartel en la entrada. (ver)', options: ['hemos visto', 'han visto', 'hemos vido'], answer: 0, why: 'Marta y yo somos un grupo que incluye al que habla.' },
+            { prompt: 'Todavía no ___ Óscar del dentista. (volver)', options: ['ha volvido', 'ha vuelta', 'ha vuelto'], answer: 2, why: 'Este verbo tiene una forma corta especial.' },
+            { prompt: '¿Ustedes ___ las ventanas esta tarde? (abrir)', options: ['habéis abierto', 'han abierto', 'han abrido'], answer: 1, why: '«Ustedes» usa la misma forma que «ellos».' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe «haber» y el participio.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Este mes yo ___ tres cartas a la alcaldía y todavía no han contestado. (escribir)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Este mes yo he escrito tres cartas a la alcaldía y todavía no han contestado', 'Este mes he escrito tres cartas a la alcaldía y todavía no han contestado'] },
+            { prompt: 'Pilar ___ un pastel para los voluntarios, pero no lo ha probado nadie. (hacer)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Pilar ha hecho un pastel para los voluntarios, pero no lo ha probado nadie'] },
+            { prompt: '¿Tú ya ___ las llaves en la recepción? (dejar)', instruction: 'Escribe la pregunta completa.', accept: ['¿Tú ya has dejado las llaves en la recepción?', '¿Ya has dejado las llaves en la recepción?', '¿Has dejado ya las llaves en la recepción?'] },
+            { prompt: 'Raúl y yo ___ las fotos, y todavía no las hemos colgado. (imprimir)', instruction: 'Escribe la frase completa.', accept: ['Raúl y yo hemos imprimido las fotos, y todavía no las hemos colgado', 'Raúl y yo hemos impreso las fotos, y todavía no las hemos colgado'] },
+            { prompt: 'Las voluntarias ___ temprano porque los artistas han llamado. (venir)', instruction: 'Escribe la frase completa.', accept: ['Las voluntarias han venido temprano porque los artistas han llamado'] },
+            { prompt: 'Nunca ___ un cuadro tan grande, Nuria. (ver, yo)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Nunca he visto un cuadro tan grande, Nuria', 'Yo nunca he visto un cuadro tan grande, Nuria'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'El participio no cambia con «haber».', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Las fotógrafas han llegadas con sus cámaras.', ok: false, options: ['Las fotógrafas han llegado con sus cámaras.', 'Las fotógrafas han llegados con sus cámaras.', 'Las fotógrafas han llegada con sus cámaras.'], answer: 0, why: 'Detrás de «haber», el participio tiene una sola forma.' },
+            { sentence: 'Hoy no hemos comido nada porque no hemos tenido tiempo.', ok: true, why: 'Correcta: haber + participio regular en -ido, con «nosotros».' },
+            { sentence: 'Elena ya ha devolvido las sillas al colegio.', ok: false, options: ['Elena ya ha devuelta las sillas al colegio.', 'Elena ya ha devuelto las sillas al colegio.', 'Elena ya ha devueltas las sillas al colegio.'], answer: 1, why: 'Este verbo sigue el modelo de otro de la misma familia con forma especial.' },
+            { sentence: 'Yo ha abierto el correo de la galería.', ok: false, options: ['Yo he abierto el correo de la galería.', 'Yo has abierto el correo de la galería.', 'Yo han abierto el correo de la galería.'], answer: 0, why: 'El auxiliar tiene que ser de la primera persona.' },
+            { sentence: 'La puerta está abierta porque Lucía la ha abierto.', ok: true, why: 'Correcta: con «estar» el participio cambia; con «haber», no.' },
+            { sentence: '¿Quién ha hacido este cartel tan bonito?', ok: false, options: ['¿Quién ha hacho este cartel tan bonito?', '¿Quién ha hecho este cartel tan bonito?', '¿Quién ha hechado este cartel tan bonito?'], answer: 1, why: 'Este verbo tiene una forma en -cho.' },
+          ] },
+        ] },
       ],
     },
     {

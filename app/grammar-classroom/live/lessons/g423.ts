@@ -269,6 +269,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno cuenta una reunión real (de trabajo, de su clase, de su familia) en tres frases: una con un colectivo, una con un porcentaje o una fracción y una con «había» o «hubo».' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Quién manda en el verbo?', blocks: [
+          { kind: 'choice', title: 'Encuentra el núcleo del sujeto', items: [
+            { prompt: 'La gente del barrio ___ que la azotea quedará preciosa.', options: ['piensan', 'piensa', 'pensamos'], answer: 1, why: 'El sustantivo principal es colectivo, va solo en singular.' },
+            { prompt: 'Cada uno de los propietarios ___ cinco euros al mes para el jardín.', options: ['ponen', 'pone', 'ponemos'], answer: 1, why: 'Se habla de ellos de uno en uno.' },
+            { prompt: 'Este año ___ tres reuniones sobre las obras.', options: ['ha habido', 'han habido', 'hemos habido'], answer: 0, why: 'Este verbo de existencia no cambia con lo que viene detrás.' },
+            { prompt: 'Rosa y tú ___ las llaves el viernes, ¿verdad? (en España)', options: ['recogemos', 'recogen ellos', 'recogéis'], answer: 2, why: 'Hay una segunda persona en el sujeto y estamos en España.' },
+            { prompt: 'El setenta por ciento del presupuesto ___ en tierra y macetas.', options: ['se gasta', 'se gastan', 'nos gastamos'], answer: 0, why: 'Detrás del porcentaje hay un nombre en singular.' },
+            { prompt: 'Ni el presidente ni la secretaria ___ a favor de cerrar la azotea de noche.', options: ['estoy', 'estamos', 'están'], answer: 2, why: 'Son dos personas unidas antes del verbo, ninguna es «yo».' },
+            { prompt: 'La mesa y los bancos nuevos están muy ___.', options: ['bonitas', 'bonitos', 'bonito'], answer: 1, why: 'Hay nombres de los dos géneros juntos.' },
+            { prompt: 'Julián y yo ___ el acta esta tarde.', options: ['enviarán', 'enviará', 'enviaremos'], answer: 2, why: 'El sujeto incluye a quien habla.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Elige una forma correcta para cada sujeto.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'La asamblea ___ (decidir, pasado) que el jardín se abrirá a las nueve y que la llave la tendrá el portero.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['La asamblea decidió que el jardín se abrirá a las nueve y que la llave la tendrá el portero.'] },
+            { prompt: 'Cada una de las macetas ___ (llevar) el nombre del vecino que la cuida.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Cada una de las macetas lleva el nombre del vecino que la cuida.'] },
+            { prompt: 'En la última reunión no ___ (haber, pasado) sillas suficientes y varios vecinos se quedaron de pie.', instruction: 'Usa el imperfecto de «haber».', accept: ['En la última reunión no había sillas suficientes y varios vecinos se quedaron de pie.'] },
+            { prompt: 'Tú y yo ___ (regar) las plantas en julio, porque Rosa y Óscar ___ (estar) de viaje.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Tú y yo regamos las plantas en julio, porque Rosa y Óscar están de viaje.', 'Tú y yo regaremos las plantas en julio, porque Rosa y Óscar están de viaje.', 'Tú y yo regaremos las plantas en julio, porque Rosa y Óscar estarán de viaje.'] },
+            { prompt: 'La barandilla y la escalera están ___ (pintar), pero el suelo sigue sucio.', instruction: 'Concuerda el participio.', accept: ['La barandilla y la escalera están pintadas, pero el suelo sigue sucio.'] },
+            { prompt: 'Uno de los vecinos que más ___ (protestar, presente) es ahora voluntario.', instruction: 'Usa la forma recomendada después de «uno de los… que».', accept: ['Uno de los vecinos que más protestan es ahora voluntario.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Ojo con «haber» y los colectivos.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Un grupo de vecinas plantaron lavanda junto a la puerta.', ok: true, why: 'Correcto: con un colectivo seguido de plural valen las dos formas.' },
+            { sentence: 'El vecindario quieren un horario más corto en invierno.', ok: false, options: ['El vecindario queremos un horario más corto en invierno.', 'El vecindario quiere un horario más corto en invierno.', 'El vecindario quieren unos horario más corto en invierno.'], answer: 1, why: 'Sin complemento plural detrás, el colectivo concuerda en singular.' },
+            { sentence: 'Va a haber dos turnos de limpieza.', ok: true, why: 'Correcto: la existencia va en singular.' },
+            { sentence: 'Habrán muchas quejas si hacemos la fiesta de noche.', ok: false, options: ['Habremos muchas quejas si hacemos la fiesta de noche.', 'Habrás muchas quejas si hacemos la fiesta de noche.', 'Habrá muchas quejas si hacemos la fiesta de noche.'], answer: 2, why: 'Este verbo de existencia también es invariable en futuro.' },
+            { sentence: 'El tercio del suelo están mojado todavía.', ok: false, options: ['El tercio del suelo están mojados todavía.', 'El tercio del suelo está mojado todavía.', 'El tercio del suelo es mojados todavía.'], answer: 1, why: 'La fracción va seguida de un nombre singular.' },
+            { sentence: 'Elena, Rosa y yo tienen la llave del trastero.', ok: false, options: ['Elena, Rosa y yo tenemos la llave del trastero.', 'Elena, Rosa y yo tiene la llave del trastero.', 'Elena, Rosa y yo tienes la llave del trastero.'], answer: 0, why: 'Cuando quien habla forma parte del sujeto, manda la primera persona.' },
+          ] },
+        ] },
       ],
     },
     {

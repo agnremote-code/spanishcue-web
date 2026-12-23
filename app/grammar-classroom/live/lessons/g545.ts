@@ -211,6 +211,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno resume una película o serie reciente con cinco de estos verbos: cómo resultó, cómo se mostraron los actores, cómo se quedó él.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Resultado, persistencia, apariencia o hábito?', blocks: [
+          { kind: 'choice', title: 'El matiz exacto', items: [
+            { prompt: 'Después de tres ensayos, la escena final ___ redonda.', options: ['quedó', 'se hizo la', 'anduvo'], answer: 0, why: 'Habla del estado en que termina algo tras trabajarlo.' },
+            { prompt: 'Samuel ___ nervioso toda la semana, desde que anunciaron la crítica.', options: ['resulta', 'anda', 'sale'], answer: 1, why: 'Es un estado habitual de estos días.' },
+            { prompt: 'A pesar de los abucheos, la actriz ___ serena hasta el final.', options: ['resultó ser', 'salió a', 'se mantuvo'], answer: 2, why: 'Destaca la persistencia con esfuerzo.' },
+            { prompt: 'La nueva iluminación ___ demasiado cara para el teatro.', options: ['resultó', 'permaneció la', 'se hizo la'], answer: 0, why: 'Es una conclusión tras comprobar el coste.' },
+            { prompt: 'Cuando Olga preguntó por el final, Irene ___ la despistada.', options: ['se quedó', 'se hizo', 'resultó'], answer: 1, why: 'Indica que fingía no entender.' },
+            { prompt: 'Los críticos ___ divididos: unos aplauden y otros no.', options: ['permanece', 'sigue', 'siguen'], answer: 2, why: 'Mira el número del sujeto.' },
+            { prompt: 'El público ___ muy satisfecho de la función.', options: ['salió', 'se hizo el', 'permaneció al'], answer: 0, why: 'Es el estado con el que abandona el teatro.' },
+            { prompt: 'Tras la discusión, el director y el autor ___ sin hablarse.', options: ['resultó', 'terminaron', 'anduvo a'], answer: 1, why: 'Es el estado final de un proceso, con dos personas como sujeto.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Concuerda el atributo con el sujeto.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Las entradas del sábado ___ agotadas pocas horas después de salir a la venta. (quedar, indefinido)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Las entradas del sábado quedaron agotadas pocas horas después de salir a la venta.'] },
+            { prompt: 'Aunque llevan un mes de función, la sala ___ llena cada noche. (seguir, presente)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Aunque llevan un mes de función, la sala sigue llena cada noche.'] },
+            { prompt: 'Los actores ___ muy emocionados cuando el público se puso en pie. (mostrarse, indefinido)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Los actores se mostraron muy emocionados cuando el público se puso en pie.'] },
+            { prompt: 'El decorado, que parecía sencillo, ___ complicadísimo de montar. (resultar, indefinido)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['El decorado, que parecía sencillo, resultó complicadísimo de montar.'] },
+            { prompt: 'Cuando le conté el final, mi hermana ___ helada y no dijo nada. (quedarse, indefinido)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Cuando le conté el final, mi hermana se quedó helada y no dijo nada.'] },
+            { prompt: 'Las ventanas del camerino ___ cerradas durante toda la función para evitar ruidos. (permanecer, indefinido)', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Las ventanas del camerino permanecieron cerradas durante toda la función para evitar ruidos.'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Algunas frases están bien. Justifica.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'La obra resultó buena, aunque el segundo acto se hizo largo.', ok: true, why: '«Resultar» con adjetivo que concuerda y «hacerse largo» para la sensación.' },
+            { sentence: 'La función resultó ser muy bien, según la mayoría de los críticos.', ok: false, options: ['La función salió muy bien, según la mayoría de los críticos.', 'La función resultó ser muy buen, según la mayoría de los críticos.', 'La función quedó ser muy bien, según la mayoría de los críticos.'], answer: 0, why: 'Con un adverbio de manera no se usa la construcción copulativa con «ser».' },
+            { sentence: 'Los técnicos permanecieron callado durante la prueba.', ok: false, options: ['Los técnicos permanecieron callada durante la prueba.', 'Los técnicos permanecieron callados durante la prueba.', 'Los técnicos permaneció callados durante la prueba.'], answer: 1, why: 'El atributo concuerda con el sujeto plural.' },
+            { sentence: 'Irene anda muy ocupada con la gira.', ok: true, why: '«Andar» expresa el estado de una temporada.' },
+            { sentence: 'El teatro sigue siendo cerrado por obras desde marzo.', ok: false, options: ['El teatro sigue cerrado por obras desde marzo.', 'El teatro sigue estar cerrado por obras desde marzo.', 'El teatro sigue ser cerrado por obras desde marzo.'], answer: 0, why: 'Para un estado que continúa sobra uno de los verbos.' },
+            { sentence: 'Samuel se quedó sorprendidamente por la ovación.', ok: false, options: ['Samuel se quedó sorprendido por la ovación.', 'Samuel se quedó sorprendente por la ovación.', 'Samuel se quedó sorpresivamente por la ovación.'], answer: 0, why: 'Lo que describe al sujeto no es un adverbio.' },
+          ] },
+        ] },
       ],
     },
     {

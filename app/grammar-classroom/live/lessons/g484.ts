@@ -282,6 +282,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno cuenta la historia de un objeto de su casa en cuatro frases encadenadas: lo nuevo de cada frase es el punto de partida de la siguiente.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Qué se sabe ya y qué es la novedad?', blocks: [
+          { kind: 'choice', title: 'El orden con intención · Order with a purpose', items: [
+            { prompt: '—¿Qué pasó en el estreno? —___ y nadie se movió de su silla.', options: ['La luz se fue', 'Se fue la luz', 'La luz, ella se fue'], answer: 1, why: 'Todo es nuevo y el verbo anuncia una aparición o desaparición.', en: 'What happened at the premiere? The lights went out and nobody moved.' },
+            { prompt: '___ es lo que me cuentas; yo vi otra cosa.', options: ['ESO', 'A eso lo', 'Lo eso'], answer: 0, why: 'Foco contrastivo al principio y sin pronombre que lo repita.', en: 'THAT is what you’re telling me; I saw something else.' },
+            { prompt: 'Fue Rafael ___ guardó las fotos durante cuarenta años.', options: ['que él', 'el cual que', 'quien'], answer: 2, why: 'El relativo enfático se refiere a una persona.', en: 'It was Rafael who kept the photos for forty years.' },
+            { prompt: 'A Sonia ___ el ritmo del segundo acto.', options: ['convence', 'le convence', 'la convence'], answer: 1, why: 'El verbo funciona como «gustar» y quien experimenta va delante.', en: 'Sonia is convinced by the pace of the second act.' },
+            { prompt: '—¿Quién ha pagado el proyector? —___', options: ['La asociación lo ha pagado ella.', 'La asociación, lo ha pagado.', 'Lo ha pagado la asociación.'], answer: 2, why: 'La respuesta es la persona nueva: va al final.', en: 'Who paid for the projector? The association did.' },
+            { prompt: '___ nos faltan para cerrar el presupuesto, y el plazo es el viernes.', options: ['Dos mil euros', 'Los dos mil euros', 'Lo de dos mil euros'], answer: 0, why: 'Lo que falta es nuevo y se presenta sin artículo determinado.', en: 'We’re two thousand euros short of closing the budget, and the deadline is Friday.' },
+            { prompt: 'Lo que más le gustó al público ___ los testimonios de los comerciantes.', options: ['fue', 'eran siendo', 'fueron'], answer: 2, why: 'La cópula concuerda con el sustantivo plural que viene después.', en: 'What the audience liked most were the shopkeepers’ testimonies.' },
+            { prompt: 'En 1987 fue ___ el ayuntamiento cubrió la plaza.', options: ['que', 'cuando', 'donde'], answer: 1, why: 'La expresión destacada es de tiempo.', en: 'It was in 1987 that the council roofed the square.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Reordena y concuerda.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Lo que yo ___ (querer) decir ___ (ser) que las fotos no se pueden mover sin permiso.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Lo que yo quiero decir es que las fotos no se pueden mover sin permiso', 'Lo que quiero decir es que las fotos no se pueden mover sin permiso', 'Lo que yo quería decir es que las fotos no se pueden mover sin permiso', 'Lo que quería decir es que las fotos no se pueden mover sin permiso'] },
+            { prompt: '—¿Quién ha traído el pan? —Lo ___ (traer) la señora del tercero, y la tarta la ___ (hacer) yo.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['—¿Quién ha traído el pan? —Lo ha traído la señora del tercero, y la tarta la he hecho yo'] },
+            { prompt: 'POCO ___ (ganar, tú) con tantas quejas, y MUCHO ___ (perder) el barrio si no colaboras.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['POCO ganas tú con tantas quejas, y MUCHO pierde el barrio si no colaboras', 'Poco ganas con tantas quejas, y mucho pierde el barrio si no colaboras', 'Poco vas a ganar tú con tantas quejas, y mucho va a perder el barrio si no colaboras', 'Poco ganarás tú con tantas quejas, y mucho perderá el barrio si no colaboras'] },
+            { prompt: 'A los vecinos de la esquina ___ (les: quedar) solo dos días para vaciar el local y ___ (faltar) las cajas.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['A los vecinos de la esquina les quedan solo dos días para vaciar el local y les faltan las cajas', 'A los vecinos de la esquina les quedan solo dos días para vaciar el local y faltan las cajas', 'A los vecinos de la esquina les quedan solo dos días para vaciar el local y les faltan cajas'] },
+            { prompt: 'Fue Laura, y no Julián, quien ___ (encontrar) el rollo; lo que él ___ (encontrar) fue el proyector.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['Fue Laura, y no Julián, quien encontró el rollo; lo que él encontró fue el proyector', 'Fue Laura, y no Julián, quien encontró el rollo; lo que encontró él fue el proyector'] },
+            { prompt: '—¿Y el micrófono? —___ (pronombre) tiene Rafael, que ___ (acabar) de salir.', instruction: 'Escribe la frase completa con la forma correcta.', accept: ['—¿Y el micrófono? —Lo tiene Rafael, que acaba de salir'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'No toda alteración del orden es un error.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Ya ha llegado el técnico de sonido, así que podemos empezar.', ok: true, why: 'Correcta: verbo de aparición con el sujeto nuevo detrás.' },
+            { sentence: 'ESA foto la quiero yo ver, no la otra.', ok: false, options: ['ESA foto quiero yo la ver, no la otra.', 'ESA foto quiero ver yo, no la otra.', 'ESA foto yo la quiero ver a ella, no la otra.'], answer: 1, why: 'El foco contrastivo exige verbo pegado y sin pronombre que lo repita.' },
+            { sentence: 'Lo que no entiendo es por qué cortaron la entrevista.', ok: true, why: 'Correcta: la oración pseudohendida destaca el motivo desconocido.' },
+            { sentence: '¿Dónde el proyector está guardado?', ok: false, options: ['¿Dónde guardado está el proyector?', '¿Dónde el proyector guardado está?', '¿Dónde está guardado el proyector?'], answer: 2, why: 'En las preguntas, el sujeto no se coloca entre el interrogativo y el verbo.' },
+            { sentence: 'Es en Valencia que se rodó la primera escena.', ok: false, options: ['Es en Valencia donde se rodó la primera escena.', 'Es en Valencia cual se rodó la primera escena.', 'Es en Valencia quien se rodó la primera escena.'], answer: 0, why: 'El relativo tiene que corresponder a la clase de dato destacado.' },
+            { sentence: 'Fueron yo quienes propusieron la idea.', ok: false, options: ['Fueron yo quien propuso la idea.', 'Fui yo quienes propusieron la idea.', 'Fui yo quien propuso la idea.'], answer: 2, why: 'El verbo «ser» y el de la oración se ajustan a una sola persona.' },
+          ] },
+        ] },
       ],
     },
     {

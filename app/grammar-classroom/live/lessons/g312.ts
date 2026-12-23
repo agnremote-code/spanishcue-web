@@ -272,6 +272,38 @@ export const lesson: LiveLesson = {
             { prompt: 'Estoy cansada.', instruction: 'Cambia la persona a «Lucía y Ana» (dos mujeres). (Change the subject to Lucía and Ana.)', accept: ['Lucía y Ana están cansadas', 'Están cansadas', 'Ellas están cansadas'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: '¿Quién o qué está?', blocks: [
+          { kind: 'choice', title: '¿Qué forma de «estar»?', items: [
+            { prompt: 'Mis hijos ___ en el colegio ahora.', options: ['está', 'están', 'estamos'], answer: 1, why: 'Son varios y hablas de ellos.' },
+            { prompt: 'Yo ___ un poco nervioso por la entrevista.', options: ['está', 'estoy', 'es'], answer: 1, why: 'El sujeto es la persona que habla.' },
+            { prompt: 'Carla, ¿___ bien? Tienes mala cara.', options: ['eres', 'está', 'estás'], answer: 2, why: 'Hablas con una amiga sobre cómo se siente.' },
+            { prompt: 'El banco ___ lejos de mi casa.', options: ['es en', 'está', 'estoy'], answer: 1, why: 'Indica dónde se encuentra una cosa.' },
+            { prompt: 'Tu padre y yo ___ muy contentos.', options: ['están', 'estamos', 'somos'], answer: 1, why: 'El grupo me incluye y es un estado.' },
+            { prompt: 'La farmacia está ___ la plaza.', options: ['en', 'de', 'a de'], answer: 0, why: 'Con un lugar va esta preposición.' },
+            { prompt: 'Señora, ¿___ usted cansada?', options: ['estás', 'está', 'es'], answer: 1, why: 'Con «usted» se usa la forma de él o ella.' },
+            { prompt: 'Las ventanas ___ abiertas.', options: ['está', 'son en', 'están'], answer: 2, why: 'Son varias cosas y es un estado de ahora.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Estado y lugar en la misma frase.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Yo ___ en la biblioteca. (estar)', instruction: 'Escribe la frase completa.', accept: ['Estoy en la biblioteca', 'Yo estoy en la biblioteca'] },
+            { prompt: 'Hoy mi jefe ___ de muy buen humor. (estar)', instruction: 'Escribe la frase completa.', accept: ['Hoy mi jefe está de muy buen humor', 'Mi jefe hoy está de muy buen humor'] },
+            { prompt: 'Nosotros ___ cerca y ellos ___ allí. (estar, estar)', instruction: 'Escribe la frase completa.', accept: ['Nosotros estamos cerca y ellos están allí', 'Estamos cerca y ellos están allí'] },
+            { prompt: '¿Dónde ___ tus gafas? (estar)', instruction: 'Escribe la pregunta completa.', accept: ['Dónde están tus gafas'] },
+            { prompt: 'La cafetería ___ cerrada y yo ___ triste. (estar, estar)', instruction: 'Escribe la frase completa.', accept: ['La cafetería está cerrada y yo estoy triste', 'La cafetería está cerrada y estoy triste'] },
+            { prompt: 'Lucas ___ tranquilo, pero sus padres ___ preocupados. (estar, estar)', instruction: 'Escribe la frase completa.', accept: ['Lucas está tranquilo pero sus padres están preocupados'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: '¿«Ser», «estar» o la forma equivocada?', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Mi coche es en el aparcamiento.', ok: false, options: ['Mi coche está en el aparcamiento.', 'Mi coche estás en el aparcamiento.', 'Mi coche están en el aparcamiento.'], answer: 0, why: 'Es el lugar de una cosa: usa el otro verbo, en singular.' },
+            { sentence: 'Los niños están dormidos.', ok: true, why: 'Correcta: un estado, con ellos.' },
+            { sentence: 'Mis padres está en la playa.', ok: false, options: ['Mis padres estoy en la playa.', 'Mis padres están en la playa.', 'Mis padres son en la playa.'], answer: 1, why: 'El sujeto es plural.' },
+            { sentence: 'Julia está enfermo hoy.', ok: false, options: ['Julia está enferma hoy.', 'Julia es enferma hoy.', 'Julia están enferma hoy.'], answer: 0, why: 'El adjetivo tiene que concordar con Julia.' },
+            { sentence: 'La estación está cerca de aquí.', ok: true, why: 'Correcta: lugar con «cerca de».' },
+            { sentence: 'Tú y yo estáis ocupados.', ok: false, options: ['Tú y yo están ocupados.', 'Tú y yo estoy ocupados.', 'Tú y yo estamos ocupados.'], answer: 2, why: 'Si el grupo me incluye, la forma es de nosotros.' },
+          ] },
+        ] },
       ],
     },
     {

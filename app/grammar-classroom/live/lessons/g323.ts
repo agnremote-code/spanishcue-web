@@ -266,6 +266,38 @@ export const lesson: LiveLesson = {
             { prompt: '—El guía de hoy es Raúl.', instruction: 'Escribe la pregunta, con ¿ ? y tilde. (Write the question.)', accept: ['¿Quién es el guía de hoy?', '¿Quién es el guía?', '¿Quién es el guía hoy?'] },
           ] },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mira la respuesta que esperas.', blocks: [
+          { kind: 'choice', title: '¿Qué palabra interrogativa?', items: [
+            { prompt: '¿___ vuelta dura el recorrido? —Una hora.', options: ['Cuánto de', 'Cuánto en cada', 'Cuánta de'], answer: 1, why: 'La respuesta es un tiempo y va delante de toda la expresión.' },
+            { prompt: '¿___ es su apellido?', options: ['Qué', 'Cuál', 'Quién'], answer: 1, why: 'Pides un dato concreto y el verbo es «ser».' },
+            { prompt: '¿___ guarda usted los abrigos? —En la entrada.', options: ['Cuándo', 'Cómo', 'Dónde'], answer: 2, why: 'La respuesta es un lugar.' },
+            { prompt: '¿___ botellas de agua compramos?', options: ['Cuánto', 'Cuántos', 'Cuántas'], answer: 2, why: 'El nombre que sigue es femenino y plural.' },
+            { prompt: '¿___ han llamado? —Tus primos.', options: ['Quiénes', 'Quién', 'Cuáles'], answer: 0, why: 'La respuesta son varias personas.' },
+            { prompt: '¿___ de estas dos fotos prefieres?', options: ['Qué', 'Cuál', 'Cuánta'], answer: 1, why: 'Eliges una opción entre dos.' },
+            { prompt: '¿___ paga el grupo, en efectivo o con tarjeta?', options: ['Dónde', 'Quiénes', 'Cómo'], answer: 2, why: 'Preguntas por la manera.' },
+            { prompt: '¿___ exposición empieza hoy?', options: ['Cuál es', 'Qué', 'Quién'], answer: 1, why: 'Si sigue un nombre, se usa la forma invariable.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'La pregunta entera, con su palabra.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: '¿___ cuesta el catálogo de la exposición? (precio)', instruction: 'Escribe la pregunta completa.', accept: ['Cuánto cuesta el catálogo de la exposición'] },
+            { prompt: '¿___ es el número de la taquilla? (dato con «es»)', instruction: 'Escribe la pregunta completa.', accept: ['Cuál es el número de la taquilla'] },
+            { prompt: '¿___ personas caben en la sala de cine? (cantidad)', instruction: 'Escribe la pregunta completa.', accept: ['Cuántas personas caben en la sala de cine'] },
+            { prompt: '¿___ son las dos mujeres de la entrada? (personas)', instruction: 'Escribe la pregunta completa.', accept: ['Quiénes son las dos mujeres de la entrada'] },
+            { prompt: '¿___ termina la visita y ___ sale el autobús? (momento, lugar)', instruction: 'Escribe las dos preguntas en una frase.', accept: ['Cuándo termina la visita y dónde sale el autobús', 'Cuándo termina la visita y de dónde sale el autobús'] },
+            { prompt: '¿___ se llama la artista y ___ años tiene? (manera, cantidad)', instruction: 'Escribe las dos preguntas en una frase.', accept: ['Cómo se llama la artista y cuántos años tiene'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Palabra, orden y concordancia.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: '¿Cuánto niñas hay en el taller?', ok: false, options: ['¿Cuánta niñas hay en el taller?', '¿Cuántas niñas hay en el taller?', '¿Cuántos niñas hay en el taller?'], answer: 1, why: 'La palabra concuerda con el nombre que sigue.' },
+            { sentence: '¿Cuál pinturas te gustan más?', ok: false, options: ['¿Cuáles pintura te gusta más?', '¿Cuál de pinturas te gustan más?', '¿Qué pinturas te gustan más?'], answer: 2, why: 'Delante de un nombre se usa la forma invariable.' },
+            { sentence: '¿Quiénes trabajan en la tienda del museo?', ok: true, why: 'Correcta: preguntas por varias personas.' },
+            { sentence: '¿Dónde la biblioteca está?', ok: false, options: ['¿Dónde está la biblioteca?', '¿Dónde la está biblioteca?', '¿Está dónde la biblioteca?'], answer: 0, why: 'Después de la palabra interrogativa va el verbo.' },
+            { sentence: '¿Cómo se escribe su nombre?', ok: true, why: 'Correcta: preguntas la manera.' },
+            { sentence: '¿Quién de los guías hablan francés?', ok: false, options: ['¿Cuál de guías hablan francés?', '¿Quiénes de los guías hablan francés?', '¿Qué de los guías hablan francés?'], answer: 1, why: 'El verbo está en plural: la palabra tiene que concordar.' },
+          ] },
+        ] },
       ],
     },
     {

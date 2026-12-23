@@ -239,6 +239,38 @@ export const lesson: LiveLesson = {
           ] },
           { kind: 'teacher', text: 'Al final de Practicar, tu alumno cuenta su día en tres frases con una variedad y después las repite con la otra. La última frase habla de ayer: es igual en las dos.' },
         ] },
+        { title: 'Práctica mixta', level: 'medium', coach: 'Mira el marco de tiempo y la variedad.', blocks: [
+          { kind: 'choice', title: '¿Perfecto o indefinido?', items: [
+            { prompt: 'Anoche mi compañero y yo ___ hasta las doce en la escuela.', options: ['hemos trabajado', 'trabajamos', 'hemos trabajamos'], answer: 1, why: 'La noche ya terminó: se usa el pasado cerrado.' },
+            { prompt: 'Este mes yo ___ tres talleres para profesores. (en Madrid)', options: ['he organizado', 'he organizada', 'he organicé'], answer: 0, why: 'El mes todavía continúa y la variedad es la de Madrid.' },
+            { prompt: 'En 2020 Lucía ___ a vivir en Madrid.', options: ['ha llegado', 'ha llegó', 'llegó'], answer: 2, why: 'Es un año terminado.' },
+            { prompt: '¿Alguna vez ___ tú una clase en la calle?', options: ['has dado', 'has diste', 'ha dado'], answer: 0, why: 'Es una experiencia hasta ahora, con la persona «tú».' },
+            { prompt: 'Hace dos días Pablo ___ su cartera en el metro.', options: ['ha perdido', 'ha perdió', 'perdió'], answer: 2, why: 'La expresión señala un momento ya cerrado.' },
+            { prompt: 'Hoy los alumnos ___ muchas preguntas. (como en México)', options: ['hicieron', 'han hicieron', 'hacieron'], answer: 0, why: 'Es la forma frecuente en esa variedad para el día de hoy.' },
+            { prompt: 'El viernes pasado nosotras ___ la exposición del museo.', options: ['hemos visto', 'hemos vimos', 'vimos'], answer: 2, why: 'Es un día terminado de la semana anterior.' },
+            { prompt: 'Esta semana todavía no ___ las notas. (yo, en España)', options: ['he pusido', 'he puesto', 'he poniendo'], answer: 1, why: 'El plazo sigue abierto y el participio es especial.' },
+          ] },
+        ] },
+        { title: 'Completa las frases', level: 'hard', coach: 'Escribe la frase entera con el tiempo adecuado.', blocks: [
+          { kind: 'rewrite', title: 'Escribe la frase completa', items: [
+            { prompt: 'Hoy yo ___ dos exámenes, pero todavía no los ___. (preparar, corregir; como en España)', instruction: 'Escribe la frase completa con el perfecto.', accept: ['Hoy yo he preparado dos exámenes, pero todavía no los he corregido', 'Hoy he preparado dos exámenes, pero todavía no los he corregido'] },
+            { prompt: 'Ayer Pablo ___ tarde porque ___ el autobús. (llegar, perder)', instruction: 'Escribe la frase completa.', accept: ['Ayer Pablo llegó tarde porque perdió el autobús'] },
+            { prompt: 'Esta mañana Lucía ___ el desayuno en casa y después ___ a clase. (hacer, ir; como en México)', instruction: 'Escribe la frase completa con el indefinido.', accept: ['Esta mañana Lucía hizo el desayuno en casa y después fue a clase'] },
+            { prompt: 'El año pasado nosotros ___ a Puebla y ___ a la familia de Lucía. (viajar, conocer)', instruction: 'Escribe la frase completa.', accept: ['El año pasado nosotros viajamos a Puebla y conocimos a la familia de Lucía', 'El año pasado viajamos a Puebla y conocimos a la familia de Lucía'] },
+            { prompt: '¿Qué ___ tú anoche después de la reunión? (hacer)', instruction: 'Escribe la pregunta completa.', accept: ['¿Qué hiciste tú anoche después de la reunión?', '¿Qué hiciste anoche después de la reunión?'] },
+            { prompt: 'Este año mis alumnos ___ mucho y yo ___ muy contenta. (mejorar, estar; como en España)', instruction: 'Escribe la frase completa con el perfecto.', accept: ['Este año mis alumnos han mejorado mucho y yo he estado muy contenta', 'Este año mis alumnos han mejorado mucho y he estado muy contenta'] },
+          ] },
+        ] },
+        { title: 'Desafío', level: 'hard', coach: 'Recuerda: con «hoy» las dos formas pueden estar bien.', blocks: [
+          { kind: 'fix', title: '¿Bien o mal? Corrige los errores', items: [
+            { sentence: 'Hoy no comí con Pablo porque salió temprano.', ok: true, why: 'Correcta: el indefinido es normal para hoy en muchas variedades.' },
+            { sentence: 'El sábado pasado Ana y yo hemos cenado en casa.', ok: false, options: ['El sábado pasado Ana y yo hemos cenamos en casa.', 'El sábado pasado Ana y yo cenamos en casa.', 'El sábado pasado Ana y yo cenaremos en casa.'], answer: 1, why: 'El día ya pasó: la norma pide un solo verbo en pasado cerrado.' },
+            { sentence: 'Esta tarde he escribí el informe.', ok: false, options: ['Esta tarde he escribido el informe.', 'Esta tarde ha escribí el informe.', 'Esta tarde he escrito el informe.'], answer: 2, why: 'El auxiliar pide un participio, y este verbo tiene forma especial.' },
+            { sentence: 'Esta semana he dado diez clases y todavía no he descansado.', ok: true, why: 'Correcta: la semana sigue abierta.' },
+            { sentence: 'En 2018 Pablo ha terminado la carrera.', ok: false, options: ['En 2018 Pablo ha terminó la carrera.', 'En 2018 Pablo terminó la carrera.', 'En 2018 Pablo terminé la carrera.'], answer: 1, why: 'Con un año concreto y terminado cambia el tiempo verbal.' },
+            { sentence: '¿Ya habéis comisteis?', ok: false, options: ['¿Ya habéis comeis?', '¿Ya habéis comido?', '¿Ya habéis comiste?'], answer: 1, why: 'Después de «haber» no se conjuga el segundo verbo.' },
+          ] },
+        ] },
       ],
     },
     {
