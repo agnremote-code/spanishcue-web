@@ -392,11 +392,11 @@ function CheckoutButtonInner({ exitControl, signedIn, returnTo, variant = "defau
     const here = typeof window === "undefined" ? "/pase/terminado" : window.location.pathname;
     return <div className="checkout-action checkout-only">
       {signedOut
-        ? <Link className="checkout-promo-button" href={`/acceso?returnTo=${encodeURIComponent(here)}`}>{locale === "es" ? "Entrar con el email del pase" : "Sign in with your pass email"}</Link>
-        : <Link className="checkout-promo-button" href="/pricing">{locale === "es" ? "Ver los planes" : "See the plans"}</Link>}
-      <small>{signedOut
+        ? <Link className="checkout-free-link" href={`/acceso?returnTo=${encodeURIComponent(here)}`}>{locale === "es" ? "Entrar con el email del pase" : "Sign in with your pass email"}</Link>
+        : <Link className="checkout-free-link" href="/pricing">{locale === "es" ? "Ver los planes" : "See the plans"}</Link>}
+      <p className="checkout-price-note">{signedOut
         ? locale === "es" ? "El año con el dólar descontado se activa en la cuenta que compró el pase." : "The year with the dollar off is tied to the account that bought the pass."
-        : locale === "es" ? "Esta cuenta no tiene un pase de un día, o ya tuvo una suscripción." : "This account has no day pass, or already had a subscription."}</small>
+        : locale === "es" ? "Esta cuenta no tiene un pase de un día, o ya tuvo una suscripción." : "This account has no day pass, or already had a subscription."}</p>
     </div>;
   }
 
