@@ -976,9 +976,9 @@ function Pasaporte({ cats, deck }: P) {
 /* 🧭 GPS: a navigation app. Six saved destinations (one per topic) on the left; tap one and the map draws the route
    from the blue «you are here» dot while the banner says «Recalculando…»; on arrival the pin drops and a bottom sheet
    slides up with the question, like the arrival card of a maps app. Same destination again → another question. */
-const GPS_HOME: [number, number] = [12, 50];
-const GPS_PTS: [number, number][] = [[30, 12], [56, 36], [80, 10], [90, 46], [66, 20], [38, 32]];
-const gpsRoute = (i: number) => { const [x, y] = GPS_PTS[i]; const mid = Math.round((GPS_HOME[1] + y) / 2 + 4); return `M${GPS_HOME[0]} ${GPS_HOME[1]} V${mid} H${x} V${y}`; };
+const GPS_HOME: [number, number] = [9, 30];
+const GPS_PTS: [number, number][] = [[28, 12], [54, 26], [76, 11], [90, 24], [64, 15], [40, 24]];
+const gpsRoute = (i: number) => { const [x, y] = GPS_PTS[i]; const mid = Math.round((GPS_HOME[1] + y) / 2 + 2); return `M${GPS_HOME[0]} ${GPS_HOME[1]} V${mid} H${x} V${y}`; };
 function Gps({ cats, deck }: P) {
   const [routing, setRouting] = useState<number | null>(null);
   const [open, setOpen] = useState<number | null>(null);
@@ -1022,8 +1022,8 @@ function Gps({ cats, deck }: P) {
         <div className={`fx-gps-banner${routing !== null ? ' is-routing' : open !== null ? ' is-arrived' : ''}`} aria-live="polite">
           {routing !== null
             ? <><span className="fx-gps-spin" aria-hidden="true" /><L es="Recalculando…" en="Recalculating…" /></>
-            : open !== null ? <><span aria-hidden="true">📍</span><L es="Has llegado a tu destino" en="You have arrived" /></>
-            : <Hint icon="🧭" />}
+            : open !== null ? <><span aria-hidden="true">🏁</span><L es="Has llegado a tu destino" en="You have arrived" /></>
+            : <><span aria-hidden="true">🧭</span><L es="Estás aquí" en="You are here" /></>}
         </div>
         {open !== null && <div className="fx-gps-sheet" key={es(deck.question(open))} style={{ '--ink': colour(open) } as CSSProperties}>
           <span className="fx-gps-grab" aria-hidden="true" />
