@@ -1,0 +1,24 @@
+1
+00:00:00,350 --> 00:00:02,900
+¿Le o les?
+
+2
+00:00:02,950 --> 00:00:07,378
+A mi abuela le encanta cocinar.
+
+3
+00:00:08,150 --> 00:00:12,434
+A mis amigos les gusta el cine.
+
+4
+00:00:13,350 --> 00:00:16,722
+A usted ___ interesa este curso, ¿verdad?
+¿Cuál es?
+
+5
+00:00:17,800 --> 00:00:21,730
+A usted le interesa este curso, ¿verdad?
+
+6
+00:00:21,780 --> 00:00:25,430
+Practica gratis en SpanishCue.

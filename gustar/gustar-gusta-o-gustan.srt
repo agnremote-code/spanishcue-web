@@ -1,0 +1,24 @@
+1
+00:00:00,350 --> 00:00:02,912
+¿Gusta o gustan?
+
+2
+00:00:02,962 --> 00:00:07,174
+Me gusta mucho el chocolate.
+
+3
+00:00:08,162 --> 00:00:12,854
+A Juan le gustan los coches antiguos.
+
+4
+00:00:13,362 --> 00:00:16,734
+No nos ___ las películas de miedo.
+¿Cuál es?
+
+5
+00:00:17,812 --> 00:00:21,712
+No nos gustan las películas de miedo.
+
+6
+00:00:21,762 --> 00:00:25,412
+Practica gratis en SpanishCue.

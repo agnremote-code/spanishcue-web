@@ -1,0 +1,24 @@
+1
+00:00:00,350 --> 00:00:02,984
+¿Parece o parecen?
+
+2
+00:00:03,034 --> 00:00:07,126
+¿Qué te pareció la película?
+
+3
+00:00:08,234 --> 00:00:12,926
+Me parecen muy caros estos zapatos.
+
+4
+00:00:13,434 --> 00:00:16,806
+A Juan le ___ buena idea.
+¿Cuál es?
+
+5
+00:00:17,884 --> 00:00:21,784
+A Juan le parece buena idea.
+
+6
+00:00:21,834 --> 00:00:25,484
+Practica gratis en SpanishCue.

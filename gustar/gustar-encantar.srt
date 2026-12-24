@@ -1,0 +1,24 @@
+1
+00:00:00,350 --> 00:00:03,104
+¿Encanta o encantan?
+
+2
+00:00:03,154 --> 00:00:07,486
+A mi madre le encanta el teatro.
+
+3
+00:00:08,354 --> 00:00:12,734
+Me encantan las playas del Caribe.
+
+4
+00:00:13,554 --> 00:00:16,926
+¿Te ___ los tacos?
+¿Cuál es?
+
+5
+00:00:18,004 --> 00:00:21,832
+¿Te encantan los tacos?
+
+6
+00:00:21,954 --> 00:00:25,604
+Practica gratis en SpanishCue.

@@ -1,0 +1,24 @@
+1
+00:00:00,350 --> 00:00:03,368
+¿Interesa o interesan?
+
+2
+00:00:03,418 --> 00:00:07,774
+Me interesa mucho la política.
+
+3
+00:00:08,618 --> 00:00:13,454
+A mi hijo le interesan los dinosaurios.
+
+4
+00:00:13,818 --> 00:00:17,190
+¿Te ___ aprender a programar?
+¿Cuál es?
+
+5
+00:00:18,268 --> 00:00:22,168
+¿Te interesa aprender a programar?
+
+6
+00:00:22,218 --> 00:00:25,868
+Practica gratis en SpanishCue.
