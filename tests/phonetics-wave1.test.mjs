@@ -9,7 +9,7 @@ const {renderToString} = require('react-dom/server');
 export async function load(path, runtime = React, overrides = {}, globals = {}) {
   const result = await build({entryPoints:[path], bundle:true, write:false, platform:'node', format:'cjs', external:['react','react-dom','next/*'], loader:{'.css':'empty'}});
   const m = {exports:{}};
-  runInNewContext(`(function(require,module,exports){${result.outputFiles[0].text}\n})`, {console, URL, Headers, process, ...globals})(name => name === 'react' ? runtime : overrides[name] || require(name), m, m.exports);
+  runInNewContext(`(function(require,module,exports){${result.outputFiles[0].text}\n})`, {console, URL, Headers, TextEncoder, TextDecoder, process, ...globals})(name => name === 'react' ? runtime : overrides[name] || require(name), m, m.exports);
   return m.exports;
 }
 export const find = (tree, fn) => !tree || typeof tree !== 'object' ? [] : Array.isArray(tree) ? tree.flatMap(n => find(n, fn)) : [...(fn(tree) ? [tree] : []), ...find(tree.props?.children, fn)];
@@ -25,24 +25,33 @@ test('phonetics can hide decorative bars while the default player remains unchan
   assert.doesNotMatch(phonetics, /autoplay/i);
 });
 
-test('existing free class URLs render a listening experience after the unchanged access guard', async () => {
+// Owner, 2026-12-03: 201 and 202 are PRO (app/access-policy.ts). Visitors are sent to /acceso; full access renders the lesson.
+test('phonetics class URLs keep the access guard: visitors are redirected, full access renders the listening experience', async () => {
+  let requestHeaders = new Headers();
   const {default:Page} = await load('app/clase/[id]/page.tsx', React, {
-    'next/headers':{headers:async () => new Headers()},
+    'next/headers':{headers:async () => requestHeaders},
     'next/navigation':{notFound:() => {throw Error('not-found');}, redirect:path => {throw Error(`redirect:${path}`);}},
   });
   for (const id of ['201','202']) {
-    const html = renderToString(await Page({params:Promise.resolve({id})}));
+    await assert.rejects(Page({params:Promise.resolve({id}),searchParams:Promise.resolve({})}), new RegExp(`redirect:/acceso\\?returnTo=%2Fclase%2F${id}`), id);
+  }
+  requestHeaders = new Headers({'x-chespanish-access-level':'full'});
+  for (const id of ['201','202']) {
+    const html = renderToString(await Page({params:Promise.resolve({id}),searchParams:Promise.resolve({})}));
     assert.match(html, /<audio\b/, id);
     assert.match(html, /Escucha y distingue/, id);
     assert.match(html, /Habla y reutiliza/, id);
   }
-  await assert.rejects(Page({params:Promise.resolve({id:'38'})}), /redirect:\/acceso\?returnTo=%2Fclase%2F38/);
+  requestHeaders = new Headers();
+  await assert.rejects(Page({params:Promise.resolve({id:'38'}),searchParams:Promise.resolve({})}), /redirect:\/acceso\?returnTo=%2Fclase%2F38/);
   for (const id of ['45','47','999999']) {
-    await assert.rejects(Page({params:Promise.resolve({id})}), /not-found/, id);
+    await assert.rejects(Page({params:Promise.resolve({id}),searchParams:Promise.resolve({})}), /not-found/, id);
   }
 });
 
-test('the actual Library links both free phonetics lessons to their existing URLs', async () => {
+// The default Library view now has no phonetics cards at all (Gramática and Conversación routes only), so this guards only
+// against a future direct visitor link to 201/202; the redirect itself is tested on the page above.
+test('the actual Library never gives a visitor a direct link to the PRO phonetics lessons', async () => {
   const result = await build({stdin:{contents:`export {default as Library} from './app/Library'; export {LocaleProvider} from './app/i18n/LocaleProvider'; export {lessons} from './app/lesson-catalog'; export {isFreeLesson} from './app/access-policy';`,resolveDir:process.cwd()},bundle:true,write:false,platform:'node',format:'cjs',external:['react','react-dom','next/*'],loader:{'.css':'empty'}});
   const m={exports:{}};
   const sandbox={console,URL,Headers,Request,Response,AbortController,process,fetch:()=>{throw Error('SSR must not make network requests');}};
@@ -50,9 +59,11 @@ test('the actual Library links both free phonetics lessons to their existing URL
   runInNewContext(`(function(require,module,exports){${result.outputFiles[0].text}\n})`,sandbox)(require,m,m.exports);
   const {Library,LocaleProvider,lessons,isFreeLesson}=m.exports;
   const records=lessons.filter(l=>[201,202,38].includes(l.id)).map(l=>({...l,free:isFreeLesson(l.id),href:`/clase/${l.id}`}));
-  const html=renderToString(React.createElement(LocaleProvider,{initialLocale:'es'},React.createElement(Library,{lessons:records,owner:false,signedIn:false,fullAccess:false})));
-  for(const id of [201,202])assert.match(html,new RegExp(`<a[^>]+href="/clase/${id}"`));
-  assert.doesNotMatch(html,/<a[^>]+href="\/clase\/38"/,'PRO lesson must retain its locked entry');
+  for(const r of records)assert.equal(r.free,false,`${r.id} is PRO since 2026-12-03`);
+  const render=fullAccess=>renderToString(React.createElement(LocaleProvider,{initialLocale:'es'},React.createElement(Library,{lessons:records,owner:false,signedIn:fullAccess,fullAccess})));
+  const visitor=render(false);
+  assert.ok(render(true).length>1000,'full-access render still works');
+  for(const id of [201,202,38])assert.doesNotMatch(visitor,new RegExp(`<a[^>]+href="/clase/${id}"`),`PRO lesson ${id} must retain its locked entry`);
 });
 
 // These transitions prevent answer leakage, stale feedback and false listening credit.

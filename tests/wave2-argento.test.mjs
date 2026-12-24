@@ -86,7 +86,7 @@ test('regional lesson outer instructions use accented neutral tú enclitics',asy
  const cases=[
   ['app/argento/page.tsx', ['SORPRÉNDEME','AYÚDAME'], /\b(?:SORPRENDEME|AYUDAME)\b/u],
   ['app/argento/practice-data.ts', ['Exprésalo con cortesía.'], /\bExpresalo\b/u],
-  ['app/la-estacion-de-los-dos-destinos/page.tsx', ['mantenlos juntos.'], /\bmantenelos\b/u],
+  ['app/la-estacion-de-los-dos-destinos/LegacyLesson.tsx', ['mantenlos juntos.'], /\bmantenelos\b/u], // the lesson body moved from page.tsx to LegacyLesson.tsx (4b862b33)
   ['app/monasterio-de-las-ideas/page.tsx', ['Gíralo mentalmente'], /\bGiralo\b/u],
   ['app/buenos-aires-en-la-calle/data.ts', ['Dile al chofer tu destino y pídele que te avise.'], /\b(?:Decile|pedile)\b/u],
  ];

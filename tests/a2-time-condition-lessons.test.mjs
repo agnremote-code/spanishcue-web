@@ -91,25 +91,29 @@ test("the shared syntax engine exposes timeline and decision-chain visuals", asy
   assert.doesNotMatch(engine, /draggable=|onDragStart=/);
 });
 
+// Since 4b862b33 each route wraps its LegacyLesson in the shared GrammarPage, and the LegacyLesson renders the shared SyntaxLab engine.
 test("both A2 routes are thin pages backed by the shared engine", async () => {
   const [timelineRoute, conditionRoute] = await Promise.all([
     readFile(join(root, "app/antes-despues-cuando/page.tsx"), "utf8"),
     readFile(join(root, "app/si-pasa-esto/page.tsx"), "utf8"),
   ]);
-  assert.match(timelineRoute, /<SyntaxLab data=\{antesDespuesCuando\}/);
-  assert.match(conditionRoute, /<SyntaxLab data=\{siPasaEsto\}/);
+  assert.match(timelineRoute, /<GrammarPage id=\{213\}[^>]*><LegacyLesson\/><\/GrammarPage>/);
+  assert.match(await readFile(join(root, "app/antes-despues-cuando/LegacyLesson.tsx"), "utf8"), /<SyntaxLab data=\{antesDespuesCuando\} \/>/);
+  assert.match(conditionRoute, /<GrammarPage id=\{214\}[^>]*><LegacyLesson\/><\/GrammarPage>/);
+  assert.match(await readFile(join(root, "app/si-pasa-esto/LegacyLesson.tsx"), "utf8"), /<SyntaxLab data=\{siPasaEsto\} \/>/);
 });
 
+// Titles follow the grammar catalog display titles (app/grammar-classroom/catalog.ts).
 test("catalog registers the two A2 lessons in one prerequisite chain", () => {
   const timeline = lessons.find((lesson) => lesson.id === 213);
   const condition = lessons.find((lesson) => lesson.id === 214);
   assert.deepEqual(
     [timeline?.title, timeline?.level, timeline?.category, timeline?.path, timeline?.requires],
-    ["Antes, después, cuando", "A2", "Gramática", "/antes-despues-cuando", [212]],
+    ["Antes, después y cuando: ordenar acciones", "A2", "Gramática", "/antes-despues-cuando", [212]],
   );
   assert.deepEqual(
     [condition?.title, condition?.level, condition?.category, condition?.path, condition?.requires],
-    ["Si pasa esto…", "A2", "Gramática", "/si-pasa-esto", [213]],
+    ["Si + presente: acordar qué hacer en cada caso", "A2", "Gramática", "/si-pasa-esto", [213]],
   );
   assert.ok(timeline.curriculumOrder < condition.curriculumOrder);
   assert.equal(new Set(lessons.filter((lesson) => lesson.category === "Gramática").map((lesson) => lesson.curriculumOrder)).size,

@@ -33,9 +33,9 @@ test('native player metadata, replay, seek, end, error and source change act on 
  h.media.currentTime=2;h.click('REPETIR');assert.equal(h.media.currentTime,0);assert.equal(h.media.playCalls,2);
  find(h.render(),n=>n.type==='input')[0].props.onChange({target:{value:'1.5'}});assert.equal(h.media.currentTime,1.5);
  h.audio().props.onEnded();assert.equal(completed,1);assert.match(h.text(),/1 ESCUCHA/);
- h.audio().props.onError();assert.ok(find(h.render(),n=>n.type==='button')[0].props.disabled);assert.match(h.text(),/No se pudo cargar/);
+ h.audio().props.onError();assert.ok(find(h.render(),n=>n.type==='button')[0].props.disabled);assert.match(h.text(),/No se pudo reproducir el audio\. Pulsa Reintentar\./);
  const before=h.media.pauseCalls;h.change({src:'/audio/two.mp3'});assert.equal(h.media.pauseCalls,before+1);assert.equal(h.media.loadCalls,2);
- assert.doesNotMatch(h.text(),/1 ESCUCHA|No se pudo cargar/);assert.match(h.text(),/Cargando audio/);
+ assert.doesNotMatch(h.text(),/1 ESCUCHA|No se pudo reproducir/);assert.match(h.text(),/Cargando audio/);
 });
 test('legacy consumers retain their default decorative bars and hidden-transcript playing copy',()=>{
  const h=harness();h.audio().props.onLoadedMetadata({currentTarget:{duration:3}});h.audio().props.onPlay();

@@ -57,12 +57,17 @@ test('the complete vowel and stress answer banks match independently authored ph
  assert.equal(p.stressTrials.filter(t=>!t.extension).length,4);
 });
 
-test('new phonetics audio is FREE alongside its existing free lesson IDs; all old audio protections remain',()=>{
- assert.ok(p.isFreeLesson(201));assert.ok(p.isFreeLesson(202));
+// Owner, 2026-12-03: 201/202 (phonetics) and 105 (El hotel de lo imposible) are PRO, so their audio is protected too.
+test('PRO phonetics and hotel audio stay private; the public audio allowlist is exactly the current set',()=>{
+ assert.ok(!p.isFreeLesson(201));assert.ok(!p.isFreeLesson(202));assert.ok(!p.isFreeLesson(105));
  assert.ok(!p.isFreeLesson(45));assert.ok(!p.isFreeLesson(47));
- assert.deepEqual([...p.freeAudioPrefixes].sort(),['hotel','latam','phonetics']);
- for(const dir of readdirSync('public/audio')) if(!['hotel','latam','phonetics'].includes(dir)) assert.ok(!p.freeAudioPrefixes.has(dir),dir);
- for(const c of manifest.clips) assert.ok(p.freeAudioPrefixes.has(c.src.split('/')[2]),c.src);
+ // The current allowlist, not a reviewed one: grammar-free/41.mp3 (PRO lesson 41) and the escucha-3d-libre clips of
+ // Mexico 210 and USA 36 (PRO) are a known open gap (STATUS 2026-12-24). Adding a prefix must change this line.
+ const currentAllowlist=['autoestudio','entrenador','escucha-3d-libre','grammar-free','latam'];
+ assert.deepEqual([...p.freeAudioPrefixes].sort(),currentAllowlist);
+ for(const dir of ['phonetics','hotel']) assert.ok(!p.freeAudioPrefixes.has(dir),dir);
+ for(const dir of readdirSync('public/audio')) if(!currentAllowlist.includes(dir)) assert.ok(!p.freeAudioPrefixes.has(dir),dir);
+ for(const c of manifest.clips) assert.ok(!p.freeAudioPrefixes.has(c.src.split('/')[2]),c.src);
  for(const id of [201,202]) assert.equal(p.phoneticsHref(id),`/clase/${id}`);
  for(const id of [45,47,203,204,210])assert.equal(p.phoneticsHref(id),null);
 });

@@ -102,25 +102,29 @@ test("the shared syntax engine exposes accessible reusable mechanics", async () 
   assert.doesNotMatch(engine, /draggable=|onDragStart=/);
 });
 
+// Since 4b862b33 each route wraps its LegacyLesson in the shared GrammarPage, and the LegacyLesson renders the shared SyntaxLab engine.
 test("both routes are thin pages backed by the shared engine", async () => {
   const [connectRoute, clauseRoute] = await Promise.all([
     readFile(join(root, "app/conecta-la-frase/page.tsx"), "utf8"),
     readFile(join(root, "app/ideas-dentro-de-ideas/page.tsx"), "utf8"),
   ]);
-  assert.match(connectRoute, /<SyntaxLab data=\{conectaLaFrase\}/);
-  assert.match(clauseRoute, /<SyntaxLab data=\{ideasDentroDeIdeas\}/);
+  assert.match(connectRoute, /<GrammarPage id=\{211\}[^>]*><LegacyLesson\/><\/GrammarPage>/);
+  assert.match(await readFile(join(root, "app/conecta-la-frase/LegacyLesson.tsx"), "utf8"), /<SyntaxLab data=\{conectaLaFrase\} \/>/);
+  assert.match(clauseRoute, /<GrammarPage id=\{212\}[^>]*><LegacyLesson\/><\/GrammarPage>/);
+  assert.match(await readFile(join(root, "app/ideas-dentro-de-ideas/LegacyLesson.tsx"), "utf8"), /<SyntaxLab data=\{ideasDentroDeIdeas\} \/>/);
 });
 
+// Titles follow the grammar catalog display titles (app/grammar-classroom/catalog.ts).
 test("catalog registers the two lessons in the A1 grammar prerequisite chain", () => {
   const connector = lessons.find((lesson) => lesson.id === 211);
   const clauses = lessons.find((lesson) => lesson.id === 212);
   assert.deepEqual(
     [connector?.title, connector?.level, connector?.category, connector?.path, connector?.requires],
-    ["Conecta la frase", "A1", "Gramática", "/conecta-la-frase", [111]],
+    ["Y, o, pero, ni: conectar ideas cotidianas", "A1", "Gramática", "/conecta-la-frase", [111]],
   );
   assert.deepEqual(
     [clauses?.title, clauses?.level, clauses?.category, clauses?.path, clauses?.requires],
-    ["Ideas dentro de ideas", "A1", "Gramática", "/ideas-dentro-de-ideas", [211]],
+    ["Que, porque y para: expresar ideas, razones y objetivos", "A1", "Gramática", "/ideas-dentro-de-ideas", [211]],
   );
   assert.ok(connector.curriculumOrder < clauses.curriculumOrder);
   assert.equal(new Set(lessons.filter((lesson) => lesson.category === "Gramática").map((lesson) => lesson.curriculumOrder)).size,

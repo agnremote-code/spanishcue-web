@@ -92,25 +92,29 @@ test("the shared syntax engine exposes reusable contrast and referent visuals", 
   assert.doesNotMatch(engine, /draggable=|onDragStart=/);
 });
 
+// Since 4b862b33 each route wraps its LegacyLesson in the shared GrammarPage, and the LegacyLesson renders the shared SyntaxLab engine.
 test("both B1 routes are thin pages backed by the shared engine", async () => {
   const [contrastRoute, referentRoute] = await Promise.all([
     readFile(join(root, "app/pero-hay-un-matiz/page.tsx"), "utf8"),
     readFile(join(root, "app/la-persona-que-tengo-en-mente/page.tsx"), "utf8"),
   ]);
-  assert.match(contrastRoute, /<SyntaxLab data=\{peroHayUnMatiz\}/);
-  assert.match(referentRoute, /<SyntaxLab data=\{laPersonaQueTengoEnMente\}/);
+  assert.match(contrastRoute, /<GrammarPage id=\{217\}[^>]*><LegacyLesson\/><\/GrammarPage>/);
+  assert.match(await readFile(join(root, "app/pero-hay-un-matiz/LegacyLesson.tsx"), "utf8"), /<SyntaxLab data=\{peroHayUnMatiz\} \/>/);
+  assert.match(referentRoute, /<GrammarPage id=\{218\}[^>]*><LegacyLesson\/><\/GrammarPage>/);
+  assert.match(await readFile(join(root, "app/la-persona-que-tengo-en-mente/LegacyLesson.tsx"), "utf8"), /<SyntaxLab data=\{laPersonaQueTengoEnMente\} \/>/);
 });
 
+// Titles follow the grammar catalog display titles (app/grammar-classroom/catalog.ts).
 test("catalog registers both B1 lessons as one prerequisite chain", () => {
   const contrast = lessons.find((lesson) => lesson.id === 217);
   const referent = lessons.find((lesson) => lesson.id === 218);
   assert.deepEqual(
     [contrast?.title, contrast?.level, contrast?.category, contrast?.path, contrast?.requires],
-    ["Pero hay un matiz", "B1", "Gramática", "/pero-hay-un-matiz", [214]],
+    ["Conectores de contraste: añadir un matiz a una opinión", "B1", "Gramática", "/pero-hay-un-matiz", [214]],
   );
   assert.deepEqual(
     [referent?.title, referent?.level, referent?.category, referent?.path, referent?.requires],
-    ["La persona que tengo en mente", "B1", "Gramática", "/la-persona-que-tengo-en-mente", [217]],
+    ["Que y quien: identificar a la persona que buscas", "B1", "Gramática", "/la-persona-que-tengo-en-mente", [217]],
   );
   assert.ok(contrast.curriculumOrder < referent.curriculumOrder);
   assert.equal(new Set(lessons.filter((lesson) => lesson.category === "Gramática").map((lesson) => lesson.curriculumOrder)).size,

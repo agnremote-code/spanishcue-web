@@ -13,13 +13,14 @@ async function load(path,runtime=React,globals={}){
 const plain=x=>JSON.parse(JSON.stringify(x));
 const find=(tree,predicate)=>!tree||typeof tree!=='object'?[]:Array.isArray(tree)?tree.flatMap(n=>find(n,predicate)):[...(predicate(tree)?[tree]:[]),...find(tree.props?.children,predicate)];
 const text=tree=>typeof tree==='string'||typeof tree==='number'?String(tree):Array.isArray(tree)?tree.map(text).join(''):tree?.props?text(tree.props.children):'';
+// Eight models follow the neutral tú copy from 42d74216f (docs/LANGUAGE_POLICY.md); the other 52 are unchanged.
 const expected=[
-'No encuentro el enchufe para cargar el teléfono.','Las plantas están sobre el estante.','Después de ducharte, colgá la toalla.','Nunca tengo tiempo de hacer la cama por la mañana.','¿Dónde puedo guardar la valija?','Tenemos que ordenar la cocina antes de salir.','Odio quedarme sin batería durante un viaje.','¿Sabés arreglar una lámpara?','Busco un departamento pequeño pero cómodo.','La habitación quedó desordenada después de la mudanza.',
-'Te espero en la esquina de Corrientes y Callao.','Caminá una cuadra y doblá a la derecha.','Había muchas mesas sobre la vereda.','Tenemos que cruzar la avenida.','En la próxima esquina, doblá a la derecha.','¿Dónde queda la parada del colectivo?','Hay un embotellamiento enorme en la autopista.','No tomes un taxi: queda cerca y podemos caminar.','Para evitar el tráfico, vamos a tomar el metro.','¿Cuál es tu barrio favorito de la ciudad?',
-'¿Qué vas a pedir para comer?','Tenés que probar este postre.','¿Este curry es muy picante?','¿Cuál es el plato más popular del restaurante?','¿Nos podés traer los cubiertos, por favor?','¿Pedimos la cuenta o un postre más?','Después de ese almuerzo es imposible no estar lleno.','Después de hacer ejercicio, es normal tener hambre.','No tenemos tiempo; pidamos la comida para llevar.','Para mí, un café sin azúcar.',
+'No encuentro el enchufe para cargar el teléfono.','Las plantas están sobre el estante.','Después de ducharte, cuelga la toalla.','Nunca tengo tiempo de hacer la cama por la mañana.','¿Dónde puedo guardar la valija?','Tenemos que ordenar la cocina antes de salir.','Odio quedarme sin batería durante un viaje.','¿Sabes arreglar una lámpara?','Busco un departamento pequeño pero cómodo.','La habitación quedó desordenada después de la mudanza.',
+'Te espero en la esquina de Corrientes y Callao.','Camina una cuadra y dobla a la derecha.','Había muchas mesas sobre la vereda.','Tenemos que cruzar la avenida.','En la próxima esquina, dobla a la derecha.','¿Dónde queda la parada del colectivo?','Hay un embotellamiento enorme en la autopista.','No tomes un taxi: queda cerca y podemos caminar.','Para evitar el tráfico, vamos a tomar el metro.','¿Cuál es tu barrio favorito de la ciudad?',
+'¿Qué vas a pedir para comer?','Tienes que probar este postre.','¿Este curry es muy picante?','¿Cuál es el plato más popular del restaurante?','¿Nos puedes traer los cubiertos, por favor?','¿Pedimos la cuenta o un postre más?','Después de ese almuerzo es imposible no estar lleno.','Después de hacer ejercicio, es normal tener hambre.','No tenemos tiempo; pidamos la comida para llevar.','Para mí, un café sin azúcar.',
 '¿Dónde puedo dejar el equipaje?','Todavía no reservamos el alojamiento en la isla.','Quiero reservar una habitación para dos noches.','Sin conexión es fácil perderse en esta ciudad.','Anunciaron el retraso por mal tiempo.','¿El precio incluye ida y vuelta?','El vuelo no es directo: vamos a hacer escala.','Quiero sacar una foto desde el mirador.','Si tomamos un taxi, vamos a llegar a tiempo.','El vuelo sale por la puerta de embarque número doce.',
 'Ella está muy emocionada por su nuevo trabajo.','¿Por qué estás tan preocupado?','Sus padres están orgullosos de ella.','Quedó frustrado después de varios intentos.','A veces cuesta darse cuenta del error.','Es lindo tener ganas de aprender algo nuevo.','Cuando viajo, suelo echar de menos mi cama.','Para trabajar juntos es importante llevarse bien.','Al principio puede dar vergüenza hablar en público.','Dormir bien me ayuda a estar de buen humor.',
-'¿Cuál es la primera tarea del día?','Movieron la reunión para el jueves.','Necesitamos ampliar el plazo de entrega.','¿Cuándo hay que entregar el proyecto?','¿Me prestás los apuntes de la clase pasada?','La semana que viene tengo que rendir un examen.','Falté dos clases y ahora debo ponerme al día.','Intentá resolver el ejercicio sin mirar la respuesta.','No me gusta tener pendientes muchas tareas.','Apago el teléfono para poder concentrarme.'
+'¿Cuál es la primera tarea del día?','Movieron la reunión para el jueves.','Necesitamos ampliar el plazo de entrega.','¿Cuándo hay que entregar el proyecto?','¿Me prestas los apuntes de la clase pasada?','La semana que viene tengo que rendir un examen.','Falté dos clases y ahora debo ponerme al día.','Intenta resolver el ejercicio sin mirar la respuesta.','No me gusta tener pendientes muchas tareas.','Apago el teléfono para poder concentrarme.'
 ];
 test('all 60 preserved lexemes have reviewed composed models, combinations and valid use notes',async()=>{
  const {wordBank,wordTopics}=await load('app/banco-de-palabras/data.ts');
@@ -139,11 +140,12 @@ test('matching rounds visit the entire selected bank and exact small-pool denomi
 });
 
 
+// Baseline re-taken at 6ab024ff: the only change since the original freeze is 42d74216f (voseo to tú in eight models).
 test('original 60-card bank is byte-preserved except the exact reviewed ID40 gap marker',()=>{
  const source=readFileSync('app/banco-de-palabras/data.ts','utf8');
  assert.equal((source.match(/El vuelo sale por ___ número doce\./g)||[]).length,1);
  const normalized=source.replace('El vuelo sale por ___ número doce.','El vuelo sale por __ número doce.');
- assert.equal(createHash('sha256').update(normalized).digest('hex'),'24e265194918d4f7697b8f2d39d55804f1fe46736dc05a0405b1022687527334');
+ assert.equal(createHash('sha256').update(normalized).digest('hex'),'ae0358405191cc879e0529c129aad1af288bb582f634e76b52cab0f3719000cd');
 });
 
 test('a search containing the answer is not carried into the practice heading',async()=>{
