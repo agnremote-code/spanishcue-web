@@ -124,8 +124,15 @@ All five run on `claude-opus-5-5`, follow [ROUTINES.md](ROUTINES.md), and each i
   - **Paddle: the silence has ended (VERIFIED).** Smoke 51457463192 (12-23 22:51Z) shows `lastEventAt` `1797681052` = 2026-12-19 11:50:52Z. Owner list item 3 is updated.
   - **Checks (local, Linux):** full `npm test` (fresh `npm ci`, full history, `SPANISHCUE_TEST_WORKER_TIMEOUT_MS=180000`) at `acce0064a`: exit 0, **2,732 pass, 0 fail, 0 todo**. Commit `26e5fd607` (test wording and a policy comment only) landed while it ran; its four affected files were re-run: 21/21. `git diff --check` is clean. `tsc --noEmit` and lint were not run (a one-line `Set` change, plus tests and docs).
   - **Code review (Alejandro, fresh agent): APPROVE WITH CHANGES, 1 blocker.** The blocker: the test called the remaining allowlist "reviewed" (G0b). It was applied in `26e5fd607`. **Follow-up check: RESOLVED.**
+  - **Release of #882 (VERIFIED, runs and pulls API):**
+    - Pipeline check at about 02:32Z: no `automation/merge-lock`, no workflow run in progress, main unchanged at `6ab024ff`; the open non-draft PRs (#209, #257, #275, #283, #324, #556, #756) are non-board and idle; PR `clean`. Marked ready at 02:32:31Z, after the full suite and the review RESOLVED.
+    - CI + Auto Merge [51492357807](https://github.com/agnremote-code/spanishcue-web/actions/runs/51492357807): `verify` and `merge` succeeded. Merged at 03:05:56Z as **`e9c958c8`**; its tree equals PR head `a9b30951` for app, tests, package.json and docs.
+    - Staging [51497325274](https://github.com/agnremote-code/spanishcue-web/actions/runs/51497325274) succeeded.
+    - Production [51498157487](https://github.com/agnremote-code/spanishcue-web/actions/runs/51498157487) (job 159149998886) succeeded: "Deploy production Worker" 03:18:30Z, "Production smoke" passed 03:19:06Z, rollback skipped. **main = production = `e9c958c8`.** Its smoke still shows Paddle `lastEventAt` 2026-12-19 11:50:52Z.
+    - **Changed-URL smoke not done:** the proxy refuses spanishcue.com (`connect_rejected, HTTP 403`, about 03:20Z) for `/audio/hotel/el-armario.mp3` and `/audio/phonetics/casa.mp3`. The CI Worker test asserts 403 and encryption for both prefixes. Copies already cached by browsers or third parties cannot be recalled (HYPOTHESIS). Nothing goes in PUBLISHED.md (a security repair, not a lesson).
+    - Records: this docs-only PR from `claude/board-thu-records-20261224`.
   - **Next action:**
-    1. Release #882 (pipeline check, then mark ready), then a records PR with the merged SHA, the runs and a smoke of an anonymous `/audio/hotel/<file>.mp3` (expect 403; the proxy has refused spanishcue.com in past runs).
+    1. If this records PR is still a draft at the next run, run the pipeline check and mark it ready (docs only). Anyone who can reach spanishcue.com: an anonymous HEAD of `/audio/hotel/el-armario.mp3` should return 403.
     2. BD-011 vote (Sofia, Alejandro, Martin), then remove the frozen assertions.
     3. G0b next Thursday. BD-005 step A in 2027-W01 Thu. F3 later.
     4. Owner: G1 (email-trial policy), plus owner list items 1–7, R5 first.
