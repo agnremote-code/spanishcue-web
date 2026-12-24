@@ -100,25 +100,29 @@ test("the shared syntax engine exposes reusable hypothesis and evidence switches
   assert.doesNotMatch(engine, /draggable=|onDragStart=/);
 });
 
+// Since 4b862b33 each route wraps its LegacyLesson in the shared GrammarPage, and the LegacyLesson renders the shared SyntaxLab engine.
 test("both B2 routes are thin pages backed by the shared engine", async () => {
   const [hypothesisRoute, evidenceRoute] = await Promise.all([
     readFile(join(root, "app/si-fuera-distinto/page.tsx"), "utf8"),
     readFile(join(root, "app/aunque-cambie-el-dato/page.tsx"), "utf8"),
   ]);
-  assert.match(hypothesisRoute, /<SyntaxLab data=\{siFueraDistinto\}/);
-  assert.match(evidenceRoute, /<SyntaxLab data=\{aunqueCambieElDato\}/);
+  assert.match(hypothesisRoute, /<GrammarPage id=\{219\}[^>]*><LegacyLesson\/><\/GrammarPage>/);
+  assert.match(await readFile(join(root, "app/si-fuera-distinto/LegacyLesson.tsx"), "utf8"), /<SyntaxLab data=\{siFueraDistinto\} \/>/);
+  assert.match(evidenceRoute, /<GrammarPage id=\{220\}[^>]*><LegacyLesson\/><\/GrammarPage>/);
+  assert.match(await readFile(join(root, "app/aunque-cambie-el-dato/LegacyLesson.tsx"), "utf8"), /<SyntaxLab data=\{aunqueCambieElDato\} \/>/);
 });
 
+// Titles follow the grammar catalog display titles (app/grammar-classroom/catalog.ts).
 test("catalog registers both B2 lessons after the B1 batch in one prerequisite chain", () => {
   const hypothesis = lessons.find((lesson) => lesson.id === 219);
   const evidence = lessons.find((lesson) => lesson.id === 220);
   assert.deepEqual(
     [hypothesis?.title, hypothesis?.level, hypothesis?.category, hypothesis?.path, hypothesis?.requires],
-    ["Si fuera distinto…", "B2", "Gramática", "/si-fuera-distinto", [218, 150]],
+    ["Si + imperfecto de subjuntivo: negociar posibilidades", "B2", "Gramática", "/si-fuera-distinto", [218, 150]],
   );
   assert.deepEqual(
     [evidence?.title, evidence?.level, evidence?.category, evidence?.path, evidence?.requires],
-    ["Aunque cambie el dato…", "B2", "Gramática", "/aunque-cambie-el-dato", [219]],
+    ["Aunque: conceder una objeción y mantener tu postura", "B2", "Gramática", "/aunque-cambie-el-dato", [219]],
   );
   assert.ok(hypothesis.curriculumOrder < evidence.curriculumOrder);
   assert.equal(new Set(lessons.filter((lesson) => lesson.category === "Gramática").map((lesson) => lesson.curriculumOrder)).size,
