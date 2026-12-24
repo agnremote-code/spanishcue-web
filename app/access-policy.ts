@@ -2,7 +2,7 @@
 export const samplesByCategory: Record<string, number[]> = { 'Gramática':[239,350], 'Escucha':[28] };
 export const freeLessonIds = [...new Set(Object.values(samplesByCategory).flat())];
 export const isFreeLesson = (id:number) => freeLessonIds.includes(id);
-/** Audio collections attached to the existing FREE samples (owner, 2026-12-03: hotel 105 and phonetics 201/202 are PRO, so their audio is protected too). */
+/** Public audio collections. Owner, 2026-12-03: hotel 105 and phonetics 201/202 are PRO, so their audio is protected. Known gap (board 2026-12-24, open): grammar-free/41.mp3 (lesson 41) and the escucha-3d-libre clips of Mexico 210 and USA 36 belong to PRO lessons, and only 12 of those clips are needed by public material-ele pages. */
 export const freeAudioPrefixes = new Set(['latam','grammar-free','escucha-3d-libre','autoestudio','entrenador']);
 export type RoutableLesson = {id:number;path?:string;special?:boolean};
 export function normalizeLocalPath(pathname:string) {

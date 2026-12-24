@@ -49,7 +49,8 @@ test('phonetics class URLs keep the access guard: visitors are redirected, full 
   }
 });
 
-// The default Library view now shows the Gramática and Conversación routes only, with no phonetics card links; the lock is what still applies.
+// The default Library view now has no phonetics cards at all (Gramática and Conversación routes only), so this guards only
+// against a future direct visitor link to 201/202; the redirect itself is tested on the page above.
 test('the actual Library never gives a visitor a direct link to the PRO phonetics lessons', async () => {
   const result = await build({stdin:{contents:`export {default as Library} from './app/Library'; export {LocaleProvider} from './app/i18n/LocaleProvider'; export {lessons} from './app/lesson-catalog'; export {isFreeLesson} from './app/access-policy';`,resolveDir:process.cwd()},bundle:true,write:false,platform:'node',format:'cjs',external:['react','react-dom','next/*'],loader:{'.css':'empty'}});
   const m={exports:{}};
@@ -61,6 +62,7 @@ test('the actual Library never gives a visitor a direct link to the PRO phonetic
   for(const r of records)assert.equal(r.free,false,`${r.id} is PRO since 2026-12-03`);
   const render=fullAccess=>renderToString(React.createElement(LocaleProvider,{initialLocale:'es'},React.createElement(Library,{lessons:records,owner:false,signedIn:fullAccess,fullAccess})));
   const visitor=render(false);
+  assert.ok(render(true).length>1000,'full-access render still works');
   for(const id of [201,202,38])assert.doesNotMatch(visitor,new RegExp(`<a[^>]+href="/clase/${id}"`),`PRO lesson ${id} must retain its locked entry`);
 });
 
