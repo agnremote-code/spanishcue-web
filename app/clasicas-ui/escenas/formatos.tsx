@@ -1065,7 +1065,7 @@ function Poste({ cats, deck }: P) {
       {open === null
         ? <Hint icon="🪧" />
         : <div className="fx-post-marker" key={es(deck.question(open))} style={{ '--ink': colour(open) } as CSSProperties}>
-          <p className="fx-post-km"><span>{cats[open].icon}</span><Text value={cats[open].title} /><em>{walked} km</em></p>
+          <p className="fx-post-km"><i className="fx-post-km-ico" aria-hidden="true">{cats[open].icon}</i><Text value={cats[open].title} /><em>{walked} km</em></p>
           <Text value={deck.question(open)} as="h2" />
           <Starters items={cats[open].starters} />
           <div className="fx-actions"><button type="button" className="es-btn" onClick={() => pick(open)}><L es="Seguir por este camino" en="Keep going down this path" /></button></div>

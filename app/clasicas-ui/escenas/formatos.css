@@ -609,7 +609,7 @@
 .fx-post-marker{display:grid;gap:16px;padding:clamp(22px,3vw,40px);border-radius:28px;background:#fff;border-top:10px solid var(--ink);box-shadow:0 30px 70px -36px rgba(30,20,10,.65);animation:fx-post-in .5s cubic-bezier(.2,.8,.3,1) both}
 .fx-post-marker h2{margin:0;font-family:var(--es-display);font-size:clamp(28px,3.2vw,46px);line-height:1.12;text-wrap:balance}
 .fx-post-km{display:flex;align-items:center;gap:10px;margin:0;font:800 15px/1.2 var(--es-label,inherit);color:color-mix(in srgb,var(--ink) 70%,#000)}
-.fx-post-km span{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:color-mix(in srgb,var(--ink) 16%,#fff);font-size:19px}
+.fx-post-km-ico{font-style:normal;display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:color-mix(in srgb,var(--ink) 16%,#fff);font-size:19px}
 .fx-post-km em{margin-left:auto;padding:5px 12px;border-radius:999px;background:#1f3b2c;color:#fff;font:700 13px/1 ui-monospace,Menlo,monospace;font-style:normal}
 @keyframes fx-post-swing{0%{transform:rotate(var(--tilt)) scale(1)}40%{transform:rotate(calc(var(--tilt) * -3)) scale(1.08)}100%{transform:rotate(0) scale(1.06)}}
 @keyframes fx-post-in{from{transform:translateY(24px);opacity:0}to{transform:none;opacity:1}}
