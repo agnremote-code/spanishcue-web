@@ -262,6 +262,7 @@ export const APPROVAL_MANIFESTS = [
   'docs/audits/altibajos-english-additions-20261221.json',
   'docs/audits/gente-que-deja-huella-english-additions-20261222.json',
   'docs/audits/volver-a-casa-english-additions-20261223.json',
+  'docs/audits/encrucijadas-english-additions-20261224.json',
   'docs/audits/pase-fin-anual-english-additions-20261223.json',
   'docs/audits/en-toggle-completo-english-additions-20261204.json',
   'docs/audits/seo-nonstop-english-additions-20261208.json',

@@ -15,7 +15,7 @@ import './formatos.css';
 
 export type FormatoNuevo =
   | 'metro' | 'polaroid' | 'puertas' | 'tragamonedas' | 'chat' | 'jenga' | 'linterna' | 'playlist' | 'bingo'
-  | 'stories' | 'rasca' | 'buzon' | 'noticias' | 'estrellas' | 'swipe' | 'pinata' | 'memoria' | 'galleta' | 'chicles' | 'globos' | 'ascensor' | 'pasaporte' | 'gps';
+  | 'stories' | 'rasca' | 'buzon' | 'noticias' | 'estrellas' | 'swipe' | 'pinata' | 'memoria' | 'galleta' | 'chicles' | 'globos' | 'ascensor' | 'pasaporte' | 'gps' | 'poste';
 
 export const FORMATOS_NUEVOS: Record<FormatoNuevo, { label: string; cta: string; ctaEn: string }> = {
   metro: { label: '🚇 Línea de metro', cta: 'Subir al metro', ctaEn: 'Get on the metro' },
@@ -41,6 +41,7 @@ export const FORMATOS_NUEVOS: Record<FormatoNuevo, { label: string; cta: string;
   ascensor: { label: '🛗 Ascensor', cta: 'Llamar al ascensor', ctaEn: 'Call the lift' },
   pasaporte: { label: '🛂 Pasaporte', cta: 'Sellar el pasaporte', ctaEn: 'Stamp the passport' },
   gps: { label: '🧭 GPS', cta: 'Elegir un destino', ctaEn: 'Choose a destination' },
+  poste: { label: '🪧 Cruce de caminos', cta: 'Elegir un camino', ctaEn: 'Choose a path' },
 };
 
 type P = { cats: Categoria[]; deck: Deck; level: LevelId };
@@ -1037,10 +1038,46 @@ function Gps({ cats, deck }: P) {
   </div>;
 }
 
+/* 🪧 Cruce de caminos: a signpost at a crossroads with six arrow boards, one per topic, pointing left and right.
+   Tap a board: it swings, lights up in its colour and the trail marker at the end of that path shows the question,
+   with the «km» you have walked so far. Same board again → another question on that path. */
+function Poste({ cats, deck }: P) {
+  const [open, setOpen] = useState<number | null>(null);
+  const [walked, setWalked] = useState(0);
+  const pick = (c: number) => {
+    if (open === c) deck.next(c); else { if (open !== null) deck.next(open); setOpen(c); }
+    setWalked((w) => w + 1);
+  };
+  return <div className={`es-game fx-poste${open !== null ? ' is-open' : ''}`}>
+    <div className="fx-post-scene">
+      <span className="fx-post-sun" aria-hidden="true" />
+      <span className="fx-post-road is-l" aria-hidden="true" /><span className="fx-post-road is-r" aria-hidden="true" />
+      <div className="fx-post">
+        <span className="fx-post-pole" aria-hidden="true" />
+        {cats.map((cat, i) => <button key={i} type="button" className={`fx-post-arrow ${i % 2 ? 'is-r' : 'is-l'}${open === i ? ' is-on' : ''}`}
+          onClick={() => pick(i)} style={{ '--ink': colour(i), '--tilt': `${[-3, 2, -1, 3, -2, 1][i % 6]}deg` } as CSSProperties}>
+          <span className="fx-post-ico" aria-hidden="true">{cat.icon}</span><Text value={cat.title} as="b" />
+        </button>)}
+        <span className="fx-post-base" aria-hidden="true" />
+      </div>
+    </div>
+    <div className="fx-post-trail" aria-live="polite">
+      {open === null
+        ? <Hint icon="🪧" />
+        : <div className="fx-post-marker" key={es(deck.question(open))} style={{ '--ink': colour(open) } as CSSProperties}>
+          <p className="fx-post-km"><span>{cats[open].icon}</span><Text value={cats[open].title} /><em>{walked} km</em></p>
+          <Text value={deck.question(open)} as="h2" />
+          <Starters items={cats[open].starters} />
+          <div className="fx-actions"><button type="button" className="es-btn" onClick={() => pick(open)}><L es="Seguir por este camino" en="Keep going down this path" /></button></div>
+        </div>}
+    </div>
+  </div>;
+}
+
 const GAMES: Record<FormatoNuevo, (p: P) => React.ReactNode> = {
   metro: Metro, polaroid: Polaroid, puertas: Puertas, tragamonedas: Tragamonedas, chat: Chat, jenga: Jenga, linterna: Linterna,
   playlist: Playlist, bingo: Bingo, stories: Stories, rasca: Rasca, buzon: Buzon, noticias: Noticias, estrellas: Estrellas,
-  swipe: Swipe, pinata: Pinata, memoria: Memoria, galleta: Galleta, chicles: Chicles, globos: Globos, ascensor: Ascensor, pasaporte: Pasaporte, gps: Gps,
+  swipe: Swipe, pinata: Pinata, memoria: Memoria, galleta: Galleta, chicles: Chicles, globos: Globos, ascensor: Ascensor, pasaporte: Pasaporte, gps: Gps, poste: Poste,
 };
 
 export function NuevoFormato({ formato, ...p }: P & { formato: FormatoNuevo }) {
