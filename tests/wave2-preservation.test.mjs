@@ -31,7 +31,7 @@ test('the four canonical IDs, levels, routes, categories and access boundaries a
   const expected = [
     [131, 'Última Llamada', 'A2', 'Escucha', '/ultima-llamada', false],
     [133, 'Habitación 508', 'B2', 'Escucha', '/habitacion-508', false],
-    [16, 'ARGENTO', 'A1', 'Vocabulario', '/argento', true],
+    [16, 'ARGENTO', 'A1', 'Vocabulario', '/argento', false], // PRO since the owner's free-plan change of 2026-12-03
     [108, 'El Banco de Palabras', 'A2', 'Vocabulario', '/banco-de-palabras', false],
   ];
   for (const [id, title, level, category, path, free] of expected) {
