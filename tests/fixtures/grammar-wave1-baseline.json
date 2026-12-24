@@ -4,23 +4,23 @@
   "banks": {
     "agreementAtelier": {
       "data": "d1739956ac86e0f5458971d0b8935abd44be06651973c672a2dcb8dc8ca45186",
-      "render": "4d97a4bf5972ab529330a8a203c1ab1441d0553d5f4e8b575cebc408dd00078d"
+      "render": "ec7c86a8185cf1b0cb06b4bed671d15fad15ebd092d7450f406e56f653a712f0"
     },
     "articleGallery": {
-      "data": "7f223f6ba6faad55ecbbcdac9b76e682a01c1d9bc410b180d78bb3629ff3cbdb",
-      "render": "e437d63c5be90b424b1a1a148dcfc3cb8c5d9f92bca0b7aeb6a409fba2318152"
+      "data": "bfafd50a8c4925cdf4ab97c268863cba2bea2a61be89ed2ce465af7ff974f03f",
+      "render": "a48d1e1226bc30336663c1b3bc84e139c903c3b3892daf4668dac20f8f1903ff"
     },
     "demonstrativeObservatory": {
       "data": "86637f52925c9f6401778a1d996b672bf2b3df2d6bf0c348f897f97ca58179ab",
-      "render": "3c8908033cadd065e55eba34b29ee54b3bd0d1e784c84d3bdf995247da08e041"
+      "render": "ebb83a8a30f45b8e257271bbfff0ef353627530d12d88168c603e91b5ba7bb29"
     },
     "nounFactory": {
       "data": "face5a2c09b62fc639613a1f5756ef78c23609e8aa9400e7b613cc9f5103d83c",
-      "render": "0fd8fb7bb3e90cb41d3200f2d7a45bf78fb5a235389753bb8aae32966bd4cd5b"
+      "render": "0a53a7ce28d1083ddd2312fabeb261c14cec91c733e0cadcec3d17e9497fbca7"
     },
     "possessionHouse": {
       "data": "1e4774029e9d98088ac684f4a2f24aab2702b02eb8e5592f2275482c8b2034bf",
-      "render": "21e395a475a4e3fb84c45db801f8726af65f6ed5339e1c2cee26d93b7ab48739"
+      "render": "94cdc6a77fddcf3d3633251366930a751510cd64ebe85fce1bd01fd463d0b2ce"
     },
     "quantityMarket": {
       "preservedContent": "42d19b324a3c9c6abfcedab568425baccb035d9aa01ec01a6ab68b0701ebc6ff"
@@ -30,11 +30,14 @@
     },
     "pronounCentral": {
       "data": "942a590f761abe7e9d5c190eef6b2dedd0ac3a6ecda0db1ab5a932f33e2b062e",
-      "render": "1d79f7b18fa46901aad1419f9cc91611c759601f8c556e0a9272f6674d9700c3"
+      "render": "425976438e5af4e9accde881261eab4e6a04c6ce76281d3cd2e5e76178daa3d5"
     },
     "verbCity": {
       "data": "57dadf3713030687c3efdfdb14f08308afd5ec349d4d58be9d7bdf6bff91cb98",
-      "render": "56a0c741e59de7abf575ae08296064f0c9205c86159d06c9e4e343cb9d74d182"
+      "render": "0fab191adc8868be870ea4f557f45d859691c4cfb96627b1ff0d8b266f466a8d"
     }
-  }
+  },
+  "notes": [
+    "2026-12-24 (board Thursday routine): eight hashes re-taken at main 6ab024ff. The articleGallery data changed only through 62b1b9a28 (acá to aquí). Every render changed only through the shared brand logo (an inline SVG became a WebP img, bdf3cb7d4). The visible text is otherwise identical to the ad427aab9 baseline."
+  ]
 }
