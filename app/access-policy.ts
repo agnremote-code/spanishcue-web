@@ -2,8 +2,8 @@
 export const samplesByCategory: Record<string, number[]> = { 'Gramática':[239,350], 'Escucha':[28] };
 export const freeLessonIds = [...new Set(Object.values(samplesByCategory).flat())];
 export const isFreeLesson = (id:number) => freeLessonIds.includes(id);
-/** Audio collections attached to the existing FREE listening and phonetics samples. */
-export const freeAudioPrefixes = new Set(['hotel','latam','phonetics','grammar-free','escucha-3d-libre','autoestudio','entrenador']);
+/** Audio collections attached to the existing FREE samples (owner, 2026-12-03: hotel 105 and phonetics 201/202 are PRO, so their audio is protected too). */
+export const freeAudioPrefixes = new Set(['latam','grammar-free','escucha-3d-libre','autoestudio','entrenador']);
 export type RoutableLesson = {id:number;path?:string;special?:boolean};
 export function normalizeLocalPath(pathname:string) {
   const normalized=(pathname.startsWith('/')?pathname:`/${pathname}`).replace(/\/{2,}/g,'/').replace(/\/+$/, '');
