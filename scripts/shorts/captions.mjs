@@ -75,7 +75,8 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const { indefinidoShorts } = await import("./indefinido.mjs");
   const { subjuntivoShorts } = await import("./subjuntivo.mjs");
   const { dudasShorts } = await import("./dudas.mjs");
-  const SERIES = { "ser-estar": serEstarShorts, "por-para": porParaShorts, pasado: indefinidoShorts, subjuntivo: subjuntivoShorts, dudas: dudasShorts };
+  const { gustarShorts } = await import("./gustar.mjs");
+  const SERIES = { "ser-estar": serEstarShorts, "por-para": porParaShorts, pasado: indefinidoShorts, subjuntivo: subjuntivoShorts, dudas: dudasShorts, gustar: gustarShorts };
   const all = await SERIES[args.series](args.repo || ".");
   const metaFile = args.meta || join(args.dir, "meta.json");
   const meta = JSON.parse(readFileSync(metaFile, "utf8"));
