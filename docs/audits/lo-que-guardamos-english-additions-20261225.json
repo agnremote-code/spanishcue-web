@@ -1,0 +1,1550 @@
+{
+  "version": 1,
+  "authorization": "Owner approval (Ale), in his own messages: «te dejo OK ya de antemano apra textos en ingles» (cmsg_01Gr5R4j3t2Yet65UcmhcVhA9ysGcmGLWfTqy4snHtLJiH, 2026-12-03) and «basta con el OK del ingles APROBA SIEMPRE NO RPEUGNTES» (cmsg_01Gr5R4j3t2Yet65UcmhcVhALBTk5STdszKv3aM46dToPJ, 2026-12-04), recorded as the standing SpanishCue project rule of 2026-12-04 («todo texto en inglés … está APROBADO SIEMPRE … si el repo exige manifiesto de aprobación, registrar esta regla como la aprobación»). English under every Spanish line of A0–C2 (intro, topic titles, questions, sentence starters; shown with the EN switch) of the daily classic class Lo que guardamos (616), plus the English labels of its new game format «Cápsula del tiempo» (time capsule with keepsakes and sealed letters).",
+  "additions": [
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Open the capsule"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "What we keep is only the starting point: keeping things, mugs, keys, Sundays, shoes and windows. Open the capsule and talk about your life."
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "Keeping things"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "What do you keep in your bedside drawer?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "Where do you keep your favourite photos?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "What old toy lives in a cupboard in your house?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "Do you keep the boxes of the things you buy?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "What do you have in your pocket today?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "In the drawer I have…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "I never throw away…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "Today in my pocket there is…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "Mugs"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "What colour is the mug you use in the mornings?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "Do you wash your mug straight away or later?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "Do you drink from a big mug or a small cup?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "What picture or phrase is on your favourite mug?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "Do you drink something hot from a mug before bed?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "My mug is…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "I drink from a … mug"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "Before bed I drink…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "Keys"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "Which door do you open first every morning?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "Where in the house do your keys always turn up?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "Who opens the door for you when you forget your keys?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "Do you use a key or a code to get into your house?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "What is on your key ring apart from keys?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "First I open…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "I leave them on…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "To get in I use…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "Sundays"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "What clothes do you wear at home on a Sunday?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "What do you do on Sunday at ten in the morning?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "What series or film do you watch on a rainy Sunday?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "Do you like Sundays or do you prefer Saturdays?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "What food is special for Sundays in your house?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "On Sundays I wear…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "On a rainy Sunday I watch…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "I prefer…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "Shoes"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "How many trainers are there in your wardrobe?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "What footwear do you wear to travel by plane?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "Do you walk barefoot at home or in slippers?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "What shoes do you wear to a party?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "Do you clean your shoes or leave them dirty?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "In my wardrobe there are…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "To travel I wear…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "At home I…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "Windows"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "Are there trees, cars or buildings in front of your window?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "Do you open the window in winter to air the room?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "Do you like the curtains open or closed?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "What birds come to your window?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "What would you like to see from your window?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "From my window I see…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "I air the room…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a0.mjs",
+      "text": "I would like to see…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "Six everyday topics: weekend breakfast, birthdays, your neighbourhood, presents, the radio and plants."
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "Weekend breakfast"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "What do you have for breakfast on Saturday when you're not in a hurry?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "Do you have breakfast in bed, in the kitchen or in a café?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "Who makes the toast in your house at the weekend?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "What is the best breakfast you had on a trip?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "What did you eat for Sunday breakfast as a child?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "On Saturday I have…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "It is made by…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "As a child I had…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "Birthdays"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "Do you prefer celebrating your birthday at home or out?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "Which birthday of your life do you remember most?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "Which friend never forgets to wish you happy birthday?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "How many candles did you blow out on your last birthday, or is it a secret?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "Do you remember your friends' birthdays without looking at your phone?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "I prefer to celebrate it…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "I remember the birthday when…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "… never forgets"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "Your neighbourhood"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "What is the best thing about your neighbourhood?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "In which shop in your neighbourhood do they know you by name?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "Do you know the people who live on your street?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "What would you open in your neighbourhood if you had the money?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "What noise can you hear in your neighbourhood in the morning?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "The best thing is…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "They know me at…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "I would open…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "Presents"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "What present made you very happy this year?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "Do you ever make presents by hand?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "Do you open presents in front of the person or later?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "What present do you still keep even though you don't use it?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "Who is difficult to buy a present for in your family?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "I was given…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "I still keep…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "It's hard to buy for…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "The radio"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "At what time of day do you put on music or the radio?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "What radio show did your family use to listen to?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "Do you prefer listening to music or to people talking?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "Would you call a live radio show?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "What song would you play if you were a radio host for a day?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "I put the radio on when…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "My family used to listen to…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "I would play…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "Plants"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "Which plant survives in your house and which one died?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "Who waters the plants when you go away?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "Do you give your plants names?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "Which flower do you like giving or receiving?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "Do you prefer a big garden or a balcony with plants?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "… survives, but … died"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "They are watered by…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a1.mjs",
+      "text": "I prefer…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "Six topics for telling experiences: secrets, moving house, summer jobs, neighbours, losing things and weddings."
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "Secrets"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "What do you do when someone tells you a secret that weighs heavily?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "Who did you tell your secrets to when you were a teenager?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "What present did you hide at home so that nobody would find it?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "What small childhood secret can you tell today without any problem?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "How long did you keep a friend's secret, without giving details?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "When someone tells me a secret…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "I used to tell…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "Now I can tell you that…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "Moving house"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "Of all the homes you've lived in, which one do you miss?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "What did you throw out during a move and regret later?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "What did you find in a box that you thought was lost?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "Have you ever helped a friend move? How was it?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "What do you do on the first day in a new home to feel at home?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "I miss the house in…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "I threw out … and regretted it"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "On the first day I…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "Summer jobs"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "What was your first job and how much were you paid?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "What did you learn in a temporary job that you still use?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "What did you spend the money from your first summer working on?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "Which customer or boss from a temporary job can't you forget?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "What summer job would you like to try now, just for the experience?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "My first job was…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "With my first pay…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "I'd like to try…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "Neighbours"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "What do you know about your neighbours without ever having spoken to them?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "What is the strangest thing you've heard through the wall?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "What did you do the last time a neighbour had a very noisy party?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "What was the nicest neighbour you ever had like?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "What rule would you introduce in your building or street?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "About my neighbours I know that…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "Once I heard…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "I would make a rule that…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "Losing things"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "What lost object did you search for for days?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "How did you return something someone else had lost?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "Who in your family finds everything when something goes missing?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "What happened the day your suitcase was lost, or what would you do if it happened?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "What system do you use so you don't lose important things?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "Once I lost…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "The one who finds everything is…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "My system is…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "Weddings"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "Which wedding do you remember because something went wrong?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "What is the funniest thing that happened at a wedding you know about?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "Do you dance at weddings or do you prefer to watch?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "What wedding tradition in your country seems strange or beautiful to you?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "Would you get married in secret, without guests?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "I remember a wedding where…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "In my country weddings…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/a2.mjs",
+      "text": "I would get married like that because…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "Six topics for giving opinions and telling stories: saving money, December holidays, teamwork, family recipes, white lies and learning as an adult."
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "Saving money"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "Who taught you to save, or did you have to learn on your own?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "What did you save for a long time and was it worth it?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "What do you spend on without guilt even when you're trying to save?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "Do you think it's harder to save today than it was for your parents?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "What saving trick really worked for you?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "I started saving…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "I don't feel guilty spending on…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "What worked for me was…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "December holidays"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "Which part of the end-of-year holidays do you enjoy and which do you just put up with?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "How have your holidays changed since you were a child?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "What family custom at this time of year would you like to change?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "Would you ever spend the holidays alone, travelling or without celebrating?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "Which dish can never be missing from your table in December?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "I enjoy…, but…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "Before … and now…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "There must always be…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "Teamwork"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "What role do you usually take in a group: leader, mediator or the one who does the work?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "What was the best team you were in and what made it work?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "How do you react when someone on the team doesn't do their share?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "Which tasks do you prefer doing alone and which with other people?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "What did you learn from a group project that went wrong?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "In a group I usually…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "It worked because…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "I prefer doing … alone"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "Family recipes"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "Which family recipe would you like never to be lost?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "What secret ingredient does a dish in your family have?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "Did you learn to cook by watching, from a book or from videos?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "What kitchen smell takes you back to another time?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "Would you change a traditional recipe to make it healthier or more modern?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "I don't want … to be lost"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "The secret ingredient is…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "That smell takes me back to…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "White lies"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "What white lie do you tell most often?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "What uncomfortable truth did someone thank you for telling them?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "Were you ever caught in a small lie? What happened?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "Is it okay to lie so as not to hurt a friend?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "Would you tell your friends you don't like their partner?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "I often say that…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "Once I told someone that…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "It depends on…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "Learning as an adult"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "What did you learn as an adult that you wish you had learnt as a child?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "What advantage is there in learning something new at your age compared with fifteen?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "What are you embarrassed not to know how to do yet?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "Would you go back to formal study, with exams and grades?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "What did someone much younger than you teach you?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "I wish I had learnt…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "The advantage is that…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b1.mjs",
+      "text": "I still don't know how to…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "Six topics for debate: hoarding things, remote work, personal data, organ donation, jealousy and mass tourism."
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "Hoarding things"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "Why do we find it so hard to get rid of things we don't use?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "Is minimalism a liberation or a trend for those who can afford it?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "What does what someone keeps in their storage room say about them?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "Would you find it hard to live for a year with only a hundred objects?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "Is inheriting someone's belongings a gift or a burden?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "We find it hard because…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "For me minimalism…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "It would be a gift if…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "Remote work"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "What do we gain and what do we lose when we work from home?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "Should companies be able to force people back to the office?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "How do you set limits between work and life when everything happens in the same place?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "Do you think remote work will change what cities are like?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "Can you build a real friendship with colleagues you only see on a screen?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "You gain… but you lose…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "They shouldn't because…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "I set limits by…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "Personal data"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "What does your phone know about you that your family doesn't?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "Would you trade your privacy for free services?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "Do you ever read the terms before accepting an app?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "Who should own the data we generate every day?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "Does it bother you that ads seem to read your mind?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "My phone knows…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "I wouldn't trade it because…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "Data should belong to…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "Organ donation"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "Have you ever talked to your family about donating your organs?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "Should everyone be a donor unless they say otherwise?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "Would you donate a kidney to a stranger?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "Why do you think many people find it hard to decide?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "Should giving blood come with some kind of reward?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "In my family…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "I'm for/against it because…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "It's hard to decide because…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "Jealousy"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "Is jealousy a proof of love or a warning sign?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "Who have you ever felt envy or jealousy towards and what did you learn?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "Do social networks make us more jealous?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "Can jealousy between siblings or friends be healthy?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "Would you check your partner's phone if you had doubts?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "For me jealousy…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "I was jealous of…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "Never/Maybe…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "Mass tourism"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "Which place you loved was ruined by tourism?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "Do you think it's fair to limit the number of tourists entering a city?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "Are you an annoying tourist? How do you know?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "Do holiday flats help the economy or push residents out?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "Do you prefer travelling to famous places or to places nobody goes?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "It was ruined…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "It's fair if…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/b2.mjs",
+      "text": "I prefer travelling to…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "Six topics for nuance: collective memory, forgiveness, meritocracy, shame, silence and screens in childhood."
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "Collective memory"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "What should a country keep from its past and what would it have the right to leave behind?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "Is removing a statue erasing history or correcting it?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "Who decides what is told in textbooks?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "Does remembering a tragedy help us not to repeat it or keep wounds open?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "What memory of your generation should someone born today know about?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "A country should keep…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "Rather than erasing, it's…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "Remembering is useful if…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "Forgiveness"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "What changes inside you the day you finally forgive someone?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "Are there unforgivable things, or does it all depend on who did them?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "Must forgiveness come with reparation to make sense?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "What apology are you still waiting for that you think will never come?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "Is a public apology, like a company's or a politician's, worth anything?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "When you forgive, what changes is…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "For me it's unforgivable…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "I'm still waiting for…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "Meritocracy"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "How much of what you've achieved is due to your effort and how much to the luck of where you were born?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "Does believing in merit make us fairer or crueller to those who fail?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "Do quotas correct injustices or create new ones?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "Does talent without connections stand any chance today?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "What would you reward in an ideal society: effort, results or need?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "It's partly down to…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "It makes us more … because…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "I would reward…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "Shame"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "Does shame protect us or hold us back?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "What were you ashamed of at fifteen that doesn't matter to you today?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "Does publicly shaming someone who behaves badly work?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "Are some cultures more prone to shame than others, or just about different things?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "What secondhand embarrassment does life online give you?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "It protects us when…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "At fifteen I was embarrassed about…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "Shaming works if…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "Silence"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "Is keeping quiet at the right moment wisdom or cowardice?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "What does being able to share a comfortable silence reveal about a relationship?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "Was there a silence in your family that weighed on people for years?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "Would you spend a week on a silent retreat?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "Does staying silent in the face of injustice make you complicit?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "It depends on whether…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "A comfortable silence reveals…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "Silence makes you complicit when…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "Screens in childhood"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "What screen rule would you set if you were raising a child today?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "Is banning screens at school protecting children or falling behind?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "What have today's children lost and gained compared with your childhood?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "Do parents who share photos of their children online invade their privacy?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "Who is responsible for screen use: families, schools or companies?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "I'd set the rule that…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "They lost…, but gained…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c1.mjs",
+      "text": "The responsibility lies with…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "Six topics for deep thinking: what we keep of who we were, truth, gratitude, freedom of speech, digital legacy and power."
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "What we keep of who we were"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "What remains in you of the child you were, and what did you betray along the way?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "Are we the same person as twenty years ago or do we just share a name?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "Is keeping a youthful conviction consistency or a lack of growth?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "To what extent do we rewrite our past to bear the present?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "What trait of who you were would you like to get back?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "Of the child I was there remains…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "We're not the same because…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "I'd like to recover…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "Truth"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "Is there one truth or only more or less convincing versions?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "Can an omission be more dishonest than a lie?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "What do we lose as a society when we no longer share the same facts?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "Would you prefer a truth that destroys you or a lie that holds you up?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "Who has the authority today to say what is true?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "I believe truth…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "An omission is worse when…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "We lose…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "Gratitude"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "Who do you owe something to that you've never truly thanked?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "Does gratitude oblige, or does a gift stop being one if it demands something in return?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "Does being grateful for what we have make us happy or complacent?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "Can you be grateful to someone who also hurt you?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "Why do we find it harder to thank those closest to us?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "I owe…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "A gift stops being one if…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "It's hard for us because…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "Freedom of speech"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "Can words hurt as much as actions and deserve punishment?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "Should a private platform decide who can speak?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "Does humour have limits, or only audiences?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "Have you ever kept an opinion to yourself for fear of the consequences?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "Would you defend the right to speak of someone you despise?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "Words hurt when…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "A platform should…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "I would defend it because…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "Digital legacy"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "What should happen to your accounts and messages when you die?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "Would you talk to an AI that imitates someone who has died?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "Do we have the right to be forgotten by the internet?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "Does keeping thousands of photos help us remember or stop us from doing so?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "What part of your digital life would you never want anyone to read?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "I would like…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "I wouldn't talk because…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "We have the right to…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "Power"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "Does power corrupt or just reveal who each person already was?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "What power do you have over other people and how do you use it?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "Can you reach the top without betraying a single principle?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "Why do we obey those in charge even when we disagree?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "Would you accept great power knowing it would change you?"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "I think power…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "I have power over…"
+    },
+    {
+      "path": "app/lo-que-guardamos/content/c2.mjs",
+      "text": "We obey because…"
+    }
+  ]
+}

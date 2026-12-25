@@ -15,7 +15,7 @@ import './formatos.css';
 
 export type FormatoNuevo =
   | 'metro' | 'polaroid' | 'puertas' | 'tragamonedas' | 'chat' | 'jenga' | 'linterna' | 'playlist' | 'bingo'
-  | 'stories' | 'rasca' | 'buzon' | 'noticias' | 'estrellas' | 'swipe' | 'pinata' | 'memoria' | 'galleta' | 'chicles' | 'globos' | 'ascensor' | 'pasaporte' | 'gps' | 'poste';
+  | 'stories' | 'rasca' | 'buzon' | 'noticias' | 'estrellas' | 'swipe' | 'pinata' | 'memoria' | 'galleta' | 'chicles' | 'globos' | 'ascensor' | 'pasaporte' | 'gps' | 'poste' | 'capsula';
 
 export const FORMATOS_NUEVOS: Record<FormatoNuevo, { label: string; cta: string; ctaEn: string }> = {
   metro: { label: '🚇 Línea de metro', cta: 'Subir al metro', ctaEn: 'Get on the metro' },
@@ -42,6 +42,7 @@ export const FORMATOS_NUEVOS: Record<FormatoNuevo, { label: string; cta: string;
   pasaporte: { label: '🛂 Pasaporte', cta: 'Sellar el pasaporte', ctaEn: 'Stamp the passport' },
   gps: { label: '🧭 GPS', cta: 'Elegir un destino', ctaEn: 'Choose a destination' },
   poste: { label: '🪧 Cruce de caminos', cta: 'Elegir un camino', ctaEn: 'Choose a path' },
+  capsula: { label: '⏳ Cápsula del tiempo', cta: 'Abrir la cápsula', ctaEn: 'Open the capsule' },
 };
 
 type P = { cats: Categoria[]; deck: Deck; level: LevelId };
@@ -1038,6 +1039,46 @@ function Gps({ cats, deck }: P) {
   </div>;
 }
 
+/* ⏳ Cápsula del tiempo: a sealed steel time capsule with six keepsakes inside, one per topic, each with a paper tag.
+   Tap a keepsake: the lid lifts, the object rises out of the capsule and a folded letter opens beside it with the
+   question, sealed with wax in the topic's colour and dated «abrir en» ten years from now. Same keepsake again → another letter. */
+function Capsula({ cats, deck }: P) {
+  const [open, setOpen] = useState<number | null>(null);
+  const [letters, setLetters] = useState(0);
+  const year = new Date().getFullYear() + 10;
+  const pick = (c: number) => {
+    if (open === c) deck.next(c); else { if (open !== null) deck.next(open); setOpen(c); }
+    setLetters((n) => n + 1);
+  };
+  return <div className={`es-game fx-capsula${open !== null ? ' is-open' : ''}`}>
+    <div className="fx-cap-scene">
+      <div className="fx-cap-box">
+        <span className="fx-cap-lid" aria-hidden="true"><i /><i /><i /><i /></span>
+        <span className="fx-cap-label" aria-hidden="true">{year}</span>
+        <div className="fx-cap-items">
+          {cats.map((cat, i) => <button key={i} type="button" className={`fx-cap-item${open === i ? ' is-on' : ''}`}
+            onClick={() => pick(i)} style={{ '--ink': colour(i), '--tilt': `${[-4, 3, -2, 4, -3, 2][i % 6]}deg` } as CSSProperties}>
+            <span className="fx-cap-obj" aria-hidden="true">{cat.icon}</span>
+            <span className="fx-cap-tag"><Text value={cat.title} as="b" /></span>
+          </button>)}
+        </div>
+      </div>
+      <span className="fx-cap-shadow" aria-hidden="true" />
+    </div>
+    <div className="fx-cap-desk" aria-live="polite">
+      {open === null
+        ? <Hint icon="⏳" />
+        : <div className="fx-cap-letter" key={es(deck.question(open))} style={{ '--ink': colour(open) } as CSSProperties}>
+          <span className="fx-cap-seal" aria-hidden="true">{cats[open].icon}</span>
+          <p className="fx-cap-date"><Text value={cats[open].title} /><em><L es={`Abrir en ${year}`} en={`Open in ${year}`} /> · nº {letters}</em></p>
+          <Text value={deck.question(open)} as="h2" />
+          <Starters items={cats[open].starters} />
+          <div className="fx-actions"><button type="button" className="es-btn" onClick={() => pick(open)}><L es="Otra carta de este objeto" en="Another letter from this keepsake" /></button></div>
+        </div>}
+    </div>
+  </div>;
+}
+
 /* 🪧 Cruce de caminos: a signpost at a crossroads with six arrow boards, one per topic, pointing left and right.
    Tap a board: it swings, lights up in its colour and the trail marker at the end of that path shows the question,
    with the «km» you have walked so far. Same board again → another question on that path. */
@@ -1077,7 +1118,7 @@ function Poste({ cats, deck }: P) {
 const GAMES: Record<FormatoNuevo, (p: P) => React.ReactNode> = {
   metro: Metro, polaroid: Polaroid, puertas: Puertas, tragamonedas: Tragamonedas, chat: Chat, jenga: Jenga, linterna: Linterna,
   playlist: Playlist, bingo: Bingo, stories: Stories, rasca: Rasca, buzon: Buzon, noticias: Noticias, estrellas: Estrellas,
-  swipe: Swipe, pinata: Pinata, memoria: Memoria, galleta: Galleta, chicles: Chicles, globos: Globos, ascensor: Ascensor, pasaporte: Pasaporte, gps: Gps, poste: Poste,
+  swipe: Swipe, pinata: Pinata, memoria: Memoria, galleta: Galleta, chicles: Chicles, globos: Globos, ascensor: Ascensor, pasaporte: Pasaporte, gps: Gps, poste: Poste, capsula: Capsula,
 };
 
 export function NuevoFormato({ formato, ...p }: P & { formato: FormatoNuevo }) {

@@ -30,6 +30,7 @@ import { CONTENT as altibajos } from '../altibajos/content/index.mjs';
 import { CONTENT as genteQueDejaHuella } from '../gente-que-deja-huella/content/index.mjs';
 import { CONTENT as volverACasa } from '../volver-a-casa/content/index.mjs';
 import { CONTENT as encrucijadas } from '../encrucijadas/content/index.mjs';
+import { CONTENT as loQueGuardamos } from '../lo-que-guardamos/content/index.mjs';
 import { CONTENT as entrenadorPersonal } from '../entrenador-personal/content/index.mjs';
 import { CONTENT as hablaYaPresentarte } from '../habla-ya-presentarte/content/index.mjs';
 import { CONTENT as hablaYaRestaurante } from '../habla-ya-restaurante/content/index.mjs';
@@ -70,6 +71,7 @@ const CONTENT: Record<string, ClassicContent> = {
   'gente-que-deja-huella': genteQueDejaHuella,
   'volver-a-casa': volverACasa,
   'encrucijadas': encrucijadas,
+  'lo-que-guardamos': loQueGuardamos,
   'entrenador-personal': entrenadorPersonal,
   // «Habla ya» series (2026-12-08): its own content shape, read by app/clasicas-ui/habla-ya.
   'habla-ya-presentarte': hablaYaPresentarte as unknown as ClassicContent,
