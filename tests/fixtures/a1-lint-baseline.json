@@ -28,7 +28,7 @@
   "app/gimnasio-la-estacion/levels/a1.mjs": { "P": 0, "R": 2 },
   "app/hr-crisis/misiones/m1-m2.mjs": { "P": 1, "R": 2 },
   "app/hr-crisis/misiones/m5-m6.mjs": { "P": 0, "R": 2 },
-  "app/la-casa-del-reality/levels/a1.mjs": { "P": 2, "R": 13 },
+  "app/la-casa-del-reality/levels/a1.mjs": { "P": 0, "R": 13 },
   "app/la-vendimia/levels/a1.mjs": { "P": 1, "R": 4 },
   "app/lluvia-de-estrellas/levels/a1.mjs": { "P": 14, "R": 8 },
   "app/madrid-infectada/levels/a1.mjs": { "P": 3, "R": 32 },

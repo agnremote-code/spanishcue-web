@@ -157,7 +157,7 @@ export default {
       '¿Cuántos minutos pasas en el baño por la mañana?',
       '¿Qué animal de documental te parece muy bonito?',
       '¿En qué rincón de tu casa nadie te molesta?',
-      '¿Qué trabajo dejarías por algo que te hace feliz?',
+      '¿Qué trabajo quieres dejar un día para hacer algo que te gusta?',
       '¿Cómo te sientes con las cámaras en las tiendas?',
     ],
     words: [w('el espejo', 'the mirror'), w('el camarógrafo', 'the cameraman'), w('estornudar', 'to sneeze'), w('el cepillo de dientes', 'the toothbrush'), w('despedir', 'to fire')],
@@ -312,7 +312,7 @@ export default {
     options: [
       { say: 'Vale, acepto. A las tres y media.', reply: 'Perfecto. Grita mucho. A la gente le encanta.', end: 'Aceptas el trato. A las tres y media hay una pelea en el salón. La audiencia sube.', mood: 'neutral' },
       { say: 'No acepto el trato. Pero la pizza sí.', reply: 'Ja, ja. Me caes bien. Toma.', end: 'Comes pizza fría con Chelo en el pasillo. Nadie lo graba. Es la mejor media hora de la noche.', mood: 'laugh' },
-      { say: 'Chelo, ¿tú eras feliz cuando ganaste?', reply: 'Yo… gané mucho dinero. Y mi mejor amiga ya no me habla.', end: 'La ganadora de la primera temporada llora otra vez en el pasillo.', mood: 'sad' },
+      { say: 'Chelo, ¿tú eres feliz con el dinero del premio?', reply: 'Yo… tengo mucho dinero. Pero mi mejor amiga ya no me habla.', end: 'La ganadora de la primera temporada llora otra vez en el pasillo.', mood: 'sad' },
     ],
     talk: [
       '¿Qué trato aceptas en el trabajo para tener un día libre?',
