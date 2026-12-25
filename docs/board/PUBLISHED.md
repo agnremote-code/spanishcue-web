@@ -17,6 +17,15 @@ Entry format:
 
 ## Pending verification
 
+## 2026-12-25 — «La casa del reality» A1: student production and open questions back to A1 (repair)
+- URL(s): https://spanishcue.com/la-casa-del-reality (PRO; anonymous users → /acceso). Changes A1 Conversación (one student option, its reply, one talk prompt) and three A1 Comprensión auditiva open questions.
+- Level(s) / objectives: A1 only. The student option «¿tú eras feliz cuando ganaste?» and the talk prompt with «dejarías» now use the present, «querer + infinitivo» and «gustar»; the `patrocinador` and `prueba` open questions drop a B1 idiom, «aunque sea» and «aguantar + gerundio». No audio, dialogue line, multiple-choice or gap item changed.
+- PR / merged SHA / production deploy run: PR #885 → `db833979e7b1cee2e79c0d175af35297ac449a15` (03:00:00Z). CI + Auto Merge 51709936244, Deploy Staging 51713491234, Deploy Production 51714171573 (success).
+- Production smoke evidence: the workflow's "Production smoke" step passed (job 159865125826, 03:09:30Z), and the rollback was skipped. The PRO route was not smoked on its own, because the sandbox proxy refuses spanishcue.com (HTTP 403).
+- Concept file / LQG review file: `docs/audits/la-casa-repair-a1-c2-20261225.md`. Strings: `docs/board/content/la-casa-a1-repair-20261225.md`.
+- Built by / reviewed by: strings by Martin (fresh subagent); G4 by a separate fresh agent as Alejandro (APPROVE, 0 blockers); facilitator applied the G4 test-hardening note.
+- Known limitations: the `prueba` talk «…o te gustaría hacer?» and the 12-02 audit's C3 remain for a later A1 pass.
+
 ## 2026-12-18 — «La casa del reality» A1 listening: past-tense open questions back to A1 (repair)
 - URL(s): https://spanishcue.com/la-casa-del-reality (PRO; anonymous users → /acceso). Changes the A1 Comprensión auditiva open questions only.
 - Level(s) / objectives: A1 only. 9 open-question pairs (question + model answer): 8 no longer use the indefinido or imperfecto (A2), including the `pasillo` tense mismatch; one model now says «Tomo una foto» instead of Peninsular «Hago una foto». They use the present, «hay» and «querer/poder + infinitivo». No audio, dialogue, multiple-choice or gap item changed.

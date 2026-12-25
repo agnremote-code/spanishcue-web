@@ -1104,8 +1104,8 @@
      "model": "Puedo contar arroz durante un día."
     },
     {
-     "q": "¿Cuánto tiempo aguantas haciendo algo difícil?",
-     "model": "Aguanto una hora, luego necesito descansar."
+     "q": "¿Cuánto tiempo aguantas de pie sin descansar?",
+     "model": "Aguanto una hora de pie. Luego necesito una silla."
     },
     {
      "q": "¿Qué prueba absurda hay en los programas de la tele de tu país?",
@@ -1211,16 +1211,16 @@
    ],
    "open": [
     {
-     "q": "¿Qué canción de un anuncio se te queda en la cabeza?",
-     "model": "Recuerdo un anuncio de galletas con un perro."
+     "q": "¿Qué frase de un anuncio repites en casa?",
+     "model": "Repito «¡Galletas Lulú, qué ricas!». Mi hermano se ríe mucho."
     },
     {
      "q": "¿Qué producto quieres anunciar en la tele? ¿Por qué?",
      "model": "Quiero anunciar bicicletas, porque las uso mucho."
     },
     {
-     "q": "¿Qué comida rechazas aunque sea gratis?",
-     "model": "Rechazo el hígado, aunque sea gratis."
+     "q": "¿Qué famoso de la tele anuncia algo que seguro no usa?",
+     "model": "Un futbolista anuncia una crema de noche. ¡Seguro que no la usa!"
     }
    ],
    "gaps": "Muy bien. Ahora abre el yogur y cómelo [despacio]. Marga, no [puedo]. Soy [intolerante] a la [lactosa].",
