@@ -58,6 +58,7 @@ const NUEVOS = {
   gps: async (p) => { await click(p, '.fx-gps-dest', 2); await p.waitForTimeout(2300); },
   poste: async (p) => { await click(p, '.fx-post-arrow', 2); await p.waitForTimeout(900); },
   capsula: async (p) => { await click(p, '.fx-cap-item', 2); await p.waitForTimeout(900); },
+  velas: async (p) => { await click(p, '.fx-vel-candle', 3); await p.waitForTimeout(1200); },
   ascensor: async (p) => { await click(p, '.fx-lift-btn', 2); await p.waitForTimeout(2600); },
   chicles: async (p) => { await click(p, '.fx-gum-handle', 0); await p.waitForTimeout(1400); },
   memoria: async (p) => { const faces = await p.locator('.fx-tile-face').allTextContents(); const a = 0; const b = faces.findIndex((f, i) => i > 0 && f === faces[0]); await click(p, '.fx-tile', a); await click(p, '.fx-tile', b); await click(p, '.fx-tile', b === 1 ? 2 : 1); },

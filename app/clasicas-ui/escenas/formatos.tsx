@@ -15,7 +15,7 @@ import './formatos.css';
 
 export type FormatoNuevo =
   | 'metro' | 'polaroid' | 'puertas' | 'tragamonedas' | 'chat' | 'jenga' | 'linterna' | 'playlist' | 'bingo'
-  | 'stories' | 'rasca' | 'buzon' | 'noticias' | 'estrellas' | 'swipe' | 'pinata' | 'memoria' | 'galleta' | 'chicles' | 'globos' | 'ascensor' | 'pasaporte' | 'gps' | 'poste' | 'capsula';
+  | 'stories' | 'rasca' | 'buzon' | 'noticias' | 'estrellas' | 'swipe' | 'pinata' | 'memoria' | 'galleta' | 'chicles' | 'globos' | 'ascensor' | 'pasaporte' | 'gps' | 'poste' | 'capsula' | 'velas';
 
 export const FORMATOS_NUEVOS: Record<FormatoNuevo, { label: string; cta: string; ctaEn: string }> = {
   metro: { label: '🚇 Línea de metro', cta: 'Subir al metro', ctaEn: 'Get on the metro' },
@@ -43,6 +43,7 @@ export const FORMATOS_NUEVOS: Record<FormatoNuevo, { label: string; cta: string;
   gps: { label: '🧭 GPS', cta: 'Elegir un destino', ctaEn: 'Choose a destination' },
   poste: { label: '🪧 Cruce de caminos', cta: 'Elegir un camino', ctaEn: 'Choose a path' },
   capsula: { label: '⏳ Cápsula del tiempo', cta: 'Abrir la cápsula', ctaEn: 'Open the capsule' },
+  velas: { label: '🎂 Tarta con velas', cta: 'Soplar una vela', ctaEn: 'Blow out a candle' },
 };
 
 type P = { cats: Categoria[]; deck: Deck; level: LevelId };
@@ -1115,10 +1116,54 @@ function Poste({ cats, deck }: P) {
   </div>;
 }
 
+/* 🎂 Tarta con velas: a two-tier birthday cake on a glass stand with six tall candles, one per topic, each with a
+   ribbon of its colour and the topic written on a little flag. Tap a candle: the flame flickers out in a curl of
+   smoke and a folded greeting card opens beside the cake with the question («deseo nº N»). The candle relights
+   when you leave it, so the same candle again → another question on that topic. */
+function Velas({ cats, deck }: P) {
+  const [open, setOpen] = useState<number | null>(null);
+  const [wishes, setWishes] = useState(0);
+  const pick = (c: number) => {
+    if (open === c) deck.next(c); else { if (open !== null) deck.next(open); setOpen(c); }
+    setWishes((n) => n + 1);
+  };
+  return <div className={`es-game fx-velas${open !== null ? ' is-open' : ''}`}>
+    <div className="fx-vel-scene">
+      <span className="fx-vel-glow" aria-hidden="true" />
+      <div className="fx-vel-cake">
+        <div className="fx-vel-candles">
+          {cats.map((cat, i) => <button key={i} type="button" className={`fx-vel-candle${open === i ? ' is-out' : ''}`} aria-label={es(cat.title)}
+            onClick={() => pick(i)} style={{ '--ink': colour(i), '--h': `${[92, 112, 100, 118, 96, 106][i % 6]}px` } as CSSProperties}>
+            <span className="fx-vel-flame" aria-hidden="true" /><span className="fx-vel-smoke" aria-hidden="true" />
+            <span className="fx-vel-stick" aria-hidden="true"><i>{cat.icon}</i></span>
+          </button>)}
+        </div>
+        <span className="fx-vel-tier is-top" aria-hidden="true" />
+        <span className="fx-vel-tier is-bottom" aria-hidden="true" />
+        <span className="fx-vel-stand" aria-hidden="true" />
+      </div>
+      <div className="fx-vel-places">
+        {cats.map((cat, i) => <button key={i} type="button" className={`fx-vel-place${open === i ? ' is-on' : ''}`} onClick={() => pick(i)}
+          style={{ '--ink': colour(i) } as CSSProperties}><i aria-hidden="true">{cat.icon}</i><Text value={cat.title} as="b" /></button>)}
+      </div>
+    </div>
+    <div className="fx-vel-table" aria-live="polite">
+      {open === null
+        ? <Hint icon="🎂" />
+        : <div className="fx-vel-card" key={es(deck.question(open))} style={{ '--ink': colour(open) } as CSSProperties}>
+          <p className="fx-vel-wish"><i aria-hidden="true">{cats[open].icon}</i><Text value={cats[open].title} /><em><L es={`Deseo nº ${wishes}`} en={`Wish no. ${wishes}`} /></em></p>
+          <Text value={deck.question(open)} as="h2" />
+          <Starters items={cats[open].starters} />
+          <div className="fx-actions"><button type="button" className="es-btn" onClick={() => pick(open)}><L es="Otro deseo con esta vela" en="Another wish on this candle" /></button></div>
+        </div>}
+    </div>
+  </div>;
+}
+
 const GAMES: Record<FormatoNuevo, (p: P) => React.ReactNode> = {
   metro: Metro, polaroid: Polaroid, puertas: Puertas, tragamonedas: Tragamonedas, chat: Chat, jenga: Jenga, linterna: Linterna,
   playlist: Playlist, bingo: Bingo, stories: Stories, rasca: Rasca, buzon: Buzon, noticias: Noticias, estrellas: Estrellas,
-  swipe: Swipe, pinata: Pinata, memoria: Memoria, galleta: Galleta, chicles: Chicles, globos: Globos, ascensor: Ascensor, pasaporte: Pasaporte, gps: Gps, poste: Poste, capsula: Capsula,
+  swipe: Swipe, pinata: Pinata, memoria: Memoria, galleta: Galleta, chicles: Chicles, globos: Globos, ascensor: Ascensor, pasaporte: Pasaporte, gps: Gps, poste: Poste, capsula: Capsula, velas: Velas,
 };
 
 export function NuevoFormato({ formato, ...p }: P & { formato: FormatoNuevo }) {

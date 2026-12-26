@@ -1,0 +1,1550 @@
+{
+  "version": 1,
+  "authorization": "Owner approval (Ale), in his own messages: «te dejo OK ya de antemano apra textos en ingles» (cmsg_01Gr5R4j3t2Yet65UcmhcVhA9ysGcmGLWfTqy4snHtLJiH, 2026-12-03) and «basta con el OK del ingles APROBA SIEMPRE NO RPEUGNTES» (cmsg_01Gr5R4j3t2Yet65UcmhcVhALBTk5STdszKv3aM46dToPJ, 2026-12-04), recorded as the standing SpanishCue project rule of 2026-12-04 («todo texto en inglés … está APROBADO SIEMPRE … si el repo exige manifiesto de aprobación, registrar esta regla como la aprobación»). English under every Spanish line of A0–C2 (intro, topic titles, questions, sentence starters; shown with the EN switch) of the daily classic class Un año más (617), plus the English labels of its new game format «Tarta con velas» (birthday cake with six candles and greeting cards).",
+  "additions": [
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Blow out a candle"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "One more year is only the starting point: candles, umbrellas, socks, salt, glasses and pyjamas. Blow out a candle and talk about your life."
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "Candles"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "How many candles will your next cake have?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "Do you blow out the candles with your eyes closed?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "Do you light candles at home at night?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "Who sings the loudest when there are candles at your house?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "Do you prefer white or coloured candles?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "My next cake has…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "At my house the loudest singer is…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "At home I light candles…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "Umbrellas"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "Is your umbrella big, small or folding?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "Do you buy a new umbrella when it rains by surprise?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "How many umbrellas are there in your home?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "Do you walk in the rain without an umbrella?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "Do you leave your umbrella behind in places?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "My umbrella is…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "In my home there are…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "When it rains, I…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "Socks"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "Do you wear colourful or plain socks?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "Do you have socks with animal pictures on them?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "What do you do with a sock without a pair?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "Who gives you socks as a present?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "Roughly how many pairs of socks do you have?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "My socks are…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "In winter I sleep…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "A single sock…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "Salt"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "Do you put a lot of salt on your food?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "What salty snack do you buy for a party?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "Do you put salt on fruit, like mango or watermelon?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "Where is the salt in your kitchen?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "Do you taste the food before adding salt?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "I put… salt"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "I love eating…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "On fruit I put…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "Glasses"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "Do you wear glasses to read or to see far away?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "Who wears glasses in your family?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "How many times a day do you clean your glasses?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "Where do you leave your glasses at night?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "What shape of glasses suits you?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "I wear glasses to…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "In my family…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "At night I leave them…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "Pyjamas"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "What are your favourite pyjamas like?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "Do you put on your pyjamas as soon as you get home?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "How many pairs of pyjamas are there in your wardrobe?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "Are your winter pyjamas long or short?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "Do you open the door in your pyjamas?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "My pyjamas are…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "I get home and…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a0.mjs",
+      "text": "In my wardrobe there are…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "Six everyday topics: this year, voice messages, allergies, crafts, maps and early starts."
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "This year"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "What unfamiliar food did you try in the last twelve months?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "What was the best month of your year and what happened?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "Which new neighbour, colleague or friend came into your life this year?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "What place did you visit for the first time this year?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "What word describes your year?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "This year I tried…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "My best month was…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "My year in one word is…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "Voice messages"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "How many voice notes do you record on a normal day?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "Do you listen to long voice notes at fast speed?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "How many minutes long is the longest voice note you got?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "Where do you feel embarrassed recording a voice note?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "Do you keep a special voice message?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "I prefer…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "The longest voice notes come from…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "I feel embarrassed recording in…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "Allergies"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "Are you allergic to anything: pollen, dust, a food?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "At what time of year do you sneeze the most?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "What do you do when your nose is blocked?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "Do you carry tissues in your bag in spring?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "Do you ask about allergies when you cook for guests?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "I'm allergic to…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "I sneeze more in…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "When I cook for others…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "Crafts"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "What did you make with your hands as a child?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "Which object in your home did you make yourself?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "Do you prefer to make a present or to buy it?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "Painting, knitting or pottery: which do you choose for a Saturday workshop?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "Do you often use glue, scissors or tape at home?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "As a child I made…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "I'd like to learn…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "I prefer to give something…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "Maps"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "Is there a map hanging on a wall in your home?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "Do you know where north is right now?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "Which faraway island do you point to on a map for your dream holiday?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "How do you explain the way to your home to a friend?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "Which city feels like a maze to you?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "I find my way…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "I want to visit…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "Once, in another city…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "Early starts"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "What time do you get up on work days?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "How many times does your alarm go off?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "What's the first thing you do when you get up?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "Would you get up early to see a sunrise?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "What music or radio do you put on while you get dressed early?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "I get up at…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "The first thing I do is…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a1.mjs",
+      "text": "While I get dressed I put on…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "Six topics to talk about your experience: New Year's resolutions, exams, power cuts, fixing things, costumes and school trips."
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "New Year's resolutions"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "Which January promise did you leave forgotten in a drawer this year?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "How many weeks do your New Year's resolutions usually last?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "Which resolution from another year did you actually keep and how?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "Why do you think people give up their resolutions in February?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "What small, realistic resolution would you set for next year?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "Every January I promise myself…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "The year I managed it…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "For next year…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "Exams"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "Which exam in your life do you remember as the most nerve-racking?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "Did you study the day before or weeks ahead?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "What trick did you use to memorise dates or formulas?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "Which exam did you pass when you thought you would fail?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "What real-life exam can't be studied in any book?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "The worst nerves were in…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "I used to study…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "My trick was…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "Power cuts"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "Which board game comes out in your home when there is no electricity?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "Where do you keep torches and candles for a night without power?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "Which device would you miss most in a whole day without electricity?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "How did your grandparents spend their evenings before they had TV?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "What unexpected conversation did you have in the dark with family or neighbours?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "When the power went out…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "I'd miss…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "At night my grandparents…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "Fixing things"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "What thing in your home did you fix yourself by watching a video?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "Who do you call when a tap or a socket breaks?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "Which broken device do you still keep because you plan to fix it one day?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "Which home repair ended up worse than before?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "Who in your family had a sacred toolbox?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "Once I fixed…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "When something breaks, I call…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "My mother taught me to…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "Costumes"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "What did you dress up as at your most fun party?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "Which childhood costume did your family make at home?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "Do you prefer a funny, elegant or scary costume?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "Which famous character would you choose to dress up as this year?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "Why do you think adults find it hard to dress up?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "I dressed up as…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "As a child my family made me…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "Adults find it hard because…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "School trips"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "Where did the school trip that left the biggest mark on you take you?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "What did you take in your backpack to eat on school trips?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "What mischief did your classmates get up to on a school trip?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "Who did you sit with on the coach on school trips?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "What school trip would you organise today for ten-year-olds?"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "The trip I remember most…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "In my backpack I had…"
+    },
+    {
+      "path": "app/un-ano-mas/content/a2.mjs",
+      "text": "I would take them to…"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "Six topics to give opinions and tell stories: getting older, recycling, night shifts, impulse buys, quirks and asking for favours."
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "Turning a year older"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "What age seemed huge when you were a child and now seems young?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "What part of having a birthday scares you a little?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "What do you do better now than ten years ago?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "How would you like to celebrate a milestone birthday, like forty or sixty?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "What advice would you give the person you were on your last birthday?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "As a child I thought … was very old"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "Now I'm better at…"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "For a milestone birthday…"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "Recycling"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "How many different bins do you have in your kitchen?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "Do you think recycling at home really changes anything or is it just a gesture?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "What thing that you used to throw away do you now reuse?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "What would you do about someone in your building who never sorts their rubbish?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "Who should pay more for packaging: companies or consumers?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "In my kitchen there are…"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "I think recycling…"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "The ones who should pay are…"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "Night shifts"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "Which night jobs seem hardest to you and which seem most interesting?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "How did you feel the day after spending a whole night working or studying?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "What changes in a city between two and five in the morning?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "Would you accept a night shift if they paid you double?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "How does working nights affect family life or a relationship?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "I find it really hard…"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "At that time the city…"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "I'd accept it if…"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "Impulse buys"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "Which thing bought at three in the morning is still in its box?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "At what times of the day or month do you buy most on impulse?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "Which impulse buy turned out to be one of the best of your life?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "What trick do you use to avoid spending when you walk into a shop?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "Why do you think shops put sweets next to the till?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "Still in its box…"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "I buy more when…"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "My trick is…"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "Quirks"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "Which of your quirks seems strange to the people you live with?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "Which odd habit of a flatmate or colleague do you put up with in silence?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "Which quirk did you inherit from your father or mother without realising?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "When does a quirk stop being funny and become a problem?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "What new quirk have you picked up in recent years?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "I have a habit of…"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "It gets on my nerves when…"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "Without realising I inherited…"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "Asking for favours"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "Who can you ask a favour of without feeling embarrassed?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "What big favour did someone do for you that you still haven't returned?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "Do you keep track of the favours you do or prefer not to think about it?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "What favour would you never do for a friend, even if they begged you in tears?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "How do you ask a favour properly without the other person feeling obliged?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "I ask favours of…"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "I still owe…"
+    },
+    {
+      "path": "app/un-ano-mas/content/b1.mjs",
+      "text": "I would never…"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "Six topics for debate: looking young, zoos, the clock change, electric cars, cameras in classrooms and child influencers."
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "Looking young"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "Why is «you look younger» always considered a compliment?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "What pressure do men and women feel not to look their age?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "To what extent does the beauty industry live off our fear of ageing?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "What would a society gain if grey hair and wrinkles were trendy?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "What things are only truly understood once you are no longer young?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "We see it as a compliment because…"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "The industry takes advantage of…"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "A society like that…"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "Zoos"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "Do zoos protect species or just entertain the public?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "What do you remember about the first time you saw a wild animal in captivity?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "Would you take your children or nephews and nieces to a zoo nowadays?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "What moral difference do you see between a zoo, an aquarium and an animal sanctuary?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "How do you imagine zoos fifty years from now?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "I think zoos…"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "The difference lies in…"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "Fifty years from now…"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "The clock change"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "How do your body and mood react when the clocks go forward or back?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "Does it make sense to keep changing the clocks twice a year?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "Would you rather live with more light in the morning or in the evening?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "Which time zone would you choose for your country if you had to vote on it tomorrow?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "How do meal and sleep times shape a country's social life?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "When the clocks change, I…"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "I prefer light…"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "I would vote for…"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "Electric cars"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "Are electric cars a real solution or do they just move the problem elsewhere?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "What would stop you from buying an electric car tomorrow?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "Should selling petrol cars be banned from a certain date?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "What would car lovers miss if every car were silent?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "What do you think of subsidies for electric cars mostly benefiting the highest earners?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "What would stop me is…"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "Banning it would be…"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "It doesn't seem fair to me because…"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "Cameras in classrooms"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "Would you install cameras in classrooms to protect students and teachers?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "How would teaching change if every class were recorded?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "What right do parents have to see what happens inside a classroom?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "What would be lost in the trust between student and teacher with a lens always switched on?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "Would you have behaved differently at school with a camera watching you?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "I'd install them if…"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "Teachers would teach…"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "What would be lost is…"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "Child influencers"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "Should there be laws to protect the money children earn on social media?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "What does a child lose when their childhood becomes content?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "Is posting photos of your children online sharing or exposing them?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "What would you say to parents who make a living from their eight-year-old daughter's videos?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "How will those children react when they find their videos as adults?"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "There should be a law that…"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "A child like that loses…"
+    },
+    {
+      "path": "app/un-ano-mas/content/b2.mjs",
+      "text": "I'd tell them that…"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "Six topics to explore in depth: age crises, indifference, prudence, admiration, compassion and promises."
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "Age crises"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "Is the famous midlife crisis real or an excuse to do what you always wanted?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "Which age marked a before and after for you, and what made it different from the others?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "Why do certain numbers, like thirty or fifty, force us to take stock?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "Which expectations about adult life did you discover were a myth?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "How do you support someone who feels they arrived late to everything?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "For me it was a turning point…"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "Those numbers weigh on us because…"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "It turned out to be a myth that…"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "Indifference"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "What does more harm in a relationship: a big argument or indifference?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "To which world news have you noticed you've become indifferent over the years?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "Can indifference be a healthy way to protect yourself or is it always a loss?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "What brings back your desire to get involved when you feel nothing matters?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "Why do we walk past someone sleeping on the street without looking at them?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "Indifference hurts more because…"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "Over the years I stopped…"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "What brings back my drive is…"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "Prudence"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "At what point does prudence become fear in disguise?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "Which prudent decision in your life are you glad you made?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "What opportunity did you let slip through excess caution?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "Do we become more prudent with age or simply more tired?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "What do you value more in a leader: boldness or prudence?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "Prudence turns into fear when…"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "I'm glad I…"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "In a leader I value…"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "Admiration"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "Who do you admire today that you wouldn't have admired when you were young?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "Does admiration push us to grow or make us feel small?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "What happens when you get to know up close someone you admired from afar?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "Why do we find it so hard to tell someone to their face that we admire them?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "Which trait of an ordinary person earned your unexpected admiration?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "Today I admire … because…"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "Up close the person turned out…"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "We find it hard to say because…"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "Compassion"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "What difference do you see between feeling compassion for someone and feeling pity?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "Are we more compassionate with strangers than with ourselves?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "Which hard experience made you more understanding of other people's suffering?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "Which compassionate gesture did you receive at your worst moment and never forget?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "Which institution or profession should practise more compassion and less red tape?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "Pity looks down from above, whereas…"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "That experience taught me…"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "There should be more compassion in…"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "Promises"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "Which teenage vow about the person you would become did you betray with relief?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "Can breaking a promise sometimes be the most honest thing to do?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "Which promise someone made you shaped the way you trust?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "Why do we promise forever in a world where everything changes so fast?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "Which politicians' promises do you remember and which were kept?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "At fifteen I swore that…"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "Sometimes breaking it is…"
+    },
+    {
+      "path": "app/un-ano-mas/content/c1.mjs",
+      "text": "We promise forever because…"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "Six topics to think through in depth: age as a story, hope, lucidity, the sacred, fragility and tedium."
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "Age as a story"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "To what extent is age a biological fact and to what extent a story we tell ourselves and are told?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "Which chapter of your life would you rewrite if you could change only how it is told, not the facts?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "Why does every generation believe the next one grows up later and worse?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "Does it make sense to talk about «the right age» to fall in love, study or start again?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "What would life lose if we didn't know how old we are?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "Age is less a fact than…"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "I would tell that chapter as…"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "Without knowing our age…"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "Hope"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "Is hope an active virtue or an elegant way of postponing action?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "What distinguishes hope from naivety when everything points the other way?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "At what moment in your life was hope the only thing that held you up?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "Can you raise someone to be hopeful without lying to them about the world?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "What role does collective hope play in deep political change?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "Hope becomes naive when…"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "The only thing that held me up…"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "Without collective hope…"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "Lucidity"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "Does seeing reality with total clarity make us freer or more unhappy?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "Which necessary illusion do you keep even knowing it is an illusion?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "Which truth about yourself took you years to be able to face?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "Does lucidity come with experience, or does experience make us more comfortable with self-deception?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "What responsibility does someone have who sees clearly something others prefer to ignore?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "Seeing everything clearly…"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "I still believe in … even though…"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "Whoever sees clearly should…"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "The sacred"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "What remains of the sacred in a society that no longer defines itself by religion?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "Which place, object or moment is sacred to you even if you're not a believer?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "What should stay off the market out of respect, no matter how much is paid?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "Why does it offend so much when someone mocks what others consider untouchable?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "Do we need shared rituals to feel that a life carries weight?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "For me it is sacred…"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "What should stay off the market is…"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "It offends because…"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "Fragility"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "Is showing fragility today a sign of courage or a new way of showing off?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "What did you discover about yourself when your body or mind reminded you that you were fragile?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "Is a civilisation that believes itself invulnerable closer to falling?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "Which bonds become stronger precisely because they know they are fragile?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "How does the way you love someone change when you accept they can be lost?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "Showing fragility today…"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "That time I realised that…"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "Knowing it can be lost…"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "Tedium"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "Is tedium an enemy to fight or a signal worth listening to?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "Which part of your routine bores you so much that you no longer even notice it?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "Why can a life full of stimulation leave us emptier than a monotonous one?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "Which great works or decisions do you think were born of sheer weariness?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "Does ageing well mean never getting bored or knowing how to be bored with dignity?"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "Tedium warns me that…"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "I no longer even notice…"
+    },
+    {
+      "path": "app/un-ano-mas/content/c2.mjs",
+      "text": "Ageing well is…"
+    }
+  ]
+}

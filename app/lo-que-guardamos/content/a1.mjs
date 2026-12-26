@@ -20,7 +20,7 @@ export default {
         t("¿Prefieres celebrar tu cumpleaños en casa o fuera?", "Do you prefer celebrating your birthday at home or out?"),
         t("¿Qué cumpleaños de tu vida recuerdas más?", "Which birthday of your life do you remember most?"),
         t("¿Qué amigo nunca se olvida de felicitarte?", "Which friend never forgets to wish you happy birthday?"),
-        t("¿Cuántas velas soplaste en tu último cumpleaños, o es un secreto?", "How many candles did you blow out on your last birthday, or is it a secret?"),
+        t("¿Qué sabor de tarta eliges siempre para tu cumpleaños?", "Which cake flavour do you always choose for your birthday?"),
         t("¿Te acuerdas de los cumpleaños de tus amigos sin mirar el móvil?", "Do you remember your friends' birthdays without looking at your phone?"),
       ],
       starters: [t("Prefiero celebrarlo…", "I prefer to celebrate it…"), t("Recuerdo el cumpleaños de…", "I remember the birthday when…"), t("Nunca se olvida…", "… never forgets")],
