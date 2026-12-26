@@ -1,0 +1,24 @@
+1
+00:00:00,350 --> 00:00:03,032
+¿Usted o ustedes?
+
+2
+00:00:03,082 --> 00:00:08,134
+Pase, por favor, y tome asiento.
+
+3
+00:00:08,282 --> 00:00:12,998
+Por favor, no fumen en el museo.
+
+4
+00:00:13,482 --> 00:00:16,854
+Chicos, ___ los libros en la página diez.
+¿Cuál es?
+
+5
+00:00:17,932 --> 00:00:22,390
+Chicos, abran los libros en la página diez.
+
+6
+00:00:22,440 --> 00:00:26,090
+Practica gratis en SpanishCue.

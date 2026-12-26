@@ -1,0 +1,24 @@
+1
+00:00:00,350 --> 00:00:02,912
+¿Verla o la veo?
+
+2
+00:00:02,962 --> 00:00:07,750
+La película es buena: quiero verla.
+
+3
+00:00:08,162 --> 00:00:13,312
+¿La comida? Ya la estamos preparando.
+
+4
+00:00:13,362 --> 00:00:16,734
+¿El libro? Estoy ___ ahora.
+¿Cuál es?
+
+5
+00:00:17,812 --> 00:00:22,270
+¿El libro? Estoy leyéndolo ahora.
+
+6
+00:00:22,320 --> 00:00:25,970
+Practica gratis en SpanishCue.

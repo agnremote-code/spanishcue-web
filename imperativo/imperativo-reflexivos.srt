@@ -1,0 +1,24 @@
+1
+00:00:00,350 --> 00:00:03,488
+¿Siéntate o no te sientes?
+
+2
+00:00:03,538 --> 00:00:08,688
+Son las siete: levántate, que llegas tarde.
+
+3
+00:00:08,738 --> 00:00:13,814
+No te preocupes, todo va a salir bien.
+
+4
+00:00:13,938 --> 00:00:17,310
+No ___ tarde, mañana hay examen.
+¿Cuál es?
+
+5
+00:00:18,388 --> 00:00:22,630
+No te acuestes tarde, mañana hay examen.
+
+6
+00:00:22,680 --> 00:00:26,330
+Practica gratis en SpanishCue.

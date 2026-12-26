@@ -1,0 +1,24 @@
+1
+00:00:00,350 --> 00:00:03,416
+¿Dímelo o no me lo digas?
+
+2
+00:00:03,466 --> 00:00:08,086
+Si te gusta el libro, cómpralo.
+
+3
+00:00:08,666 --> 00:00:13,670
+No se lo digas a nadie, es un secreto.
+
+4
+00:00:13,866 --> 00:00:17,238
+¿Dónde pongo tus llaves? Pues ___ en la mesa.
+¿Cuál es?
+
+5
+00:00:18,316 --> 00:00:23,518
+¿Dónde pongo tus llaves? Pues déjalas en la mesa.
+
+6
+00:00:23,568 --> 00:00:27,218
+Practica gratis en SpanishCue.

@@ -1,0 +1,24 @@
+1
+00:00:00,350 --> 00:00:02,900
+¿Se lo o se la?
+
+2
+00:00:02,950 --> 00:00:08,560
+¿Le dio Juan el regalo a Ana? Sí, ya se lo dio.
+
+3
+00:00:08,610 --> 00:00:13,760
+¿Las flores para la abuela? Pedro se las compra.
+
+4
+00:00:13,810 --> 00:00:17,182
+Si tu hermano quiere la bici, ___ dejo mañana.
+¿Cuál es?
+
+5
+00:00:18,260 --> 00:00:22,646
+Si tu hermano quiere la bici, se la dejo mañana.
+
+6
+00:00:22,696 --> 00:00:26,346
+Practica gratis en SpanishCue.

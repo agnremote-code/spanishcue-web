@@ -1,0 +1,24 @@
+1
+00:00:00,350 --> 00:00:02,900
+¿Le o les?
+
+2
+00:00:02,950 --> 00:00:07,066
+¿Qué le regalas a tu hermano?
+
+3
+00:00:08,150 --> 00:00:12,890
+Siempre les cuento cuentos a mis hijos.
+
+4
+00:00:13,350 --> 00:00:16,722
+Mañana ___ escribo a la profesora.
+¿Cuál es?
+
+5
+00:00:17,800 --> 00:00:21,700
+Mañana le escribo a la profesora.
+
+6
+00:00:21,750 --> 00:00:25,400
+Practica gratis en SpanishCue.
