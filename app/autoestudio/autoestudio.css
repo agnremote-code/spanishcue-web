@@ -83,6 +83,7 @@
 .ae-switch i::after{content:"";display:block;width:20px;height:20px;border-radius:50%;background:#fff;transition:transform .15s ease}
 .ae-switch[aria-checked="true"] i{background:var(--ae-cobalt)}
 .ae-switch[aria-checked="true"] i::after{transform:translateX(18px)}
+@media (max-width:600px){.ae-restart-mode{flex-wrap:wrap;gap:2px 14px}.ae-restart-actions{flex:1 1 100%}.ae-restart-actions .ae-ghost{flex:1 1 auto;padding:10px 12px;font-size:13px}}
 .ae-layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:22px;align-items:start}
 .ae-stations{position:sticky;top:86px;background:#fff;border:1px solid var(--ae-line);border-radius:20px;padding:14px 10px}
 .ae-stations>p{margin:2px 10px 10px;font-size:11px;letter-spacing:1.6px;text-transform:uppercase;font-weight:900;color:var(--ae-muted)}
