@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "authorization": "Standing SpanishCue project rule of 2026-12-04 (Ale, project instructions): all English copy is always approved, and where the repository requires an approval manifest that rule is recorded as the approval. English of the Autoestudio class mode and restart controls.",
+  "additions": [
+    {
+      "path": "app/autoestudio/engine/copy.ts",
+      "text": "Class mode"
+    },
+    {
+      "path": "app/autoestudio/engine/copy.ts",
+      "text": "Use this week with your students as many times as you like: it starts empty and saves nothing."
+    },
+    {
+      "path": "app/autoestudio/engine/copy.ts",
+      "text": "Nothing is saved. Every week starts empty each time you open it. Your saved progress is untouched."
+    },
+    {
+      "path": "app/autoestudio/engine/copy.ts",
+      "text": "You are inside a student's link. Turn on class mode to practise without touching their progress."
+    },
+    {
+      "path": "app/autoestudio/engine/copy.ts",
+      "text": "Want to start again?"
+    },
+    {
+      "path": "app/autoestudio/engine/copy.ts",
+      "text": "Clear your answers and start from scratch."
+    },
+    {
+      "path": "app/autoestudio/engine/copy.ts",
+      "text": "Restart this stage"
+    },
+    {
+      "path": "app/autoestudio/engine/copy.ts",
+      "text": "Restart the week"
+    },
+    {
+      "path": "app/autoestudio/engine/copy.ts",
+      "text": "This clears this week's answers, text and quiz. Other weeks do not change."
+    },
+    {
+      "path": "app/autoestudio/engine/copy.ts",
+      "text": "Yes, restart"
+    },
+    {
+      "path": "app/autoestudio/engine/copy.ts",
+      "text": "Cancel"
+    },
+    {
+      "path": "app/autoestudio/engine/copy.ts",
+      "text": "Done, starting from scratch."
+    }
+  ]
+}

@@ -23,11 +23,13 @@ import {
   WritingSection,
 } from "./engine/Sections";
 import { stopAudio, warmVoices, type AudioMap } from "./engine/speech";
-import { completeSection, isModuleComplete, recordQuiz, saveDraft, startModule, visitSection } from "./progress/model";
+import { completeSection, isModuleComplete, recordQuiz, restartModule, restartSection, saveDraft, startModule, visitSection } from "./progress/model";
 import type { ShareSession } from "./progress/server-adapter";
 import ProgressNotice from "./progress/ProgressNotice";
 import { useStudyProgress } from "./progress/useProgress";
-import { answersStorageKey, createAnswerStore } from "./progress/answers";
+import { answersStorageKey, createAnswerStore, sectionAnswers } from "./progress/answers";
+import { useClassMode } from "./progress/class-mode";
+import RestartBar from "./RestartBar";
 import type { RecommendationCatalog } from "./errors/catalog";
 import { useErrorLog, type Suggestion } from "./errors/useErrorLog";
 
@@ -56,7 +58,11 @@ export default function ModulePlayer({ module, level, objectives, previous, next
   const { locale } = useI18n();
   const t = copyFor(locale);
   const labels = sectionLabels[locale === "en" ? "en" : "es"];
-  const { state, ready, update, syncStatus, retry } = useStudyProgress(session);
+  // Only teachers (PRO). A learner's progress is always saved.
+  const [classMode, setClassMode] = useClassMode(fullAccess);
+  const { state, ready, update, syncStatus, retry } = useStudyProgress(session, classMode);
+  // Bumped by a restart so the open section mounts again, empty.
+  const [restarts, setRestarts] = useState(0);
   const [section, setSection] = useState<SectionKey>("goal");
   // A1–B2 weeks are bilingual by default; C1–C2 stay Spanish-only.
   const hasEnglish = level.id === "a1" || level.id === "a2" || level.id === "b1" || level.id === "b2";
@@ -106,16 +112,39 @@ export default function ModulePlayer({ module, level, objectives, previous, next
   };
 
   const objectiveIds = useMemo(() => module.newObjectives, [module.newObjectives]);
-  const errorLog = useErrorLog(session, module.id, objectiveIds, recommendations, fullAccess);
+  const errorLog = useErrorLog(session, module.id, objectiveIds, recommendations, fullAccess, classMode);
   const onOpenSuggestion = useCallback((suggestion: Suggestion) => errorLog.logEvent("opened", suggestion.lesson.id, suggestion.category), [errorLog]);
   const onDismissSuggestion = useCallback((suggestion: Suggestion) => errorLog.dismiss(suggestion.category), [errorLog]);
   // Answers of this learner in this week, kept when moving between sections and across reloads.
   const learnerScope = session ? `${session.learnerId}.${session.level}` : "local";
-  const saved = useMemo(() => {
+  const weekAnswers = useMemo(() => {
+    if (classMode) return createAnswerStore(null, "");
     let storage: Storage | null = null;
     try { storage = typeof window === "undefined" ? null : window.localStorage; } catch { storage = null; }
     return createAnswerStore(storage, answersStorageKey(learnerScope, module.id));
-  }, [learnerScope, module.id]);
+  }, [classMode, learnerScope, module.id]);
+  // `section` is a dependency on purpose: each section gets its own list of keys.
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const saved = useMemo(() => sectionAnswers(weekAnswers), [weekAnswers, section]);
+  // On a student's link the server keeps the progress, so only class mode can start again.
+  const canRestart = classMode || !session;
+  const onClassMode = (on: boolean) => {
+    stopAudio();
+    window.history.replaceState(null, "", `#${sectionHashes[section]}`);
+    setClassMode(on);
+  };
+  const onRestartSection = () => {
+    stopAudio();
+    saved.reset();
+    update((current) => restartSection(current, module.id, section));
+    setRestarts((count) => count + 1);
+  };
+  const onRestartWeek = () => {
+    weekAnswers.clear("");
+    update((current) => restartModule(current, module.id));
+    setRestarts((count) => count + 1);
+    go("goal");
+  };
   const ctx: EngineContext = useMemo(() => ({ t, audio, showEnglish: hasEnglish && showEnglish, english, section, report: errorLog.report, onOpenSuggestion, onDismissSuggestion, saved }), [t, audio, showEnglish, hasEnglish, english, section, errorLog.report, onOpenSuggestion, onDismissSuggestion, saved]);
   const onQuizFinish = useCallback((score: number, total: number) => update((current) => recordQuiz(current, module.id, score, total)), [module.id, update]);
   const onDraft = useCallback((text: string) => update((current) => saveDraft(current, module.id, text)), [module.id, update]);
@@ -179,6 +208,10 @@ export default function ModulePlayer({ module, level, objectives, previous, next
         </div>
       </section>
 
+      {(fullAccess || !session) && (
+        <RestartBar t={t} canUseClassMode={fullAccess} classMode={classMode} onClassMode={onClassMode} canRestart={canRestart} onRestartSection={onRestartSection} onRestartWeek={onRestartWeek} />
+      )}
+
       <div className="ae-layout">
         <nav className="ae-stations" aria-label={t.weekRoute}>
           <p>{t.weekRoute}</p>
@@ -192,7 +225,7 @@ export default function ModulePlayer({ module, level, objectives, previous, next
               </li>
             ))}
           </ol>
-          <ProgressNotice status={syncStatus} localText={t.progressLocal} onRetry={retry} />
+          <ProgressNotice status={syncStatus} localText={classMode ? t.classModeOn : t.progressLocal} onRetry={retry} />
         </nav>
 
         <main className="ae-stage" id="ae-stage" tabIndex={-1}>
@@ -211,7 +244,7 @@ export default function ModulePlayer({ module, level, objectives, previous, next
             </figure>
           </header>
 
-          <div className="ae-stage-body">
+          <div className="ae-stage-body" key={`${module.id}-${classMode ? "class" : "saved"}-${restarts}`}>
             {section === "goal" && <GoalSection module={module} objectives={objectives} ctx={ctx} levelColor={level.color} />}
             {section === "theory" && <TheorySection theory={module.theory} ctx={ctx} />}
             {section === "grammar" && <PracticeSection intro={module.grammar.intro} exercises={module.grammar.exercises} ctx={ctx} />}

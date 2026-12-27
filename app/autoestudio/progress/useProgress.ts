@@ -64,10 +64,15 @@ export function useProgress(adapterFactory: () => ProgressAdapter = defaultAdapt
   return { state, ready, update, syncStatus, retry };
 }
 
-export function useStudyProgress(session?: ShareSession | null) {
+/** Class mode: starts empty, lives in memory and never touches the saved progress or the server. */
+function classModeAdapter(): ProgressAdapter {
+  return { load: emptyProgress, save: () => undefined };
+}
+
+export function useStudyProgress(session?: ShareSession | null, classMode = false) {
   const {passId, learnerId, level, alias, revision} = session ?? {};
   const factory = useCallback(() => passId && learnerId && level && alias && revision !== undefined
     ? createServerProgressAdapter({passId, learnerId, level, alias, revision}, browserStorage())
     : defaultAdapter(), [passId, learnerId, level, alias, revision]);
-  return useProgress(factory);
+  return useProgress(classMode ? classModeAdapter : factory);
 }
