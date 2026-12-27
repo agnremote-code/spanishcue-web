@@ -23,7 +23,7 @@ function readDismissed(key: string): Record<string, number> { try { return JSON.
  * explanation); without one the log stays on this device, so free weeks still
  * get grouped, non-repeating recommendations.
  */
-export function useErrorLog(session: ShareSession | null | undefined, moduleId: string, objectives: string[], catalog: RecommendationCatalog, fullAccess: boolean) {
+export function useErrorLog(session: ShareSession | null | undefined, moduleId: string, objectives: string[], catalog: RecommendationCatalog, fullAccess: boolean, classMode = false) {
   const learnerKey = session ? `${session.learnerId}` : "local";
   const listKey = `${STORAGE_PREFIX}${learnerKey}`;
   const dismissKey = `${DISMISS_PREFIX}${learnerKey}`;
@@ -33,19 +33,21 @@ export function useErrorLog(session: ShareSession | null | undefined, moduleId: 
   useEffect(() => {
     // Storage is an external system: the log is re-read when the learner or week changes.
     // eslint-disable-next-line react-hooks/set-state-in-effect
-    setHistory(readList(listKey)); shown.current = new Set(); wrongHere.current = new Set();
-  }, [listKey, moduleId]);
+    setHistory(classMode ? [] : readList(listKey)); shown.current = new Set(); wrongHere.current = new Set();
+  }, [listKey, moduleId, classMode]);
 
+  // Class mode leaves no trace: nothing on this device, nothing in a student's history.
   const send = useCallback((path: string, body: Record<string, unknown>) => {
-    if (!session) return;
+    if (!session || classMode) return;
     try {
       void fetch(`/api/autoestudio/${path}`, { method: "POST", credentials: "same-origin", keepalive: true, headers: { "Content-Type": "application/json" }, body: JSON.stringify({ passId: session.passId, revision: session.revision, ...body }) }).catch(() => undefined);
     } catch { /* Offline: the local log keeps the record for this device. */ }
-  }, [session]);
+  }, [session, classMode]);
 
   const logEvent = useCallback((kind: "recommended" | "opened", lessonId: number, category: CategoryId) => send("events", { kind, lessonId, category, moduleId }), [send, moduleId]);
 
   const report = useCallback((event: AnswerEvent): Suggestion | null => {
+    if (classMode) return null;
     const itemKey = `${moduleId}|${event.section}|${event.exerciseId}|${event.itemIndex}`;
     const now = new Date().toISOString();
     if (event.verdict === "correct") {
@@ -73,7 +75,7 @@ export function useErrorLog(session: ShareSession | null | undefined, moduleId: 
     shown.current.add(category.id);
     logEvent("recommended", lesson.id, category.id);
     return { category: category.id, label: category.label, question: category.question, lesson, moduleId };
-  }, [history, listKey, dismissKey, moduleId, objectives, catalog, fullAccess, send, logEvent]);
+  }, [history, listKey, dismissKey, moduleId, objectives, catalog, fullAccess, classMode, send, logEvent]);
 
   const dismiss = useCallback((category: CategoryId) => { try { storage()?.setItem(dismissKey, JSON.stringify({ ...readDismissed(dismissKey), [category]: Date.now() })); } catch { /* Optional. */ } }, [dismissKey]);
 

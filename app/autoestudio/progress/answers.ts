@@ -14,6 +14,7 @@ export type AnswerStore = {
   get(key: string): unknown;
   set(key: string, value: unknown): void;
   clear(prefix: string): void;
+  remove(keys: readonly string[]): void;
 };
 
 type StorageLike = Pick<Storage, "getItem" | "setItem">;
@@ -55,6 +56,26 @@ export function createAnswerStore(storage: StorageLike | null, storageKey: strin
       values = kept;
       persist();
     },
+    remove(keys) {
+      const gone = new Set(keys);
+      values = Object.fromEntries(Object.entries(values).filter(([key]) => !gone.has(key)));
+      persist();
+    },
+  };
+}
+
+/**
+ * One section's view of the week's answers. It remembers which keys the section
+ * asked for, so "restart this section" clears exactly those and nothing else.
+ */
+export function sectionAnswers(store: AnswerStore): AnswerStore & { reset(): void } {
+  const used = new Set<string>();
+  return {
+    get(key) { used.add(key); return store.get(key); },
+    set(key, value) { used.add(key); store.set(key, value); },
+    clear: store.clear,
+    remove: store.remove,
+    reset() { store.remove([...used]); },
   };
 }
 

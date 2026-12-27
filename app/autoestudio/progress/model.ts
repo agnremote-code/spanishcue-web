@@ -84,6 +84,28 @@ export function saveDraft(state: ProgressState, moduleId: string, text: string):
   return touch(state, moduleId, (current) => ({ ...current, writingDraft: text.slice(0, 6000) }));
 }
 
+/** Back to "not started": sections, quiz and writing draft of one week. Other weeks stay as they are. */
+export function restartModule(state: ProgressState, moduleId: string): ProgressState {
+  const modules = { ...state.modules };
+  delete modules[moduleId];
+  return startModule({ ...state, modules, lastModule: undefined }, moduleId);
+}
+
+/** One section back to pending; the week is open again until that section is redone. */
+export function restartSection(state: ProgressState, moduleId: string, section: SectionKey): ProgressState {
+  return touch(state, moduleId, (current) => {
+    const sections = { ...current.sections };
+    delete sections[section];
+    return {
+      ...current,
+      sections,
+      completedAt: undefined,
+      quiz: section === "quiz" ? undefined : current.quiz,
+      writingDraft: section === "writing" ? undefined : current.writingDraft,
+    };
+  });
+}
+
 /** Every section except the closing summary must be done and the quiz attempted. */
 export function isModuleComplete(progress: ModuleProgress | undefined): boolean {
   if (!progress) return false;
