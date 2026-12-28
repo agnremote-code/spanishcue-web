@@ -16,7 +16,7 @@ export function resultMessage(topic: string, right: number, total: number, mista
   const lines = [`Terminé el ejercicio de español: ${topic}. ${right} de ${total} correctas.`];
   if (mistakes.length) {
     lines.push("", "Para repasar:");
-    for (const item of mistakes.slice(0, MAX_MISTAKES)) lines.push(`${item.number}. ${item.question.replace(/_{3,}/g, "…")}`, `   Escribí: ${item.written} · Solución: ${item.solution}`);
+    for (const item of mistakes.slice(0, MAX_MISTAKES)) lines.push(`${item.number}. ${item.question.replace(/_{3,}/g, "…")}`, `   Mi respuesta: ${item.written} · Solución: ${item.solution}`);
     if (mistakes.length > MAX_MISTAKES) lines.push(`Y ${mistakes.length - MAX_MISTAKES} más.`);
   }
   if (empty) lines.push("", `Sin responder: ${empty}.`);

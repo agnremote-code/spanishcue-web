@@ -24,7 +24,7 @@ test('the result names the sentences to review, not only a mark', () => {
   const mistake = (number) => ({ number, question: `Frase ${number} ___ (ser).`, written: 'es', solution: 'será' });
   const text = m.resultMessage('Futuro', 17, 20, [mistake(3), mistake(7)], 1, place);
   assert.match(text, /^Terminé el ejercicio de español: Futuro\. 17 de 20 correctas\./);
-  assert.ok(text.includes('3. Frase 3 … (ser).\n   Escribí: es · Solución: será'));
+  assert.ok(text.includes('3. Frase 3 … (ser).\n   Mi respuesta: es · Solución: será'));
   assert.ok(text.includes('Sin responder: 1.'));
   assert.ok(text.endsWith('Ejercicio: https://spanishcue.com/material-ele/ejercicio/futuro'));
   const long = m.resultMessage('Futuro', 0, 20, Array.from({ length: 20 }, (_, i) => mistake(i + 1)), 0, place);
