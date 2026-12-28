@@ -40,6 +40,12 @@ export type Descarga = {
   date?: string;
   /** The PDF is its guide on paper (seasonal material): the guide offers it right under the hero. */
   top?: true;
+  /**
+   * 2026-12-28 (owner: «más CTA, conseguir clientes»): a seasonal page whose date has passed still ranks and gets
+   * visits (Navidad: 536 Google clicks in the 14 days to 26/12). A card above the form sends those teachers to what
+   * they need next, and the links help Google reach the next PDFs (both «Discovered, not indexed» on 28/12).
+   */
+  upNext?: { title: string; lead: string; links: { href: string; label: string }[] };
 };
 
 export const descargas: Descarga[] = [
@@ -131,6 +137,14 @@ export const descargas: Descarga[] = [
     ],
     key: "navidad",
     top: true,
+    upNext: {
+      title: "¿Ya pasó Navidad? Esto es para tu primera clase de enero",
+      lead: "Los mismos formatos, listos para la vuelta: 8 actividades de Reyes Magos (A1–B2) y 8 de propósitos de año nuevo (A2–C1), en PDF gratis.",
+      links: [
+        { href: "/descargas/material-ele-de-reyes-magos", label: "Material de Reyes Magos (PDF) →" },
+        { href: "/descargas/material-ele-de-ano-nuevo", label: "Propósitos de año nuevo (PDF) →" },
+      ],
+    },
     preview: "/descargas/preview-navidad.webp",
     previewHeight: 621,
     door: { title: "Llévate las 8 actividades de Navidad en PDF", lead: "De A1 a B2, con nivel, minutos, objetivo y la frase para arrancar, más 7 datos de la Navidad hispana." },

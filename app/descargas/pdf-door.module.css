@@ -27,8 +27,21 @@
 .door .download { background: #0a66d6; color: #fff; text-align: center; }
 /* Once the PDF is delivered, the «leave your email» line no longer applies. */
 .door:has([role="status"]) .more { display: none; }
+/* 2026-12-28: a past seasonal PDF points to the next one (Descarga.upNext), above the form. */
+.upNext {
+  display: grid; gap: 8px; margin: 18px 0 0; padding: 18px 22px; border: 2px solid #f2b705; border-radius: 16px;
+  background: #fffbea; color: #06152f; line-height: 1.5;
+}
+.upNextTitle { margin: 0; font-size: clamp(18px, 2vw, 21px); font-weight: 900; line-height: 1.2; }
+.upNextLinks { display: flex; flex-wrap: wrap; gap: 10px; }
+.upNext .upNextLink {
+  display: inline-flex; padding: 10px 16px; border-radius: 10px; background: #06152f; color: #fff;
+  font-weight: 800; font-size: 15px; text-decoration: none;
+}
+.upNext .upNextLink:hover { background: #0b2a5c; }
+.upNext .more a { color: #0b4fae; font-weight: 700; }
 @media (max-width: 720px) {
   .door { grid-template-columns: 1fr; padding: 20px 18px; }
   .preview { display: none; }
 }
-@media print { .door { display: none !important; } }
+@media print { .door, .upNext { display: none !important; } }
