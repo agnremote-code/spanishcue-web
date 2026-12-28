@@ -62,7 +62,7 @@ export default {
     talk: [
       t("¿Qué nombres olvidas fácilmente?", "What names do you forget easily?"),
       t("¿Con qué amigos del colegio hablas todavía?", "Which school friends do you still talk to?"),
-      t("¿Qué persona del pasado quieres ver otra vez?", "Which person from the past do you want to see again?"),
+      t("¿A qué amigo de la escuela llamas todavía?", "Which friend from school do you still call?"),
       t("¿Qué haces cuando no sabes un nombre?", "What do you do when you do not know a name?"),
       t("¿En qué tienda conocen tu nombre?", "In which shop do they know your name?"),
     ],
@@ -153,8 +153,8 @@ export default {
     talk: [
       t("¿Qué ropa verde tienes?", "What green clothes do you have?"),
       t("¿Qué prenda compras en rebajas?", "What item of clothing do you buy in the sales?"),
-      t("¿A quién del colegio recuerdas con cariño?", "Who from school do you remember fondly?"),
-      t("¿Qué ropa prestas a tus amigos?", "What clothes do you lend to your friends?"),
+      t("¿Qué recuerdas de tu primera escuela?", "What do you remember about your first school?"),
+      t("¿Qué ropa compras en enero?", "What clothes do you buy in January?"),
       t("¿Qué abrigo llevas en invierno?", "What coat do you wear in winter?"),
     ],
     words: [t("el abrigo", "the coat"), t("la talla", "the size (clothes)"), t("tirar de", "to pull"), t("la percha", "the hanger"), t("verde", "green")],
@@ -219,7 +219,7 @@ export default {
     ],
     talk: [
       t("¿Qué regalo feo tienes en casa?", "What ugly present do you have at home?"),
-      t("¿Qué regalas a tu madre o a tu padre?", "What do you give your mother or father?"),
+      t("¿Qué regalo te hace feliz el día de Reyes?", "What present makes you happy on Three Kings Day?"),
       t("¿Qué regalo sin dinero te gusta?", "What present without money do you like?"),
       t("¿Qué ropa te regalan en tu familia?", "What clothes does your family give you?"),
       t("¿Qué regalo cambias en una tienda?", "What present do you exchange in a shop?"),
@@ -264,7 +264,7 @@ export default {
     ],
     talk: [
       t("¿Con quién compartes tu casa?", "Who do you share your home with?"),
-      t("¿Qué mueble es tu favorito en casa?", "Which piece of furniture is your favourite at home?"),
+      t("¿Qué mueble quieres cambiar en tu casa?", "Which piece of furniture do you want to change at home?"),
       t("¿Qué cosas pagas a medias?", "What things do you pay half each?"),
       t("¿Cómo es el salón de tu casa?", "What is the living room in your home like?"),
       t("¿Qué compras para una casa nueva?", "What do you buy for a new home?"),
@@ -333,7 +333,7 @@ export default {
       t("¿Qué cosas tiras a la basura?", "What things do you throw away?"),
       t("¿Qué cosas das a otras personas?", "What things do you give to other people?"),
       t("¿Qué compras de segunda mano?", "What do you buy second-hand?"),
-      t("¿Qué norma de tu trabajo no te gusta?", "What rule at your work do you not like?"),
+      t("¿Qué llevas en tu bolso para trabajar?", "What do you carry in your bag for work?"),
       t("¿Qué cosa vieja arreglas en casa?", "What old thing do you fix at home?"),
     ],
     words: [t("el almacén", "the stockroom"), t("la devolución", "the return"), t("la basura", "the bin"), t("el albergue", "the shelter"), t("la norma", "the rule")],
@@ -397,7 +397,7 @@ export default {
     ],
     talk: [
       t("¿A qué hora termina tu día de trabajo o de clase?", "What time does your work or school day end?"),
-      t("¿Qué escribes en tu diario o en tu agenda?", "What do you write in your diary or planner?"),
+      t("¿Qué apuntas en tu móvil?", "What do you write down on your phone?"),
       t("¿Qué dices en una despedida?", "What do you say at a farewell?"),
       t("¿Qué cosa buena pasa hoy en tu vida?", "What good thing happens in your life today?"),
       t("¿Qué cosa nueva empiezas en enero?", "What new thing do you start in January?"),

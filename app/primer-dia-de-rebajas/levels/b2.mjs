@@ -38,7 +38,7 @@ export default {
     talk: [
       "¿Qué ritual mantienes aunque haya perdido su motivo original?",
       "¿Qué gesto de alguien más joven te ha hecho ver que te cuidaba?",
-      "¿Qué opinas de que las mejores ofertas se agoten en internet antes de abrir la tienda?",
+      "¿Qué le dirías a una tienda que vende online sus mejores rebajas antes de abrir a la gente que hace cola?",
       "¿Qué estarías dispuesto a hacer por conseguir un buen precio?",
       "¿Qué te dice de una ciudad la gente que hace cola en ella?",
     ],

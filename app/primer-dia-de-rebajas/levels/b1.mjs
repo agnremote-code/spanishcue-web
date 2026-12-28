@@ -16,7 +16,7 @@ export default {
     talk: [
       "¿Qué error público has tenido que arreglar con humor?",
       "¿Qué te agobia de los sitios llenos de gente?",
-      "¿Cómo preparas un día que te da miedo de antemano?",
+      "¿Qué haces la noche antes de un día muy difícil?",
       "¿Qué opinas de las rebajas como forma de ahorrar?",
       "¿Qué cosa has hecho por primera vez siendo la persona responsable?",
     ],
@@ -195,7 +195,7 @@ export default {
     talk: [
       "¿Qué tarea tuya sería imposible para un robot?",
       "¿Qué opinas de pagar en cajas sin personas?",
-      "¿Cómo te gustaría que fuera tu último día de trabajo?",
+      "¿Qué te gustaría que dijeran tus compañeros el día que dejes tu trabajo?",
       "¿Qué has dicho que sí sin saber para qué era?",
       "¿Qué cosa te enseñó a hacer bien una persona mayor?",
     ],
@@ -307,7 +307,7 @@ export default {
       "¿Qué juguete perdido de tu infancia te gustaría recuperar?",
       "¿Qué cosas haces con la seriedad de un niño de seis años?",
       "¿Qué objeto te hace viajar al pasado en un segundo?",
-      "¿Qué opinas de los adultos que coleccionan juguetes?",
+      "¿Por qué crees que tantos adultos guardan los juguetes de su infancia?",
       "¿Qué te enseñan los niños que conoces?",
     ],
     words: ["la cocinita", "la miniatura", "avisar", "la mudanza", "la palanca"],
@@ -350,7 +350,7 @@ export default {
     talk: [
       "¿Qué haces aunque tu cuerpo ya no responda como antes?",
       "¿Qué opinas de la música alta en tiendas y restaurantes?",
-      "¿Qué canción te transporta a un momento concreto de tu vida?",
+      "¿Qué pieza de música te gustaría oír en directo en un lugar inesperado?",
       "¿Qué cosa antigua debería conservarse en todos los centros comerciales?",
       "¿Qué secreto has guardado para seguir haciendo lo que te gusta?",
     ],

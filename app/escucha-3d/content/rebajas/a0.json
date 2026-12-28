@@ -1299,9 +1299,9 @@
       ],
       "open": [
         {
-          "q": "¿Qué mueble de tu casa te gusta más?",
-          "qEn": "Which piece of furniture in your home do you like most?",
-          "model": "Me gusta mi sofá azul."
+          "q": "¿Dónde te sientas en casa por la noche?",
+          "qEn": "Where do you sit at home in the evening?",
+          "model": "Me siento en mi sofá azul."
         },
         {
           "q": "¿De qué color es el sofá de tu casa?",
@@ -1530,9 +1530,9 @@
           "model": "Sí, a veces me pierdo."
         },
         {
-          "q": "¿Qué juguete quieres ver otra vez?",
-          "qEn": "What toy do you want to see again?",
-          "model": "Quiero ver mi primer coche."
+          "q": "¿Qué juguete tiene tu familia todavía?",
+          "qEn": "What toy does your family still have?",
+          "model": "Mi madre tiene mi primer coche."
         }
       ],
       "gaps": "Mi [papá] no está. Es [alto] y tiene un [abrigo] [azul].",

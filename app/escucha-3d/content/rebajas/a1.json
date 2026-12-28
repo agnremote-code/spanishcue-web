@@ -376,7 +376,7 @@
           "model": "Elijo la mesa de la ventana."
         },
         {
-          "q": "¿Qué ves desde la ventana de tu cocina?",
+          "q": "¿Qué tienda ves desde tu ventana?",
           "model": "Veo una calle con árboles."
         },
         {
@@ -945,11 +945,11 @@
       ],
       "open": [
         {
-          "q": "¿Qué haces con un regalo que no te gusta nada?",
+          "q": "¿Dónde guardas los regalos que no usas?",
           "model": "Lo guardo y no digo nada."
         },
         {
-          "q": "¿Qué persona de tu familia trabaja de noche?",
+          "q": "¿Quién de tu familia empieza a trabajar muy temprano?",
           "model": "Mi tío trabaja de noche en un hotel."
         },
         {

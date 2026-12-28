@@ -668,7 +668,7 @@
     },
     {
       "path": "app/escucha-3d/content/rebajas/a0.json",
-      "text": "Which piece of furniture in your home do you like most?"
+      "text": "Where do you sit at home in the evening?"
     },
     {
       "path": "app/escucha-3d/content/rebajas/a0.json",
@@ -788,7 +788,7 @@
     },
     {
       "path": "app/escucha-3d/content/rebajas/a0.json",
-      "text": "What toy do you want to see again?"
+      "text": "What toy does your family still have?"
     },
     {
       "path": "app/escucha-3d/content/rebajas/a0.json",
@@ -1072,7 +1072,7 @@
     },
     {
       "path": "app/primer-dia-de-rebajas/invitados.mjs",
-      "text": "What smell puts you in a good mood?"
+      "text": "What perfume reminds you of someone you love?"
     },
     {
       "path": "app/primer-dia-de-rebajas/invitados.mjs",
@@ -1096,7 +1096,7 @@
     },
     {
       "path": "app/primer-dia-de-rebajas/invitados.mjs",
-      "text": "Do you like giving presents or receiving them more?"
+      "text": "Who wraps the presents in your home?"
     },
     {
       "path": "app/primer-dia-de-rebajas/invitados.mjs",
@@ -1492,7 +1492,7 @@
     },
     {
       "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
-      "text": "Which person from the past do you want to see again?"
+      "text": "Which friend from school do you still call?"
     },
     {
       "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
@@ -1888,11 +1888,11 @@
     },
     {
       "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
-      "text": "Who from school do you remember fondly?"
+      "text": "What do you remember about your first school?"
     },
     {
       "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
-      "text": "What clothes do you lend to your friends?"
+      "text": "What clothes do you buy in January?"
     },
     {
       "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
@@ -2176,7 +2176,7 @@
     },
     {
       "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
-      "text": "What do you give your mother or father?"
+      "text": "What present makes you happy on Three Kings Day?"
     },
     {
       "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
@@ -2372,7 +2372,7 @@
     },
     {
       "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
-      "text": "Which piece of furniture is your favourite at home?"
+      "text": "Which piece of furniture do you want to change at home?"
     },
     {
       "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
@@ -2672,7 +2672,7 @@
     },
     {
       "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
-      "text": "What rule at your work do you not like?"
+      "text": "What do you carry in your bag for work?"
     },
     {
       "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
@@ -2952,7 +2952,7 @@
     },
     {
       "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
-      "text": "What do you write in your diary or planner?"
+      "text": "What do you write down on your phone?"
     },
     {
       "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
