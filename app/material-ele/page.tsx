@@ -17,6 +17,7 @@ import { PLANTILLAS_PATH } from "./plantillas";
 import { ACTIVIDADES_PATH, actividadPages, ejercicioPages } from "./actividades";
 import { LECTURA_PATH, lecturaLevelPages, lecturas } from "./lecturas";
 import { DICTADOS_PATH, dictados } from "./dictados";
+import { ESCRITURA_PATH, tareasEscritas } from "./escritura";
 import { TABLEROS_PATH, tableros } from "./tableros";
 import { NIVEL_PATH, nivelItemCount } from "./prueba-nivel";
 import styles from "../growth/growth.module.css";
@@ -104,6 +105,7 @@ export default function MaterialElePage() {
             <Link className={styles.secondaryButton} href={LECTURA_PATH}>Comprensión lectora: {lecturas.length} textos con preguntas</Link>
             <Link className={styles.secondaryButton} href={NIVEL_PATH}>Prueba de nivel: {nivelItemCount} preguntas de A1 a C1</Link>
             <Link className={styles.secondaryButton} href={DICTADOS_PATH}>Dictados por nivel: {dictados.length} textos</Link>
+            <Link className={styles.secondaryButton} href={ESCRITURA_PATH}>Expresión escrita: {tareasEscritas.length} tareas con modelo</Link>
             <Link className={styles.secondaryButton} href={TABLEROS_PATH}>Tableros para imprimir: {tableros.length} juegos</Link>
           </Section>
 
