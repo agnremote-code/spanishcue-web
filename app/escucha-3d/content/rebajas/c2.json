@@ -1,0 +1,1855 @@
+{
+  "game": "rebajas",
+  "level": "C2",
+  "items": [
+    {
+      "id": "apertura",
+      "title": "Elogio del cero ausente",
+      "place": "El escaparate principal",
+      "context": "En un programa cultural de la radio, la responsable de planta lee una breve pieza de opinión escrita al calor de la mañana.",
+      "speakers": [
+        {
+          "name": "Begoña",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Dicen los tipógrafos que un cero es la letra más humilde del alfabeto numérico: no suma, no resta, se limita a empujar a los demás hacia la izquierda para que parezcan más importantes. Esta madrugada, el cero de nuestro rótulo, harto quizá de tanta abnegación, decidió apearse. Y al marcharse nos dejó una lección que ningún manual de márquetin habría sabido formular. Lo he comprobado hoy, a las ocho y cuarto, con el termo de café en una mano y el teléfono ardiendo en la otra, mientras la cola crecía hasta la esquina de la plaza."
+        },
+        {
+          "s": 0,
+          "text": "Durante una hora, trescientas personas ateridas contemplaron un escaparate que les prometía un mísero cinco por ciento. Cabía esperar indignación; hubo, en cambio, carcajadas, fotos y un titular sarcástico que ya recorre los grupos del barrio. Confieso que mi primer impulso fue el de cualquier responsable novata: esconder el desaguisado y rezar por que nadie lo hubiera visto."
+        },
+        {
+          "s": 0,
+          "text": "Pero la burla, bien mirada, es una forma de familiaridad. Nadie se mofa de un desconocido; uno se ríe con quien considera de casa. Así que optamos por lo contrario del disimulo: recortamos un cero de cartulina delante de la cola, lo pegamos algo torcido y pedimos disculpas a megáfono. El cero, por cierto, sigue en mi despacho. Pienso enmarcarlo."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué función atribuye la narradora al cero en su metáfora inicial?",
+          "options": [
+            "Restar valor a las cifras que lo acompañan",
+            "Hacer que otras cifras luzcan sin buscar protagonismo",
+            "Ocupar el lugar más visible del rótulo"
+          ],
+          "answer": 1,
+          "infer": true
+        },
+        {
+          "q": "¿Qué tono imprime la autora al verbo «apearse» referido al cero?",
+          "options": [
+            "Un lenguaje técnico propio de los tipógrafos",
+            "Un reproche a quien colocó el rótulo",
+            "Una personificación irónica del número"
+          ],
+          "answer": 2,
+          "infer": true
+        },
+        {
+          "q": "¿Qué tesis sostiene sobre la burla?",
+          "options": [
+            "Que siempre esconde alguna forma de desprecio",
+            "Que solo perjudica a las marcas más débiles",
+            "Que revela cercanía y confianza"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué sugiere la intención de enmarcar el cero?",
+          "options": [
+            "Que pretende culpar a alguien del incidente",
+            "Que el error se ha convertido en un emblema de la casa",
+            "Que necesita decorar su despacho nuevo"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Hasta qué punto puede un error público convertirse en el mejor activo de una marca?",
+          "model": "Si se gestiona con humor y honestidad, humaniza a la empresa y genera complicidad con el público."
+        },
+        {
+          "q": "¿Qué distingue la burla cariñosa de la burla cruel?",
+          "model": "La primera presupone pertenencia; la segunda busca excluir o humillar."
+        },
+        {
+          "q": "¿Qué objeto conservarías como recuerdo de un tropiezo que acabó bien?",
+          "model": "Guardaría el billete del tren que se me escapó y que me llevó, por casualidad, a mi mejor trabajo."
+        }
+      ],
+      "gaps": "Nadie se mofa de un [desconocido]; uno se ríe con quien considera de [casa]. Así que optamos por lo contrario del [disimulo]: recortamos un cero de [cartulina]",
+      "glossary": [
+        {
+          "word": "abnegación",
+          "meaning": "renuncia a uno mismo en favor de otros"
+        },
+        {
+          "word": "apearse",
+          "meaning": "bajarse de un vehículo; aquí, retirarse"
+        },
+        {
+          "word": "desaguisado",
+          "meaning": "desorden, error torpe"
+        },
+        {
+          "word": "mofa",
+          "meaning": "de mofarse: burlarse"
+        }
+      ]
+    },
+    {
+      "id": "cola",
+      "title": "Liturgia de la acera",
+      "place": "La calle, delante de la puerta",
+      "context": "Un jubilado reflexiona en voz alta, para un documental sobre ritos urbanos, sobre una costumbre que mantiene desde hace décadas.",
+      "speakers": [
+        {
+          "name": "Anselmo",
+          "country": "Cuba",
+          "voice": "es-CU-ManuelNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Me preguntan si no es absurdo que un hombre de setenta y un años madrugue para hacer cola delante de unos grandes almacenes. Y yo les respondo que más absurdo me parece que la gente haga cola delante de una pantalla sin moverse del sofá. Lo mío, al menos, tiene testigos."
+        },
+        {
+          "s": 0,
+          "text": "Llevo viniendo cada primer día de rebajas desde 1979. Al principio con mi mujer, que se traía una tortilla envuelta en papel de periódico; desde que ella falta, con un termo y un par de vasos de más, por si alguien los necesita. Este año, para ser sinceros, venía con un propósito concreto: un televisor de cincuenta y cinco pulgadas rebajado a doscientos noventa y nueve euros. Había diez. Se volatilizaron por internet un minuto después de medianoche."
+        },
+        {
+          "s": 0,
+          "text": "La ironía es de manual: uno de esos diez lo compró mi nieto Dani para regalármelo, y se quedó dormido antes de decírmelo. He pasado casi cuatro horas a dos grados para conseguir algo que ya era mío. Y, sin embargo, no lo considero tiempo perdido. La cola es una liturgia: uno no viene a comulgar con las ofertas, sino con la gente de siempre, que cada año es un poco menos y un poco más vieja."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué recurso argumentativo emplea Anselmo al principio?",
+          "options": [
+            "Admitir sin matices que su hábito es ridículo",
+            "Citar datos sobre el comercio",
+            "Devolver la acusación de absurdo"
+          ],
+          "answer": 2,
+          "infer": true
+        },
+        {
+          "q": "¿Qué revela el detalle de los «vasos de más»?",
+          "options": [
+            "Que espera a su familia en la cola cada año",
+            "Su disposición a compartir",
+            "Que olvida cuántas personas vienen siempre"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué entiende Anselmo por «ironía de manual»?",
+          "options": [
+            "Una situación paradójica de libro, casi perfecta",
+            "Una broma que leyó en un libro de texto",
+            "Una norma de la tienda que nadie cumple"
+          ],
+          "answer": 0,
+          "infer": true
+        },
+        {
+          "q": "¿Qué matiz melancólico introduce la frase final?",
+          "options": [
+            "Que la comunidad de la cola envejece y mengua",
+            "Que las ofertas son peores que hace décadas",
+            "Que la tienda podría cerrar muy pronto sus puertas para siempre"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿En qué medida los rituales colectivos sustituyen hoy a las antiguas formas de comunidad?",
+          "model": "En parte sí: dan pertenencia a quienes han perdido otros espacios de encuentro."
+        },
+        {
+          "q": "¿Qué tiene de valioso la presencia física frente a la eficacia digital?",
+          "model": "La presencia crea vínculos imprevistos; lo digital solo resuelve trámites."
+        },
+        {
+          "q": "¿Qué costumbre heredada de alguien ausente mantienes como homenaje?",
+          "model": "Preparo el café como lo hacía mi abuelo, en cazo y con una pizca de canela."
+        }
+      ],
+      "gaps": "La cola es una [liturgia]: uno no viene a [comulgar] con las ofertas, sino con la gente de [siempre], que cada año es un poco [menos]",
+      "glossary": [
+        {
+          "word": "testigos",
+          "meaning": "personas que ven algo"
+        },
+        {
+          "word": "se volatilizaron",
+          "meaning": "de volatilizarse: desaparecer"
+        },
+        {
+          "word": "de manual",
+          "meaning": "típico, perfecto ejemplo"
+        },
+        {
+          "word": "comulgar",
+          "meaning": "compartir ideas o sentimientos; en la misa, recibir la comunión"
+        }
+      ]
+    },
+    {
+      "id": "puertas",
+      "title": "Elogio del olvido oportuno",
+      "place": "Las puertas de latón",
+      "context": "El vigilante de la entrada responde, en una charla para jubilados sobre el paso de los años, a la pregunta de un asistente.",
+      "speakers": [
+        {
+          "name": "Ramiro",
+          "country": "México",
+          "voice": "es-MX-JorgeNeural"
+        },
+        {
+          "name": "Lucía",
+          "country": "Argentina",
+          "voice": "es-AR-ElenaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Me pregunta usted si no me duele haber perdido el récord. Le seré franco: durante el último mes, desde que el periódico me bautizó como el hombre que se sabe a todos, la memoria dejó de ser un don para convertirse en una condena. Cada cliente que cruzaba la puerta era un examinador. Cada saludo, una prueba de la que dependía mi reputación."
+        },
+        {
+          "s": 0,
+          "text": "Esta mañana llegó una señora desde Rosario con los brazos abiertos, y mi archivo, sencillamente, se fue de vacaciones. Ni un nombre, ni una fecha, nada. Con medio vestíbulo pendiente de mí, se me ocurrió pedirle una pista, como en los concursos de la tele. «Colegio, 1981, una carta de amor con faltas de ortografía.» No hizo falta más: era Lucía Arce, mi primera novia, a quien no veía desde que su familia emigró en 1982."
+        },
+        {
+          "s": 0,
+          "text": "Y aquí viene lo que quería decirle: el fallo me ha devuelto la libertad. Ya no tengo que ser infalible; puedo volver a ser un vigilante que saluda. Además, si hubiera acertado a la primera, nos habríamos dado dos besos y adiós. Fue el olvido el que nos obligó a detenernos, a jugar, a mirarnos. A veces la memoria perfecta es la que menos recuerda lo importante."
+        },
+        {
+          "s": 1,
+          "text": "Y para que conste en el acta: la carta tenía faltas, sí, pero me la sé de memoria todavía. Él no. Así que, en esta pareja, la memoria la pongo yo."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué contraste establece Ramiro entre «don» y «condena»?",
+          "options": [
+            "Su talento se volvió una carga",
+            "Que la tienda le castigó por un error grave",
+            "Que perdió su empleo por culpa del periódico"
+          ],
+          "answer": 0,
+          "infer": true
+        },
+        {
+          "q": "¿Qué expresa la imagen del archivo que «se fue de vacaciones»?",
+          "options": [
+            "Que había pedido unos días libres",
+            "Un bloqueo repentino de la memoria contado con humor",
+            "Que le habían robado los documentos"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Por qué valora positivamente el olvido?",
+          "options": [
+            "Porque así nadie volverá a ponerle a prueba en la puerta",
+            "Porque provocó un encuentro más pausado",
+            "Porque le ahorró un mal rato"
+          ],
+          "answer": 1,
+          "infer": true
+        },
+        {
+          "q": "¿Qué paradoja formula en la última frase?",
+          "options": [
+            "Que la memoria mejora con la edad y la práctica",
+            "Que recordarlo todo no basta",
+            "Que olvidar es siempre preferible a recordar"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Cuándo una virtud reconocida públicamente se convierte en una presión insoportable?",
+          "model": "Cuando la identidad entera pasa a depender de no fallar nunca."
+        },
+        {
+          "q": "¿Qué encuentros de tu vida nacieron de un error o de un olvido?",
+          "model": "Conocí a una amiga íntima porque las dos nos equivocamos de aula el primer día."
+        },
+        {
+          "q": "¿Hasta qué punto la memoria selectiva protege lo que de verdad importa?",
+          "model": "Filtra lo accesorio y nos deja lo que nos ha transformado."
+        }
+      ],
+      "gaps": "Fue el [olvido] el que nos obligó a [detenernos], a jugar, a [mirarnos]. A veces la memoria [perfecta] es la que menos recuerda lo importante.",
+      "glossary": [
+        {
+          "word": "me bautizó",
+          "meaning": "de bautizar: poner un nombre o apodo"
+        },
+        {
+          "word": "condena",
+          "meaning": "castigo"
+        },
+        {
+          "word": "vestíbulo",
+          "meaning": "espacio de entrada de un edificio"
+        },
+        {
+          "word": "infalible",
+          "meaning": "que no se equivoca"
+        }
+      ]
+    },
+    {
+      "id": "cafe",
+      "title": "Una receta contra el olvido",
+      "place": "El Café Mirador, en la azotea",
+      "context": "Una octogenaria explica, en un taller intergeneracional de cocina, por qué una receta puede ser un acto de resistencia.",
+      "speakers": [
+        {
+          "name": "Engracia",
+          "country": "Colombia",
+          "voice": "es-CO-SalomeNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Me llamo Engracia Molina y fui camarera del Café Mirador, en la azotea de Ferrer, de 1958 a 1966. Allí, un siete de enero de 1960, un muchacho torpe llamado Julián me volcó una taza de chocolate sobre el uniforme recién planchado. Tardó un mes de disculpas diarias en conseguir que le sonriera, y cinco meses en convencerme de que me casara con él."
+        },
+        {
+          "s": 0,
+          "text": "Julián murió en 2020. Desde entonces subo cada primer día de rebajas, me siento en la mesa siete y pido chocolate con churros frente a la catedral. Es mi manera de conversar con él. Este año, el camarero, un chico encantador, me explicó compungido que la empresa que gestiona ahora el café había desterrado los churros por dar «una imagen anticuada»."
+        },
+        {
+          "s": 0,
+          "text": "Les confieso que me dio la risa. ¡Anticuada! Como si la ternura caducara. Así que me remangué, bajé a la cocina y les enseñé la receta que aprendió mi madre de la suya: harina, agua hirviendo, una pizca de sal y paciencia. Lo que quiero decirles es esto: una receta no es solo una fórmula. Es una cadena de manos. Cuando una empresa borra un plato de la carta, borra también una parte de la memoria de quienes lo comieron."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué revela la diferencia entre «un mes» y «cinco meses» en el relato?",
+          "options": [
+            "Que la conquista fue lenta, gradual y muy paciente",
+            "Que Julián estuvo de viaje medio año",
+            "Que la boda se retrasó por el trabajo"
+          ],
+          "answer": 0,
+          "infer": true
+        },
+        {
+          "q": "¿Con qué fin sube Engracia cada año a la mesa siete?",
+          "options": [
+            "Para dialogar simbólicamente con su marido",
+            "Para comprobar si el café ha cambiado de dueño otra vez",
+            "Para ver a antiguas compañeras"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué ironía contiene la frase «como si la ternura caducara»?",
+          "options": [
+            "Critica los productos con fecha de caducidad",
+            "Ridiculiza el criterio comercial",
+            "Se burla de su propia edad, ya muy avanzada"
+          ],
+          "answer": 1,
+          "infer": true
+        },
+        {
+          "q": "¿Qué significa para Engracia que una receta sea «una cadena de manos»?",
+          "options": [
+            "Que se transmite de una generación a la siguiente",
+            "Que necesita muchas personas para hacerse",
+            "Que cada cocinero la cambia a su gusto"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué perdemos culturalmente cuando los negocios eliminan lo tradicional por razones de imagen?",
+          "model": "Perdemos referencias compartidas y una forma de memoria colectiva que no se recupera."
+        },
+        {
+          "q": "¿Qué receta de tu familia te parece un patrimonio que habría que proteger?",
+          "model": "El arroz de mi abuela, que nadie ha sabido nunca escribir con exactitud."
+        },
+        {
+          "q": "¿De qué maneras se puede mantener un diálogo con quien ya no está?",
+          "model": "Con rituales, con objetos y repitiendo sus gestos en los lugares que compartimos."
+        }
+      ],
+      "gaps": "Lo que quiero decirles es esto: una [receta] no es solo una [fórmula]. Es una [cadena] de [manos].",
+      "glossary": [
+        {
+          "word": "volcó",
+          "meaning": "de volcar: derramar algo al inclinarlo"
+        },
+        {
+          "word": "compungido",
+          "meaning": "triste y arrepentido"
+        },
+        {
+          "word": "desterrado",
+          "meaning": "de desterrar: expulsar, eliminar"
+        },
+        {
+          "word": "me remangué",
+          "meaning": "de remangarse: subirse las mangas para trabajar"
+        }
+      ]
+    },
+    {
+      "id": "zapatos",
+      "title": "Charol para el gran día",
+      "place": "La zapatería",
+      "context": "Un hombre de setenta y nueve años habla en el banquete de su próxima boda, ensayado ya de antemano, sobre unos zapatos muy especiales.",
+      "speakers": [
+        {
+          "name": "Fermín",
+          "country": "Paraguay",
+          "voice": "es-PY-MarioNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Queridos amigos: Rosa me ha prohibido llorar, así que voy a hablar de zapatos, que es un tema neutral. Estos que llevo son de charol, número cuarenta y uno, comprados en Almacenes Ferrer en 1987. Los adquirí para una ocasión que, por motivos que no vienen al caso, nunca llegó. Durante casi cuarenta años esperaron en el armario, envueltos en papel de seda, como una promesa que nadie se atrevía a romper ni a cumplir."
+        },
+        {
+          "s": 0,
+          "text": "Cuando por fin hubo ocasión, comprobé con espanto que mis pies habían crecido. Nadie te advierte de que, con la edad, el cuerpo se expande por donde menos lo esperas. Fui a la tienda a cambiarlos por un cuarenta y dos. No tenía ticket y el plazo de devolución había vencido hacía treinta y nueve años. La jefa de planta, que es una santa, estaba dispuesta a saltarse la norma."
+        },
+        {
+          "s": 0,
+          "text": "Y allí, con la caja amarilla en las rodillas, me di cuenta de que, si los cambiaba, estaría diciendo que aquellos años de espera no habían servido para nada. Así que un zapatero de la calle Mayor los ensanchó con paciencia, como quien convence a un viejo de que se ponga cómodo. Hoy, por fin, pisan la calle. Rosa, gracias por ser la ocasión."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué estrategia retórica usa Fermín al decir que hablará de zapatos?",
+          "options": [
+            "Desviarse hacia lo trivial para contener la emoción",
+            "Evitar hablar de la novia por pura timidez",
+            "Promocionar una zapatería entre todos los invitados de la boda"
+          ],
+          "answer": 0,
+          "infer": true
+        },
+        {
+          "q": "¿Qué sugiere la comparación con «una promesa que nadie se atrevía a romper ni a cumplir»?",
+          "options": [
+            "Un contrato que firmó con la tienda en el año 1987",
+            "Un compromiso que Rosa le obligó a cumplir de inmediato",
+            "Una esperanza suspendida en el tiempo"
+          ],
+          "answer": 2,
+          "infer": true
+        },
+        {
+          "q": "¿Por qué decide no cambiar los zapatos?",
+          "options": [
+            "Porque la tienda se negó a hacer una excepción",
+            "Para no negar el sentido de una espera tan larga y paciente",
+            "Porque no quedaba ningún cuarenta y dos"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué idea encierra el agradecimiento final a Rosa?",
+          "options": [
+            "Que ella dio sentido a lo que estaba aplazado",
+            "Que ella le regaló los zapatos de charol que lleva hoy",
+            "Que ella eligió el banquete"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué dice de nosotros la costumbre de reservar lo mejor para ocasiones especiales?",
+          "model": "Que posponemos el disfrute por miedo a gastar lo valioso, y a veces la ocasión nunca llega."
+        },
+        {
+          "q": "¿Por qué el humor sirve para decir cosas profundas en público?",
+          "model": "Porque desarma al público y protege a quien habla de la emoción excesiva."
+        },
+        {
+          "q": "¿Qué objeto de tu vida ha esperado demasiado tiempo para ser usado?",
+          "model": "Una pluma estilográfica que me regalaron y que nunca me atreví a estrenar."
+        }
+      ],
+      "gaps": "Así que un [zapatero] de la calle Mayor los ensanchó con [paciencia], como quien convence a un [viejo] de que se ponga [cómodo].",
+      "glossary": [
+        {
+          "word": "no vienen al caso",
+          "meaning": "no son relevantes ahora"
+        },
+        {
+          "word": "papel de seda",
+          "meaning": "papel muy fino y suave"
+        },
+        {
+          "word": "con espanto",
+          "meaning": "con miedo o sorpresa desagradable"
+        },
+        {
+          "word": "pisan la calle",
+          "meaning": "se usan fuera de casa"
+        }
+      ]
+    },
+    {
+      "id": "bolsos",
+      "title": "La economía secreta de la calle del Olmo",
+      "place": "La sección de bolsos",
+      "context": "Una mujer de cincuenta y ocho años escribe una carta a su hija y la lee en voz alta antes de enviarla.",
+      "speakers": [
+        {
+          "name": "Maite",
+          "country": "España",
+          "voice": "es-ES-XimenaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Querida Irene: esta mañana me llamaste cuatro veces, alarmada porque una amiga tuya me vio en Ferrer cargando catorce bolsas. Te dijo que estaba despilfarrando los ahorros, y tú, con razón, te preocupaste. Te debo una explicación, y prefiero dártela por escrito, porque por teléfono se me quiebra la voz."
+        },
+        {
+          "s": 0,
+          "text": "Desde hace seis años, cada siete de enero, hago las rebajas de nueve vecinos mayores del número doce de la calle del Olmo. Me entregan una lista minuciosa y un sobre con el dinero contado hasta el último céntimo. Doña Carmen quiere sus medias de siempre; Don Paco, calcetines de lana gorda del cuarenta y cinco, que se niega a sustituir por ningún otro modelo. Ninguno de ellos soporta ya la marabunta de este día."
+        },
+        {
+          "s": 0,
+          "text": "Si nunca te lo conté fue porque me pidieron discreción. Para ellos, reconocer que necesitan ayuda es como firmar una rendición. Y yo entiendo bien ese orgullo, porque lo he heredado de tu abuela, que prefería pasar frío antes que pedir una manta. Ahora que lo sabes, te propongo algo: el año que viene, acompáñame. Te prometo que no hay mejor manera de conocer a tus vecinos que discutir con ellos el color de un gorro."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Por qué elige Maite escribir en lugar de hablar?",
+          "options": [
+            "Porque su hija nunca le contesta al teléfono",
+            "Porque la emoción le quiebra la voz",
+            "Porque quiere dejar constancia escrita del dinero"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué revela el detalle del «dinero contado hasta el último céntimo»?",
+          "options": [
+            "La desconfianza de los vecinos hacia Maite",
+            "Que los vecinos tienen muy pocos ahorros",
+            "La meticulosidad y la autonomía de los vecinos mayores"
+          ],
+          "answer": 2,
+          "infer": true
+        },
+        {
+          "q": "¿Qué metáfora usa para explicar el orgullo de los vecinos?",
+          "options": [
+            "La de perder una batalla en la calle del Olmo",
+            "La de cerrar una puerta",
+            "La de firmar una rendición"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué tono tiene la frase final sobre el color de un gorro?",
+          "options": [
+            "Resignado, triste y algo amargo",
+            "Severo, casi de reproche hacia su hija",
+            "Afectuoso y humorístico"
+          ],
+          "answer": 2,
+          "infer": true
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué tensiones aparecen entre el deseo de ayudar y el respeto a la autonomía de los mayores?",
+          "model": "Ayudar sin pedir permiso puede humillar; hay que acompañar sin imponer."
+        },
+        {
+          "q": "¿Por qué ciertas conversaciones difíciles funcionan mejor por escrito?",
+          "model": "Porque permiten ordenar las ideas sin que la emoción nos interrumpa."
+        },
+        {
+          "q": "¿Qué rasgo de carácter has heredado de tu familia aunque intentes evitarlo?",
+          "model": "La terquedad de mi padre, que aparece justo cuando menos me conviene."
+        }
+      ],
+      "gaps": "Para ellos, reconocer que necesitan [ayuda] es como firmar una [rendición]. Y yo entiendo bien ese [orgullo], porque lo he [heredado] de tu abuela",
+      "glossary": [
+        {
+          "word": "despilfarrando",
+          "meaning": "de despilfarrar: gastar sin medida"
+        },
+        {
+          "word": "se me quiebra la voz",
+          "meaning": "la voz falla por la emoción"
+        },
+        {
+          "word": "minuciosa",
+          "meaning": "muy detallada"
+        },
+        {
+          "word": "rendición",
+          "meaning": "acto de rendirse, de aceptar la derrota"
+        }
+      ]
+    },
+    {
+      "id": "abrigo",
+      "title": "Arqueología de un rencor",
+      "place": "Moda mujer, primera planta",
+      "context": "Dos mujeres de cincuenta y un años reconstruyen, en un café, el origen de su larga enemistad.",
+      "speakers": [
+        {
+          "name": "Paloma",
+          "country": "Chile",
+          "voice": "es-CL-CatalinaNeural"
+        },
+        {
+          "name": "Marisa",
+          "country": "México",
+          "voice": "es-MX-DaliaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Lo grotesco, Marisa, es que nos hemos reconocido por los insultos. Yo te solté lo de la treinta y seis y tú me preguntaste cómo sabía tu talla. Treinta y cinco años de silencio y nos reencontramos tirando de las mangas de un abrigo como dos crías en el patio. Y encima, en plena sección de moda."
+        },
+        {
+          "s": 1,
+          "text": "Y por la cicatriz de tu ceja, no lo olvides. La caída de la bici en octavo. Pero vamos al grano: ¿por qué demonios querías tú ese abrigo, si no te iba a cerrar ni por asomo?"
+        },
+        {
+          "s": 0,
+          "text": "Porque era verde. Como el que me prestaste en 1992 para aquella fiesta y que nunca te devolví. Se me perdió, lo busqué semanas, y cuanto más tiempo pasaba, más imposible me parecía confesarlo. El silencio fue creciendo como una bola de nieve hasta que se convirtió en distancia."
+        },
+        {
+          "s": 1,
+          "text": "Y yo, mientras tanto, construyendo una versión de los hechos en la que tú eras una ladrona desagradecida. Fíjate lo que puede hacer la imaginación con un hueco de información. Mira, propongo una cosa: el abrigo se queda en la percha, que no nos favorece a ninguna, y tú me cuentas qué ha sido de tu vida. Empezando por 1992."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué califica Paloma de «grotesco»?",
+          "options": [
+            "Que se reconocieran a través de una disputa absurda",
+            "Que el abrigo verde costara tan poco",
+            "Que Marisa hubiera cambiado tanto"
+          ],
+          "answer": 0,
+          "infer": true
+        },
+        {
+          "q": "¿Qué registro introduce Marisa con «¿por qué demonios…?»?",
+          "options": [
+            "Un registro solemne, casi religioso, impropio de la escena",
+            "Un registro coloquial y enfático",
+            "Uno técnico y distante"
+          ],
+          "answer": 1,
+          "infer": true
+        },
+        {
+          "q": "¿Cómo explica Paloma la evolución de su silencio?",
+          "options": [
+            "Como una decisión tomada de forma consciente",
+            "Como el resultado de una mudanza repentina",
+            "Como una bola de nieve"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué reflexión hace Marisa sobre la imaginación?",
+          "options": [
+            "Que siempre acaba descubriendo la verdad",
+            "Que le ayudó a olvidar a su amiga",
+            "Que rellena los vacíos de información con relatos injustos"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Por qué el silencio sobre una falta pequeña puede acabar siendo más dañino que la falta misma?",
+          "model": "Porque el otro rellena el vacío con suposiciones, y el silencio se interpreta como desprecio."
+        },
+        {
+          "q": "¿Qué papel juega la imaginación en la construcción de los rencores?",
+          "model": "Un papel decisivo: convierte hechos ambiguos en relatos de culpa."
+        },
+        {
+          "q": "¿Qué te haría falta para dar el primer paso con alguien de quien te distanciaste?",
+          "model": "Me haría falta aceptar que quizá yo también tuve parte de culpa."
+        }
+      ],
+      "gaps": "El silencio fue creciendo como una [bola] de [nieve] hasta que se convirtió en [distancia]. Y yo, mientras tanto, [construyendo] una versión de los hechos",
+      "glossary": [
+        {
+          "word": "grotesco",
+          "meaning": "ridículo y extravagante"
+        },
+        {
+          "word": "vamos al grano",
+          "meaning": "hablemos de lo importante"
+        },
+        {
+          "word": "ni por asomo",
+          "meaning": "de ninguna manera"
+        },
+        {
+          "word": "hueco",
+          "meaning": "espacio vacío"
+        }
+      ]
+    },
+    {
+      "id": "probador",
+      "title": "El espejo y la talla del orgullo",
+      "place": "Los probadores",
+      "context": "Un hombre en paro desde hace dos años cuenta, en un grupo de apoyo para desempleados, cómo fue la víspera de su entrevista.",
+      "speakers": [
+        {
+          "name": "Jacinto",
+          "country": "Chile",
+          "voice": "es-CL-LorenzoNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "La víspera de mi entrevista pasé veinte minutos encerrado en el probador ocho de Almacenes Ferrer con una cremallera atascada a medio camino. Parece una anécdota cómica, y lo es, pero en aquel momento me pareció el resumen perfecto de los dos últimos años: atrapado, a medio camino, sin poder avanzar ni retroceder. Y fuera, la cola de los probadores crecía sin piedad."
+        },
+        {
+          "s": 0,
+          "text": "Me había empeñado en probarme una cuarenta y ocho, mi talla de siempre, cuando ya llevaba encima nueve kilos de ansiedad. No era una cuestión de tela: era una cuestión de identidad. Ponerme la cincuenta y dos equivalía a aceptar que el Jacinto que trabajaba veinte años en la fábrica de muebles ya no existía."
+        },
+        {
+          "s": 0,
+          "text": "Me rescató una dependienta veterana, Pilar, que se jubilaba ese mismo día. Desatascó la cremallera con la punta de un lápiz y, ya sin la obligación de ser diplomática, me dijo tres cosas que no olvidaré: que el traje se adapta a la persona y no al revés; que no pidiera perdón por el paro, sino que hablara de lo que había tenido tiempo de pensar; y que el gris me apagaba la cara. Al día siguiente fui con la cincuenta y dos y una corbata azul. Me contrataron."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Por qué considera el atasco de la cremallera un resumen de su situación?",
+          "options": [
+            "Porque llevaba dos años sin comprarse ropa nueva",
+            "Por la sensación compartida de bloqueo",
+            "Porque el probador era estrecho"
+          ],
+          "answer": 1,
+          "infer": true
+        },
+        {
+          "q": "¿Qué representaba para él la talla cuarenta y ocho?",
+          "options": [
+            "El tamaño ideal recomendado por su médico",
+            "Su identidad anterior, la de la fábrica",
+            "La talla que exigían en la empresa nueva"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué permite a Pilar hablar con total franqueza?",
+          "options": [
+            "Que conoce a Jacinto desde la infancia",
+            "Que se jubila ese mismo día y ya no debe ser diplomática",
+            "Que es la jefa de la sección de hombre"
+          ],
+          "answer": 1,
+          "infer": true
+        },
+        {
+          "q": "¿Cuál fue el desenlace de la entrevista?",
+          "options": [
+            "Le pidieron una segunda entrevista más adelante",
+            "Le dijeron que no",
+            "Le dieron el puesto de trabajo"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Hasta qué punto nos aferramos a símbolos de una etapa que ya terminó?",
+          "model": "Mucho más de lo que creemos: una talla o un cargo pueden convertirse en identidad."
+        },
+        {
+          "q": "¿Qué tipo de franqueza solo es posible cuando ya no hay nada que perder?",
+          "model": "La de quien se despide, que puede decir verdades sin temor a las consecuencias."
+        },
+        {
+          "q": "¿Cómo reformularías una etapa de desempleo para que no pareciera un fracaso?",
+          "model": "Como un tiempo de reflexión que me permitió elegir con más criterio."
+        }
+      ],
+      "gaps": "No era una cuestión de [tela]: era una cuestión de [identidad]. Ponerme la cincuenta y dos [equivalía] a [aceptar]",
+      "glossary": [
+        {
+          "word": "víspera",
+          "meaning": "el día anterior"
+        },
+        {
+          "word": "me había empeñado",
+          "meaning": "de empeñarse: insistir con obstinación"
+        },
+        {
+          "word": "desatascó",
+          "meaning": "de desatascar: liberar algo que estaba atascado"
+        },
+        {
+          "word": "diplomática",
+          "meaning": "que habla con tacto para no ofender"
+        }
+      ]
+    },
+    {
+      "id": "caja",
+      "title": "Epitafio para una caja registradora",
+      "place": "Las cajas de moda hombre",
+      "context": "Una dependienta que se jubila tras cuarenta y seis años interviene en un debate radiofónico sobre la automatización del comercio.",
+      "speakers": [
+        {
+          "name": "Pilar",
+          "country": "Costa Rica",
+          "voice": "es-CR-MariaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Permítanme que discrepe un poco del tono apocalíptico del debate. No vengo a llorar por las máquinas. Llevo cuarenta y seis años en Almacenes Ferrer, entré con diecinueve, y he visto llegar la caja registradora eléctrica, el datáfono y el código de barras. Todos iban a acabar con nosotras, y aquí seguíamos. Cada novedad llegaba anunciada como el final de nuestro oficio, y cada una acabó, simplemente, cambiándolo."
+        },
+        {
+          "s": 0,
+          "text": "Lo que sí me parece digno de reflexión es lo siguiente. El día de mi jubilación estrenaron tres cajas de autocobro que hablan con mi voz. En diciembre me pidieron que grabara unas frases y accedí sin preguntar. Ese es el verdadero problema: no la máquina, sino nuestra costumbre de ceder lo que somos sin averiguar para qué lo van a usar."
+        },
+        {
+          "s": 0,
+          "text": "La máquina dice «gracias por su compra» con mi timbre, pero no sabe doblar una camisa en siete movimientos ni advertirle con delicadeza a un cliente que el amarillo le da aspecto de convaleciente. Esas cosas no se graban: se transmiten. Por eso, mi último día lo dediqué a enseñar a los jóvenes a desbloquear el aparato y, de paso, a doblar a la Ferrer. Que mi voz se quede, de acuerdo. Pero que se quede acompañada."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué postura adopta Pilar frente al debate?",
+          "options": [
+            "Matiza el pesimismo general",
+            "Comparte por completo el alarmismo del resto",
+            "Defiende que se prohíban las cajas automáticas"
+          ],
+          "answer": 0,
+          "infer": true
+        },
+        {
+          "q": "¿Qué función cumple la enumeración de avances técnicos?",
+          "options": [
+            "Presumir de sus conocimientos técnicos",
+            "Criticar la lentitud de la empresa",
+            "Relativizar la amenaza actual con ejemplos del pasado"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cuál es, según ella, «el verdadero problema»?",
+          "options": [
+            "Ceder lo propio sin preguntar para qué se usará",
+            "La pérdida de empleo que sufrirán los jóvenes del sector comercial",
+            "El coste de las máquinas"
+          ],
+          "answer": 0,
+          "infer": true
+        },
+        {
+          "q": "¿Qué distinción establece entre «grabar» y «transmitir»?",
+          "options": [
+            "Lo grabado dura mucho más que lo transmitido",
+            "El oficio se enseña en persona",
+            "Grabar es legal y transmitir, en cambio, no lo es"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué parte de nosotros cedemos a la tecnología sin preguntar para qué se usará?",
+          "model": "Datos, voz, imagen: lo entregamos por comodidad sin pensar en las consecuencias."
+        },
+        {
+          "q": "¿Qué saberes de tu entorno solo pueden transmitirse en persona?",
+          "model": "La forma de tratar a un paciente asustado, que ningún manual explica."
+        },
+        {
+          "q": "¿Es más sensato temer a la automatización o aprender a convivir con ella?",
+          "model": "Convivir con ella, pero defendiendo lo que solo las personas saben hacer."
+        }
+      ],
+      "gaps": "Esas cosas no se [graban]: se [transmiten]. Por eso, mi último día lo dediqué a [enseñar] a los jóvenes a [desbloquear] el aparato",
+      "glossary": [
+        {
+          "word": "discrepe",
+          "meaning": "de discrepar: no estar de acuerdo"
+        },
+        {
+          "word": "apocalíptico",
+          "meaning": "que anuncia una catástrofe"
+        },
+        {
+          "word": "timbre",
+          "meaning": "cualidad propia de una voz"
+        },
+        {
+          "word": "convaleciente",
+          "meaning": "que se recupera de una enfermedad"
+        }
+      ]
+    },
+    {
+      "id": "jersey",
+      "title": "La deuda de un adolescente",
+      "place": "Devoluciones, planta baja",
+      "context": "Una enfermera del turno de noche lee en voz alta, para un programa de radio sobre familias, la carta que le dejó su hijo de dieciséis años.",
+      "speakers": [
+        {
+          "name": "Hugo",
+          "country": "Perú",
+          "voice": "es-PE-AlexNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Mamá: te escribo porque si te lo digo a la cara me voy a poner a balbucear como un idiota. Ayer, cuando abriste los regalos de los tíos, yo no tenía nada para ti. Ni un euro. Me quedé mirando el suelo como si allí estuviera escrita alguna excusa, y tú, encima, me diste el jersey del reno. Ese, sí, el de la nariz que se enciende. Juro que intenté que no se me notara la vergüenza."
+        },
+        {
+          "s": 0,
+          "text": "Esta mañana fui a Ferrer a devolverlo. Mi plan era brillante: recuperar los cuarenta y cinco euros y comprarte algo. Pero con tique regalo solo dan un vale, y casi me da un ataque delante de toda la cola. Entonces una dependienta, Pilar, que se jubilaba hoy, me preguntó qué necesitabas tú. Y me acordé de que siempre dices que en el hospital, de madrugada, se te congelan las manos."
+        },
+        {
+          "s": 0,
+          "text": "Así que te dejo encima de la mesa una bufanda azul y unos guantes sin agujeros. Y esta carta, que según Pilar es lo único que no se puede comprar. El reno, por cierto, me lo he quedado. Lo llevo puesto. Es horrible, pero lo elegiste tú, y eso lo cambia todo. Te quiere, Hugo. Posdata: hay churros en el horno."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Por qué elige Hugo escribir una carta?",
+          "options": [
+            "Porque su madre no estará en casa",
+            "Porque es un ejercicio del instituto",
+            "Para no quedarse sin palabras delante de su madre"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué ironía hay en «mi plan era brillante»?",
+          "options": [
+            "Anticipa con humor que el plan fracasó",
+            "Muestra que se considera alguien muy inteligente y astuto",
+            "Indica que alguien le ayudó"
+          ],
+          "answer": 0,
+          "infer": true
+        },
+        {
+          "q": "¿Qué le hizo cambiar de estrategia?",
+          "options": [
+            "Que la tienda solo le ofreciera un vale de compra",
+            "Una llamada inesperada de sus tíos desde el pueblo",
+            "Una pregunta de la dependienta"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué revela la decisión de quedarse el jersey?",
+          "options": [
+            "Que no consiguió devolverlo de ninguna manera",
+            "Que ha cambiado de gustos en un día",
+            "Que valora el gesto de quien lo eligió más que el objeto"
+          ],
+          "answer": 2,
+          "infer": true
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Por qué la incapacidad de corresponder a un regalo genera tanto malestar?",
+          "model": "Porque rompe la reciprocidad que sostiene muchas relaciones y nos hace sentir en deuda."
+        },
+        {
+          "q": "¿Qué valor tiene hoy una carta escrita a mano frente a un mensaje instantáneo?",
+          "model": "Exige tiempo y esfuerzo, y precisamente eso la convierte en un regalo."
+        },
+        {
+          "q": "¿Qué objeto feo conservas porque alguien lo eligió pensando en ti?",
+          "model": "Una taza con una frase cursi que me regaló mi hermana pequeña."
+        }
+      ],
+      "gaps": "Es horrible, pero lo [elegiste] tú, y eso lo [cambia] todo. Te [quiere], Hugo. Posdata: hay [churros] en el horno.",
+      "glossary": [
+        {
+          "word": "balbucear",
+          "meaning": "hablar con dificultad, entrecortadamente"
+        },
+        {
+          "word": "me da un ataque",
+          "meaning": "me pongo muy nervioso"
+        },
+        {
+          "word": "se te congelan",
+          "meaning": "de congelarse: quedarse muy frío"
+        },
+        {
+          "word": "posdata",
+          "meaning": "lo que se añade al final de una carta"
+        }
+      ]
+    },
+    {
+      "id": "reyes",
+      "title": "Balance de una noche de Reyes",
+      "place": "Atención al cliente",
+      "context": "Un hombre de cincuenta y dos años, que lleva toda la vida entre facturas, presenta su primera exposición de pintura en el centro cultural del barrio.",
+      "speakers": [
+        {
+          "name": "Gonzalo",
+          "country": "Colombia",
+          "voice": "es-CO-GonzaloNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Buenas tardes. No sé muy bien cómo se inaugura una exposición, así que lo haré como mejor sé: con un balance. Activo: tres cuadros pintados en una sola noche, la de Reyes, entre las once y las cuatro de la madrugada. Pasivo: una caja de óleos y un caballete que estuve a punto de devolver al día siguiente, porque a mis cincuenta y dos años un contable no se permite caprichos."
+        },
+        {
+          "s": 0,
+          "text": "Fui a Almacenes Ferrer con el ticket en la mano y la decisión tomada. Pero la persona del mostrador se fijó en mis uñas, manchadas de azul cobalto, y me preguntó si de verdad quería devolverlos. Le enseñé las fotos en el móvil. La cola se acercó, alguien aplaudió y una señora quiso saber cuánto pedía por el cuadro de la farola. Por primera vez en mi vida, no supe poner precio a algo."
+        },
+        {
+          "s": 0,
+          "text": "Ese cuadro es el que tienen delante: la vista desde la ventana de mi cocina, con la luz naranja sobre el fregadero. Ana, mi mujer, que me regaló los óleos, dice que me conoce desde hace veinticinco años y que siempre supo que tenía esto dentro. Yo no lo sabía. Así que el resultado del ejercicio es claro: beneficios incalculables. Y, por una vez, me alegro de no poder cuadrar las cuentas."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué recurso estructura el discurso de Gonzalo?",
+          "options": [
+            "El lenguaje contable aplicado al arte",
+            "Una cronología detallada de su vida profesional",
+            "Agradecer a sus clientes"
+          ],
+          "answer": 0,
+          "infer": true
+        },
+        {
+          "q": "¿Qué consideraba Gonzalo inicialmente el «pasivo»?",
+          "options": [
+            "El tiempo que había perdido pintando de madrugada",
+            "El regalo que pensaba devolver",
+            "Las deudas que había acumulado la familia"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué supone para él «no saber poner precio a algo»?",
+          "options": [
+            "Una ruptura con su manera habitual de pensar y de medir",
+            "Una prueba de que el cuadro no vale nada",
+            "Un error grave en su trabajo diario"
+          ],
+          "answer": 0,
+          "infer": true
+        },
+        {
+          "q": "¿Qué juego de palabras contiene «no poder cuadrar las cuentas»?",
+          "options": [
+            "Alude a la vez a la contabilidad y a los cuadros",
+            "Se refiere a una deuda que no puede pagar a tiempo al banco",
+            "Critica el precio de los óleos"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Por qué nos resistimos a dedicar tiempo a actividades que no producen un beneficio medible?",
+          "model": "Porque hemos aprendido a valorar solo lo productivo, y el placer nos parece sospechoso."
+        },
+        {
+          "q": "¿Qué vocación tardía conoces que haya transformado la vida de alguien?",
+          "model": "Una vecina empezó a cantar en un coro a los sesenta y ahora dirige uno."
+        },
+        {
+          "q": "¿Qué te revela un regalo sobre cómo te ve la persona que lo elige?",
+          "model": "Revela qué posibilidades ve en ti que quizá tú no te permites ver."
+        }
+      ],
+      "gaps": "Así que el resultado del [ejercicio] es claro: beneficios [incalculables]. Y, por una vez, me [alegro] de no poder [cuadrar] las cuentas.",
+      "glossary": [
+        {
+          "word": "balance",
+          "meaning": "resumen de lo que se tiene y se debe"
+        },
+        {
+          "word": "activo",
+          "meaning": "lo que posee una empresa"
+        },
+        {
+          "word": "pasivo",
+          "meaning": "lo que debe una empresa"
+        },
+        {
+          "word": "cuadrar las cuentas",
+          "meaning": "conseguir que los números coincidan"
+        }
+      ]
+    },
+    {
+      "id": "sofa",
+      "title": "Mobiliario y compromiso",
+      "place": "Hogar y muebles, segunda planta",
+      "context": "Una mujer de treinta y dos años participa en un pódcast sobre parejas y cuenta cómo recibió una propuesta muy poco convencional.",
+      "speakers": [
+        {
+          "name": "Nerea",
+          "country": "Uruguay",
+          "voice": "es-UY-ValentinaNeural"
+        },
+        {
+          "name": "Andrés",
+          "country": "Uruguay",
+          "voice": "es-UY-MateoNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Todo el mundo imagina estas propuestas con velas, un anillo y un mirador al atardecer. La mía fue en la sección de muebles de unos grandes almacenes, el primer día de rebajas, rodeada de gente que discutía precios. Andrés llevaba veinte minutos midiendo un sofá gris de tres plazas con un metro amarillo, como si la longitud del mueble fuera una cuestión de vida o muerte."
+        },
+        {
+          "s": 0,
+          "text": "Yo lo observaba con una mezcla de ternura y sospecha. Andrés comparte piso con dos amigos para quienes la fregona es una pieza de museo, y en su cuarto solo hay un colchón, una bici y una planta que dejó de luchar hace meses. ¿Para qué quería él un sofá de dos metros cuarenta? Y, sobre todo, ¿por qué no paraba de manosear algo en el bolsillo?"
+        },
+        {
+          "s": 0,
+          "text": "Cuando le pregunté, se le subieron todos los colores y sacó unas llaves. Había firmado el alquiler de un piso en la calle Cervantes, con un salón de cuatro metros, y quería pedirme que fuera a vivir con él. El sofá era una coartada para su pánico. Le dije que sí, con dos condiciones: las cortinas las elijo yo y el sofá lo pagamos a medias, para que ninguno pueda decir jamás «mi sofá». Creo que ese mueble es nuestro primer contrato."
+        },
+        {
+          "s": 1,
+          "text": "Para que quede claro: yo había medido el salón tres veces. El sofá cabía. Lo que no sabía es si cabía yo en tu vida."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué contraste plantea Nerea al principio?",
+          "options": [
+            "Entre dos maneras de pagar en una tienda",
+            "Entre el ideal y la realidad",
+            "Entre los gustos de Andrés y los de sus amigos"
+          ],
+          "answer": 1,
+          "infer": true
+        },
+        {
+          "q": "¿Qué hipérbole usa para describir a los compañeros de piso de Andrés?",
+          "options": [
+            "Que nunca pagan el alquiler a tiempo",
+            "Que para ellos la fregona es una pieza de museo",
+            "Que coleccionan plantas muertas"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué función cumplía el sofá según Nerea?",
+          "options": [
+            "Era un regalo sorpresa para el piso nuevo de la calle Cervantes",
+            "Era una prueba de gusto",
+            "Era una coartada para disimular el miedo"
+          ],
+          "answer": 2,
+          "infer": true
+        },
+        {
+          "q": "¿Por qué califica el mueble de «primer contrato»?",
+          "options": [
+            "Porque fijó sus reglas de convivencia",
+            "Porque firmaron la compra delante de varios testigos",
+            "Porque tuvieron que pedir un préstamo para pagarlo"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué revelan los objetos que compramos en pareja sobre el equilibrio de la relación?",
+          "model": "Revelan cómo se reparten el poder, el dinero y las decisiones cotidianas."
+        },
+        {
+          "q": "¿Por qué recurrimos a coartadas triviales para afrontar decisiones trascendentales?",
+          "model": "Porque lo trivial nos da un refugio si la respuesta es negativa."
+        },
+        {
+          "q": "¿Qué condiciones te parecen innegociables antes de compartir vivienda?",
+          "model": "Repartir las tareas con claridad y respetar los espacios de cada uno."
+        }
+      ],
+      "gaps": "El sofá era una [coartada] para su [pánico]. Le dije que sí, con dos [condiciones]: las [cortinas] las elijo yo",
+      "glossary": [
+        {
+          "word": "de tres plazas",
+          "meaning": "con asientos para tres personas"
+        },
+        {
+          "word": "manosear",
+          "meaning": "tocar algo repetidamente"
+        },
+        {
+          "word": "coartada",
+          "meaning": "excusa para ocultar algo"
+        },
+        {
+          "word": "a medias",
+          "meaning": "la mitad cada uno"
+        }
+      ]
+    },
+    {
+      "id": "haul",
+      "title": "Contra la sonrisa de catálogo",
+      "place": "Electrónica, segunda planta",
+      "context": "Una creadora de contenido de veinticuatro años interviene en unas jornadas universitarias sobre consumo y redes sociales.",
+      "speakers": [
+        {
+          "name": "Vera",
+          "country": "Venezuela",
+          "voice": "es-VE-PaolaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Me han invitado porque hace un mes publiqué un vídeo titulado «Lo que no compré», que, para mi sorpresa, es el más visto de mi canal. Lo grabé en la planta de electrónica de Almacenes Ferrer, delante de una pared de cuarenta televisores, después de que me rechazaran la tarjeta en directo. Tengo trescientos diez mil seguidores. En aquel momento también tenía cuatro mil euros de deuda."
+        },
+        {
+          "s": 0,
+          "text": "El mecanismo era sencillo y perverso: compraba para grabar, devolvía casi todo en cuanto apagaba la cámara y lo poco que me quedaba lo financiaba a plazos. Cada mes el agujero era más hondo y cada mes mi sonrisa de catálogo era un poco más ancha, como si la alegría impostada pudiera tapar los números rojos. Llegó un momento en que ni siquiera disfrutaba de lo que me quedaba; solo pensaba en el siguiente vídeo."
+        },
+        {
+          "s": 0,
+          "text": "Lo que más me impresionó no fueron las visitas, sino los mensajes: miles de personas, muchas de ellas muy jóvenes, contándome que hacían lo mismo, que se sentían obligadas a aparentar una vida que no podían pagar. Ahí me quedó claro que mi sinceridad no era un acto de valentía individual, sino una deuda con ellos. Si mostramos el escaparate, tenemos la obligación de mostrar también la trastienda."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué califica Vera de «sencillo y perverso»?",
+          "options": [
+            "El funcionamiento de las tarjetas",
+            "Su ciclo de comprar, grabar y devolver casi todo",
+            "La forma de pagar en electrónica"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué relación sugiere entre la sonrisa y la deuda?",
+          "options": [
+            "Que sonreía porque por fin había saldado todas sus deudas",
+            "Que le pagaban por sonreír",
+            "Que la alegría fingida crecía con la deuda"
+          ],
+          "answer": 2,
+          "infer": true
+        },
+        {
+          "q": "¿Qué le impresionó más tras publicar el vídeo?",
+          "options": [
+            "Los mensajes de otras personas",
+            "El número de visitas que tuvo en pocas horas",
+            "Las críticas que recibió de otros creadores famosos"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué significa la metáfora del escaparate y la trastienda?",
+          "options": [
+            "Mostrar también lo que hay detrás de la imagen pública",
+            "Vender productos en la tienda y en internet",
+            "Separar la vida personal del trabajo"
+          ],
+          "answer": 0,
+          "infer": true
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué responsabilidad ética tienen quienes influyen en los hábitos de consumo de los jóvenes?",
+          "model": "Deberían mostrar el coste real de lo que promocionan, no solo el brillo."
+        },
+        {
+          "q": "¿Por qué la apariencia de éxito resulta tan contagiosa en las redes?",
+          "model": "Porque comparamos nuestra vida real con la versión editada de los demás."
+        },
+        {
+          "q": "¿Qué parte de tu «trastienda» crees que deberías mostrar más a menudo?",
+          "model": "Mis dudas en el trabajo, que siempre intento esconder."
+        }
+      ],
+      "gaps": "Lo que más me impresionó no fueron las [visitas], sino los [mensajes]: miles de personas, muchas de ellas muy [jóvenes], contándome que hacían lo [mismo]",
+      "glossary": [
+        {
+          "word": "perverso",
+          "meaning": "malo, que hace daño"
+        },
+        {
+          "word": "impostada",
+          "meaning": "falsa, fingida"
+        },
+        {
+          "word": "números rojos",
+          "meaning": "deudas, saldo negativo"
+        },
+        {
+          "word": "trastienda",
+          "meaning": "parte de una tienda que el cliente no ve"
+        }
+      ]
+    },
+    {
+      "id": "juguetes",
+      "title": "Inversión de papeles en la tercera planta",
+      "place": "Juguetes, tercera planta",
+      "context": "Un padre de treinta y ocho años escribe en su blog sobre paternidad la crónica de una tarde de rebajas.",
+      "speakers": [
+        {
+          "name": "Rubén",
+          "country": "Panamá",
+          "voice": "es-PA-RobertoNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Dicen los manuales de crianza que, si un niño se pierde en unos grandes almacenes, debe dirigirse al mostrador más cercano y dar una descripción del adulto con quien iba. Mi hija Alba, de seis años, aplicó el protocolo a la perfección. El único problema es que el perdido era yo."
+        },
+        {
+          "s": 0,
+          "text": "Se plantó con las manos en los bolsillos ante la dependienta de juguetes y, con una serenidad que desarmaría a un comisario, declaró: «Vengo a avisar de que mi papá se ha perdido. Es alto, lleva un abrigo azul y se distrae con todo. Me sé su teléfono, por si hace falta». Acto seguido, pidió el micrófono. La dependienta, me cuentan, tardó un segundo en reaccionar."
+        },
+        {
+          "s": 0,
+          "text": "Yo estaba al otro lado de la planta, petrificado ante una maqueta ferroviaria. Allí, entre montañas de corcho, circulaba el mismo tren que me trajeron los Reyes en 1995: locomotora verde, vagón de mercancías rojo. Lo perdimos en una mudanza y llevo media vida rastreándolo en mercadillos. Cuando la voz de mi hija resonó por los altavoces, «Rubén Castaño, no tardes, que me aburro», me di cuenta de dos cosas. Que la nostalgia es una forma muy eficaz de desaparecer. Y que, a veces, son los hijos quienes nos devuelven al presente."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué efecto busca Rubén al citar los manuales de crianza?",
+          "options": [
+            "Recomendar a otros padres un libro concreto de crianza",
+            "Preparar con humor el giro de la historia",
+            "Criticar la seguridad de la tienda"
+          ],
+          "answer": 1,
+          "infer": true
+        },
+        {
+          "q": "¿Qué destaca de la actitud de Alba?",
+          "options": [
+            "Su miedo a quedarse sola en la tienda",
+            "Su enfado con la dependienta de juguetes",
+            "Su aplomo, sorprendente a su edad"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué sugiere la expresión «la nostalgia es una forma de desaparecer»?",
+          "options": [
+            "Que los recuerdos se borran con el tiempo",
+            "Que los adultos se pierden más que los niños",
+            "Que el pasado puede absorbernos y alejarnos del presente"
+          ],
+          "answer": 2,
+          "infer": true
+        },
+        {
+          "q": "¿Qué papel atribuye finalmente a los hijos?",
+          "options": [
+            "El de enseñar a sus padres a usar la tecnología moderna",
+            "El de cuidar a los mayores",
+            "El de devolver a los padres al presente"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué aprenden los niños cuando ven a sus padres perderse en sus propios recuerdos?",
+          "model": "Aprenden que los adultos también tienen un niño dentro y que la emoción no es solo infantil."
+        },
+        {
+          "q": "¿Qué objetos funcionan para ti como una máquina del tiempo?",
+          "model": "Un casete de música de los noventa me transporta a mis veranos en el pueblo."
+        },
+        {
+          "q": "¿En qué situaciones se invierten los papeles entre generaciones?",
+          "model": "Cuando los jóvenes nos enseñan tecnología o nos recuerdan lo que es importante."
+        }
+      ],
+      "gaps": "Que la [nostalgia] es una forma muy [eficaz] de desaparecer. Y que, a veces, son los [hijos] quienes nos devuelven al [presente].",
+      "glossary": [
+        {
+          "word": "crianza",
+          "meaning": "educación de los hijos"
+        },
+        {
+          "word": "desarmaría",
+          "meaning": "de desarmar: dejar sin argumentos"
+        },
+        {
+          "word": "petrificado",
+          "meaning": "inmóvil por la sorpresa"
+        },
+        {
+          "word": "rastreándolo",
+          "meaning": "de rastrear: buscar siguiendo pistas"
+        }
+      ]
+    },
+    {
+      "id": "almacen",
+      "title": "Alegato contra la trituradora",
+      "place": "El almacén, tercera planta",
+      "context": "La jefa del almacén de unos grandes almacenes interviene en una comisión municipal sobre el desperdicio comercial.",
+      "speakers": [
+        {
+          "name": "Yolanda",
+          "country": "República Dominicana",
+          "voice": "es-DO-RamonaNeural"
+        },
+        {
+          "name": "Begoña",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Señores concejales, llevo desde 2008 al frente del almacén de Almacenes Ferrer y vengo a describirles algo que el público nunca ve. Cada temporada de rebajas acumulamos cientos de devoluciones que no pueden revenderse como nuevas: un envase abierto, una etiqueta arrancada, una caja abollada. Este enero fueron trescientas: abrigos, mantas, juguetes, algún pequeño electrodoméstico. El protocolo de la empresa es inequívoco: destrucción."
+        },
+        {
+          "s": 0,
+          "text": "Hace tres años remití una propuesta por escrito a la dirección para donar esa mercancía al albergue Casa Abierta, situado a dos calles. No obtuve respuesta. Ni favorable ni desfavorable. Ese silencio, que algunos llamarían prudencia, a mí me parece indiferencia institucional. Y les aseguro que la lista de espera del albergue no es silenciosa en absoluto."
+        },
+        {
+          "s": 0,
+          "text": "Este año, con el contenedor de destrucción citado a la una y media, tomamos una decisión. La responsable de planta y yo interpretamos tres años de silencio como un permiso tácito. A la una, la furgoneta de nuestro vigilante llevó las trescientas devoluciones al albergue. Nadie nos ha sancionado. No les pido que nos aplaudan; les pido una ordenanza que convierta en obligación lo que nosotras hicimos casi a escondidas. Porque destruir un abrigo nuevo en enero no es una norma comercial: es un despropósito."
+        },
+        {
+          "s": 1,
+          "text": "Como responsable de planta, suscribo cada palabra. Y si alguien busca a quién sancionar, la firma del parte de la furgoneta es la mía."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué pretende Yolanda al empezar describiendo «algo que el público nunca ve»?",
+          "options": [
+            "Presumir de los años que lleva en la empresa",
+            "Revelar una práctica oculta",
+            "Criticar a los clientes por devolver tanto"
+          ],
+          "answer": 1,
+          "infer": true
+        },
+        {
+          "q": "¿Cómo reinterpreta el silencio de la dirección?",
+          "options": [
+            "Como una forma de prudencia empresarial",
+            "Como un rechazo formal",
+            "Como una muestra de indiferencia institucional"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué solicita concretamente a la comisión?",
+          "options": [
+            "Que la empresa les haga un homenaje público por lo ocurrido",
+            "Una ordenanza que obligue a donar",
+            "Multar a la dirección"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué efecto busca con el término «despropósito»?",
+          "options": [
+            "Reconocer que su decisión fue un error",
+            "Pedir perdón por haber actuado sin permiso",
+            "Calificar de absurda la destrucción"
+          ],
+          "answer": 2,
+          "infer": true
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Debería la ley obligar a las empresas a donar los productos que no pueden vender?",
+          "model": "Sí, siempre que estén en buen estado; destruirlos es un desperdicio injustificable."
+        },
+        {
+          "q": "¿Cuándo es legítimo interpretar el silencio de una institución como un consentimiento?",
+          "model": "Solo cuando se ha pedido formalmente, se ha dado tiempo y el beneficio es claro."
+        },
+        {
+          "q": "¿Qué prácticas ocultas de tu sector te gustaría que conociera el público?",
+          "model": "El tiempo que se pierde en reuniones que podrían ser un correo."
+        }
+      ],
+      "gaps": "No les pido que nos [aplaudan]; les pido una [ordenanza] que convierta en [obligación] lo que nosotras hicimos casi a [escondidas].",
+      "glossary": [
+        {
+          "word": "abollada",
+          "meaning": "con golpes que deforman la superficie"
+        },
+        {
+          "word": "inequívoco",
+          "meaning": "que no admite dudas"
+        },
+        {
+          "word": "tácito",
+          "meaning": "no expresado, pero entendido"
+        },
+        {
+          "word": "despropósito",
+          "meaning": "algo absurdo o fuera de lugar"
+        }
+      ]
+    },
+    {
+      "id": "piano",
+      "title": "Música para los pies",
+      "place": "El atrio, bajo la cúpula",
+      "context": "Un pianista de setenta y cuatro años es entrevistado para un ciclo radiofónico sobre música y discapacidad.",
+      "speakers": [
+        {
+          "name": "Teo",
+          "country": "Argentina",
+          "voice": "es-AR-TomasNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Me pregunta usted cómo puede tocar un pianista que apenas oye. Le contestaré con una confesión que hasta hace poco no conocía ni la dirección de Almacenes Ferrer, donde toco cada primer día de rebajas desde 1975: hace dos años que mi oído se apaga. Toco de memoria, y la música me llega por la madera del piano y por las baldosas del atrio, como un pulso."
+        },
+        {
+          "s": 0,
+          "text": "Este año, cuando llegué, alguien había arrinconado el piano detrás de una mesa de saldos con un cartel de «Todo a cinco euros», pegada al teclado. Por los altavoces atronaba un estribillo comercial. No me ofendió tanto el ruido, que para mí siempre ha formado parte de la orquesta, como el gesto: un piano de cola de 1924 tasado por debajo de unos calcetines."
+        },
+        {
+          "s": 0,
+          "text": "Un chico del almacén apartó la mesa. Y entonces se le ocurrió algo genial: que tocara descalzo, para sentir mejor la vibración. A mis setenta y cuatro años me quité los zapatos en mitad del atrio, bajo la cúpula, y toqué como no lo hacía desde hacía décadas. Los niños bailaban en corro y los adultos dejaron las bolsas en el suelo. Entonces supe que no se escucha solo con los oídos. Se escucha con todo el cuerpo, y también con la atención de los demás."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué revela la comparación de la música con «un pulso»?",
+          "options": [
+            "Que la percibe como una vibración física y casi vital",
+            "Que toca al ritmo de su corazón",
+            "Que necesita un metrónomo"
+          ],
+          "answer": 0,
+          "infer": true
+        },
+        {
+          "q": "¿Qué le molestó más a Teo este año?",
+          "options": [
+            "El volumen excesivo de los altavoces que había en el atrio",
+            "La falta de público",
+            "El desprecio simbólico hacia el piano"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué ironía encierra «tasado por debajo de unos calcetines»?",
+          "options": [
+            "Elogia los precios bajos de las rebajas de enero",
+            "Señala que el instrumento estaba a la venta",
+            "Denuncia una inversión de valores"
+          ],
+          "answer": 2,
+          "infer": true
+        },
+        {
+          "q": "¿Qué conclusión extrae Teo sobre la escucha?",
+          "options": [
+            "Que implica el cuerpo entero y la atención compartida",
+            "Que la sordera no afecta a la música",
+            "Que el público debe callar"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué nos enseñan los artistas con limitaciones físicas sobre la naturaleza del arte?",
+          "model": "Que el arte no depende de un solo sentido, sino de la necesidad de expresarse."
+        },
+        {
+          "q": "¿Qué dice de una sociedad el lugar que reserva al patrimonio en sus espacios comerciales?",
+          "model": "Dice si valora la memoria o solo lo que genera beneficio inmediato."
+        },
+        {
+          "q": "¿Qué experiencia te hizo percibir algo con un sentido inesperado?",
+          "model": "Un concierto en el que noté los graves en el pecho más que en los oídos."
+        }
+      ],
+      "gaps": "Entonces supe que no se escucha solo con los [oídos]. Se escucha con todo el [cuerpo], y también con la [atención] de los [demás].",
+      "glossary": [
+        {
+          "word": "arrinconado",
+          "meaning": "de arrinconar: dejar en un rincón, apartado"
+        },
+        {
+          "word": "atronaba",
+          "meaning": "de atronar: sonar muy fuerte"
+        },
+        {
+          "word": "tasado",
+          "meaning": "de tasar: poner precio"
+        },
+        {
+          "word": "en corro",
+          "meaning": "en círculo"
+        }
+      ]
+    },
+    {
+      "id": "comedor",
+      "title": "Memorándum para un padre",
+      "place": "El comedor del personal",
+      "context": "Un joven de veinticuatro años graba un mensaje de voz para su padre antes de una cena decisiva sobre el futuro del negocio familiar.",
+      "speakers": [
+        {
+          "name": "Bruno",
+          "country": "España",
+          "voice": "es-ES-AlvaroNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Papá, te mando esto antes de cenar porque sé que, cara a cara, acabaremos hablando de cifras y yo perderé. Hace seis meses te propuse trabajar en el almacén de Ferrer con el apellido de mamá, sin que nadie supiera que soy bisnieto de Ramón Ferrer. Querías vender a una cadena; yo quería saber si merecía la pena salvar la casa. El plazo vence esta noche."
+        },
+        {
+          "s": 0,
+          "text": "Te seré sincero: hoy, a mediodía, estaba dispuesto a darte la razón. Tres clientes me han gritado, el montacargas se ha averiado y he subido cien cajas a pulso. Comía solo en el comedor pensando que el romanticismo no paga nóminas. Y entonces la mañana me ha llevado la contraria."
+        },
+        {
+          "s": 0,
+          "text": "He visto a Yolanda salvar trescientas devoluciones de la trituradora. A un pianista de setenta y cuatro años tocar descalzo en el atrio. A Pilar despedirse tras cuarenta y seis años enseñando a los jóvenes. A una señora de ochenta y seis dar una clase de churros. Tú conoces la contabilidad de esta casa; yo conozco ahora su capital humano, que no figura en ningún balance. No te pido que renuncies a los números. Te pido un año para demostrarte que pueden cuadrar sin vender el alma. Y esta vez, con mi apellido."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Por qué prefiere Bruno un mensaje grabado?",
+          "options": [
+            "No quiere ver la reacción de su padre cuando lo escuche",
+            "Teme que el diálogo derive hacia las cifras",
+            "Su padre está de viaje"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué quiere decir «el romanticismo no paga nóminas»?",
+          "options": [
+            "Que los trabajadores románticos cobran menos que el resto",
+            "Que los sentimientos no dan de comer",
+            "Que su padre nunca le ha pagado el sueldo del almacén"
+          ],
+          "answer": 1,
+          "infer": true
+        },
+        {
+          "q": "¿Qué opone Bruno a la «contabilidad» de su padre?",
+          "options": [
+            "El capital humano que sostiene la casa día tras día",
+            "Una estrategia distinta de ventas por internet",
+            "Recuerdos de su infancia"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué implica la frase final «con mi apellido»?",
+          "options": [
+            "Que asume públicamente su identidad y su responsabilidad",
+            "Que quiere cambiar el nombre de la tienda",
+            "Que rechaza para siempre el apellido de su madre y el de su familia materna"
+          ],
+          "answer": 0,
+          "infer": true
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué legitimidad tiene un heredero para decidir el futuro de una empresa con historia?",
+          "model": "La tiene si conoce su realidad desde dentro y escucha a quienes la sostienen."
+        },
+        {
+          "q": "¿Es posible conciliar la rentabilidad con la preservación de la identidad de un negocio?",
+          "model": "Sí, si la identidad se convierte en un valor diferencial y no en un lastre."
+        },
+        {
+          "q": "¿Qué «capital humano» de tu entorno no aparece en ningún balance?",
+          "model": "La compañera que resuelve los conflictos antes de que estallen."
+        }
+      ],
+      "gaps": "No te pido que renuncies a los [números]. Te pido un año para [demostrarte] que pueden [cuadrar] sin vender el [alma].",
+      "glossary": [
+        {
+          "word": "nóminas",
+          "meaning": "sueldos de los trabajadores"
+        },
+        {
+          "word": "a pulso",
+          "meaning": "con la fuerza de los brazos, sin ayuda"
+        },
+        {
+          "word": "me ha llevado la contraria",
+          "meaning": "me ha demostrado lo contrario"
+        },
+        {
+          "word": "capital humano",
+          "meaning": "valor que aportan las personas"
+        }
+      ]
+    },
+    {
+      "id": "cierre",
+      "title": "Lo que no figura en el inventario",
+      "place": "El atrio, bajo la cúpula",
+      "context": "Una dependienta recién jubilada escribe la última línea del libro de incidencias y la lee en voz alta ante sus compañeros.",
+      "speakers": [
+        {
+          "name": "Pilar",
+          "country": "Costa Rica",
+          "voice": "es-CR-MariaNeural"
+        },
+        {
+          "name": "Begoña",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 1,
+          "text": "Pilar, antes de que te vayas: la última línea de la página es tuya. Lo prometí."
+        },
+        {
+          "s": 0,
+          "text": "Muy bien. Pero que conste que no es un discurso, que en cuarenta y seis años he padecido cientos y todos decían lo mismo: «trabajadora incansable, compañera ejemplar». Epitafios para personas vivas. Esto es otra cosa."
+        },
+        {
+          "s": 0,
+          "text": "Escribo: «Siete de enero, catorce horas. Pilar Hidalgo deja Almacenes Ferrer después de cuarenta y seis años. No se lleva la caja de autocobro que habla con su voz, ni el récord de camisas dobladas, que nadie ha contado. Se lleva la cara de Don Anselmo bebiendo café en la acera, el abrazo de Ramiro y Lucía, el olor a churros de Engracia, el reno de un chaval que aprendió… que comprendió lo que vale una carta. Deja dicho que se doble a la Ferrer, en siete movimientos, y que a nadie se le diga que un color le sienta bien si no es verdad»."
+        },
+        {
+          "s": 1,
+          "text": "Pilar, eso es exactamente lo que no figura en ningún inventario."
+        },
+        {
+          "s": 0,
+          "text": "Por eso lo apunto. Lo que no se apunta, en esta casa, se pierde. Y ahora me voy por la puerta principal, como una clienta más. Mañana vengo a por calcetines, y quiero que me atiendas tú."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué critica Pilar con la expresión «epitafios para personas vivas»?",
+          "options": [
+            "La costumbre de jubilar a la gente demasiado pronto",
+            "Las fórmulas vacías",
+            "Los mensajes de pésame que recibe"
+          ],
+          "answer": 1,
+          "infer": true
+        },
+        {
+          "q": "¿Qué tienen en común las cosas que Pilar «se lleva»?",
+          "options": [
+            "Son momentos humanos del día, no objetos que se puedan guardar",
+            "Son regalos de sus compañeros",
+            "Son productos comprados con descuento"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué revela su consejo final sobre los colores?",
+          "options": [
+            "Su gusto personal por los colores neutros y discretos de siempre",
+            "Su rechazo a la moda",
+            "Su ética de la sinceridad con el cliente"
+          ],
+          "answer": 2,
+          "infer": true
+        },
+        {
+          "q": "¿Qué sentido tiene la frase «lo que no se apunta se pierde»?",
+          "options": [
+            "Que la memoria depende de anotar",
+            "Que la empresa castiga a quien no rellena el libro",
+            "Que Pilar tiene mala memoria para los detalles"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué parte de la vida de una institución nunca queda registrada en los documentos oficiales?",
+          "model": "Las relaciones, los gestos cotidianos y los pequeños actos de cuidado."
+        },
+        {
+          "q": "¿Por qué los discursos de despedida tienden a parecerse tanto entre sí?",
+          "model": "Porque recurren a fórmulas seguras en lugar de a recuerdos concretos."
+        },
+        {
+          "q": "¿Qué te gustaría dejar dicho al marcharte de un lugar donde has pasado media vida?",
+          "model": "Que se cuidara a la gente nueva como a mí me cuidaron al llegar."
+        }
+      ],
+      "gaps": "Por eso lo [apunto]. Lo que no se apunta, en esta [casa], se [pierde]. Y ahora me voy por la puerta [principal]",
+      "glossary": [
+        {
+          "word": "que conste",
+          "meaning": "que quede claro"
+        },
+        {
+          "word": "padecido",
+          "meaning": "de padecer: sufrir, soportar"
+        },
+        {
+          "word": "epitafios",
+          "meaning": "frases escritas sobre una tumba"
+        },
+        {
+          "word": "inventario",
+          "meaning": "lista de todo lo que hay"
+        }
+      ]
+    }
+  ]
+}
