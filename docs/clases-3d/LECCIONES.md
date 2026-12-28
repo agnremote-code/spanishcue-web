@@ -4,6 +4,14 @@ Newest first. Each week: what the critic caught, what to do from the start
 next time, and ideas left for later. Keep it short; promote stable lessons
 into PLAYBOOK.md.
 
+## Semana 9 · 2026-12-28 · Primer día de rebajas (618)
+
+- **Números contra el cartel**: el cartel decía «hasta -50 %» y el televisor y el abrigo bajaban 60 y 70 %. Hacer la cuenta de cada precio contra los hechos de la historia antes de grabar audio.
+- **Fechas internas**: «desde septiembre» chocaba con «hace seis meses» y con una hora anterior a la entrada del personal; tabla de hechos con fechas y horas, y grep de cada una.
+- **Escena y texto**: el personaje que «no sale del probador» estaba de pie afuera; la puesta en 3D tiene que decir lo mismo que el diálogo.
+- **Escucha abierta ≠ charla**: preguntas abiertas de la escucha copiadas palabra por palabra de la charla del mismo nivel.
+- **ID**: la clásica diaria tomó el 616 mientras se creaba; renumerado a 618 al unir con main.
+
 ## Semana 8 · 2026-12-21 · Sábado en el mercado (612)
 
 - **Lógica de las premisas**: un reloj adelantado que se pone en hora hace que la gente se sienta temprano, no tarde. El crítico lo cazó; se dio vuelta a «siete minutos atrasado». Revisar causa y efecto de la premisa antes de escribir los siete niveles.
