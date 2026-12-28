@@ -348,6 +348,9 @@ export function buildRebajas(scene: THREE.Scene, opts: { low: boolean; shadows: 
   flat(add(statics, B(STREET.x1 - STREET.x0 + 40, 0.2, 8), cobbles, 0, -0.1, STREET.z0 + 4));
   flat(add(statics, B(STREET.x1 - STREET.x0 + 40, 0.2, 10), asphalt, 0, -0.12, STREET.z0 + 13));
   flat(add(statics, B(STREET.x1 - STREET.x0 + 40, 0.18, 0.3), stone, 0, 0.0, STREET.z0 + 8));
+  // The far pavement, in front of the buildings across the street.
+  flat(add(statics, B(STREET.x1 - STREET.x0 + 60, 0.2, 4), cobbles, 0, -0.08, STREET.z1 + 1.5));
+  flat(add(statics, B(STREET.x1 - STREET.x0 + 60, 0.18, 0.3), stone, 0, 0.0, STREET.z1 - 0.4));
   for (let x = -18; x <= 18; x += 3) flat(add(statics, B(1.6, 0.02, 0.4), white, x, 0.01, STREET.z0 + 13));
   // Buildings across the street, and the towers of the cathedral beyond.
   for (let x = -40; x <= 40; x += 10) {
@@ -387,7 +390,7 @@ export function buildRebajas(scene: THREE.Scene, opts: { low: boolean; shadows: 
   }
   // The stained-glass dome over the atrium: lit from the sky, it glows.
   const glassTex = stainedGlass();
-  const domeMat = new THREE.MeshStandardMaterial({ map: glassTex, emissive: '#ffffff', emissiveMap: glassTex, emissiveIntensity: 0.85, roughness: 0.25, side: THREE.DoubleSide });
+  const domeMat = new THREE.MeshStandardMaterial({ map: glassTex, emissive: '#ffffff', emissiveMap: glassTex, emissiveIntensity: 0.5, roughness: 0.25, side: THREE.DoubleSide });
   const domeMesh = add(world, new THREE.SphereGeometry(1, 48, 16, 0, Math.PI * 2, 0, Math.PI / 2), domeMat, 0, yOf('azotea'), 0);
   domeMesh.scale.set((DOME.x1 - DOME.x0) / 2, DOME.top, (DOME.z1 - DOME.z0) / 2); domeMesh.castShadow = false;
   keep.push(domeMesh);
