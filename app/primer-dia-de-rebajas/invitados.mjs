@@ -142,7 +142,7 @@ export const INVITADOS = {
     basic: { es: 'Enseño juguetes a los niños. Juego con peonzas, coches y trenes. Es mi trabajo. ¡Tengo el mejor trabajo del mundo!', en: 'I show toys to children. I play with spinning tops, cars and trains. It is my job. I have the best job in the world!' },
     basicAsk: { es: '¿Con qué juguete jugabas más en tu infancia?', en: 'Which toy did you play with most as a child?' },
     mid: 'Mi trabajo es jugar delante de los niños para que quieran el juguete, pero los que más se acercan son los padres. Ponen cara seria y, al minuto, están de rodillas con la peonza. Hoy un padre lleva una hora mirando el tren eléctrico. Su hija ha ido a avisar al mostrador de que su papá se ha perdido. Me parece justo.',
-    midAsk: '¿Qué juego de la infancia te gustaría volver a jugar?',
+    midAsk: '¿Qué juguete regalarías hoy a un niño de seis años, y por qué ese?',
     high: 'Llevo diez años de demostrador y he llegado a una conclusión incómoda: los niños se cansan de los juguetes en una semana, pero los adultos nunca se cansan de la infancia que perdieron. Por eso los juguetes más caros de esta planta no son para niños: son réplicas de los que tenían sus padres. Vendemos nostalgia con pilas. Me pregunto qué recordarán estos niños dentro de treinta años, cuando lo único que hayan tocado de verdad sea una pantalla.',
     highAsk: '¿Qué recuerdos de infancia crees que tendrán los niños de hoy dentro de treinta años?',
   },
