@@ -1615,7 +1615,7 @@
     },
     {
       "id": "comedor",
-      "title": "Seis meses de incógnito",
+      "title": "Cuatro meses de incógnito",
       "place": "El comedor del personal",
       "context": "Un chico del almacén habla con su padre por videollamada desde el comedor.",
       "speakers": [
@@ -1628,7 +1628,7 @@
       "lines": [
         {
           "s": 0,
-          "text": "Papá, ya sé que esta noche se acaba el plazo. Te propuse seis meses trabajando en el almacén con el apellido de mamá, Ruiz, para ver si valía la pena salvar la tienda, y hoy te tengo que dar una respuesta."
+          "text": "Papá, ya sé que esta noche se acaba el plazo. Te propuse cuatro meses trabajando en el almacén con el apellido de mamá, Ruiz, para ver si valía la pena salvar la tienda, y hoy te tengo que dar una respuesta."
         },
         {
           "s": 0,

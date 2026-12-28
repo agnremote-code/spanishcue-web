@@ -26,7 +26,7 @@ export default {
     title: "El hombre que llegó a las seis menos dos",
     line: "Son las diez menos cuarto. Hace dos grados, la cola da la vuelta a la manzana y alguien ha empezado a repartir números escritos a mano. En la cabeza de la fila, un señor de setenta y un años con gorro de lana sirve café de un termo como si fuera el anfitrión de una fiesta.",
     dialogue: [
-      ["anselmo", "Anselmo Robles, para servirle. Llegué a las seis menos dos minutos, como cada primer día de rebajas desde 1979. Esta vez tenía una misión: el televisor de cincuenta y cinco pulgadas, de 749 a 299 euros."],
+      ["anselmo", "Anselmo Robles, para servirle. Llegué a las seis menos dos minutos, como cada primer día de rebajas desde 1979. Esta vez tenía una misión: el televisor de cincuenta y cinco pulgadas, de 598 a 299 euros."],
       ["anselmo", "Y ahora me dice que solo había diez y que volaron por internet a las doce y un minuto. Es decir, que mientras yo me ponía el gorro, ya no quedaba ninguno. … Disculpe, mi nieto. ¿Dani? ¿Cómo? ¿Que fuiste tú quien compró uno? ¿Para mí? ¿Y por qué no me lo dijiste anoche?"],
     ],
     ask: "Dani le explica que quería ahorrarle el frío, pero que se quedó dormido antes de avisarle. ¿Qué le dices a Don Anselmo?",
@@ -39,7 +39,7 @@ export default {
       "¿Qué ritual mantienes aunque haya perdido su motivo original?",
       "¿Qué gesto de alguien más joven te ha hecho ver que te cuidaba?",
       "¿Qué le dirías a una tienda que vende online sus mejores rebajas antes de abrir a la gente que hace cola?",
-      "¿Qué estarías dispuesto a hacer por conseguir un buen precio?",
+      "¿Hasta dónde llegarías por conseguir un buen precio?",
       "¿Qué te dice de una ciudad la gente que hace cola en ella?",
     ],
     words: ["el anfitrión", "la misión", "volar", "desvelarse", "estrechar la mano"],
@@ -81,7 +81,7 @@ export default {
       { say: "Joel, por mucho trabajo que tengas, siéntate cinco minutos con ella.", reply: "Que esperen las tostadas. Dos chocolates. Cuénteme cómo era Julián.", end: "Doña Engracia habla de Julián media hora, y Joel no mira el reloj ni una sola vez.", mood: "love" },
     ],
     talk: [
-      "¿Qué lugar de tu vida ha cambiado tanto que ya no lo reconoces?",
+      "¿Qué sentiste al volver a un lugar de tu infancia y no reconocerlo?",
       "¿Cómo se mantiene viva la memoria de alguien que ya no está?",
       "¿Hasta qué punto deberían los negocios modernizarse a costa de su historia?",
       "¿Qué te enseñaron las personas mayores que conociste en tu primer trabajo?",
@@ -129,7 +129,7 @@ export default {
       "¿Cómo distingues a alguien que compra mucho de alguien que tiene un problema?",
       "¿Qué secreto ajeno has guardado aunque te pusiera en un aprieto?",
       "¿Qué opinas de que los vecinos se cuiden entre ellos en lugar de las instituciones?",
-      "¿Cómo te gustaría que te ayudaran cuando ya no puedas valerte solo para todo?",
+      "¿Cómo te gustaría que te ayudaran el día que necesites apoyo para todo?",
     ],
     words: ["vibrar", "ir con el cuento", "fundirse los ahorros", "la discreción", "valerse"],
   },
@@ -137,7 +137,7 @@ export default {
     title: "La guerra del abrigo verde",
     line: "Son las once. En moda mujer, en la primera planta, dos señoras de cincuenta y un años tiran a la vez del último abrigo verde de lana, una de cada manga. A su alrededor se ha formado un público que ya ha elegido bando y comenta la pelea en voz baja, como en un partido de tenis.",
     dialogue: [
-      ["marisa", "¡Lo vi yo primero desde la escalera mecánica! Costaba 290 euros y ahora 87, y es una talla cuarenta. Le agradecería que lo soltara."],
+      ["marisa", "¡Lo vi yo primero desde la escalera mecánica! Costaba 174 euros y ahora 87, y es una talla cuarenta. Le agradecería que lo soltara."],
       ["paloma", "Pues yo lo toqué antes. Sí, uso una cuarenta y seis y no me va a cerrar, ¿y qué? Usted tampoco cabe: no tiene más de una treinta y seis, por mucho que tire."],
       ["marisa", "¿Y usted cómo sabe mi talla? … Un momento. Esa cicatriz en la ceja: te caíste de la bici en el patio del San Isidro, en octavo. ¿Paloma Rey?"],
     ],
@@ -241,7 +241,7 @@ export default {
       "¿Qué te impide empezar algo nuevo a tu edad?",
       "¿Qué regalo ha visto en ti algo que tú no veías?",
       "¿Cómo distingues un capricho de una necesidad del alma?",
-      "¿Cuándo fue la última vez que perdiste la noción del tiempo?",
+      "¿Qué actividad te hace olvidar el reloj, y qué dice eso de ti?",
     ],
     words: ["depositar", "las ojeras", "el capricho", "en honor a la verdad", "la farola"],
   },
@@ -361,7 +361,7 @@ export default {
     line: "Es la una y media. En el comedor del personal, en la tercera planta, hay mesas largas, un microondas con una cola de seis tápers y un olor intenso a lentejas. Un chico de veinticuatro años, con el uniforme del almacén, come solo en una esquina y no levanta la vista del plato.",
     dialogue: [
       ["bruno", "Hola. Soy Bruno, del almacén, desde septiembre. Hoy me han gritado tres clientes, he subido cien cajas a pie porque el montacargas se ha averiado, y estoy pensando seriamente en no volver mañana."],
-      ["bruno", "Te voy a contar algo, porque no te conozco y eso lo hace más fácil. Aquí todos creen que me llamo Bruno Ruiz, que es el apellido de mi madre. En realidad soy Bruno Ferrer, bisnieto del fundador. Mi padre quiere vender la tienda a una cadena, y yo le propuse seis meses de incógnito para ver si valía la pena salvarla. Esta noche se me acaba el plazo."],
+      ["bruno", "Te voy a contar algo, porque no te conozco y eso lo hace más fácil. Aquí todos creen que me llamo Bruno Ruiz, que es el apellido de mi madre. En realidad soy Bruno Ferrer, bisnieto del fundador. Mi padre quiere vender la tienda a una cadena, y yo le propuse cuatro meses de incógnito para ver si valía la pena salvarla. Esta noche se me acaba el plazo."],
     ],
     ask: "Bruno aparta el plato y espera tu respuesta. ¿Qué le dices?",
     options: [
@@ -372,7 +372,7 @@ export default {
     talk: [
       "¿Qué aprendiste en un trabajo humilde que no se enseña en ninguna universidad?",
       "¿Qué negocio de tu ciudad lucharías por salvar, y con qué argumentos?",
-      "¿Qué opinas de los herederos que empiezan desde abajo?",
+      "¿Qué ventajas y qué trampas tiene empezar desde abajo en la empresa familiar?",
       "¿Qué decisión familiar te ha tocado defender aunque no fuera la más cómoda?",
       "¿Qué cambiaría en tu trabajo si supieran quién eres de verdad?",
     ],

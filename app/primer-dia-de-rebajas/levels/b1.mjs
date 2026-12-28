@@ -26,7 +26,7 @@ export default {
     title: "La tradición del primero",
     line: "Son las diez menos cuarto. Hace dos grados y la cola da la vuelta a la manzana. Al principio de la fila, un señor de setenta y un años sirve café de un termo enorme. Lleva allí desde antes del amanecer y ha hecho amigos con todo el que llega.",
     dialogue: [
-      ["anselmo", "Soy Anselmo Robles. Llegué a las seis menos dos. Desde 1979 no he faltado ni un año: siempre el primero. Esta vez venía por el televisor de cincuenta y cinco pulgadas a 299 euros, que antes costaba 749."],
+      ["anselmo", "Soy Anselmo Robles. Llegué a las seis menos dos. Desde 1979 no he faltado ni un año: siempre el primero. Esta vez venía por el televisor de cincuenta y cinco pulgadas a 299 euros, que antes costaba 598."],
       ["anselmo", "¿Que solo había diez y se vendieron todos por internet a las doce y un minuto? ¿Y para qué hago yo la cola? … Espera, que me llama mi nieto. ¿Dani? ¿Cómo que fuiste tú? ¿Que compraste uno para mí anoche?"],
     ],
     ask: "Don Anselmo cuelga y se queda mirando el termo, emocionado. ¿Qué le dices?",
@@ -137,7 +137,7 @@ export default {
     title: "Treinta y cinco años y una manga",
     line: "Son las once. En moda mujer, en la primera planta, dos señoras tiran a la vez del último abrigo verde de lana, una de cada manga. Alrededor se ha formado un pequeño público que ya ha elegido bando y comenta en voz baja.",
     dialogue: [
-      ["marisa", "¡Lo vi yo primero desde la escalera mecánica! Costaba 290 euros y ahora 87. Es de la talla cuarenta, así que suéltelo."],
+      ["marisa", "¡Lo vi yo primero desde la escalera mecánica! Costaba 174 euros y ahora 87. Es de la talla cuarenta, así que suéltelo."],
       ["paloma", "¡Lo toqué yo antes! Sí, uso una cuarenta y seis, y no me va a quedar bien, ¿y qué? A usted tampoco: usted es una treinta y seis como mucho."],
       ["marisa", "¿Cómo sabe usted mi talla? … Un momento. Esa cicatriz en la ceja. Tú te caíste de la bici en el patio del colegio San Isidro. ¿Paloma Rey?"],
     ],

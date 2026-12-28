@@ -28,7 +28,7 @@ export default {
     line: "Son las diez menos cuarto. En la calle hace mucho frío. La cola llega hasta la esquina. El primero es un señor con gorro y un termo.",
     dialogue: [
       ["anselmo", "Buenos días. Soy Anselmo Robles. Estoy aquí desde las seis menos dos minutos. Soy el primero de la cola cada año, desde 1979."],
-      ["anselmo", "Quiero el televisor de cincuenta y cinco pulgadas: cuesta 299 euros, antes 749. ¿Cómo? ¿Todos vendidos por internet a medianoche? ¡Ay! Me llama mi nieto Dani."],
+      ["anselmo", "Quiero el televisor de cincuenta y cinco pulgadas: cuesta 299 euros, antes 598. ¿Cómo? ¿Todos vendidos por internet a medianoche? ¡Ay! Me llama mi nieto Dani."],
     ],
     ask: "Dani dice por teléfono: «Abuelo, compré uno para ti anoche, a las doce y un minuto». ¿Qué le dices?",
     options: [
@@ -139,7 +139,7 @@ export default {
     title: "Dos mangas, un abrigo",
     line: "Son las once. En moda mujer, en la primera planta, dos señoras tiran del último abrigo verde de lana. Una tira de la manga derecha y la otra de la izquierda.",
     dialogue: [
-      ["marisa", "¡Suelte! Es mío. Antes costaba 290 euros y ahora, 87. Es una talla cuarenta."],
+      ["marisa", "¡Suelte! Es mío. Antes costaba 174 euros y ahora, 87. Es una talla cuarenta."],
       ["paloma", "¡Suelte usted! Yo uso una cuarenta y seis, vale, y no me queda bien. Pero lo quiero."],
       ["marisa", "Y yo uso una treinta y seis… Un momento. Esa voz… ¿Paloma Rey? ¿Del colegio San Isidro?"],
     ],
@@ -174,7 +174,7 @@ export default {
     talk: [
       "¿Qué ropa te pones para una entrevista?",
       "¿Qué haces cuando algo sale mal antes de un día importante?",
-      "¿Qué te gusta de tu cuerpo?",
+      "¿Qué ropa te hace sentir bien?",
       "¿Cuánto tiempo pasas en un probador?",
       "¿Quién te ayuda a prepararte para algo difícil?",
     ],
@@ -309,7 +309,7 @@ export default {
       "¿Qué juguete compras para un niño de tu familia?",
       "¿Qué haces cuando un niño se pierde?",
       "¿Qué cosas sabes de memoria?",
-      "¿A qué juegas con los niños de tu familia?",
+      "¿Qué juego enseñarías a un niño de seis años?",
       "¿Qué tienda antigua de tu ciudad te gusta?",
     ],
     words: [w("el juguete", "the toy"), w("perderse", "to get lost"), w("el tren eléctrico", "the electric train"), w("la megafonía", "the PA system"), w("de memoria", "by heart")],
@@ -330,7 +330,7 @@ export default {
     talk: [
       "¿Qué cosas tiras y no quieres tirar?",
       "¿A quién das la ropa que no usas?",
-      "¿Qué compras de segunda mano?",
+      "¿Qué cosa de segunda mano es tu favorita?",
       "¿Qué norma te parece absurda?",
       "¿Qué haces con un regalo que no te gusta?",
     ],

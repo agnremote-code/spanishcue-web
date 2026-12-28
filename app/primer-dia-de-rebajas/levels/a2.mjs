@@ -26,7 +26,7 @@ export default {
     title: "Cuarenta y ocho años el primero",
     line: "Son las diez menos cuarto. En la calle hace dos grados y la cola da la vuelta a la manzana. El primero de la fila es un señor de setenta y un años, con gorro de lana y un termo de café.",
     dialogue: [
-      ["anselmo", "Llegué a las seis menos dos minutos. Desde 1979 soy el primero de la cola en cada primer día de rebajas. Este año he venido por el televisor de cincuenta y cinco pulgadas: 299 euros, antes 749."],
+      ["anselmo", "Llegué a las seis menos dos minutos. Desde 1979 soy el primero de la cola en cada primer día de rebajas. Este año he venido por el televisor de cincuenta y cinco pulgadas: 299 euros, antes 598."],
       ["anselmo", "¿Que ya no queda ninguno? ¿Que solo había diez y se vendieron por internet a las doce y un minuto? ¡Y yo aquí desde las seis! … Perdón, me llama mi nieto Dani."],
     ],
     ask: "Dani le dice: «Abuelo, compré uno de esos diez para ti. Quería darte una sorpresa». Don Anselmo se queda sin palabras. ¿Qué le dices?",
@@ -127,7 +127,7 @@ export default {
     talk: [
       "¿Qué has hecho por un vecino sin que nadie lo sepa?",
       "¿Quién se preocupa demasiado por ti?",
-      "¿Qué cosas compras para otras personas?",
+      "¿Qué compra difícil has hecho por encargo de otra persona?",
       "¿Cómo controlas el dinero que gastas en rebajas?",
       "¿Qué sorpresa has preparado durante semanas para alguien?",
     ],
@@ -137,7 +137,7 @@ export default {
     title: "El tirón de la manga",
     line: "Son las once. En moda mujer, en la primera planta, dos señoras de unos cincuenta años tiran a la vez del último abrigo verde de lana, cada una de una manga. Alrededor, los clientes han dejado de buscar ropa para mirar.",
     dialogue: [
-      ["marisa", "¡Lo he visto yo primero! Costaba 290 euros y ahora cuesta 87. Es una talla cuarenta."],
+      ["marisa", "¡Lo he visto yo primero! Costaba 174 euros y ahora cuesta 87. Es una talla cuarenta."],
       ["paloma", "¡Yo lo he tocado antes! Vale, uso una cuarenta y seis y no me va a quedar bien. ¿Y qué? Lo quiero igual."],
       ["marisa", "Pues yo uso una treinta y seis… Espera. Tú tienes una cicatriz en la ceja. ¿Paloma Rey? ¿La del colegio San Isidro?"],
     ],
@@ -349,7 +349,7 @@ export default {
     ],
     talk: [
       "¿Qué canción ponías mucho cuando tenías quince años?",
-      "¿Qué haces aunque tu cuerpo ya no responde como antes?",
+      "¿Qué afición has adaptado a tu cuerpo con los años?",
       "¿Qué sonido de la calle te gusta?",
       "¿Qué opinas de la música alta en las tiendas?",
       "¿Qué cosa has hecho el mismo día cada año?",

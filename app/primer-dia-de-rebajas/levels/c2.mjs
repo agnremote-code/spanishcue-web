@@ -5,7 +5,7 @@ export default {
     line: "Habla Almacenes Ferrer. Son las nueve y media y aún me desperezo: me levantaron en 1924 con mármol de Macael, vidrieras francesas y la vanidad intacta de un fundador que soñaba con París. Esta madrugada, mientras mis cañerías roncaban, un cero de vinilo decidió jubilarse por su cuenta y se descolgó de mi rótulo. Ahora mi fachada anuncia, con descaro, un raquítico cinco por ciento a trescientas almas ateridas.",
     dialogue: [
       ["*Almacenes Ferrer", "En un siglo he sobrevivido a una guerra, a dos inundaciones y a la moda de los hombros acolchados. Jamás me había sentido tan ridículo. Mis gárgolas de escayola murmuran; mis lámparas parpadean de bochorno."],
-      ["begona", "Me estreno hoy como responsable de planta y me sudan las palmas. Ya circula por los chats vecinales una imagen del cartel. Ayúdame a redactar algo, porque si improviso, tartamudeo."],
+      ["begona", "Hoy dirijo mis primeras rebajas y me sudan las palmas. Ya circula por los chats vecinales una imagen del cartel. Ayúdame a redactar algo, porque si improviso, tartamudeo."],
     ],
     ask: "El edificio pone a tu disposición su megafonía exterior. ¿Qué comunicado propones?",
     options: [
@@ -27,7 +27,7 @@ export default {
     line: "Habla Almacenes Ferrer. Son las diez menos cuarto y mis aceras tiritan a dos grados. La fila me abraza la manzana entera, y un espontáneo reparte turnos garabateados con la solemnidad de un notario. Al frente, desde hace casi cuatro horas, monta guardia mi cliente más leal: un jubilado de gorro de lana que lleva compareciendo ante mis puertas, cada siete de enero, desde 1979.",
     dialogue: [
       ["*Almacenes Ferrer", "Lo he visto envejecer en mis cristales igual que él me ha visto despintarme. Somos, por así decir, viejos novios que nunca se declararon. Cuando el frío aprieta, le templo el bordillo con el vaho de mis rejillas, discretamente, como un mayordomo antiguo."],
-      ["anselmo", "Venía por el televisor gigante, el de 749 rebajado a 299. Diez unidades, y las despacharon por internet a las doce y uno. ¿Cómo dice, Dani? ¿Que el comprador eras tú? ¿Y me lo sueltas ahora, con la nariz congelada?"],
+      ["anselmo", "Venía por el televisor gigante, el de 598 rebajado a 299. Diez unidades, y las despacharon por internet a las doce y uno. ¿Cómo dice, Dani? ¿Que el comprador eras tú? ¿Y me lo sueltas ahora, con la nariz congelada?"],
     ],
     ask: "El nieto confiesa que pretendía sorprenderlo y que lo venció el sueño. ¿Qué telegrama le dictarías a Don Anselmo para responderle?",
     options: [
@@ -83,7 +83,7 @@ export default {
     ],
     talk: [
       "¿Qué diría la placa que conmemorase, en un café, el lugar donde empezó una historia de amor?",
-      "¿Cómo defenderías la paradoja de que el viudo que repite un ritual está más vivo que quien lo abandona?",
+      "¿Cómo defenderías la paradoja de que quien repite un ritual por alguien que ya no está está más vivo que quien lo abandona?",
       "Si las marcas pudieran envejecer con dignidad, ¿qué arrugas deberían conservar?",
       "¿Qué sabor de tu infancia resultaría hoy imposible de encontrar en ningún local?",
       "¿Qué distingue la memoria gustativa de cualquier otro tipo de recuerdo?",
@@ -136,10 +136,10 @@ export default {
   },
   abrigo: {
     title: "Séptima tregua: armisticio de lana",
-    line: "Habla Almacenes Ferrer. Son las once en mi primera planta, y presencio el combate más encarnizado de la temporada: dos señoras de cincuenta y un años forcejean, manga por manga, por mi último abrigo verde, rebajado de 290 a 87 euros. Un graderío improvisado de clientas comenta cada tirón con fruición de hinchada.",
+    line: "Habla Almacenes Ferrer. Son las once en mi primera planta, y presencio el combate más encarnizado de la temporada: dos señoras de cincuenta y un años forcejean, manga por manga, por mi último abrigo verde, rebajado de 174 a 87 euros. Un graderío improvisado de clientas comenta cada tirón con fruición de hinchada.",
     dialogue: [
       ["*Almacenes Ferrer", "En cien años he visto duelos por sombreros, por medias de seda y hasta por un loro disecado. Este, intuyo, viene de mucho más lejos. Huelo a naftalina, rencor añejo y laca de los noventa."],
-      ["paloma", "Sí, gasto una cuarenta y seis y no me abrocharía jamás. Pero tú tampoco, guapa, que no pasas de una treinta y seis."],
+      ["paloma", "Mira, yo gasto una cuarenta y seis y no me abrocharía jamás. Pero tú tampoco, guapa, que no pasas de una treinta y seis."],
       ["marisa", "¿Cómo sabes tú…? Esa cicatriz en la ceja: el batacazo con la bici en el patio del San Isidro, octavo curso. ¿Paloma Rey?"],
     ],
     ask: "Ambas sueltan la prenda de golpe y el graderío contiene el aliento. Te toca redactar el tratado de paz: ¿qué estipula?",
@@ -195,7 +195,7 @@ export default {
     ],
     talk: [
       "¿Qué epitafio escribirías para un oficio que haya desaparecido durante tu vida?",
-      "¿Ceder la propia voz a una máquina te parece un homenaje, una rendición, una venta?",
+      "¿Qué significa, para ti, ceder la propia voz a la máquina que te va a sustituir?",
       "Si un algoritmo heredara tu puesto, ¿qué manía tuya echarían de menos?",
       "¿Cuál es la despedida laboral más digna que hayas presenciado?",
       "¿Qué nos impide preguntar para qué servirá lo que nos piden en el trabajo?",
@@ -363,7 +363,7 @@ export default {
     line: "Habla Almacenes Ferrer. Es la una y media en mi comedor del personal, la única sala de la casa que huele a hogar: legumbres, tápers en fila ante el microondas y bancos corridos. En un rincón, un chico de veinticuatro años con el uniforme del almacén mastica en silencio, absorto en sus lentejas.",
     dialogue: [
       ["*Almacenes Ferrer", "Tiene la nariz de su bisabuelo Ramón, el que me mandó construir. Nadie lo ha notado; yo sí, desde el primer día. Los fogones del personal me caldean las entrañas; aquí se cotillea, se llora, se ríe y se negocia sin corbata. Ignacio, su progenitor, jamás pisó este sótano; prefiere auditorías, consultoras, fusiones, accionistas y despachos acristalados. Yo, francamente, prefiero los guisos humildes, el vapor de las fiambreras y las tertulias espontáneas."],
-      ["bruno", "Bruno, desde septiembre. Hoy me han chillado tres clientes y el montacargas murió, así que me tocó cargar cien cajas a pulso. Estoy por no volver. Y te confieso algo: aquí uso el apellido de mi madre, Ruiz, pero soy Bruno Ferrer. Mi padre quiere vender a una cadena; le arranqué seis meses de incógnito para decidir si esta casa merece salvarse. El plazo expira esta noche."],
+      ["bruno", "Bruno, desde septiembre. Hoy me han chillado tres clientes y el montacargas murió, así que me tocó cargar cien cajas a pulso. Estoy por no volver. Y te confieso algo: aquí uso el apellido de mi madre, Ruiz, pero soy Bruno Ferrer. Mi padre quiere vender a una cadena; le arranqué cuatro meses de incógnito para decidir si esta casa merece salvarse. El plazo expira esta noche."],
     ],
     ask: "Bruno empuja la bandeja. Si tuvieras que redactar la primera línea de su alegato, ¿cuál escribirías?",
     options: [

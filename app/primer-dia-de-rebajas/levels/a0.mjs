@@ -62,7 +62,7 @@ export default {
     talk: [
       t("¿Qué nombres olvidas fácilmente?", "What names do you forget easily?"),
       t("¿Con qué amigos del colegio hablas todavía?", "Which school friends do you still talk to?"),
-      t("¿A qué amigo de la escuela llamas todavía?", "Which friend from school do you still call?"),
+      t("¿Qué juego del colegio recuerdas?", "What school game do you remember?"),
       t("¿Qué haces cuando no sabes un nombre?", "What do you do when you do not know a name?"),
       t("¿En qué tienda conocen tu nombre?", "In which shop do they know your name?"),
     ],
@@ -140,7 +140,7 @@ export default {
     title: t("El último abrigo verde", "The last green coat"),
     line: t("Son las once. Estás en moda mujer, en la primera planta. Dos señoras tiran de un abrigo verde. Es el último.", "It is eleven o'clock. You are in women's fashion, on the first floor. Two women are pulling a green coat. It is the last one."),
     dialogue: [
-      ["marisa", t("¡Es mío! Cuesta 87 euros. Antes, 290.", "It is mine! It costs 87 euros. Before, 290.")],
+      ["marisa", t("¡Es mío! Cuesta 87 euros. Antes, 174.", "It is mine! It costs 87 euros. Before, 174.")],
       ["paloma", t("¡No, es mío! Pero… es una talla cuarenta. Yo uso una cuarenta y seis.", "No, it is mine! But… it is a size forty. I wear a forty-six.")],
       ["marisa", t("Y yo, una treinta y seis… Un momento. ¿Paloma? ¿Del colegio San Isidro?", "And I, a thirty-six… Wait a moment. Paloma? From San Isidro school?")],
     ],

@@ -641,9 +641,9 @@
           "model": "Sí, compro pan para mi vecina."
         },
         {
-          "q": "¿Cuántas bolsas llevas cuando vas de compras?",
-          "qEn": "How many bags do you carry when you go shopping?",
-          "model": "Llevo dos bolsas."
+          "q": "¿Qué bolsa usas para comprar?",
+          "qEn": "What bag do you use for shopping?",
+          "model": "Uso una bolsa de tela."
         },
         {
           "q": "¿Ayudas a los vecinos de tu edificio?",
@@ -696,8 +696,8 @@
         },
         {
           "s": 1,
-          "text": "¡No! Es para mí. Yo lo veo primero.",
-          "en": "No! It is for me. I see it first."
+          "text": "¡No! Es para mí. ¡Yo lo vi primero!",
+          "en": "No! It is for me. I saw it first!"
         },
         {
           "s": 0,
@@ -742,8 +742,8 @@
           "answer": 2
         },
         {
-          "q": "¿Quién dice «Yo lo veo primero»?",
-          "qEn": "Who says “I see it first”?",
+          "q": "¿Quién dice «¡Yo lo vi primero!»?",
+          "qEn": "Who says “I saw it first!”?",
           "options": [
             "Paloma",
             "Una dependienta",
@@ -769,7 +769,7 @@
           "model": "Cuesta unos cien euros."
         }
       ],
-      "gaps": "¡No! Es para [mí]. Yo lo veo [primero]. Un [momento]… ¿Paloma? ¿Del [colegio] San Isidro?",
+      "gaps": "¡No! Es para [mí]. ¡Yo lo vi [primero]! Un [momento]… ¿Paloma? ¿Del [colegio] San Isidro?",
       "glossary": [
         {
           "word": "abrigo",
@@ -1030,8 +1030,8 @@
         },
         {
           "s": 0,
-          "text": "Quiero el dinero, cuarenta y cinco euros. Es para un regalo para mi madre.",
-          "en": "I want the money, forty-five euros. It is for a present for my mother."
+          "text": "Quiero el dinero, cuarenta y cinco euros. Es para comprarle un regalo a mi madre.",
+          "en": "I want the money, forty-five euros. It is to buy a present for my mother."
         }
       ],
       "choice": [
@@ -1251,8 +1251,8 @@
         },
         {
           "s": 1,
-          "text": "Mira estas llaves. Son de un piso nuevo. ¿Vives conmigo?",
-          "en": "Look at these keys. They are from a new flat. Will you live with me?"
+          "text": "Mira estas llaves. Son de un piso nuevo. ¿Vienes a vivir conmigo?",
+          "en": "Look at these keys. They are from a new flat. Will you come and live with me?"
         }
       ],
       "choice": [
@@ -1290,7 +1290,7 @@
           "q": "¿Qué pregunta Andrés?",
           "qEn": "What does Andrés ask?",
           "options": [
-            "¿Vives conmigo?",
+            "¿Vienes a vivir conmigo?",
             "¿Cuánto cuesta el sofá?",
             "¿Nos vamos?"
           ],
@@ -1314,7 +1314,7 @@
           "model": "Vivo con mi familia."
         }
       ],
-      "gaps": "Mira estas [llaves]. Son de un [piso] nuevo. ¿[Vives] [conmigo]?",
+      "gaps": "Mira estas [llaves]. Son de un [piso] nuevo. ¿Vienes a [vivir] [conmigo]?",
       "glossary": [
         {
           "word": "sofá",
@@ -1741,9 +1741,9 @@
           "model": "No, pero hay una guitarra."
         },
         {
-          "q": "¿Qué música escuchas en las tiendas?",
-          "qEn": "What music do you hear in shops?",
-          "model": "Escucho música pop."
+          "q": "¿Qué música te gusta por la mañana?",
+          "qEn": "What music do you like in the morning?",
+          "model": "Me gusta la radio."
         },
         {
           "q": "¿Qué música te gusta en la tienda?",

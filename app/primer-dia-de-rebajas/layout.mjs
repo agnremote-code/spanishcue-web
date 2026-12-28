@@ -153,12 +153,18 @@ export const FURNITURE = [
   F('baja', 'wrapdesk', 9, -9, 2, 1.0),
   F('baja', 'piano', 3.6, -1.2, 1.6, 2.2),
   F('baja', 'pianobench', 3.6, 0.6, 1.0, 0.4),
-  F('baja', 'saletable', 6.0, -2.4, 1.6, 0.9, 0, { label: 'TODO A 5 €' }),
+  F('baja', 'saletable', 3.6, 1.9, 1.6, 0.9, 0, { label: 'TODO A 5 €' }),
   F('baja', 'plant', -7.4, -14.8, 0.7, 0.7), F('baja', 'plant', 7.4, -14.8, 0.7, 0.7),
   // ---- the first floor: rails of clothes, mannequins, fitting rooms, the self-checkouts.
   ...[[-16, -10], [-16, -6], [-16, -2], [-16, 6], [-16, 10], [-10, -10], [-10, -6], [-10, 9], [-16, 13.6]].map(([x, z]) => F('primera', 'rack', x, z, 1.8, 0.5, 0, { tone: 'women' })),
   F('primera', 'mannequin', -8, 12.6, 0.5, 0.5), F('primera', 'mannequin', -12.6, 13.8, 0.5, 0.5),
-  ...[-7, -5, -3, -1, 1, 3].map((x) => F('primera', 'cabin', x, -14.7, 1.8, 2.6)),
+  ...[-7, -5, -3, -1, 3].map((x) => F('primera', 'cabin', x, -14.7, 1.8, 2.6)),
+  // Jacinto's cabin: the curtain is drawn and he will not come out. The box is
+  // drawn whole but only its walls and curtain are solid, so he stands inside
+  // the free space, half hidden, his voice coming from behind the velvet.
+  F('primera', 'cabin', 1, -14.7, 1.8, 2.6, 0, { closed: true, solid: false }),
+  F('primera', 'cabinpart', 1, -15.96, 1.8, 0.08), F('primera', 'cabinpart', 1, -13.45, 1.8, 0.1),
+  F('primera', 'cabinpart', 0.14, -14.7, 0.08, 2.6), F('primera', 'cabinpart', 1.86, -14.7, 0.08, 2.6),
   F('primera', 'mirror', -4.2, -12.8, 1.2, 0.2),
   ...[[16, -10], [16, -6], [16, 6], [16, 10], [10, 10], [10, 13.6]].map(([x, z]) => F('primera', 'rack', x, z, 1.8, 0.5, 0, { tone: 'men' })),
   F('primera', 'shirttable', 12, -8, 2, 1.2),
@@ -241,7 +247,7 @@ const PLACES = {
   // ---- the first floor
   abrigo: { floor: 'primera', spot: { x: -11.7, z: 4.9 }, npc: { x: -11.0, z: 2.4, heading: -Math.PI / 2 }, pose: 'carry', mood: 'angry', look: LOOKS.marisa,
     extras: [{ x: -12.4, z: 2.4, heading: Math.PI / 2, pose: 'carry', mood: 'furious', look: LOOKS.paloma }] },
-  probador: { floor: 'primera', spot: { x: 1.0, z: -9.8 }, npc: { x: 1.0, z: -12.3 }, pose: 'hands-up', mood: 'worried', look: LOOKS.jacinto },
+  probador: { floor: 'primera', spot: { x: 1.0, z: -9.8 }, npc: { x: 1.42, z: -14.5, heading: 0 }, pose: 'hands-up', mood: 'worried', look: LOOKS.jacinto },
   caja: { floor: 'primera', spot: { x: 13.4, z: -1.8 }, npc: { x: 13.4, z: 0.6 }, pose: 'point', mood: 'laugh', look: LOOKS.pilar },
   // ---- the second floor
   sofa: { floor: 'segunda', spot: { x: -12, z: 6.0 }, npc: { x: -12, z: 3.5 }, pose: 'arms', mood: 'surprised', look: LOOKS.nerea,
@@ -377,7 +383,7 @@ export function wallBox([x0, z0, x1, z1]) {
 }
 
 const NOT_SOLID = new Set(['rug']);
-const TALL = new Set(['liftshaft', 'column', 'escalator', 'window', 'shoewall', 'bagwall', 'cabin', 'tvwall', 'toyshelf', 'cage', 'dome', 'rack']);
+const TALL = new Set(['liftshaft', 'column', 'escalator', 'window', 'shoewall', 'bagwall', 'cabin', 'cabinpart', 'tvwall', 'toyshelf', 'cage', 'dome', 'rack']);
 // How high you stand after jumping onto something (Space).
 const TOPS = { shoebench: 0.45, shoetable: 0.75, display: 1.0, counter: 1.05, wrapdesk: 0.9, piano: 1.0, pianobench: 0.5, saletable: 0.8, perfume: 1.0,
   shirttable: 0.9, selfcheckout: 1.1, sofa: 0.5, armchair: 0.5, bed: 0.6, techtable: 0.95, trainlayout: 0.9, toycounter: 1.0, toytable: 0.8,

@@ -577,7 +577,9 @@ export function buildRebajas(scene: THREE.Scene, opts: { low: boolean; shadows: 
         add(g, B(w, 2.4, 0.08), tableWood, 0, 1.2, -d / 2 + 0.04);
         for (const s of [-1, 1]) add(g, B(0.08, 2.4, d), tableWood, s * (w / 2 - 0.04), 1.2, 0);
         add(g, B(w, 0.06, 0.06), brass, 0, 2.3, d / 2 - 0.05);
-        const curtain = add(g, B(w * 0.6, 2.1, 0.05), velvet, -w * 0.18, 1.2, d / 2 - 0.05); curtain.castShadow = false;
+        // A drawn curtain (Jacinto's cabin) leaves only a narrow gap to peek through.
+        const shut = Boolean((f as Furniture & { closed?: boolean }).closed);
+        const curtain = add(g, B(w * (shut ? 0.86 : 0.6), 2.1, 0.05), velvet, -w * (shut ? 0.07 : 0.18), 1.2, d / 2 - 0.05); curtain.castShadow = false;
         add(g, B(0.6, 1.4, 0.03), std('#dfe6ea', 0.03, 1), 0, 1.3, -d / 2 + 0.1);
         break;
       }

@@ -1613,7 +1613,7 @@
         },
         {
           "s": 0,
-          "text": "Mi padre quiere venderla a una cadena grande. Yo le propuse seis meses para trabajar aquí sin decir quién soy. Esta noche tengo que darle mi respuesta."
+          "text": "Mi padre quiere venderla a una cadena grande. Yo le propuse cuatro meses para trabajar aquí sin decir quién soy. Esta noche tengo que darle mi respuesta."
         }
       ],
       "choice": [
@@ -1648,7 +1648,7 @@
           "q": "¿Cuántos meses pidió Bruno?",
           "options": [
             "Tres meses de vacaciones",
-            "Seis meses sin decir quién es",
+            "Cuatro meses sin decir quién es",
             "Un año entero para pensar"
           ],
           "answer": 1

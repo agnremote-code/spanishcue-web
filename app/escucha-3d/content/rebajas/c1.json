@@ -117,7 +117,7 @@
       "lines": [
         {
           "s": 0,
-          "text": "Mire, joven, la gente cree que vengo por las ofertas, y no le quito la razón del todo: este año venía decidido a llevarme el televisor de cincuenta y cinco pulgadas, que pasaba de setecientos cuarenta y nueve euros a doscientos noventa y nueve. Pero había diez, y se esfumaron por internet un minuto después de medianoche. Mientras yo me abrigaba para salir, ya no quedaba ninguno."
+          "text": "Mire, joven, la gente cree que vengo por las ofertas, y no le quito la razón del todo: este año venía decidido a llevarme el televisor de cincuenta y cinco pulgadas, que pasaba de quinientos noventa y ocho euros a doscientos noventa y nueve. Pero había diez, y se esfumaron por internet un minuto después de medianoche. Mientras yo me abrigaba para salir, ya no quedaba ninguno."
         },
         {
           "s": 0,
@@ -152,7 +152,7 @@
         {
           "q": "¿Qué significa para Anselmo la espera?",
           "options": [
-            "Es la fiesta en sí",
+            "Es, en sí misma, la fiesta",
             "Es un trámite inevitable para conseguir buenos precios",
             "Es una pérdida de tiempo"
           ],
@@ -626,7 +626,7 @@
       "lines": [
         {
           "s": 0,
-          "text": "Lola, no te lo vas a creer. Estaba en la primera planta y vi el último abrigo verde de lana, de doscientos noventa rebajado a ochenta y siete, una cuarenta, mi talla. Fui a por él y, de repente, otra señora agarró la otra manga. Ni corta ni perezosa, me soltó que yo no pasaba de una treinta y seis, como si eso fuera un insulto."
+          "text": "Lola, no te lo vas a creer. Estaba en la primera planta y vi el último abrigo verde de lana, de ciento setenta y cuatro rebajado a ochenta y siete, una cuarenta, mi talla. Fui a por él y, de repente, otra señora agarró la otra manga. Ni corta ni perezosa, me soltó que yo no pasaba de una treinta y seis, como si eso fuera un insulto."
         },
         {
           "s": 0,
@@ -1062,7 +1062,7 @@
           "options": [
             "Las fotos que llevaba en la mano desde casa",
             "Su voz nerviosa",
-            "Sus uñas manchadas"
+            "Sus uñas, manchadas de azul"
           ],
           "answer": 2
         },
@@ -1283,8 +1283,8 @@
           "model": "Tienen responsabilidad si presentan el consumo como algo normal y sin coste."
         },
         {
-          "q": "¿Qué haría falta para que la sinceridad fuera rentable en las redes?",
-          "model": "Que el público premiara la honestidad tanto como el espectáculo."
+          "q": "¿Por qué crees que una confesión pública puede unir más que un vídeo perfecto?",
+          "model": "Porque la vulnerabilidad nos recuerda que nadie tiene la vida resuelta."
         },
         {
           "q": "¿Qué compra reciente hiciste más por la imagen que por la necesidad?",
@@ -1613,8 +1613,8 @@
           "model": "Los quioscos de prensa, que eran puntos de encuentro."
         },
         {
-          "q": "¿Qué nos enseñan los artistas que siguen creando a pesar de una limitación física?",
-          "model": "Que la creatividad busca caminos cuando uno se cierra."
+          "q": "¿Cómo cambia tu manera de hacer algo cuando el cuerpo te pone un límite?",
+          "model": "Me obliga a buscar otro camino, y a veces ese camino es mejor."
         },
         {
           "q": "¿Qué opinas de la música ambiental a todo volumen en las tiendas?",
@@ -1669,7 +1669,7 @@
         },
         {
           "s": 0,
-          "text": "Bisnieto del fundador, hijo de Ignacio. Mi padre quiere vender la casa a una cadena. Yo le arranqué seis meses para trabajar aquí de incógnito y ver si merecía la pena salvarla. El plazo vence esta noche."
+          "text": "Bisnieto del fundador, hijo de Ignacio. Mi padre quiere vender la casa a una cadena. Yo le arranqué cuatro meses para trabajar aquí de incógnito y ver si merecía la pena salvarla. El plazo vence esta noche."
         },
         {
           "s": 1,
@@ -1738,7 +1738,7 @@
           "model": "Su valor para el barrio y su potencial si se renueva sin perder identidad."
         }
       ],
-      "gaps": "Yo le arranqué seis [meses] para trabajar aquí de [incógnito] y ver si merecía la [pena] salvarla. El plazo [vence] esta noche.",
+      "gaps": "Yo le arranqué cuatro [meses] para trabajar aquí de [incógnito] y ver si merecía la [pena] salvarla. El plazo [vence] esta noche.",
       "glossary": [
         {
           "word": "tomando el pelo",

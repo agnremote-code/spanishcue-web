@@ -26,7 +26,7 @@ export default {
     title: "Un fiel de la cola",
     line: "Son las diez menos cuarto y el termómetro apenas roza los dos grados. Una serpiente humana rodea la manzana y alguien, con más espíritu cívico que autoridad, reparte números escritos con rotulador. A la cabeza de la fila, un jubilado de setenta y un años preside la espera con un termo de café y la serenidad de quien ha convertido una costumbre en liturgia.",
     dialogue: [
-      ["anselmo", "Anselmo Robles. Llegué a las seis menos dos, como todos los primeros días de rebajas desde 1979. El objetivo de este año era el televisor de cincuenta y cinco pulgadas, rebajado de 749 a 299 euros."],
+      ["anselmo", "Anselmo Robles. Llegué a las seis menos dos, como todos los primeros días de rebajas desde 1979. El objetivo de este año era el televisor de cincuenta y cinco pulgadas, rebajado de 598 a 299 euros."],
       ["anselmo", "Pues resulta que eran diez unidades y se agotaron en internet al minuto de medianoche. Casi cuatro horas de frío para nada. Disculpe, me llama mi nieto… ¿Dani? ¿Que lo compraste tú? ¿Y me lo cuentas ahora, cuando ya no siento los pies?"],
     ],
     ask: "Dani reconoce que quería darle una sorpresa, pero se quedó dormido sin avisarle. Don Anselmo no sabe si reír o enfadarse. ¿Qué le dices?",
@@ -135,7 +135,7 @@ export default {
   },
   abrigo: {
     title: "Un tira y afloja de lana verde",
-    line: "Son las once. En moda mujer, en la primera planta, el último abrigo verde de lana, rebajado de 290 a 87 euros, se ha convertido en el centro de un tira y afloja: dos mujeres de cincuenta y un años lo sujetan cada una por una manga, mientras un corrillo de espectadoras sigue el duelo con la avidez de un público de telenovela.",
+    line: "Son las once. En moda mujer, en la primera planta, el último abrigo verde de lana, rebajado de 174 a 87 euros, se ha convertido en el centro de un tira y afloja: dos mujeres de cincuenta y un años lo sujetan cada una por una manga, mientras un corrillo de espectadoras sigue el duelo con la avidez de un público de telenovela.",
     dialogue: [
       ["marisa", "Lo divisé yo desde la escalera mecánica, y es una cuarenta, mi talla. Le ruego que lo suelte con educación."],
       ["paloma", "Pues yo lo toqué antes. Y sí, uso una cuarenta y seis y no me abrochará, pero tampoco a usted, que no pasa de una treinta y seis por mucho que tire."],
@@ -361,7 +361,7 @@ export default {
     line: "Es la una y media. El comedor del personal, en la tercera planta, es una sala de mesas corridas, un microondas con cola de tápers y un intenso aroma a lentejas. En un rincón, un joven de veinticuatro años con uniforme de almacén come en soledad y sin apartar la vista del plato.",
     dialogue: [
       ["bruno", "Bruno, del almacén, desde septiembre. Hoy me han gritado tres clientes, el montacargas se ha averiado y he subido cien cajas por la escalera. Estoy planteándome muy en serio no volver mañana."],
-      ["bruno", "Te lo cuento porque eres una cara nueva y eso facilita las cosas. Aquí me conocen como Bruno Ruiz, el apellido de mi madre, pero soy Bruno Ferrer, bisnieto del fundador. Mi padre quiere vender la casa a una cadena y le arranqué seis meses de incógnito para comprobar si merecía la pena salvarla. El plazo vence esta noche."],
+      ["bruno", "Te lo cuento porque eres una cara nueva y eso facilita las cosas. Aquí me conocen como Bruno Ruiz, el apellido de mi madre, pero soy Bruno Ferrer, bisnieto del fundador. Mi padre quiere vender la casa a una cadena y le arranqué cuatro meses de incógnito para comprobar si merecía la pena salvarla. El plazo vence esta noche."],
     ],
     ask: "Bruno aparta el plato y aguarda tu reacción. ¿Qué le dices?",
     options: [

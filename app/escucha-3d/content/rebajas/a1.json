@@ -119,7 +119,7 @@
         },
         {
           "s": 0,
-          "text": "Este año quiero el televisor grande: antes costaba setecientos cuarenta y nueve euros, y hoy cuesta doscientos noventa y nueve. Pero hay solo diez."
+          "text": "Este año quiero el televisor grande: antes costaba quinientos noventa y ocho euros, y hoy cuesta doscientos noventa y nueve. Pero hay solo diez."
         }
       ],
       "choice": [
@@ -144,7 +144,7 @@
         {
           "q": "¿Cuánto cuesta hoy el televisor?",
           "options": [
-            "Setecientos cuarenta y nueve euros",
+            "Quinientos noventa y ocho euros",
             "Ciento noventa y nueve euros",
             "Doscientos noventa y nueve euros"
           ],
@@ -255,7 +255,7 @@
             "Desde el año 1981, en verano",
             "Desde 2011"
           ],
-          "answer": 2
+          "answer": 0
         },
         {
           "q": "¿De qué ciudad viene ella?",
@@ -537,7 +537,7 @@
             "Nueve",
             "Diecinueve vecinos"
           ],
-          "answer": 0
+          "answer": 1
         },
         {
           "q": "¿Qué le dan los vecinos?",
@@ -612,7 +612,7 @@
         },
         {
           "s": 1,
-          "text": "Y yo lo toco primero. Antes costaba doscientos noventa euros y ahora ochenta y siete."
+          "text": "Y yo lo toco primero. Antes costaba ciento setenta y cuatro euros y ahora ochenta y siete."
         },
         {
           "s": 0,
@@ -637,7 +637,7 @@
           "q": "¿Cuánto cuesta ahora?",
           "options": [
             "Ochenta y siete euros",
-            "Doscientos noventa euros",
+            "Ciento setenta y cuatro euros",
             "Cincuenta euros"
           ],
           "answer": 0
@@ -658,7 +658,7 @@
             "Desde el verano pasado",
             "Desde 1982"
           ],
-          "answer": 2
+          "answer": 0
         }
       ],
       "open": [
@@ -675,7 +675,7 @@
           "model": "Me enfado por el mando de la tele."
         }
       ],
-      "gaps": "Y yo lo [toco] primero. Antes [costaba] doscientos noventa [euros] y [ahora] ochenta y siete.",
+      "gaps": "Y yo lo [toco] primero. Antes [costaba] ciento setenta y cuatro [euros] y [ahora] ochenta y siete.",
       "glossary": [
         {
           "word": "suelta",
@@ -743,7 +743,7 @@
             "En una fábrica de muebles",
             "En un banco del centro"
           ],
-          "answer": 1
+          "answer": 0
         },
         {
           "q": "¿Qué pide al final?",
@@ -761,8 +761,8 @@
           "model": "Me pongo una camisa blanca."
         },
         {
-          "q": "¿Cuánto tiempo pasas en un probador?",
-          "model": "Paso unos cinco minutos."
+          "q": "¿Qué prenda te pruebas siempre antes de comprarla?",
+          "model": "Siempre me pruebo los pantalones."
         },
         {
           "q": "¿Qué pregunta te hacen en una entrevista de trabajo?",
@@ -1115,14 +1115,14 @@
             "Con sus padres",
             "Solo, en un piso pequeño"
           ],
-          "answer": 1
+          "answer": 0
         },
         {
           "q": "¿Qué hay en su habitación?",
           "options": [
             "Una mesa y una tele",
-            "Un colchón y una bici",
-            "Nada de nada"
+            "Un colchón y una bici, nada más",
+            "Una cama y un armario"
           ],
           "answer": 1
         },
@@ -1223,9 +1223,9 @@
         {
           "q": "¿Qué hace después de grabar?",
           "options": [
-            "Devuelve casi todo",
+            "Devuelve casi todo, y nadie lo sabe",
             "Compra más cosas en la tienda",
-            "Duerme un rato"
+            "Duerme un rato en el sofá"
           ],
           "answer": 0
         }
@@ -1361,7 +1361,7 @@
     },
     {
       "id": "almacen",
-      "title": "Antes de la una y media",
+      "title": "Una montaña de devoluciones",
       "place": "El almacén, tercera planta",
       "context": "Una jefa explica un problema en una sala con estanterías.",
       "speakers": [
@@ -1411,7 +1411,7 @@
             "A la una y media",
             "A las tres de la tarde"
           ],
-          "answer": 0
+          "answer": 1
         },
         {
           "q": "¿A quién quiere darlo?",
@@ -1487,7 +1487,7 @@
             "Desde el año pasado",
             "Desde 1985"
           ],
-          "answer": 2
+          "answer": 0
         },
         {
           "q": "¿Qué dice el cartel?",
@@ -1579,7 +1579,7 @@
           "options": [
             "Desde el verano de 2020",
             "Desde junio de este año",
-            "Desde septiembre del año pasado"
+            "Desde septiembre, con otro apellido"
           ],
           "answer": 2
         },
@@ -1604,11 +1604,11 @@
         {
           "q": "¿Qué quiere hacer el padre?",
           "options": [
-            "Vender la tienda",
             "Comprar otra tienda en el centro",
-            "Pintarla de azul"
+            "Pintarla de azul",
+            "Vender la tienda"
           ],
-          "answer": 1
+          "answer": 2
         }
       ],
       "open": [
@@ -1707,11 +1707,11 @@
         {
           "q": "¿Cuántos años trabaja Pilar?",
           "options": [
-            "Cuarenta y seis",
             "Treinta y seis",
-            "Veintiséis años"
+            "Veintiséis años",
+            "Cuarenta y seis"
           ],
-          "answer": 1
+          "answer": 2
         }
       ],
       "open": [

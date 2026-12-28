@@ -332,7 +332,7 @@
     },
     {
       "path": "app/escucha-3d/content/rebajas/a0.json",
-      "text": "How many bags do you carry when you go shopping?"
+      "text": "What bag do you use for shopping?"
     },
     {
       "path": "app/escucha-3d/content/rebajas/a0.json",
@@ -360,7 +360,7 @@
     },
     {
       "path": "app/escucha-3d/content/rebajas/a0.json",
-      "text": "No! It is for me. I see it first."
+      "text": "No! It is for me. I saw it first!"
     },
     {
       "path": "app/escucha-3d/content/rebajas/a0.json",
@@ -384,7 +384,7 @@
     },
     {
       "path": "app/escucha-3d/content/rebajas/a0.json",
-      "text": "Who says “I see it first”?"
+      "text": "Who says “I saw it first!”?"
     },
     {
       "path": "app/escucha-3d/content/rebajas/a0.json",
@@ -536,7 +536,7 @@
     },
     {
       "path": "app/escucha-3d/content/rebajas/a0.json",
-      "text": "I want the money, forty-five euros. It is for a present for my mother."
+      "text": "I want the money, forty-five euros. It is to buy a present for my mother."
     },
     {
       "path": "app/escucha-3d/content/rebajas/a0.json",
@@ -648,7 +648,7 @@
     },
     {
       "path": "app/escucha-3d/content/rebajas/a0.json",
-      "text": "Look at these keys. They are from a new flat. Will you live with me?"
+      "text": "Look at these keys. They are from a new flat. Will you come and live with me?"
     },
     {
       "path": "app/escucha-3d/content/rebajas/a0.json",
@@ -896,7 +896,7 @@
     },
     {
       "path": "app/escucha-3d/content/rebajas/a0.json",
-      "text": "What music do you hear in shops?"
+      "text": "What music do you like in the morning?"
     },
     {
       "path": "app/escucha-3d/content/rebajas/a0.json",
@@ -1492,7 +1492,7 @@
     },
     {
       "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
-      "text": "Which friend from school do you still call?"
+      "text": "What school game do you remember?"
     },
     {
       "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
@@ -1828,7 +1828,7 @@
     },
     {
       "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
-      "text": "It is mine! It costs 87 euros. Before, 290."
+      "text": "It is mine! It costs 87 euros. Before, 174."
     },
     {
       "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
