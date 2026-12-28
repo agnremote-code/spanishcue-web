@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "authorization": "Owner approvals cmsg_01Gr5R4j3t2Yet65UcmhcVhADwvzg9kA9GinuWu3D7FSfe and cmsg_01Gr5R4j3t2Yet65UcmhcVhAAAbp6kqDfMqxzNm3PL6f5g (2026-12-28): «Primer día de rebajas» (ID 616), a new A0–C2 3D conversation and listening class on the morning of the first day of the January sales in an old department store, where the student helps at the customer-service desk, whose A0 level is fully bilingual (conversation, people in the store, choices, the story, the incident book and listening) and whose A1 level glosses its key words in English, plus one English line for the academies listing. This manifest approves only the exact English literals listed below; it cannot exempt any edit or deletion of existing English copy.",
+  "authorization": "Owner approvals cmsg_01Gr5R4j3t2Yet65UcmhcVhADwvzg9kA9GinuWu3D7FSfe and cmsg_01Gr5R4j3t2Yet65UcmhcVhAAAbp6kqDfMqxzNm3PL6f5g (2026-12-28): «Primer día de rebajas» (ID 618), a new A0–C2 3D conversation and listening class on the morning of the first day of the January sales in an old department store, where the student helps at the customer-service desk, whose A0 level is fully bilingual (conversation, people in the store, choices, the story, the incident book and listening) and whose A1 level glosses its key words in English, plus one English line for the academies listing. This manifest approves only the exact English literals listed below; it cannot exempt any edit or deletion of existing English copy.",
   "additions": [
     {
       "path": "app/academias/page.tsx",

@@ -1,4 +1,4 @@
-// Primer día de rebajas (ID 616, /primer-dia-de-rebajas): the morning of 7
+// Primer día de rebajas (ID 618, /primer-dia-de-rebajas): the morning of 7
 // January, the day after Reyes and the first day of the sales, in Almacenes
 // Ferrer, a department store of 1924 in Valdeluz, an (invented) city on the
 // río Albar. Five floors in 3D around an atrium under a stained-glass dome
@@ -189,9 +189,9 @@ test('engine: choose, notebook line, undo, saved picks and the page read back at
 
 test('PRO by default: route, catalog, cover wiring, preview, shared engine, realistic look and no browser speech', () => {
   const catalog = readFileSync('app/lesson-catalog.ts', 'utf8');
-  assert.match(catalog, /\{id:616,[^\n]*levels:\["A0","A1","A2","B1","B2","C1","C2"\],displayLevel:"A0–C2"[^\n]*path:"\/primer-dia-de-rebajas"/);
-  assert.doesNotMatch(readFileSync('app/access-policy.ts', 'utf8'), /\b616\b|primer-dia-de-rebajas/);
-  assert.match(readFileSync('app/resource-seo.ts', 'utf8'), /\[616, "rebajas"\]/);
+  assert.match(catalog, /\{id:618,[^\n]*levels:\["A0","A1","A2","B1","B2","C1","C2"\],displayLevel:"A0–C2"[^\n]*path:"\/primer-dia-de-rebajas"/);
+  assert.doesNotMatch(readFileSync('app/access-policy.ts', 'utf8'), /\b618\b|primer-dia-de-rebajas/);
+  assert.match(readFileSync('app/resource-seo.ts', 'utf8'), /\[618, "rebajas"\]/);
   assert.match(readFileSync('app/primer-dia-de-rebajas/layout.tsx', 'utf8'), /canonical:"https:\/\/spanishcue\.com\/primer-dia-de-rebajas"/);
   assert.match(catalog, /image:"\/primer-dia-de-rebajas\/portada\.webp"/);
   if (existsSync('public/primer-dia-de-rebajas/portada.webp')) {
@@ -200,7 +200,7 @@ test('PRO by default: route, catalog, cover wiring, preview, shared engine, real
     assert.ok(cover.length < 120_000, 'cover under 120 KB');
   }
   if (existsSync('scripts/covers/art/primer-dia-de-rebajas.webp')) assert.match(readFileSync('scripts/covers/render.mjs', 'utf8'), /\['primer-dia-de-rebajas', 'public\/primer-dia-de-rebajas\/portada\.webp'\]/);
-  if (existsSync('public/conversation-previews/616.mp4')) assert.ok(readFileSync('public/conversation-previews/616.mp4').length < 400_000);
+  if (existsSync('public/conversation-previews/618.mp4')) assert.ok(readFileSync('public/conversation-previews/618.mp4').length < 400_000);
   const game = readFileSync('app/primer-dia-de-rebajas/RebajasGame.tsx', 'utf8');
   assert.match(game, /<ListeningCard game="rebajas"/);
   assert.match(game, /MusicVolume/, 'the shared music volume slider');
