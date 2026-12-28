@@ -147,6 +147,7 @@ export default function MaterialElePage() {
             <Link href="/que-es-spanishcue">Qué es SpanishCue</Link>
             <Link href="/alternativa-a-profedeele">Alternativa a ProfeDeELE: comparación</Link>
             <Link href="/comparativas">Comparativas: Twinkl, TpT, Wordwall y más</Link>
+            <Link href="/deberes-de-espanol-para-alumnos">Deberes para tus alumnos, con su progreso</Link>
             <Link href="/autoestudio">Autoestudio para tus alumnos</Link>
             <Link href="/material-ele/formatos/comprension-auditiva/a1">Comprensión auditiva A1</Link>
             <Link href="/material-ele/formatos/comprension-auditiva/a2">Comprensión auditiva A2</Link>
