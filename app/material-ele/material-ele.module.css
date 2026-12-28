@@ -75,3 +75,21 @@
 .exerciseCta a { display: inline-flex; padding: 11px 16px; border-radius: 12px; background: #ffc936; color: #06152f; font-weight: 900; text-decoration: none; }
 .exerciseCta small { color: var(--g-muted); }
 @media print { .promoRibbon, .gridPromo, .exerciseCta { display: none !important; } }
+/* «Mandárselo a un alumno» (ExerciseShare.tsx): the teacher's block, and the student's side of the same page. */
+.share { margin: 0 0 18px; padding: 16px 18px; border-radius: 16px; background: #eef4ff; border: 1px solid #b9cdf7; display: grid; gap: 12px; justify-items: start; }
+.exerciseActions + .share, .share + .share { margin: 16px 0 0; }
+.share p { margin: 0; }
+.share label { display: grid; gap: 6px; width: 100%; font-weight: 700; font-size: 14px; }
+.share textarea { font: inherit; font-weight: 500; font-size: 16px; width: 100%; box-sizing: border-box; padding: 10px 12px; border: 1px solid var(--g-line); border-radius: 12px; background: #fff; color: var(--g-ink); }
+.shareOpen, .shareButtons a, .shareButtons button { font: inherit; font-weight: 800; cursor: pointer; padding: 12px 18px; border-radius: 12px; border: 1px solid var(--g-blue-dark); background: var(--g-blue-dark); color: #fff; text-decoration: none; }
+.shareButtons { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.shareButtons button { background: #fff; color: var(--g-blue-dark); }
+.shareNext { padding-top: 12px; border-top: 1px solid #b9cdf7; }
+.shareNext a { font-weight: 800; color: var(--g-blue-dark); }
+.shareStudent { margin: 0 0 16px; padding: 14px 18px; border-radius: 16px; background: #eef4ff; border: 1px solid #b9cdf7; }
+.places { list-style: none; margin: 0 0 18px; padding: 0; display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); }
+@media (min-width: 760px) { .places { grid-template-columns: repeat(4, 1fr); } }
+.places li { display: grid; gap: 4px; justify-items: center; text-align: center; padding: 12px; border: 1px solid var(--g-line); border-radius: 16px; background: #fff; break-inside: avoid; }
+.places svg { width: 120px; height: 96px; }
+.places span { font-size: 14px; color: var(--g-muted); }
+@media print { .share, .shareStudent { display: none !important; } }

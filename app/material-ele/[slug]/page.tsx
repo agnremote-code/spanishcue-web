@@ -143,7 +143,7 @@ export default async function ElePage({ params }: Props) {
 
           {page.exercise ? (
             <Section id="ejercicio" title={page.exercise.title} intro={exercisePreview ? `Las primeras ${exercisePreview.items.length} de ${page.exercise.items.length} frases. Las ${page.exercise.items.length}, con corrección automática y ficha en PDF, están en la página del ejercicio.` : undefined}>
-              <EleExerciseBlock exercise={exercisePreview ?? page.exercise} />
+              <EleExerciseBlock exercise={exercisePreview ?? page.exercise} topic={page.kind === "topic" ? page.label : page.exercise.title} />
               {ejercicio ? <p className={print.noPrint}><Link className={styles.textLink} href={livePath(ejercicio.path)}>Ejercicio de {page.kind === "level" ? `nivel ${page.code}` : page.label.toLowerCase()} {exercisePreview ? "completo" : "en página propia"}, para mandar al alumno: {ejercicio.exercise.items.length} frases con corrección automática y soluciones →</Link></p> : null}
             </Section>
           ) : null}

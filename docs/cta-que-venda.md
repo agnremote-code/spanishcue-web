@@ -75,3 +75,17 @@ trials = `access_grants` with `source = 'free_trial'`), then payments by teacher
 2026-12-22 are in `docs/prueba-gratis.md`.
 
 Tests: `tests/cta-que-venda.test.mjs` (source rules) and `tests/cta-que-venda-rendered.test.mjs` (built Worker).
+
+## Exercise pages: useful first (2026-12-28)
+
+`/material-ele/ejercicio/*` brings the steadiest non-seasonal clicks and sold nothing. Five AI tools consulted with the
+Search Console data agreed on the cause: several offers before the exercise and no useful next step for a teacher.
+
+- The general offer (`InlineProOffer`) comes after the exercise (`BancoFrame offerAfter`). The class card stays beside the title.
+- «Mandárselo a un alumno» (`app/material-ele/ExerciseShare.tsx`): a message with the link `?alumno=1#ejercicio`, by
+  WhatsApp or copied. The student does it without signing up, sees no offers on that visit (`STUDENT_LINK_PARAM`, no
+  cookie) and sends back the mark and the sentences to review. After sending, the teacher is offered the free account.
+- Nothing is stored on the server: the result travels in the message the student sends.
+- GA4 `cta_click` placements: `exercise_share`, `exercise_checked_share` (+ `_whatsapp`, `_copy`, `_account`) and
+  `exercise_result_whatsapp` / `_copy` for the student.
+- Every exercise page links to eight others (`app/material-ele/ejercicios-relacionados.ts`).

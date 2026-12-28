@@ -172,12 +172,13 @@ export function EleActivities({ activities }: { activities: EleActivity[] }) {
   );
 }
 
-export function EleExerciseBlock({ exercise }: { exercise: EleExercise }) {
+/** `topic` names the exercise in the message a teacher sends to a student («Verbos reflexivos»). */
+export function EleExerciseBlock({ exercise, topic }: { exercise: EleExercise; topic?: string }) {
   return (
     <div className={ele.exercise}>
       <p>{exercise.instructions}</p>
       {exercise.items.some((item) => item.q.includes("___")) ? <p>Escribe tu respuesta en cada hueco y pulsa «Comprobar respuestas»: la página te dice cuáles están bien y te muestra la solución explicada de las demás.</p> : null}
-      <ExerciseCheck items={exercise.items} />
+      <ExerciseCheck items={exercise.items} topic={topic} />
     </div>
   );
 }

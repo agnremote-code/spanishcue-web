@@ -6,6 +6,8 @@ import ele from "./material-ele.module.css";
 import { acceptedAnswers, gradeAnswer, type Grade } from "./exercise-answers";
 import { promoWeekActive } from "../promo-config";
 import { trackMarketingEvent } from "../marketing/analytics";
+import ExerciseShare, { SendButtons, useStudentLink } from "./ExerciseShare";
+import { resultMessage, type Mistake } from "./exercise-share";
 
 type Item = { q: string; a: string };
 
@@ -21,8 +23,13 @@ const feedback: Record<Exclude<Grade, "empty">, string> = {
  * JavaScript, in print and for search engines; the inputs and the score are the
  * enhancement. A sentence with no gap stays a plain «open to see the answer» item.
  */
-/** `cta={false}` leaves out the offer shown after checking; `locale="en"` shows it in English on the English pages that reuse the exercise. */
-export default function ExerciseCheck({ items, cta = true, locale = "es" }: { items: Item[]; cta?: boolean; locale?: "es" | "en" }) {
+/**
+ * With `topic` a teacher can send the exercise to a student (./ExerciseShare.tsx). Through that link (?alumno=1) the
+ * same page speaks to the student: what to do first, and after checking a button that sends the result to the teacher.
+ *
+ * `cta={false}` leaves out the offer shown after checking; `locale="en"` shows it in English on the English pages that reuse the exercise.
+ */
+export default function ExerciseCheck({ items, cta = true, locale = "es", topic }: { items: Item[]; cta?: boolean; locale?: "es" | "en"; topic?: string }) {
   const es = locale === "es";
   const [values, setValues] = useState<Record<string, string>>({});
   const [checked, setChecked] = useState(false);
@@ -34,10 +41,25 @@ export default function ExerciseCheck({ items, cta = true, locale = "es" }: { it
     return [item.q, grade] as const;
   }));
   const right = [...grades.values()].filter((grade) => grade === "right").length;
+  const student = useStudentLink();
+  const sharable = es && topic !== undefined && gapped.length > 0;
+  const result = () => {
+    const mistakes = items.flatMap((item, index): Mistake[] => {
+      const grade = grades.get(item.q);
+      if (grade !== "accent" && grade !== "check") return [];
+      const written = item.q.split("___").slice(1).map((_, gap) => (values[`${item.q}#${gap}`] ?? "").trim() || "(vacío)").join(" · ");
+      return [{ number: index + 1, question: item.q, written, solution: item.a }];
+    });
+    const empty = [...grades.values()].filter((grade) => grade === "empty").length;
+    return resultMessage(topic ?? "", right, gapped.length, mistakes, empty, window.location);
+  };
   const reset = () => { setValues({}); setChecked(false); };
 
   return (
     <form className={ele.exerciseForm} onSubmit={(event) => { event.preventDefault(); setChecked(true); }}>
+      {sharable ? student
+        ? <p className={ele.shareStudent}><strong>Tu profe te mandó este ejercicio.</strong> Escribe tu respuesta en cada hueco y pulsa «Comprobar respuestas». Después puedes mandarle el resultado. No tienes que registrarte.</p>
+        : cta ? <ExerciseShare topic={topic} count={gapped.length} placement="exercise_share" lead="Manda este ejercicio a un alumno: lo hace en su teléfono, sin registrarse, y te devuelve su resultado con los errores." /> : null : null}
       <ol>
         {items.map((item, index) => {
           const parts = item.q.split("___");
@@ -78,7 +100,14 @@ export default function ExerciseCheck({ items, cta = true, locale = "es" }: { it
           {checked ? <p role="status"><strong>{right} de {gapped.length}</strong> correctas.{right === gapped.length ? " ¡Todo bien!" : " Corrige las marcadas y vuelve a comprobar."}</p> : null}
         </div>
       ) : null}
-      {cta && checked && gapped.length ? (
+      {sharable && student && checked ? (
+        <div className={ele.share}>
+          <p><strong>Listo: {right} de {gapped.length} correctas.</strong> Mándale el resultado a tu profe con las frases que hay que repasar.</p>
+          <SendButtons text={result()} whatsapp="Mandar mi resultado por WhatsApp" copy="Copiar mi resultado" placement="exercise_result" />
+        </div>
+      ) : null}
+      {cta && sharable && !student && checked ? <ExerciseShare topic={topic} count={gapped.length} placement="exercise_checked_share" lead="Este ejercicio ya está listo para mandárselo a un alumno: te devuelve el resultado con sus errores." /> : null}
+      {cta && !student && checked && gapped.length ? (
         <aside className={ele.exerciseCta} aria-label="SpanishCue PRO">
           {es
             ? <p><strong>¿Das clases de español?</strong> Este ejercicio es una muestra: la clase completa, lista para compartir en pantalla, con teoría, audio, práctica y conversación, está en SpanishCue PRO.</p>

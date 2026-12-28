@@ -1143,6 +1143,261 @@ const rewrites: Record<string, PageRewrite> = {
       { question: "¿Sirve esta ficha para preparar el DELE B1?", answer: "Sirve para la gramática que el examen da por sabida en B1, pero no es un modelo de examen. Para la expresión oral, combina el paso 4 con las preguntas de conversación de B1." },
     ],
   },
+  "/material-ele/ejercicio/verbos-reflexivos": {
+    lote: "L4",
+    modified: "2026-12-28",
+    title: "Verbos reflexivos: ejercicios con soluciones y PDF (A1–A2)",
+    description: "20 frases de verbos reflexivos con corrección al instante y PDF: levantarse, ducharse, irse y acordarse, con la tabla de pronombres y su posición.",
+    sections: [
+      {
+        id: "pronombres-reflexivos",
+        title: "Los pronombres reflexivos, persona por persona",
+        intro: "El pronombre cambia con el sujeto y va delante del verbo conjugado. En los verbos con cambio de vocal cambian las dos cosas a la vez.",
+        blocks: [
+          { type: "table", caption: "Conjugación de levantarse, acostarse y vestirse en presente", head: ["Persona", "Levantarse", "Acostarse (o > ue)", "Vestirse (e > i)"], rows: [
+            ["yo", "me levanto", "me acuesto", "me visto"],
+            ["tú", "te levantas", "te acuestas", "te vistes"],
+            ["él, ella, usted", "se levanta", "se acuesta", "se viste"],
+            ["nosotros", "nos levantamos", "nos acostamos", "nos vestimos"],
+            ["ellos, ellas, ustedes", "se levantan", "se acuestan", "se visten"],
+          ] },
+          { type: "table", caption: "Posición del pronombre reflexivo", head: ["Forma del verbo", "Dónde va el pronombre", "Ejemplo"], rows: [
+            ["Verbo conjugado", "Delante, separado", "Me ducho por la mañana."],
+            ["Infinitivo", "Detrás y unido, o delante del verbo conjugado", "Quiero levantarme tarde. Me quiero levantar tarde."],
+            ["Gerundio", "Detrás y unido, o delante de «estar»", "Está duchándose. Se está duchando."],
+            ["Imperativo afirmativo", "Detrás y unido", "Siéntate aquí."],
+            ["Imperativo negativo", "Delante, separado", "No te sientes ahí."],
+          ] },
+        ],
+      },
+      {
+        id: "cambian-con-se",
+        title: "Verbos que cambian de sentido con el pronombre",
+        blocks: [
+          { type: "table", caption: "Verbos con y sin pronombre y su diferencia de significado", head: ["Sin pronombre", "Con pronombre"], rows: [
+            ["**ir**: Voy al trabajo a las ocho.", "**irse**: Me voy de la oficina a las cinco."],
+            ["**dormir**: Duermo ocho horas.", "**dormirse**: Me duermo en el sofá."],
+            ["**quedar**: Quedamos a las seis en el café.", "**quedarse**: Me quedo en casa."],
+            ["**parecer**: Parece cansado.", "**parecerse**: Se parece a su madre."],
+            ["**llamar**: Llamo a mi hermano.", "**llamarse**: Me llamo Daniel."],
+          ] },
+        ],
+      },
+      {
+        id: "errores-reflexivos",
+        title: "Los errores que este ejercicio corrige",
+        blocks: [
+          { type: "ul", items: [
+            "**«Me lavo mis manos»:** con el pronombre ya se sabe de quién son: «me lavo las manos».",
+            "**«Quiero levantarse»:** el pronombre sigue al sujeto también en infinitivo: «quiero levantarme».",
+            "**«Yo levanto a las siete»:** sin pronombre, «levantar» necesita un objeto: «levanto la mesa». Para la rutina, «me levanto».",
+            "**«Me recuerdo de su nombre»:** son dos verbos: «me acuerdo de su nombre» o «recuerdo su nombre».",
+          ] },
+          { type: "p", text: "Para seguir en clase, la guía de [verbos reflexivos](/material-ele/verbos-reflexivos) tiene las actividades de la rutina, y si tu alumno duda con las terminaciones, mira antes el [ejercicio de presente](/material-ele/ejercicio/presente-de-indicativo)." },
+        ],
+      },
+    ],
+  },
+  "/material-ele/ejercicio/futuro": {
+    lote: "L4",
+    modified: "2026-12-28",
+    title: "Futuro simple: ejercicios con soluciones y PDF (A2–B1)",
+    description: "20 frases de futuro simple e «ir a» con corrección al instante y PDF: predicciones, promesas y planes, con la tabla de regulares e irregulares.",
+    h1: "Ejercicios de futuro simple e «ir a»: 20 frases con soluciones",
+    sections: [
+      {
+        id: "formas-futuro",
+        title: "Cómo se forma el futuro simple",
+        intro: "Una sola lista de terminaciones para los tres grupos: se añaden al infinitivo entero. Los irregulares cambian la raíz y conservan las terminaciones.",
+        blocks: [
+          { type: "table", caption: "Terminaciones del futuro simple", head: ["Persona", "Terminación", "Hablar", "Comer", "Vivir"], rows: [
+            ["yo", "-é", "hablaré", "comeré", "viviré"],
+            ["tú", "-ás", "hablarás", "comerás", "vivirás"],
+            ["él, ella, usted", "-á", "hablará", "comerá", "vivirá"],
+            ["nosotros", "-emos", "hablaremos", "comeremos", "viviremos"],
+            ["ellos, ellas, ustedes", "-án", "hablarán", "comerán", "vivirán"],
+          ] },
+          { type: "table", caption: "Verbos irregulares en futuro simple", head: ["Qué cambia", "Verbos y raíz", "Yo"], rows: [
+            ["Pierden la vocal", "poder, podr- · saber, sabr- · querer, querr- · haber, habr-", "podré, sabré, querré, habré"],
+            ["La vocal pasa a «d»", "tener, tendr- · venir, vendr- · salir, saldr- · poner, pondr-", "tendré, vendré, saldré, pondré"],
+            ["Raíz corta", "decir, dir- · hacer, har-", "diré, haré"],
+          ] },
+        ],
+      },
+      {
+        id: "ir-a-o-futuro",
+        title: "Qué forma elegir en cada frase",
+        blocks: [
+          { type: "table", caption: "Usos de ir a, presente y futuro simple", head: ["Situación", "Forma más natural", "Ejemplo"], rows: [
+            ["Plan ya decidido", "ir a + infinitivo", "Vamos a viajar en julio, ya tenemos los billetes."],
+            ["Horario fijo", "presente", "El tren sale a las ocho y media."],
+            ["Predicción", "futuro simple", "Creo que mañana lloverá."],
+            ["Promesa", "futuro simple", "Te llamaré en cuanto llegue."],
+            ["Suposición sobre ahora", "futuro simple", "No contesta: estará en una reunión."],
+          ] },
+          { type: "ul", items: [
+            "**«Cuando llegarás, te enseño la casa»:** después de «cuando» con idea de futuro va el subjuntivo: «cuando llegues».",
+            "**«Teneré», «saliré», «poneré»:** la raíz cambia: «tendré», «saldré», «pondré».",
+            "**«Hablaremós»:** todas las personas llevan tilde menos «nosotros»: «hablaremos».",
+          ] },
+          { type: "p", text: "Si tu alumno todavía no domina los planes, empieza por el ejercicio de [ir a + infinitivo](/material-ele/ejercicio/ir-a-infinitivo). Después del futuro llega el [condicional](/material-ele/ejercicio/condicional), que usa las mismas raíces irregulares." },
+        ],
+      },
+    ],
+  },
+  "/material-ele/ejercicio/preposiciones-de-lugar": {
+    lote: "L4",
+    modified: "2026-12-28",
+    title: "Preposiciones de lugar: ejercicios con dibujos y soluciones",
+    description: "Ejercicios de preposiciones de lugar con dibujos: encima de, debajo de, al lado de, entre… 20 frases con corrección al instante, soluciones y PDF (A1–A2).",
+    h1: "Ejercicios de preposiciones de lugar con dibujos: 20 frases con soluciones",
+    sections: [
+      {
+        id: "tabla-lugar",
+        title: "Las preposiciones de lugar y sus contrarios",
+        intro: "Se aprenden mejor por parejas. Casi todas necesitan «de» cuando después se nombra el objeto, y «de» + «el» se une en «del».",
+        blocks: [
+          { type: "table", caption: "Preposiciones y locuciones de lugar por parejas", head: ["Expresión", "Contrario", "Ejemplo"], rows: [
+            ["encima de", "debajo de", "El libro está encima de la mesa y la mochila, debajo de la silla."],
+            ["delante de", "detrás de", "El coche está delante de la casa y el jardín, detrás."],
+            ["dentro de", "fuera de", "Las llaves están dentro del bolso."],
+            ["cerca de", "lejos de", "Vivo cerca del centro y lejos de la playa."],
+            ["a la derecha de", "a la izquierda de", "El baño está a la derecha de la cocina."],
+            ["al lado de", "enfrente de", "La farmacia está al lado del banco, enfrente del parque."],
+            ["entre… y…", "sin contrario", "El café está entre la escuela y el museo."],
+          ] },
+        ],
+      },
+      {
+        id: "en-o-a",
+        title: "En o a: dónde está y adónde va",
+        blocks: [
+          { type: "table", caption: "Diferencia entre en y a con lugares", head: ["Idea", "Preposición", "Ejemplo"], rows: [
+            ["Dónde está algo o alguien", "en", "Estoy en casa. Vive en Barcelona."],
+            ["Adónde va alguien", "a", "Voy a la playa. Llego al aeropuerto a las ocho."],
+          ] },
+          { type: "ul", items: [
+            "**«Encima la mesa»:** falta «de»: «encima de la mesa».",
+            "**«Al lado de el banco»:** «de» y «el» se unen: «al lado del banco».",
+            "**«Voy en la playa»:** con movimiento, «a»: «voy a la playa».",
+            "**«Está delante»:** sin objeto detrás no hace falta «de»: «el coche está delante».",
+          ] },
+          { type: "p", text: "En clase, tapa los nombres de los dibujos y pide la frase entera: «la pelota está debajo de la mesa». Después, el alumno describe su habitación. Para decir qué hay en cada sitio, sigue con [hay y estar](/material-ele/ejercicio/hay-y-estar), y para el resto de preposiciones, con el [ejercicio de preposiciones](/material-ele/ejercicio/preposiciones)." },
+        ],
+      },
+    ],
+  },
+  "/material-ele/ejercicio/tener-que-y-hay-que": {
+    lote: "L4",
+    modified: "2026-12-28",
+    title: "Tener que, hay que y deber: ejercicios con soluciones y PDF",
+    description: "20 frases para elegir entre tener que, hay que y deber, con corrección al instante y PDF. Incluye la tabla con la diferencia y los errores más comunes.",
+    sections: [
+      {
+        id: "diferencia-obligacion",
+        title: "La diferencia entre tener que, hay que y deber",
+        intro: "Dos preguntas bastan para elegir: si hay una persona concreta y si es una obligación o un consejo.",
+        blocks: [
+          { type: "table", caption: "Tener que, hay que, deber y deber de", head: ["Forma", "Cuándo se usa", "Ejemplo", "En negativo"], rows: [
+            ["tener que + infinitivo", "Una persona concreta tiene la obligación", "Tengo que terminar el informe hoy.", "No tienes que venir: no es necesario."],
+            ["hay que + infinitivo", "Norma general, sin decir quién", "Hay que llevar pasaporte.", "No hay que pagar: es gratis."],
+            ["deber + infinitivo", "Obligación moral o consejo fuerte", "Debes descansar más.", "No debes conducir así: no conviene o está prohibido."],
+            ["debería + infinitivo", "Consejo suave", "Deberías ir al dentista.", "No deberías trabajar tanto."],
+            ["deber de + infinitivo", "Suposición", "Deben de ser las diez.", "No debe de estar en casa."],
+          ] },
+        ],
+      },
+      {
+        id: "errores-obligacion",
+        title: "Los errores que este ejercicio corrige",
+        blocks: [
+          { type: "ul", items: [
+            "**«Tengo estudiar»:** falta «que»: «tengo que estudiar».",
+            "**«Yo hay que trabajar»:** «hay que» no lleva persona: «hay que trabajar» o «tengo que trabajar».",
+            "**«Debo que salir»:** «deber» va directo con el infinitivo: «debo salir».",
+            "**«Hay que llevamos dinero»:** detrás siempre va infinitivo: «hay que llevar dinero».",
+          ] },
+          { type: "p", text: "Para ampliar en niveles más altos, usa el [ejercicio de perífrasis verbales](/material-ele/ejercicio/perifrasis-verbales). Para dar consejos con otras formas, el de [condicional](/material-ele/ejercicio/condicional)." },
+        ],
+      },
+    ],
+  },
+  "/material-ele/ejercicio/preterito-indefinido": {
+    lote: "L4",
+    modified: "2026-12-28",
+    title: "Pretérito indefinido: ejercicios regulares e irregulares (PDF)",
+    description: "20 frases de pretérito indefinido, 10 regulares y 10 irregulares, con corrección al instante, soluciones y PDF, y la tabla de irregulares por grupos.",
+    sections: [
+      {
+        id: "irregulares-indefinido",
+        title: "Los irregulares del indefinido, por grupos",
+        intro: "Los verbos más usados son irregulares, pero se repiten en pocos grupos. Los de raíz nueva comparten terminaciones y no llevan tilde.",
+        blocks: [
+          { type: "table", caption: "Verbos irregulares en pretérito indefinido", head: ["Grupo", "Verbos", "Formas"], rows: [
+            ["Ser e ir, iguales", "ser, ir", "fui, fuiste, fue, fuimos, fueron"],
+            ["Raíz con «u»", "tener, estar, poder, poner, saber", "tuve, estuve, pude, puse, supe"],
+            ["Raíz con «i»", "hacer, querer, venir", "hice, quise, vine (él hizo, con z)"],
+            ["Raíz con «j»", "decir, traer, conducir", "dije, traje, conduje (ellos dijeron, sin i)"],
+            ["Cambian en tercera persona", "pedir, sentir, dormir", "pidió, sintió, durmió · pidieron, sintieron, durmieron"],
+            ["Cambian la letra en «yo»", "buscar, llegar, empezar", "busqué, llegué, empecé"],
+          ] },
+        ],
+      },
+      {
+        id: "errores-indefinido",
+        title: "Los errores que este ejercicio corrige",
+        blocks: [
+          { type: "ul", items: [
+            "**«Ayer hablo con mi jefa»:** la tilde cambia el tiempo y la persona: «hablé» soy yo, «habló» es ella.",
+            "**«Él hació» o «él hizó»:** la forma es «hizo», sin tilde y con z.",
+            "**«Ellos dijieron»:** después de la «j» no hay «i»: «dijeron», «trajeron».",
+            "**«Él pedió», «él dormió»:** la vocal cambia en tercera persona: «pidió», «durmió».",
+          ] },
+          { type: "p", text: "Cuando el alumno domine las formas, pasa a la elección entre tiempos con [indefinido o imperfecto](/indefinido-o-imperfecto) y con el [ejercicio de imperfecto](/material-ele/ejercicio/preterito-imperfecto)." },
+        ],
+      },
+    ],
+  },
+  "/material-ele/ejercicio/condicional": {
+    lote: "L4",
+    modified: "2026-12-28",
+    title: "Condicional simple: ejercicios con soluciones y PDF (B1–B2)",
+    description: "20 frases de condicional simple y oraciones con «si», con corrección al instante, soluciones y PDF. Con la tabla de formas y el error de «si tendría».",
+    sections: [
+      {
+        id: "formas-condicional",
+        title: "Cómo se forma el condicional simple",
+        intro: "Se añade al infinitivo entero la misma terminación en los tres grupos. Los irregulares tienen las mismas raíces que el futuro.",
+        blocks: [
+          { type: "table", caption: "Formas del condicional simple", head: ["Persona", "Hablar", "Comer", "Tener", "Hacer"], rows: [
+            ["yo", "hablaría", "comería", "tendría", "haría"],
+            ["tú", "hablarías", "comerías", "tendrías", "harías"],
+            ["él, ella, usted", "hablaría", "comería", "tendría", "haría"],
+            ["nosotros", "hablaríamos", "comeríamos", "tendríamos", "haríamos"],
+            ["ellos, ellas, ustedes", "hablarían", "comerían", "tendrían", "harían"],
+          ] },
+          { type: "p", text: "Las otras raíces irregulares: podría, sabría, querría, habría, vendría, saldría, pondría y diría." },
+        ],
+      },
+      {
+        id: "oraciones-con-si",
+        title: "Qué va con «si» en cada caso",
+        blocks: [
+          { type: "table", caption: "Tipos de oraciones condicionales con si", head: ["Idea", "Después de «si»", "En la otra parte", "Ejemplo"], rows: [
+            ["Posible", "presente", "presente, futuro o imperativo", "Si tengo tiempo, te llamo."],
+            ["Poco probable o irreal ahora", "imperfecto de subjuntivo", "condicional simple", "Si tuviera tiempo, te llamaría."],
+            ["Irreal en el pasado", "pluscuamperfecto de subjuntivo", "condicional compuesto", "Si hubiera tenido tiempo, te habría llamado."],
+          ] },
+          { type: "ul", items: [
+            "**«Si tendría dinero, viajaría»:** el condicional no va detrás de «si»: «si tuviera dinero, viajaría».",
+            "**«Poderías ayudarme»:** la raíz pierde la vocal: «podrías».",
+            "**«Yo que tú hablo con ella»:** el consejo con «yo que tú» pide condicional: «yo que tú hablaría con ella».",
+          ] },
+          { type: "p", text: "Para practicar solo las frases con «si», sigue con el [ejercicio de oraciones condicionales](/material-ele/ejercicio/oraciones-condicionales)." },
+        ],
+      },
+    ],
+  },
 };
 
 export const pageRewrites: ReadonlyMap<string, PageRewrite> = new Map(Object.entries(rewrites));
