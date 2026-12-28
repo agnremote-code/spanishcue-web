@@ -1,0 +1,34 @@
+/* Dictados por nivel: the teacher's sheet. The pauses of the reading are bars drawn by CSS between the groups of
+   words, so what a student copies, what a printer prints as text and what a search engine reads is the clean text. */
+.meta { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; padding: 0; list-style: none; }
+.meta li { font-size: 13px; font-weight: 700; padding: 5px 11px; border-radius: 999px; background: var(--g-paper); border: 1px solid var(--g-line); color: var(--g-blue-dark); }
+.task { margin-top: 22px; }
+.task h3 { margin: 0 0 8px; }
+.task > p { margin: 0; color: var(--g-ink); max-width: 760px; }
+.watch { margin: 0; display: grid; gap: 10px; max-width: 900px; }
+.watch div { margin: 0; display: grid; grid-template-columns: minmax(0, 290px) minmax(0, 1fr); gap: 2px 20px; }
+.watch dt { font-weight: 800; }
+.watch dd { margin: 0; color: var(--g-muted); }
+.textBox {
+  margin-top: 22px; background: #fff; border: 1px solid var(--g-line); border-left: 5px solid var(--g-blue); border-radius: 16px;
+  padding: 0 24px 18px;
+}
+.textBox summary { cursor: pointer; padding: 14px 0 10px; font-weight: 800; font-size: 14px; color: var(--g-blue-dark); }
+.textBox:not([open]) { padding-bottom: 0; }
+.text { font-size: 19px; line-height: 1.95; color: var(--g-ink); }
+.text p { margin: 0 0 8px; max-width: 74ch; }
+.text p:last-child { margin: 0; }
+.group + .group::before { content: "/"; margin: 0 0.5em 0 0.2em; color: var(--g-blue); font-weight: 800; opacity: 0.65; }
+.legend { margin: 12px 0 0; font-size: 13px; color: var(--g-muted); }
+.steps { margin: 0; padding-left: 22px; display: grid; gap: 8px; list-style: decimal; }
+.steps li { padding-left: 4px; }
+.titles { margin: 14px 0 0; padding-left: 18px; display: grid; gap: 6px; font-size: 15px; color: var(--g-muted); list-style: disc; }
+.sign { font-size: 20px; font-weight: 800; white-space: nowrap; }
+.mark { font-size: 18px; font-weight: 800; color: var(--g-blue-dark); }
+@media (max-width: 640px) { .textBox { padding: 0 16px 16px; } .text { font-size: 17px; line-height: 1.85; } .watch div { grid-template-columns: 1fr; } }
+@media print {
+  .textBox { border-color: #06152f; }
+  .textBox summary { padding-top: 10px; }
+  .text { font-size: 13pt; line-height: 1.8; }
+  .group + .group::before { color: #06152f; opacity: 1; }
+}

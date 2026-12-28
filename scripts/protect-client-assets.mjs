@@ -68,6 +68,8 @@ const publicRoots = new Set([
   "app/material-ele/CopyBlock.tsx",
   // Fill-in exercises answered on the public /material-ele pages: sentences and answer keys are public copy.
   "app/material-ele/ExerciseCheck.tsx",
+  // Die and tokens of the public board games (/material-ele/tableros): the squares and answers are public copy.
+  "app/material-ele/TableroJuego.tsx",
   // «¿Indicativo o subjuntivo?» chooser (public mini-apps).
   "app/indicativo-o-subjuntivo/MoodChooser.tsx",
   // Shared multiple-choice quiz of the public mini-app families.

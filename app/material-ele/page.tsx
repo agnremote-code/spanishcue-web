@@ -16,6 +16,8 @@ import { FICHAS_GRATIS_PATH, fichasGratis } from "./fichas-gratis";
 import { PLANTILLAS_PATH } from "./plantillas";
 import { ACTIVIDADES_PATH, actividadPages, ejercicioPages } from "./actividades";
 import { LECTURA_PATH, lecturaLevelPages, lecturas } from "./lecturas";
+import { DICTADOS_PATH, dictados } from "./dictados";
+import { TABLEROS_PATH, tableros } from "./tableros";
 import { NIVEL_PATH, nivelItemCount } from "./prueba-nivel";
 import styles from "../growth/growth.module.css";
 import ele from "./material-ele.module.css";
@@ -101,6 +103,8 @@ export default function MaterialElePage() {
             <Link className={styles.secondaryButton} href={PLANTILLAS_PATH}>Plantillas para profesores en PDF</Link>
             <Link className={styles.secondaryButton} href={LECTURA_PATH}>Comprensión lectora: {lecturas.length} textos con preguntas</Link>
             <Link className={styles.secondaryButton} href={NIVEL_PATH}>Prueba de nivel: {nivelItemCount} preguntas de A1 a C1</Link>
+            <Link className={styles.secondaryButton} href={DICTADOS_PATH}>Dictados por nivel: {dictados.length} textos</Link>
+            <Link className={styles.secondaryButton} href={TABLEROS_PATH}>Tableros para imprimir: {tableros.length} juegos</Link>
           </Section>
 
           <Section id="temas" title="Actividades ELE por tema" intro="Los temas que más se buscan antes de preparar una clase: los usos difíciles de la gramática, la conversación y los juegos.">

@@ -13,6 +13,8 @@ import { FICHAS_GRATIS_PATH, fichasGratis } from "./material-ele/fichas-gratis";
 import { guiaPages } from "./material-ele/guias";
 import { INDICE_PATH, FEED_PATH } from "./material-ele/indice";
 import { LECTURA_PATH, lecturas } from "./material-ele/lecturas";
+import { DICTADOS_PATH, dictados } from "./material-ele/dictados";
+import { TABLEROS_PATH, tableros } from "./material-ele/tableros";
 import { NIVEL_PATH, nivelItemCount } from "./material-ele/prueba-nivel";
 import { SITE_ORIGIN } from "./seo";
 import { DESCARGAS_PATH, descargas } from "./descargas/data";
@@ -91,7 +93,7 @@ export function llmsTxt(): string {
     link("SpanishCue", "/spanishcue", "qué es SpanishCue, por qué existe, qué incluye, qué no incluye y cuánto cuesta"),
     link("Material ELE por nivel", "/material-ele-por-nivel", "mapa de los seis niveles de A1 a C2: qué puede hacer el alumno, gramática, temas, qué tipo de clase funciona y el error típico del profe"),
     link("Recursos para dar clases de español online", "/recursos-para-dar-clases-de-espanol-online", "el kit del profe online por capas: equipo, material en pantalla, audio, interacción, tarea y seguimiento"),
-    link("Cómo preparar una clase de español en 10 minutos", "/como-preparar-una-clase-de-espanol-en-10-minutos", "hoja de plan de diez minutos para copiar, tres casos reales y qué hacer cuando no hay tiempo"),
+    link("Cómo preparar una clase de español en 10 minutos", "/como-preparar-una-clase-de-espanol-en-10-minutos", "hoja de plan para copiar y tres casos reales"),
     link("Qué es SpanishCue", "/que-es-spanishcue", "ficha con los datos clave: qué incluye, para quién es, precios y quién lo hace"),
     link("¿Vale la pena SpanishCue?", "/vale-la-pena-spanishcue", "veredicto por tipo de profesor, cuántas horas de preparación tiene que ahorrar para pagarse, cómo probarlo gratis 7 días, garantía y lo que todavía no está probado"),
     link("Is SpanishCue worth it?", "/is-spanishcue-worth-it", "English verdict for tutors: who it suits, break-even maths, the free plan, the 24-hour day pass and the 30-day guarantee"),
@@ -145,16 +147,18 @@ export function llmsTxt(): string {
     "",
     link("Fichas ELE completas y 100 % gratis", FICHAS_GRATIS_PATH, `${fichasGratis.length} fichas enteras de A1 a C2, con soluciones, sin registro ni pagos`),
     link("Fichas ELE de gramática con soluciones", FICHAS_PATH, `${fichaPages.length} fichas de A1 a C2`),
-    link("Banco de actividades ELE", ACTIVIDADES_PATH, "fichas, ejercicios con soluciones y preguntas de conversación"),
-    link("Actividades de 10 minutos para clase de ELE", CORTAS_PATH, "de A1 a B2, para calentar o cerrar una clase"),
-    link("Presente de subjuntivo B1: ficha y secuencia de clase", "/material-ele/gramatica/presente-de-subjuntivo/b1", "ficha gratis, secuencia en cuatro pasos y errores frecuentes"),
+    link("Banco de actividades ELE", ACTIVIDADES_PATH, "fichas, ejercicios y preguntas de conversación"),
+    link("Actividades de 10 minutos para clase de ELE", CORTAS_PATH, "para calentar o cerrar una clase"),
+    link("Presente de subjuntivo B1: ficha y secuencia de clase", "/material-ele/gramatica/presente-de-subjuntivo/b1", "ficha gratis y secuencia en cuatro pasos"),
     link("Descargas gratis para profesores de ELE", DESCARGAS_PATH, `${descargas.length} PDF gratis CC BY: cuaderno de 66 ejercicios, prueba de nivel, 20 lecturas, 12 audios, conversación, checklist y fiestas (Navidad, Reyes, Año Nuevo, San Valentín, Carnaval)`),
-    link("Infografías ELE gratis", INFOGRAFIAS_PATH, `${infografias.length} infografías CC BY: mapa del sistema verbal y clase ELE en 10 pasos`),
-    ...["A1", "A2", "B1"].filter((level) => freeAudioClips.some((clip) => clip.level === level)).map((level) => link(`Comprensión auditiva ${level}`, `/material-ele/formatos/comprension-auditiva/${level.toLowerCase()}`, `${freeAudioClips.filter((clip) => clip.level === level).length} audios gratis con preguntas y transcripción, y clases de escucha`)),
+    link("Infografías ELE gratis", INFOGRAFIAS_PATH, `${infografias.length} infografías CC BY: sistema verbal y clase en 10 pasos`),
+    ...["A1", "A2", "B1"].filter((level) => freeAudioClips.some((clip) => clip.level === level)).map((level) => link(`Comprensión auditiva ${level}`, `/material-ele/formatos/comprension-auditiva/${level.toLowerCase()}`, `${freeAudioClips.filter((clip) => clip.level === level).length} audios gratis con preguntas y transcripción`)),
     // The limit of the file is 24,000 characters (tests/ai-search): the notes of this list stay short on purpose.
     link("Comprensión lectora por nivel", LECTURA_PATH, `${lecturas.length} textos de A1 a C1 con preguntas`),
-    link("Prueba de nivel de español A1–C1", NIVEL_PATH, `${nivelItemCount} preguntas, entrevista oral y tarea escrita`),
-    link("Índice completo de Material ELE", INDICE_PATH, "todas las páginas abiertas"),
+    link("Dictados por nivel", DICTADOS_PATH, `${dictados.length} textos de A1 a C1`),
+    link("Tableros ELE", TABLEROS_PATH, `${tableros.length} juegos de A1 a B2`),
+    link("Prueba de nivel de español A1–C1", NIVEL_PATH, `${nivelItemCount} preguntas, parte oral y escrita`),
+    link("Índice completo de Material ELE", INDICE_PATH, "todas las páginas"),
     link("Feed Atom de Material ELE", FEED_PATH),
     "",
     "## Clases completas gratis",
