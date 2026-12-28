@@ -5,6 +5,7 @@ import { SpanishCueBrand } from '../../SpanishCueBrand';
 import { LiveBlock } from './Blocks';
 import { LiveContext, UI_EN, type Mode } from './Rich';
 import { blockId, LessonStoreProvider, progressOf, usePreference, useStore, useStored, type Position } from './store';
+import { RestartClass } from './RestartClass';
 import { StudentBar } from './StudentBar';
 import type { CoursePosition } from '../curriculum';
 import type { LiveLesson, StepLevel, VisualKey } from './types';
@@ -203,6 +204,10 @@ function Classroom({ lesson, scenes, course, mode, setMode, studentId, setStuden
     window.scrollTo(0, 0);
   }, [store]);
 
+  // Without a chosen student the answers live in this browser: whoever teaches or studies here can clear them.
+  // A learner on a teacher's link keeps everything, as in the weeks.
+  const canRestart = !studentId && !homework?.alias && (Boolean(resume) || at.stage > 0 || at.step > 0 || Object.keys(store.results).length > 0);
+
   const nav = <nav className={`gl-stages ${menu ? 'is-open' : ''}`} id="gl-stages" aria-label="Secciones de la clase">
     <ol>{stages.map((s, i) => {
       const p = progress[i];
@@ -269,6 +274,7 @@ function Classroom({ lesson, scenes, course, mode, setMode, studentId, setStuden
 
         <main className="gl-stage" id="gl-stage" ref={stageRef} tabIndex={-1}>
           {mode === 'teacher' && <StudentBar lessonId={lesson.id} level={lesson.level} studentId={studentId} onSelect={id => setStudent(id ?? '')} onReset={restart} sync={store.sync} where={where} />}
+          {canRestart && <RestartClass onRestart={restart} />}
           {resume && <div className="gl-resume" role="status">
             <span>Ya empezaste esta clase. ¿Quieres continuar en <b>{stages[resume.stage].label}</b>{stages[resume.stage].steps.length > 1 ? ` · ${stages[resume.stage].steps[resume.step]?.title}` : ''}?</span>
             <button type="button" className="gl-chip-button" data-resume onClick={() => go(resume.stage, resume.step)}>Continuar donde quedé</button>

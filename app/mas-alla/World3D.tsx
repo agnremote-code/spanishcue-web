@@ -154,7 +154,7 @@ export default function World3D(props: WorldProps) {
       sun.position.set(player.x - 14, player.y + 30, player.z + 10);
       sun.target.position.set(player.x, 0, player.z);
     }
-    function clear() { held.clear(); joy.x = 0; joy.y = 0; drag = null; }
+    function clear() { held.clear(); joy.x = 0; joy.y = 0; drag = null; touchNitro.on = false; }
     function interact() {
       const p = live.current;
       if (p.paused || p.spotOpen || transition || view === 'intro' || !near) return;
