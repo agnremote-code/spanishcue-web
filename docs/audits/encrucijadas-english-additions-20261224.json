@@ -1,0 +1,1550 @@
+{
+  "version": 1,
+  "authorization": "Owner approval (Ale), in his own messages: «te dejo OK ya de antemano apra textos en ingles» (cmsg_01Gr5R4j3t2Yet65UcmhcVhA9ysGcmGLWfTqy4snHtLJiH, 2026-12-03) and «basta con el OK del ingles APROBA SIEMPRE NO RPEUGNTES» (cmsg_01Gr5R4j3t2Yet65UcmhcVhALBTk5STdszKv3aM46dToPJ, 2026-12-04), recorded as the standing SpanishCue project rule of 2026-12-04 («todo texto en inglés … está APROBADO SIEMPRE … si el repo exige manifiesto de aprobación, registrar esta regla como la aprobación»). English under every Spanish line of A0–C2 (intro, topic titles, questions, sentence starters; shown with the EN switch) of the daily classic class Encrucijadas (615), plus the English labels of its new game format «Cruce de caminos» (signpost at a crossroads).",
+  "additions": [
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Choose a path"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "Crossroads is only the starting point: choosing, rice, mirrors, Fridays, stairs and snow. Choose a path and talk about your life."
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "Choosing"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "What do you choose for dinner on a very busy day?"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "Who chooses the film in your house?"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "What colour do you choose for a new T-shirt?"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "How long does it take you to choose a dish from a long menu?"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "Which seat do you choose at the cinema?"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "I usually choose…"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "In my house … chooses"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "It takes me a long time because…"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "Rice"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "How many times a week do you eat rice?"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "What do you eat rice with: egg, chicken or vegetables?"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "Who makes the best rice in your family?"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "Which rice dish from your country do you give a foreigner to try?"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "Do you eat rice with a fork, a spoon or chopsticks?"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "I eat rice…"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "The best rice is made by…"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "I recommend…"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "Mirrors"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "What do you use a mirror for, apart from doing your hair?"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "What do you do first when you look in the mirror in the morning?"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "Do you like your face better in photos or in the mirror?"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "Which mirror in your house has the best light?"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "How much time do you spend in front of the mirror before going out?"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "In my house there are…"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "In the morning I…"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "I spend … minutes"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "Fridays"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "What do you do when you leave work on a Friday?"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "What do you order for dinner on Friday night?"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "Which friends do you meet at the end of the week?"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "What clothes do you wear on a Friday afternoon?"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "Which moment of Friday do you wait for all week?"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "On Fridays I finish at…"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "On Fridays I have … for dinner"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "I like … most"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "Stairs"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "How many steps are there at the entrance to your building?"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "Do you prefer the stairs or the lift in a tall building?"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "Do you go up the stairs two at a time?"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "Which famous staircase in a city do you know?"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "Where do you sit with friends: on a bench or on some steps?"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "I live on the … floor"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "I prefer…"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "I know…"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "Snow"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "How old were you the first time you touched snow?"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "Which snowy city would you like to visit?"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "What do you like doing in the snow: skiing, walking or watching?"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "What do you put on your feet to walk on snow?"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "Do you prefer a snowman or a snowball fight?"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "The first time…"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "In my city…"
+    },
+    {
+      "path": "app/encrucijadas/content/a0.mjs",
+      "text": "I need…"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "Six paths to talk about your life: quick decisions, local festivals, the first day of school, your parents' music, queues and the dentist."
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "Quick decisions"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "What did you buy without thinking much and then loved?"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "What do you decide in one second and what do you think about for days?"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "Who do you call first when you have to decide something big?"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "Which trip did you organise at the last minute?"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "Do you toss a coin to decide something?"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "I bought it without thinking and…"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "… helps me"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "At the last minute…"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "Local festivals"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "Which festival in your city do you never miss?"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "What do people eat at that festival?"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "Which festival in another country would you like to experience once?"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "What do people wear for the festivals in your town?"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "What childhood memory do you have of a street festival?"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "In my city we celebrate…"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "I would like to go to…"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "As a child I remember…"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "The first day of school"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "How did you feel on the first day at a new school?"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "Who walked you to the school gate on the first day?"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "Who did you meet that day?"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "What did you carry in your new school bag?"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "Which first day at a job or a course do you remember well?"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "That day I was…"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "… took me"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "I met…"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "Your parents' music"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "Which song did your parents put on during long car journeys?"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "Which of your parents' records do you still listen to?"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "Do your parents dance? To what music?"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "Which old singer do you still like?"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "What music do you put on when you visit your family?"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "In the car we heard…"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "I know…"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "I still like…"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "Queues"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "How long did you wait in the longest queue of your life?"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "What do you look at on your phone while you queue?"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "Who have you ever chatted with in a queue?"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "What do you do if someone cuts in front of you?"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "What would you queue for three hours for?"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "Once I waited…"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "While I wait…"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "If someone cuts in…"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "The dentist"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "What does the dentist tell you every time you go?"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "How do you feel in the dentist's waiting room?"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "How many times a day do you brush your teeth?"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "Which sweet did your dentist forbid when you were a child?"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "Which noise at the dentist's surgery don't you like?"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "I go to the dentist…"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "In the waiting room…"
+    },
+    {
+      "path": "app/encrucijadas/content/a1.mjs",
+      "text": "I don't like…"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "Six paths to tell stories and give opinions: choosing what to study, jokes and pranks, dealing with the public, work trips, makeovers and the children in your family."
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "Choosing what to study"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "How did you decide what to study after school?"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "Who influenced that choice the most: your family, your friends or you?"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "Which degree or course would you start today if you had time?"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "What advice would you give a seventeen-year-old who doesn't know what to study?"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "Which subject did you hate that now seems useful to you?"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "The reason was…"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "Today I would start…"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "I would tell them that…"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "Jokes and pranks"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "Which prank played on you do you still tell at dinners?"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "Which friend or relative makes you laugh until you cry?"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "Where is the line between a joke and disrespect?"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "Which prank did you play that went wrong?"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "Which topics don't you like people joking about?"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "Once someone played…"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "For me, the line is…"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "It went wrong because…"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "Dealing with the public"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "Which job dealing with the public have you ever done?"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "Which difficult customer or patient do you remember?"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "What makes you like a waiter or a shop assistant?"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "How do you react when someone serves you in a bad mood?"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "Which customer-facing job seems the hardest to you?"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "I worked in…"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "I like them when…"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "The hardest is…"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "Work trips"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "Which trip did you take for work or studies?"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "What is never missing from your work suitcase?"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "What is the worst thing about sleeping alone in a hotel?"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "Which city did you get to know thanks to a work trip?"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "Would you like a job with lots of travel or do you prefer to stay close to home?"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "I travelled to … for…"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "I always pack…"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "I prefer … because…"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "Makeovers"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "What was your most radical change of look?"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "What did people say when they saw your new look?"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "Which hairstyle or clothes in your old photos embarrass you today?"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "Why do you think people change their look after a break-up?"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "Which change of image would you dare to try this year?"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "Once I cut…"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "I'm embarrassed by…"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "I would dare to…"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "The children in your family"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "Which child in your family makes you laugh with the things they come out with?"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "What do you play with your nieces and nephews or your friends' children?"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "What has a child taught you?"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "Which present you gave a child was a hit?"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "How is the childhood of the children in your family different from yours?"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "My nephew…"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "They taught me that…"
+    },
+    {
+      "path": "app/encrucijadas/content/a2.mjs",
+      "text": "It was a hit because…"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "Six paths to tell stories and give reasons: heart or head, birth order, buying or renting, learning an instrument, saying «I love you» and the fear of missing out."
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "Heart or head?"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "Which important decision did you follow with your heart against everyone's advice?"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "In which areas of your life does your head rule, and in which does impulse take over?"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "What do you do when your gut and your friends tell you opposite things?"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "How does your way of deciding change when you are tired or sad?"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "Which decision did you think about so much that in the end you missed the chance?"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "I followed my heart when…"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "At work I go by…"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "I thought so much that…"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "Birth order"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "Where are you in the birth order among your siblings, and how did it shape you?"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "What privileges did the youngest sibling in your home have that the eldest didn't?"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "What responsibility did you have too early because you were the eldest, the middle or the youngest child?"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "Which role do you still play in your family even though you are an adult?"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "How are the eldest children you know alike?"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "I'm the … of … siblings"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "The youngest was allowed to…"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "I'm still the one who…"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "Buying or renting"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "What seems more sensible today in your city: buying a home or renting?"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "Which rented flat or house left you a good or bad memory?"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "What would you sacrifice to be able to buy a home?"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "How does life change for someone who will never be able to buy a home?"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "What did your grandparents think about owning a home?"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "Today I think it's better to…"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "I would sacrifice…"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "My grandparents used to say that…"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "Learning an instrument"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "Which instrument would you have liked to master when you were young?"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "Why do we so often give up an instrument after a few months?"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "How do you feel when someone plays live very close to you?"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "Which instrument would you play in a band with your friends?"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "What would your life be like if you had studied music seriously?"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "When I was young I wanted to play…"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "We give it up because…"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "In the band I would play…"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "Saying «I love you»"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "Who do you find it hard to say «I love you» to, even though you feel it?"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "How was affection shown in the home where you grew up?"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "Which small gesture tells you more than an «I love you»?"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "How does affection between friends change over the years?"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "What do you think of people who say «I love you» very quickly?"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "I find it hard to say it to…"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "At home affection was…"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "A gesture I love is…"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "Fear of missing out"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "Which plan did you accept only because you were afraid of missing out?"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "How do you feel when you see on social media a party you weren't invited to?"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "What did you miss that, in the end, you were glad not to have gone to?"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "What is the pleasure of staying home when everyone else goes out?"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "How do you choose among so many possible plans, courses and trips?"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "I only went because…"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "I was glad I didn't go because…"
+    },
+    {
+      "path": "app/encrucijadas/content/b1.mjs",
+      "text": "To choose, I…"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "Six paths to argue about: deciding without knowing, adoption, military service, surveillance in the street, extreme sports and loyalty to your company."
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "Deciding without knowing"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "How do you make an important decision when information is missing and there is no time?"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "How much of your biggest decisions depended on chance rather than on your analysis?"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "Why do we sometimes prefer a known evil to an uncertain future?"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "What do you think of people who need ten opinions before deciding anything?"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "In which cases is it better not to decide and let things happen?"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "Without information, I…"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "We prefer the familiar because…"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "It's better to wait when…"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "Adoption"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "Why do you think adopting a child is still so difficult in many countries?"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "What right should an adopted person have to know their origins?"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "What changes in a family when the children arrive through adoption?"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "What do you think about adoption by single or older people?"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "How should adoption be talked about at school?"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "It's difficult because…"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "They should have the right to…"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "At school they should…"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "Military service"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "What do you think about making military or civil service compulsory again?"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "What did the men in your family who did military service learn?"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "What service to society should every young person do before twenty-five?"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "How can a country justify forcing its citizens to defend it?"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "What is the difference between useful discipline and pointless obedience?"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "I'm in favour of … because…"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "My grandfather used to say that…"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "Every young person should…"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "Surveillance in the street"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "How many cameras do you think record you on a normal day, and how do you feel about it?"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "What do we gain and what do we lose with facial recognition in cities?"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "Who should be able to see the recordings of public cameras?"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "Why do many people accept surveillance in exchange for feeling safe?"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "What do you think of neighbours who record the street with their smart doorbells?"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "We gain … but we lose…"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "Only … should see them"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "We accept it because…"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "Extreme sports"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "What drives someone to skydive or climb without a rope?"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "Who should pay for the rescue of a reckless mountaineer?"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "What physical risk have you taken just for the adrenaline?"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "How do social media videos influence the risks people take?"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "Where would you draw the line between the freedom to take risks and protecting life?"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "They do it because…"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "… should pay"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "The line would be…"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "Loyalty to your company"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "What does a worker owe the company that pays them, and what does the company owe the worker?"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "Why does almost nobody work forty years in the same place any more?"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "What do you think about changing jobs every two years to earn more?"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "When did you feel truly part of a team at work?"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "What would it take for you to stay at one company your whole life?"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "The company owes…"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "People used to stay because…"
+    },
+    {
+      "path": "app/encrucijadas/content/b2.mjs",
+      "text": "I would stay if…"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "Six paths for nuance: regret, neutrality, consistency, provocation in art, austerity and laziness."
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "Regret"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "Do we regret more what we did or what we didn't dare to do?"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "What use is regret if the past can't be changed?"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "How do you tell healthy regret from guilt that paralyses you?"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "What do you think of people who boast about regretting nothing?"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "To what extent does society demand that a guilty person show remorse in public?"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "What we didn't do weighs more because…"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "It's useful for…"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "Boasting about that seems to me…"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "Neutrality"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "Can you be neutral in the face of injustice without, deep down, taking a side?"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "Which professions demand a neutrality that perhaps nobody can fully achieve?"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "When is keeping quiet in a family argument prudence and when is it cowardice?"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "What do you think of companies that take a stand on political debates?"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "How does the social media algorithm affect our ability to listen to the other side?"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "Being neutral is already…"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "Keeping quiet is prudence when…"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "Companies should…"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "Consistency"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "Which contradiction between what you think and what you do is hardest for you to admit?"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "Do we demand from others a consistency we don't demand from ourselves?"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "Is changing your ideas over the years maturing or betraying yourself?"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "What is advice worth from someone who doesn't follow it?"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "Why do we punish celebrities' inconsistency so harshly?"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "I find it hard to admit that…"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "Changing your mind is maturing if…"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "We punish them because…"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "Provocation in art"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "Does art need to make people uncomfortable to have value?"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "Which work, film or song shocked you and later made sense to you?"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "Where does artistic provocation end and the search for publicity begin?"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "Who should decide what art is shown in a public museum?"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "Which topics are still taboo for today's cinema or literature?"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "Art needs…"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "At first it shocked me, but…"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "… should decide"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "Austerity"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "Is living with little an admirable choice or a privilege of those who could have more?"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "What did you learn from a time when you had to cut back on spending?"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "What do you think of governments that cut health or education to balance the books?"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "Why has minimalism become an aesthetic that sells at a high price?"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "Which expense would you give up without thinking, and which never?"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "Living with little is…"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "It became clear to me that…"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "I would never give up…"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "Laziness"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "Is laziness a flaw or a sign that something doesn't make sense to you?"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "Which inventions, in your view, were born from the wish to make less effort?"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "Why do we feel guilty when we do nothing on a Sunday?"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "Which task have you been putting off for months, and what is really stopping you?"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "How do you tell laziness from exhaustion or sadness?"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "For me laziness is…"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "We feel guilty because…"
+    },
+    {
+      "path": "app/encrucijadas/content/c1.mjs",
+      "text": "What stops me is…"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "Six paths for deep thinking: what we don't choose, the lesser evil, sacrifice, pride, the absurd and dignity."
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "What we don't choose"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "What part of who you are was decided before you could choose anything?"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "Are we responsible for what we do with an inheritance we didn't ask for?"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "How do you build a free life on an imposed body, language and era?"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "What relief and what sentence lie in accepting what doesn't depend on us?"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "To what extent does too much choice make us unhappier than having none?"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "Before choosing I already had…"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "Accepting it is a relief because…"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "Too much choice…"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "The lesser evil"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "Does choosing the lesser evil absolve us of the harm we cause anyway?"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "What happens to a society that always votes for the least bad option?"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "In which dilemma of your life was there no clean option at all?"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "Can a white lie be morally superior to a cruel truth?"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "Who decides which evil is the lesser when those affected are other people?"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "Choosing the lesser evil doesn't…"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "A society like that ends up…"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "There was no clean option when…"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "Sacrifice"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "Which sacrifice by your parents or grandparents still weighs on you or inspires you?"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "Does it make sense to sacrifice the present for a future that may never come?"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "When does a sacrifice become a debt that is charged to the other person?"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "Why do cultures admire so much those who sacrifice themselves for others?"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "What would you give up so that a stranger could live better?"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "It inspires me that…"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "It becomes a debt when…"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "I would give up…"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "Pride"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "Where is the border between self-confidence and arrogance?"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "Why was pride considered the first of the sins?"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "Which mistake of yours was born from believing you needed nobody?"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "Do great creators need a certain arrogance in order to dare?"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "Which collective forms of arrogance, of an era or a country, do you see today?"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "The border is…"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "It was the first sin because…"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "Today I see arrogance in…"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "The absurd"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "Which situation in your life seemed so absurd that all you could do was laugh?"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "Do we need to find a meaning in life, or is it enough to live it?"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "Why does absurd humour work so well in times of crisis?"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "Which social norms seem absurd to you even though you follow them every day?"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "How do you keep up a routine knowing the universe owes us no explanation?"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "It was so absurd that…"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "It's enough to live it because…"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "Every day I follow…"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "Dignity"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "Do we have dignity simply by being human, or do we earn it through what we do?"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "Which jobs or situations test a person's dignity?"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "When did you see someone keep their dignity at a humiliating moment?"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "Can you lose your dignity, or can only others take it from you?"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "What place does dignity have in an economy that measures everything in productivity?"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "We have dignity because…"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "They kept their dignity when…"
+    },
+    {
+      "path": "app/encrucijadas/content/c2.mjs",
+      "text": "In this economy…"
+    }
+  ]
+}

@@ -18,7 +18,7 @@
 
 /** Clases que el sitio anuncia: el catálogo de la portada con las variantes de nivel agrupadas
  * (rutas de clase reales: 375). Es la cifra elegida por Ale el 2026-12-01. */
-export const SITE_CLASS_COUNT: number = 395;
+export const SITE_CLASS_COUNT: number = 398;
 /** Rutas (categorías) de la biblioteca con clases publicadas: gramática, conversación, escucha, fonética y vocabulario.
  * tests/catalog-fact.test.mjs la mantiene igual al catálogo. */
 export const SITE_ROUTE_COUNT: number = 5;
@@ -61,6 +61,8 @@ export const FREE_PLAN_CLASSES: number = 3;
 /** Prueba gratis sin tarjeta: días con todas las clases abiertas, una vez por email (Ale, 2026-12-22; app/prueba/trial.ts). */
 export const FREE_TRIAL_DAYS: number = 7;
 export const FREE_PLAN_3D_WORLDS: number = 1;
+/** Students a free teacher can give homework to (the server rule is FREE_HOMEWORK_LEARNERS, app/autoestudio/share/server.ts). */
+export const FREE_PLAN_HOMEWORK_STUDENTS = 2;
 
 /** Precio fundador: hasta 1.000 plazas por entorno (las restantes las calcula el servidor con
  * este límite: /api/billing/founder-status → remaining) y fecha de cierre. */

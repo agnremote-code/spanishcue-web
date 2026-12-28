@@ -8,6 +8,7 @@ import { publishedLevels } from "./curriculum/course";
 export const metadata: Metadata = {
   title: "Autoestudio de español A1–C2 | SPANISHCUE",
   description: "Un curso de español para estudiar entre clases, semana a semana, de A1 a C2: explicación, gramática, vocabulario, pronunciación, escucha, lectura, escritura, expresión oral y tarjetas para usar en clase.",
+  alternates: { canonical: "https://spanishcue.com/autoestudio" },
 };
 
 export default async function Page() {

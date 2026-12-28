@@ -70,6 +70,14 @@ export default function AutoestudioLanding({ levels, fullAccess, session }: { se
         </div>
       </section>
 
+      {/* Teachers land here too: the page that explains giving this course as homework (2026-12-28). Never for a student on a pass. */}
+      {!session && <section className="ae-rhythm ae-for-teachers">
+        <div>
+          <h2>{en ? "Do you teach Spanish?" : "¿Enseñas español?"}</h2>
+          <p>{en ? "Give these weeks as homework: one link per student, and you see their progress and mistakes. " : "Da estas semanas como deberes: un enlace por alumno, y tú ves su progreso y sus errores. "}<Link className="ae-link" href={en ? "/spanish-homework-for-tutors" : "/deberes-de-espanol-para-alumnos"}>{en ? "How it works →" : "Cómo funciona →"}</Link></p>
+        </div>
+      </section>}
+
       <section className="ae-four-skills" aria-label="Cuatro habilidades"><b>Lectura</b><b>Escucha</b><b>Escritura</b><b>Expresión oral</b><p>Gramática y vocabulario para comunicarte. Pronunciación, ritmo y entonación integrados en la escucha y el habla.</p></section>
 
       <section className="ae-rhythm" aria-labelledby="ae-rhythm-title">

@@ -3,6 +3,7 @@ import { headers } from "next/headers";
 import Link from "next/link";
 import { lessonAtPath, safeRelativeReturnPath } from "../access-policy";
 import { localeFromHeaders } from "../i18n/messages";
+import { homeworkPaths } from "../deberes/copy";
 import { lessons } from "../lesson-catalog";
 import { grammarClassCount } from "../marketing/demand";
 import PassShell from "../pase/PassShell";
@@ -97,7 +98,8 @@ export default async function TrialPage({ searchParams }: { searchParams: Promis
           <li>{es ? `Gramática: ${grammarClassCount} temas con explicación, práctica con corrección y audio.` : `Grammar: ${grammarClassCount} topics with explanation, self-correcting practice and audio.`}</li>
           <li>{es ? "Comprensión auditiva: audios con voces de distintos países y preguntas con la respuesta oculta." : "Listening: audio with voices from different countries and questions with hidden answers."}</li>
           <li>{es ? "Conversación: preguntas por nivel, roleplays, debates y mundos 3D." : "Conversation: questions by level, role-plays, debates and 3D worlds."}</li>
-          <li>{es ? "Con la cuenta gratis, además: el PDF completo de cada tema de gramática y el seguimiento de tus alumnos." : "With the free account, also: the full PDF of every grammar topic and student tracking."}</li>
+          <li>{es ? "Con la cuenta gratis, además: el PDF completo de cada tema de gramática." : "With the free account, also: the full PDF of every grammar topic."}</li>
+          <li>{es ? "Deberes para tus alumnos: un enlace para cada uno, estudian sin registrarse y tú ves su progreso y sus errores. " : "Homework for your students: one link each, they study with no sign-up and you see their progress and mistakes. "}<Link href={es ? homeworkPaths.es : homeworkPaths.en}>{es ? "Cómo funciona →" : "How it works →"}</Link></li>
         </ul>
       </article>
       <article className="pase-block pase-no">
