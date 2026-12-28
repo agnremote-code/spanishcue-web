@@ -1,0 +1,1822 @@
+{
+  "game": "rebajas",
+  "level": "B2",
+  "items": [
+    {
+      "id": "apertura",
+      "title": "Crónica de un rótulo cojo",
+      "place": "El escaparate principal",
+      "context": "Una emisora local conecta en directo con la responsable de planta minutos antes de abrir.",
+      "speakers": [
+        {
+          "name": "Begoña",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Pues sí, lo confirmo: el cartel del escaparate principal lleva desde las seis de la mañana anunciando un cinco por ciento de descuento. El cero de vinilo se despegó durante la noche, seguramente por el frío, y apareció en el suelo, junto a un maniquí."
+        },
+        {
+          "s": 0,
+          "text": "Les confieso que mi primera reacción fue de pánico. Es mi primer día de rebajas como responsable, después de treinta y dos años en la casa, y me imaginaba titulares de todo tipo. Ya circula una foto con el texto «Ferrer tira la casa por la ventana»."
+        },
+        {
+          "s": 0,
+          "text": "Pero, pensándolo bien, si la gente se ríe es porque nos tiene cariño. Así que hemos decidido no esconder el error: vamos a recortar un cero de cartulina, a la vista de todos, y a explicar lo ocurrido con humor. A las diez en punto, abrimos con el cincuenta por ciento de verdad."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿A qué atribuye Begoña la caída del cero?",
+          "options": [
+            "A una broma de algún cliente de la cola",
+            "Al frío de la noche",
+            "A un golpe de un camión de reparto"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cómo describe su primera reacción?",
+          "options": [
+            "Como risa nerviosa y alegre",
+            "Como enfado con el equipo de decoración",
+            "Como pánico, porque se imaginaba titulares"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué interpretación hace de las risas?",
+          "options": [
+            "Que la gente no va a comprar nada hoy",
+            "Que se burlan de la tienda y de ella",
+            "Que la gente les tiene cariño"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué deciden hacer con el error?",
+          "options": [
+            "Tapar el escaparate",
+            "No esconderlo y explicarlo con humor",
+            "Abrir más tarde, cuando el cartel nuevo esté colgado"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué ventajas tiene reconocer un error en público con humor?",
+          "model": "Quita tensión y demuestra seguridad, aunque no siempre es fácil."
+        },
+        {
+          "q": "¿Cómo afecta a una empresa que una foto suya se haga viral?",
+          "model": "Puede dañar su imagen o, si responde bien, hacerla más simpática."
+        },
+        {
+          "q": "¿Qué titular sobre tu propio trabajo te daría miedo leer?",
+          "model": "Me daría miedo leer que un proyecto mío fracasó por un despiste."
+        }
+      ],
+      "gaps": "Así que hemos [decidido] no esconder el [error]: vamos a recortar un cero de [cartulina], a la vista de [todos]",
+      "glossary": [
+        {
+          "word": "vinilo",
+          "meaning": "material de plástico fino para letras y adhesivos"
+        },
+        {
+          "word": "tira la casa por la ventana",
+          "meaning": "gasta mucho dinero sin pensar"
+        },
+        {
+          "word": "a la vista de todos",
+          "meaning": "delante de la gente, sin esconderse"
+        }
+      ]
+    },
+    {
+      "id": "cola",
+      "title": "Cuarenta y siete eneros en la acera",
+      "place": "La calle, delante de la puerta",
+      "context": "El cliente más fiel de la cola charla con la jefa de planta mientras espera.",
+      "speakers": [
+        {
+          "name": "Anselmo",
+          "country": "Cuba",
+          "voice": "es-CU-ManuelNeural"
+        },
+        {
+          "name": "Begoña",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 1,
+          "text": "Don Anselmo, ¿otra vez el primero? ¿A qué hora ha llegado este año?"
+        },
+        {
+          "s": 0,
+          "text": "A las seis menos dos, hija, como siempre. Pero esta vez venía con una misión: el televisor de cincuenta y cinco pulgadas. Y resulta que se agotaron por internet a las doce y un minuto."
+        },
+        {
+          "s": 1,
+          "text": "Lo siento mucho. Solo había diez unidades, y la web abrió a medianoche."
+        },
+        {
+          "s": 0,
+          "text": "No lo sienta, que la historia tiene final feliz. Uno de esos diez lo compró mi nieto Dani para regalármelo, pero se quedó dormido antes de avisarme. Me lo ha contado hace un rato, muerto de risa."
+        },
+        {
+          "s": 1,
+          "text": "Entonces, ¿para qué sigue en la cola?"
+        },
+        {
+          "s": 0,
+          "text": "Porque nunca vine por las ofertas. Vengo a ver a la gente de siempre, a Ramiro, a usted. Y ahora, si me permite, voy a repartir el café del termo entre los diez primeros, que hace un frío que pela."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuándo abrió la venta por internet?",
+          "options": [
+            "A las seis de la mañana, con la cola",
+            "Ayer a mediodía",
+            "A medianoche"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cómo se ha enterado Anselmo de la compra de Dani?",
+          "options": [
+            "Lo ha leído en un mensaje de la tienda",
+            "Dani se lo ha contado hace un rato",
+            "Por Begoña, que lo ha visto en la web"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Por qué sigue Anselmo en la cola?",
+          "options": [
+            "Viene a ver a la gente",
+            "Quiere comprar otro televisor",
+            "Espera a su nieto, que llega tarde a la tienda"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué piensa hacer con su termo?",
+          "options": [
+            "Repartir café entre los primeros",
+            "Guardarlo para la tarde",
+            "Regalárselo a Ramiro por su cumpleaños"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué tiene de valioso esperar en una cola con desconocidos?",
+          "model": "Se crean conversaciones que nunca tendrías en otro sitio."
+        },
+        {
+          "q": "¿Qué opinas de que las mejores ofertas se vendan por internet antes de abrir la tienda?",
+          "model": "Me parece injusto para quien no domina la tecnología."
+        },
+        {
+          "q": "¿Qué gesto de tus nietos, sobrinos o hijos te ha sorprendido últimamente?",
+          "model": "Mi sobrina me enseñó a hacer videollamadas sin que se lo pidiera."
+        }
+      ],
+      "gaps": "Uno de esos diez lo compró mi [nieto] Dani para [regalármelo], pero se quedó [dormido] antes de [avisarme].",
+      "glossary": [
+        {
+          "word": "misión",
+          "meaning": "objetivo importante"
+        },
+        {
+          "word": "se agotaron",
+          "meaning": "de agotarse: venderse todo"
+        },
+        {
+          "word": "muerto de risa",
+          "meaning": "riéndose muchísimo"
+        }
+      ]
+    },
+    {
+      "id": "puertas",
+      "title": "El fallo número cuatrocientos uno",
+      "place": "Las puertas de latón",
+      "context": "Un podcast sobre personajes de Valdeluz entrevista al vigilante de la entrada.",
+      "speakers": [
+        {
+          "name": "Ramiro",
+          "country": "México",
+          "voice": "es-MX-JorgeNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Desde que salió el artículo de diciembre, mi vida ha cambiado un poco. La gente entra y me pregunta: «Ramiro, ¿a que no sabes cómo me llamo?». Y yo, que llevo en esta puerta desde 1991, contesto. Cuatrocientos nombres, sin apuntes."
+        },
+        {
+          "s": 0,
+          "text": "Hoy, por primera vez, me he quedado en blanco. Una señora ha llegado desde Rosario, en Argentina, con los brazos abiertos, y yo no tenía ni idea de quién era. Había gente mirando, y pensé: se acabó la leyenda."
+        },
+        {
+          "s": 0,
+          "text": "Se me ocurrió pedirle una pista, como si fuera un juego. Me dijo: «Colegio, 1981, una carta de amor con faltas de ortografía». Y entonces lo vi clarísimo: Lucía Arce, mi primera novia. Se marchó con su familia en 1982. Lo curioso es que no me importa haber fallado. Creo que me hacía falta. Llevaba un mes viviendo con miedo a equivocarme, como si mi trabajo fuera un examen diario. Hoy, por fin, he vuelto a ser simplemente el vigilante de la puerta."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué ha cambiado desde el artículo?",
+          "options": [
+            "Le han subido el sueldo",
+            "La gente le pone a prueba",
+            "Ahora trabaja en otra puerta del edificio"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué pensó Ramiro al no reconocerla?",
+          "options": [
+            "Que la señora se había equivocado de persona",
+            "Que se acababa su leyenda",
+            "Que era una actriz famosa de una serie"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cómo consiguió recordar?",
+          "options": [
+            "Mirando su documento de identidad",
+            "Preguntando a Begoña",
+            "Con una pista"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué siente ahora Ramiro por el fallo?",
+          "options": [
+            "Mucha vergüenza delante de todos",
+            "Que le hacía falta",
+            "Mucha rabia contra el periodista que escribió el artículo"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué presión sienten las personas que se hacen famosas por una habilidad?",
+          "model": "Sienten que no pueden equivocarse nunca."
+        },
+        {
+          "q": "¿Por qué crees que a veces nos sienta bien fallar?",
+          "model": "Porque nos quita una presión que no sabíamos que teníamos."
+        },
+        {
+          "q": "¿Qué pista darías tú para que alguien de tu infancia te reconociera?",
+          "model": "Diría que siempre llevaba un libro debajo del brazo."
+        }
+      ],
+      "gaps": "Hoy, por primera vez, me he quedado en [blanco]. Una señora ha llegado desde [Rosario], en Argentina, con los brazos [abiertos], y yo no tenía ni [idea]",
+      "glossary": [
+        {
+          "word": "sin apuntes",
+          "meaning": "sin notas escritas"
+        },
+        {
+          "word": "me he quedado en blanco",
+          "meaning": "de quedarse en blanco: no poder recordar nada"
+        },
+        {
+          "word": "leyenda",
+          "meaning": "historia famosa sobre alguien"
+        }
+      ]
+    },
+    {
+      "id": "cafe",
+      "title": "Una clase de cocina inesperada",
+      "place": "El Café Mirador, en la azotea",
+      "context": "El camarero del café de la azotea cuenta a su jefa lo que ha pasado esta mañana.",
+      "speakers": [
+        {
+          "name": "Joel",
+          "country": "Puerto Rico",
+          "voice": "es-PR-VictorNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Marta, ya sé que la empresa quitó los churros en noviembre porque «daban imagen antigua». Pero escúchame antes de enfadarte. Esta mañana ha venido Doña Engracia, una señora de ochenta y seis años que fue camarera aquí entre 1958 y 1966."
+        },
+        {
+          "s": 0,
+          "text": "Cada siete de enero se sienta en la mesa siete, donde conoció a su marido, Julián. Él le tiró un chocolate encima en 1960 y estuvo un mes volviendo cada tarde a pedirle perdón. Murió en 2020, y desde entonces ella sube aquí a tomar chocolate con churros mirando la catedral."
+        },
+        {
+          "s": 0,
+          "text": "Le dije que ya no teníamos churros y me contestó, muy tranquila, que se sabía la receta de memoria. Total, que ha entrado en la cocina y nos ha dado una clase. A las once, la azotea entera olía a churros, y la gente hacía cola para probarlos. Creo que deberíamos ponerlos en la carta."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Por qué quitó la empresa los churros?",
+          "options": [
+            "Eran demasiado caros de hacer en la cocina",
+            "Nadie los pedía desde hacía años",
+            "Daban imagen antigua"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué hizo Julián en 1960?",
+          "options": [
+            "Le tiró un chocolate encima",
+            "Le regaló un anillo en la mesa siete",
+            "Le pidió matrimonio"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cómo reaccionó la señora al saber que no había churros?",
+          "options": [
+            "Se enfadó mucho",
+            "Se fue a otro café de la plaza de la catedral",
+            "Con calma: se sabía la receta"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué propone Joel a su jefa?",
+          "options": [
+            "Volver a poner churros en la carta",
+            "Contratar a Doña Engracia",
+            "Cambiar la mesa siete de sitio"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Por qué algunos negocios eliminan lo tradicional para parecer modernos?",
+          "model": "Porque creen que lo antiguo no atrae a los jóvenes."
+        },
+        {
+          "q": "¿Qué receta te gustaría aprender de una persona mayor antes de que se pierda?",
+          "model": "Me gustaría aprender el cocido de mi abuela."
+        },
+        {
+          "q": "¿Cómo convencerías a tu jefe de recuperar algo que se eliminó?",
+          "model": "Le enseñaría datos: si los clientes lo piden, vende."
+        }
+      ],
+      "gaps": "Total, que ha entrado en la [cocina] y nos ha dado una [clase]. A las once, la [azotea] entera olía a [churros]",
+      "glossary": [
+        {
+          "word": "imagen antigua",
+          "meaning": "aspecto pasado de moda"
+        },
+        {
+          "word": "de memoria",
+          "meaning": "sin leer nada"
+        },
+        {
+          "word": "total, que",
+          "meaning": "expresión para resumir lo que pasó"
+        }
+      ]
+    },
+    {
+      "id": "zapatos",
+      "title": "Charol en una caja amarilla",
+      "place": "La zapatería",
+      "context": "La jefa de planta deja un mensaje de voz a la responsable de la zapatería.",
+      "speakers": [
+        {
+          "name": "Begoña",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Lola, soy Begoña. Te cuento una cosa para que no te sorprenda cuando vuelvas del descanso. Ha venido Don Fermín Lozano, un señor de setenta y nueve años, con unos zapatos de charol del cuarenta y uno comprados aquí en 1987. Están sin estrenar: eran para una ocasión que nunca llegó."
+        },
+        {
+          "s": 0,
+          "text": "Ahora calza un cuarenta y dos, porque, como le he explicado, con los años los pies se ensanchan. Y por fin tiene ocasión: se casa el seis de febrero con una señora a la que conoció en clase de baile del centro de mayores."
+        },
+        {
+          "s": 0,
+          "text": "Sé que la norma dice que no se cambia nada sin ticket y fuera de plazo, pero una historia así no se repite. Al final no ha querido cambiarlos: dice que esos zapatos han esperado tanto como él y que se los va a llevar al zapatero para que los ensanche. Le he regalado unos cordones nuevos. Apúntalo en el libro, por favor."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Por qué deja Begoña el mensaje?",
+          "options": [
+            "Para pedirle que vuelva antes",
+            "Para que Lola no se sorprenda",
+            "Para quejarse de un cliente difícil de la zapatería"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué explicación da sobre el cambio de número?",
+          "options": [
+            "Que los zapatos encogieron en el armario",
+            "Que con la edad los pies se ensanchan, aunque nadie lo diga",
+            "Que en 1987 se equivocó de talla al comprarlos"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué dice la norma de la tienda?",
+          "options": [
+            "Siempre se cambia, con o sin ticket",
+            "Se devuelve el dinero",
+            "No se cambia nada sin ticket y fuera de plazo"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué decide finalmente Don Fermín?",
+          "options": [
+            "Cambiarlos por otros nuevos del cuarenta y dos",
+            "Devolverlos y pedir el dinero en efectivo",
+            "Ensanchar sus zapatos de siempre"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Cuándo crees que una empresa debería saltarse sus propias normas?",
+          "model": "Cuando la norma no tiene sentido ante una situación humana."
+        },
+        {
+          "q": "¿Qué opinas de quienes se casan pasados los setenta?",
+          "model": "Me parece valiente y muy bonito."
+        },
+        {
+          "q": "¿Qué objeto tuyo mandarías arreglar en lugar de sustituirlo?",
+          "model": "Mandaría arreglar mi bicicleta antigua."
+        }
+      ],
+      "gaps": "Al final no ha querido [cambiarlos]: dice que esos zapatos han [esperado] tanto como él y que se los va a llevar al [zapatero] para que los [ensanche].",
+      "glossary": [
+        {
+          "word": "sin estrenar",
+          "meaning": "sin usar nunca"
+        },
+        {
+          "word": "fuera de plazo",
+          "meaning": "después del tiempo permitido"
+        },
+        {
+          "word": "zapatero",
+          "meaning": "persona que arregla zapatos"
+        }
+      ]
+    },
+    {
+      "id": "bolsos",
+      "title": "Lo que Irene no sabía",
+      "place": "La sección de bolsos",
+      "context": "Una hija habla con la dependienta después de una llamada con su madre.",
+      "speakers": [
+        {
+          "name": "Maite",
+          "country": "España",
+          "voice": "es-ES-XimenaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Gracias por sujetarme las bolsas. Mi hija Irene me ha llamado cuatro veces en media hora. Una amiga suya me ha visto cargada como una mula y le ha ido con el cuento de que me estoy fundiendo los ahorros."
+        },
+        {
+          "s": 0,
+          "text": "Y ahora he tenido que contárselo todo. Desde hace seis años hago las compras de rebajas de nueve vecinos mayores de mi edificio, en la calle del Olmo. Me dan una lista y un sobre con el dinero justo, y yo me peleo con la multitud por ellos."
+        },
+        {
+          "s": 0,
+          "text": "No se lo había dicho a nadie porque me lo pidieron. Les da miedo que la gente piense que ya no se valen por sí mismos. ¿Sabe qué me ha dicho Irene al final? Que el año que viene me acompaña y que se encarga ella de los calcetines de Don Paco. Creo que estaba llorando."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué le dijo la amiga a Irene?",
+          "options": [
+            "Que su madre estaba enferma",
+            "Que su madre se iba a mudar de piso",
+            "Que su madre gastaba los ahorros"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué le dan los vecinos a Maite?",
+          "options": [
+            "Una lista y el dinero justo",
+            "Un regalo para su hija",
+            "Una llave de cada piso del edificio"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Por qué guardaba el secreto?",
+          "options": [
+            "No quería preocupar a Irene",
+            "Le daba vergüenza",
+            "Se lo habían pedido los vecinos"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿De qué se encargará Irene?",
+          "options": [
+            "De toda la compra",
+            "De llamar a los vecinos uno por uno",
+            "De los calcetines de Don Paco"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Cómo podemos ayudar a las personas mayores sin herir su orgullo?",
+          "model": "Preguntando qué necesitan en lugar de decidir por ellas."
+        },
+        {
+          "q": "¿Qué rumor sobre tu familia te ha molestado alguna vez?",
+          "model": "Una vez dijeron que nos íbamos del barrio y no era verdad."
+        },
+        {
+          "q": "¿Qué tareas harías por tus vecinos sin esperar nada a cambio?",
+          "model": "Les recogería los paquetes y les regaría las plantas."
+        }
+      ],
+      "gaps": "Me dan una [lista] y un [sobre] con el dinero [justo], y yo me peleo con la [multitud] por ellos.",
+      "glossary": [
+        {
+          "word": "cargada como una mula",
+          "meaning": "con muchísimas cosas encima"
+        },
+        {
+          "word": "le ha ido con el cuento",
+          "meaning": "de ir con el cuento: contar algo a alguien, a menudo exagerando"
+        },
+        {
+          "word": "fundiendo los ahorros",
+          "meaning": "de fundirse los ahorros: gastar todo el dinero guardado"
+        }
+      ]
+    },
+    {
+      "id": "abrigo",
+      "title": "Un tira y afloja con historia",
+      "place": "Moda mujer, primera planta",
+      "context": "Dos mujeres se sientan en la cafetería después de discutir por una prenda.",
+      "speakers": [
+        {
+          "name": "Marisa",
+          "country": "México",
+          "voice": "es-MX-DaliaNeural"
+        },
+        {
+          "name": "Paloma",
+          "country": "Chile",
+          "voice": "es-CL-CatalinaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Bueno, ahora que estamos sentadas, explícamelo. ¿Por qué tirabas tú de ese abrigo, si sabías que no te iba a cerrar?"
+        },
+        {
+          "s": 1,
+          "text": "Porque no era para mí. En cuanto te vi en la escalera mecánica, supe que eras tú, aunque tú no me reconocieras. Y pensé: es mi oportunidad de devolverte el abrigo verde."
+        },
+        {
+          "s": 0,
+          "text": "¿El de 1992? Yo siempre pensé que te lo habías quedado. Por eso dejé de hablarte."
+        },
+        {
+          "s": 1,
+          "text": "Se me perdió en una fiesta. Lo busqué durante semanas y no apareció. Me dio tanta vergüenza que no fui capaz de contártelo, y luego fue pasando el tiempo… treinta y cinco años. Cada vez que veía un abrigo verde en un escaparate me acordaba de ti y me sentía fatal."
+        },
+        {
+          "s": 0,
+          "text": "Treinta y cinco años por una prenda. Qué tontería. Pues mira, el abrigo verde que me lo compre otra. Tú y yo tenemos mucho que contarnos."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuándo reconoció Paloma a Marisa?",
+          "options": [
+            "Al verla en la escalera mecánica",
+            "Al oír su nombre",
+            "Al ver la cicatriz de su ceja en el probador"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué quería hacer Paloma con el abrigo?",
+          "options": [
+            "Devolverle el de 1992",
+            "Regalárselo a su hija",
+            "Comprarlo para ella aunque no le cerrara"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué pensaba Marisa todos estos años?",
+          "options": [
+            "Que Paloma se lo había quedado",
+            "Que Paloma se había mudado",
+            "Que lo había perdido ella"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué deciden al final?",
+          "options": [
+            "Comprar el abrigo entre las dos",
+            "Olvidar el abrigo y hablar",
+            "Volver al probador"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué malentendido ha durado demasiado en tu vida?",
+          "model": "Uno con un primo, por una herencia sin importancia."
+        },
+        {
+          "q": "¿Por qué cuesta tanto confesar un error pequeño?",
+          "model": "Porque con el tiempo el silencio pesa más que el error."
+        },
+        {
+          "q": "¿Qué harías para recuperar una amistad perdida?",
+          "model": "Le escribiría sin reproches y le propondría un café."
+        }
+      ],
+      "gaps": "Se me perdió en una [fiesta]. Lo busqué durante [semanas] y no [apareció]. Me dio tanta [vergüenza]",
+      "glossary": [
+        {
+          "word": "tirabas",
+          "meaning": "de tirar: hacer fuerza para llevar algo hacia ti"
+        },
+        {
+          "word": "no fui capaz",
+          "meaning": "no pude hacerlo"
+        },
+        {
+          "word": "prenda",
+          "meaning": "pieza de ropa"
+        }
+      ]
+    },
+    {
+      "id": "probador",
+      "title": "El currículum de veinte años",
+      "place": "Los probadores",
+      "context": "La dependienta veterana de moda hombre da consejos a un cliente que se prepara para una cita importante.",
+      "speakers": [
+        {
+          "name": "Pilar",
+          "country": "Costa Rica",
+          "voice": "es-CR-MariaNeural"
+        },
+        {
+          "name": "Jacinto",
+          "country": "Chile",
+          "voice": "es-CL-LorenzoNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "A ver, Jacinto, salga del probador. La cremallera ya está; con un lápiz se arregla casi todo. Ahora, mírese con el traje de la cincuenta y dos. ¿Ve? Le queda como un guante."
+        },
+        {
+          "s": 1,
+          "text": "Es verdad. Llevaba dos años intentando caber en mi talla de antes. Desde que cerró la fábrica de muebles, todo me queda raro: la ropa, los horarios, la vida."
+        },
+        {
+          "s": 0,
+          "text": "Escúcheme bien, que yo me jubilo hoy y ya no tengo que ser diplomática. Mañana a las nueve le van a preguntar por qué deberían contratarle. ¿Qué va a decir?"
+        },
+        {
+          "s": 1,
+          "text": "Que me pasé veinte años vendiendo muebles. Que sé escuchar a quien no sabe lo que busca."
+        },
+        {
+          "s": 0,
+          "text": "Eso. Y no pida perdón por los dos años de paro. Diga que ha tenido tiempo de pensar qué quiere. Y póngase esta corbata azul, que el gris le apaga la cara."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Con qué arregló Pilar la cremallera?",
+          "options": [
+            "Con un lápiz",
+            "Con unas tijeras de costura",
+            "Con jabón y un poco de agua caliente"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué dice Jacinto sobre los dos últimos años?",
+          "options": [
+            "Que ha viajado mucho",
+            "Que ha estado estudiando",
+            "Que todo le queda raro, también la vida"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Por qué dice Pilar que ya no necesita ser diplomática?",
+          "options": [
+            "Porque Jacinto es su vecino de toda la vida",
+            "Porque es la jefa",
+            "Porque se jubila hoy"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué le recomienda sobre el tiempo en paro?",
+          "options": [
+            "No mencionarlo nunca en la entrevista",
+            "Mentir y decir que estaba de viaje",
+            "No pedir perdón por él"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Cómo hablarías en una entrevista de un periodo largo sin trabajo?",
+          "model": "Contaría lo que hice en ese tiempo, sin disculparme."
+        },
+        {
+          "q": "¿Qué consejo sincero te dio alguien que ya no tenía nada que perder?",
+          "model": "Una profesora jubilada me dijo que dejara de pedir permiso para todo."
+        },
+        {
+          "q": "¿Qué influencia tiene la ropa en la seguridad de una persona?",
+          "model": "Mucha: si la ropa resulta cómoda, se habla mejor."
+        }
+      ],
+      "gaps": "Diga que ha tenido [tiempo] de pensar qué [quiere]. Y póngase esta [corbata] azul, que el gris le [apaga] la cara.",
+      "glossary": [
+        {
+          "word": "como un guante",
+          "meaning": "perfectamente, a la medida"
+        },
+        {
+          "word": "diplomática",
+          "meaning": "que habla con mucho cuidado para no molestar"
+        },
+        {
+          "word": "le apaga la cara",
+          "meaning": "le hace parecer pálido o triste"
+        }
+      ]
+    },
+    {
+      "id": "caja",
+      "title": "Gracias por su compra",
+      "place": "Las cajas de moda hombre",
+      "context": "Una dependienta que se jubila habla para un vídeo de despedida que graban sus compañeros.",
+      "speakers": [
+        {
+          "name": "Pilar",
+          "country": "Costa Rica",
+          "voice": "es-CR-MariaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "¿Ya está grabando? Bueno. Me llamo Pilar Hidalgo y entré en esta casa en 1980, con diecinueve años. Hoy, siete de enero, es mi último día. Y qué casualidad: justo hoy estrenan tres cajas de autocobro en mi sección."
+        },
+        {
+          "s": 0,
+          "text": "Lo más curioso es que hablan con mi voz. En diciembre me pidieron que grabara unas frases y acepté sin preguntar para qué. Así que ahora una máquina dice «gracias por su compra» como yo, pero no sabe doblar una camisa a la Ferrer, en siete movimientos, ni decirle a un cliente que ese amarillo no le favorece."
+        },
+        {
+          "s": 0,
+          "text": "No estoy enfadada, ¿eh? Las cosas cambian. Ayer practiqué con la máquina a escondidas para saber desbloquearla, y esta mañana he enseñado el truco a los jóvenes. Si mi voz se queda aquí, por lo menos que sirva para algo. Y si algún día la máquina se equivoca, que me llamen."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Con cuántos años empezó Pilar?",
+          "options": [
+            "Con diecinueve",
+            "Con dieciséis, recién salida del colegio",
+            "Con veinticinco"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué es lo que la máquina no sabe hacer, según Pilar?",
+          "options": [
+            "Doblar una camisa y aconsejar con tacto",
+            "Cobrar con tarjeta de crédito",
+            "Hablar en otros idiomas con los turistas"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cómo se siente Pilar con los cambios?",
+          "options": [
+            "No está enfadada",
+            "Furiosa con la empresa",
+            "Muy triste y decepcionada con todos"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué ha hecho esta mañana?",
+          "options": [
+            "Romper la máquina",
+            "Hablar con el sindicato de la tienda sobre el tema",
+            "Enseñar el truco a los jóvenes"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué parte de un oficio no puede aprenderse en un manual?",
+          "model": "El trato con las personas y la intuición."
+        },
+        {
+          "q": "¿Qué te parecería escuchar tu propia voz en una máquina?",
+          "model": "Me resultaría inquietante, como un eco de mí."
+        },
+        {
+          "q": "¿Cómo te gustaría que te recordaran tus compañeros cuando te vayas?",
+          "model": "Como alguien que siempre tenía tiempo para ayudar."
+        }
+      ],
+      "gaps": "Ayer practiqué con la máquina a [escondidas] para saber [desbloquearla], y esta mañana he enseñado el [truco] a los [jóvenes].",
+      "glossary": [
+        {
+          "word": "autocobro",
+          "meaning": "sistema para pagar sin dependiente"
+        },
+        {
+          "word": "no le favorece",
+          "meaning": "no le queda bien"
+        },
+        {
+          "word": "desbloquearla",
+          "meaning": "de desbloquear: hacer que funcione otra vez"
+        }
+      ]
+    },
+    {
+      "id": "jersey",
+      "title": "Un reno, una bufanda y una carta",
+      "place": "Devoluciones, planta baja",
+      "context": "La responsable de devoluciones habla con el chico de dieciséis años que acaba de dejar un jersey en el mostrador.",
+      "speakers": [
+        {
+          "name": "Hugo",
+          "country": "Perú",
+          "voice": "es-PE-AlexNeural"
+        },
+        {
+          "name": "Pilar",
+          "country": "Costa Rica",
+          "voice": "es-CR-MariaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 1,
+          "text": "Hugo, ya sé que con tique regalo no te podemos dar el dinero. Pero cuéntame por qué lo necesitas, que esa cara no es de capricho."
+        },
+        {
+          "s": 0,
+          "text": "Mi madre es enfermera y trabaja de noche. Ayer, en Reyes, me regaló este jersey. Y yo a ella nada, porque no tenía ni un euro. Mientras abría los regalos de mis tíos, yo no sabía dónde meterme."
+        },
+        {
+          "s": 1,
+          "text": "Entiendo. Mira, con el vale de cuarenta y cinco euros puedes elegir aquí cualquier cosa para ella. ¿Qué necesita tu madre?"
+        },
+        {
+          "s": 0,
+          "text": "Siempre dice que en el hospital, de madrugada, pasa mucho frío. Y que sus guantes tienen agujeros."
+        },
+        {
+          "s": 1,
+          "text": "Pues ya está: una bufanda de lana y unos guantes. Y te sobran unos euros para un desayuno. Ah, y te regalo una tarjeta para que le escribas algo. Eso no se compra, y es lo que más va a recordar."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué le pide Pilar a Hugo al principio?",
+          "options": [
+            "Que le enseñe el ticket de compra",
+            "Que le cuente por qué necesita el dinero",
+            "Que vuelva otro día"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Por qué se sentía mal Hugo en Reyes?",
+          "options": [
+            "No tenía nada que regalar",
+            "No le gustaba el jersey del reno",
+            "Su madre no estaba en casa"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué problema tienen los guantes de su madre?",
+          "options": [
+            "Son demasiado pequeños para sus manos",
+            "Tienen agujeros",
+            "Se perdieron en el autobús del hospital"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué le regala Pilar a Hugo?",
+          "options": [
+            "Un desayuno en el café de la azotea",
+            "Una tarjeta para escribir",
+            "Unos guantes"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué opinas de las normas que impiden devolver el dinero de un regalo?",
+          "model": "Entiendo a la tienda, pero a veces deberían ser flexibles."
+        },
+        {
+          "q": "¿Qué haces cuando no puedes corresponder a un regalo?",
+          "model": "Busco un gesto: una comida hecha por mí o una carta."
+        },
+        {
+          "q": "¿Qué valor tiene una carta escrita a mano hoy en día?",
+          "model": "Muchísimo, porque casi nadie las escribe ya."
+        }
+      ],
+      "gaps": "Pues ya está: una [bufanda] de lana y unos [guantes]. Y te sobran unos euros para un [desayuno]. Ah, y te regalo una [tarjeta]",
+      "glossary": [
+        {
+          "word": "capricho",
+          "meaning": "deseo de algo que no necesitas"
+        },
+        {
+          "word": "no sabía dónde meterme",
+          "meaning": "sentía mucha vergüenza"
+        },
+        {
+          "word": "sobran",
+          "meaning": "de sobrar: quedar algo de más"
+        }
+      ]
+    },
+    {
+      "id": "reyes",
+      "title": "Un contable en la madrugada",
+      "place": "Atención al cliente",
+      "context": "Un hombre trajeado habla por teléfono con su mujer delante del mostrador.",
+      "speakers": [
+        {
+          "name": "Gonzalo",
+          "country": "Colombia",
+          "voice": "es-CO-GonzaloNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Ana, estoy en atención al cliente con la caja de óleos y el caballete. Ya sabes que vine a devolverlos: ciento veinte euros, y yo, a los cincuenta y dos, contable de toda la vida, no voy a ponerme a pintar."
+        },
+        {
+          "s": 0,
+          "text": "Pero tengo que confesarte algo. Anoche, mientras dormías, saqué los pinceles por curiosidad. Pinté tres cuadros. Cuando miré el reloj eran las cuatro de la mañana. El mejor es la vista de nuestra cocina, con la farola encendida."
+        },
+        {
+          "s": 0,
+          "text": "Y aquí viene lo raro: le he enseñado la foto a la persona del mostrador, y la cola se ha acercado a mirar. Han aplaudido, Ana. Una señora me ha preguntado cuánto pedía por él. Así que no los devuelvo. Y voy a subir a comprar un lienzo más grande. Tú lo sabías, ¿verdad? Sabías que me iba a pasar esto."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Por qué quería Gonzalo devolver los óleos?",
+          "options": [
+            "Estaban rotos por dentro",
+            "Ana se equivocó de marca al comprarlos",
+            "No se veía pintando a su edad"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Hasta qué hora estuvo pintando?",
+          "options": [
+            "Hasta las doce y media de la noche",
+            "Hasta que se despertó Ana a las siete",
+            "Hasta las cuatro de la mañana"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué ha preguntado una señora de la cola?",
+          "options": [
+            "Dónde vivía y si tenía hijos",
+            "Si daba clases de pintura en la ciudad",
+            "Cuánto pedía por el cuadro de la farola de la cocina"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué sospecha Gonzalo sobre Ana?",
+          "options": [
+            "Que estaba enfadada con él",
+            "Que ella sabía lo que iba a pasar",
+            "Que quería devolverle el regalo de él"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué actividad descubriste tarde y ahora no puedes dejar?",
+          "model": "Empecé a correr a los cuarenta y ahora no puedo parar."
+        },
+        {
+          "q": "¿Qué opinas de quienes consideran inútil todo lo que no produce dinero?",
+          "model": "Creo que se pierden una parte importante de la vida."
+        },
+        {
+          "q": "¿Qué regalo adivinó en ti algo que todavía no sabías?",
+          "model": "Un diario que me regaló mi pareja; nunca pensé que escribiría tanto."
+        }
+      ],
+      "gaps": "Pinté tres [cuadros]. Cuando miré el [reloj] eran las cuatro de la [mañana]. El mejor es la vista de nuestra [cocina]",
+      "glossary": [
+        {
+          "word": "caballete",
+          "meaning": "soporte de madera para pintar"
+        },
+        {
+          "word": "pinceles",
+          "meaning": "herramientas con pelo para pintar"
+        },
+        {
+          "word": "lienzo",
+          "meaning": "tela sobre la que se pinta"
+        }
+      ]
+    },
+    {
+      "id": "sofa",
+      "title": "Un metro amarillo",
+      "place": "Hogar y muebles, segunda planta",
+      "context": "Una mujer joven cuenta a su madre por teléfono lo que ha pasado en la tienda de muebles.",
+      "speakers": [
+        {
+          "name": "Nerea",
+          "country": "Uruguay",
+          "voice": "es-UY-ValentinaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Mamá, siéntate, que te tengo que contar algo. Estábamos Andrés y yo en la planta de muebles, delante de un sofá gris de seiscientos euros, rebajado de mil doscientos. Y él no paraba de medirlo: tres veces, con un metro amarillo. Dos metros cuarenta, decía, como si fuera importantísimo."
+        },
+        {
+          "s": 0,
+          "text": "Yo no entendía nada, porque él comparte piso con dos amigos y en su cuarto solo hay un colchón, una bici y una planta muerta. Y de repente veo que no deja de tocar algo en el bolsillo. Eran unas llaves."
+        },
+        {
+          "s": 0,
+          "text": "Ayer firmó el contrato de un piso en la calle Cervantes, con un salón de cuatro metros. Quería pedirme que viviera con él, pero se puso tan nervioso que se puso a medir sofás. Le he dicho que sí, mamá. Pero las cortinas las elijo yo. Y el sofá lo pagamos a medias."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuántas veces midió Andrés el sofá?",
+          "options": [
+            "Tres veces",
+            "Una sola vez, al llegar",
+            "Diez veces"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué le pareció raro a Nerea?",
+          "options": [
+            "Que el sofá era muy barato",
+            "Que él no quería sentarse en ningún sofá de la planta",
+            "Que él no tenía salón para el sofá"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué tocaba Andrés en el bolsillo?",
+          "options": [
+            "Un anillo de compromiso",
+            "Su móvil viejo",
+            "Unas llaves de un piso nuevo"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué condición pone Nerea sobre el sofá?",
+          "options": [
+            "Que sea de otro color",
+            "Pagarlo a medias",
+            "Esperar un año antes de comprar muebles para el piso"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué te parece pedir algo importante en un lugar tan poco romántico?",
+          "model": "Me parece divertido; lo importante es la pregunta."
+        },
+        {
+          "q": "¿Qué ventajas tiene pagar los muebles de la casa a medias?",
+          "model": "Nadie siente que la casa es solo del otro."
+        },
+        {
+          "q": "¿Cómo reaccionaría tu familia si anunciaras una convivencia por teléfono?",
+          "model": "Mi madre preguntaría primero por el barrio."
+        }
+      ],
+      "gaps": "Quería pedirme que viviera con él, pero se puso tan [nervioso] que se puso a [medir] sofás. Le he dicho que [sí], [mamá].",
+      "glossary": [
+        {
+          "word": "rebajado",
+          "meaning": "con el precio más bajo"
+        },
+        {
+          "word": "comparte piso",
+          "meaning": "vive con otras personas en la misma casa"
+        },
+        {
+          "word": "a medias",
+          "meaning": "la mitad cada uno"
+        }
+      ]
+    },
+    {
+      "id": "haul",
+      "title": "Trescientos diez mil y una deuda",
+      "place": "Electrónica, segunda planta",
+      "context": "Una influencer habla con una dependienta después de un problema al pagar.",
+      "speakers": [
+        {
+          "name": "Vera",
+          "country": "Venezuela",
+          "voice": "es-VE-PaolaNeural"
+        },
+        {
+          "name": "Begoña",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 1,
+          "text": "¿Estás bien? Te has sentado en el suelo, entre las cajas."
+        },
+        {
+          "s": 0,
+          "text": "No mucho. Acabo de grabar un vídeo de compras para mis seguidores, con mi mejor sonrisa, y la tarjeta ha sido rechazada. Trescientos diez mil personas creen que mi vida es perfecta, y debo cuatro mil euros."
+        },
+        {
+          "s": 1,
+          "text": "¿Cuatro mil? ¿Cómo has llegado a eso?"
+        },
+        {
+          "s": 0,
+          "text": "Compro para grabar y luego devuelvo casi todo. Pero lo que me quedo lo pago a plazos, y cada mes el agujero es más grande. Si mis seguidores lo supieran, se acabaría todo."
+        },
+        {
+          "s": 1,
+          "text": "O empezaría algo. Seguro que muchos están igual. Mira, devuelve los auriculares, apaga el móvil una hora y tómate un café. Luego decides qué contar."
+        },
+        {
+          "s": 0,
+          "text": "Una hora sin cámara… me da más miedo que el banco. Pero vale. Y quizá luego grabe otro vídeo, uno de verdad, que se llame «Lo que no compré»."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Dónde está sentada Vera?",
+          "options": [
+            "En un sofá de la segunda planta",
+            "En el suelo, entre cajas",
+            "En la escalera"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué ha pasado con la tarjeta?",
+          "options": [
+            "Se la han robado en la planta",
+            "Ha sido rechazada por el banco",
+            "Ha caducado este mes"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué responde Begoña a «se acabaría todo»?",
+          "options": [
+            "Que tiene razón",
+            "Que quizá empezaría algo",
+            "Que debería cerrar su canal de vídeos para siempre"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué le da miedo a Vera?",
+          "options": [
+            "Pasar una hora entera sin cámara ni móvil",
+            "Hablar con su familia sobre el dinero",
+            "Las llamadas del banco"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué responsabilidad tienen los influencers con sus seguidores?",
+          "model": "Deberían ser honestos sobre lo que cuesta su estilo de vida."
+        },
+        {
+          "q": "¿Qué opinas de comprar algo solo para enseñarlo y devolverlo?",
+          "model": "Me parece un engaño, aunque sea legal."
+        },
+        {
+          "q": "¿Qué harías si tuvieras que desconectarte un día entero?",
+          "model": "Pasearía y leería, aunque al principio me costaría."
+        }
+      ],
+      "gaps": "Compro para [grabar] y luego [devuelvo] casi todo. Pero lo que me quedo lo pago a [plazos], y cada mes el [agujero] es más grande.",
+      "glossary": [
+        {
+          "word": "rechazada",
+          "meaning": "no aceptada"
+        },
+        {
+          "word": "a plazos",
+          "meaning": "pagando una parte cada mes"
+        },
+        {
+          "word": "agujero",
+          "meaning": "aquí: deuda que crece"
+        }
+      ]
+    },
+    {
+      "id": "juguetes",
+      "title": "El tren de 1995",
+      "place": "Juguetes, tercera planta",
+      "context": "Un padre explica a la dependienta por qué se ha quedado quieto tanto tiempo.",
+      "speakers": [
+        {
+          "name": "Rubén",
+          "country": "Panamá",
+          "voice": "es-PA-RobertoNeural"
+        },
+        {
+          "name": "Alba",
+          "country": "Panamá",
+          "voice": "es-PA-MargaritaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Perdone el susto, de verdad. Mi hija ha tenido que llamarme por megafonía, qué vergüenza. Es que vi el tren de la maqueta y me quedé paralizado."
+        },
+        {
+          "s": 1,
+          "text": "Diez minutos, papá. Yo los conté."
+        },
+        {
+          "s": 0,
+          "text": "Es que es idéntico al que me trajeron los Reyes en 1995, cuando tenía siete años: la locomotora verde y el vagón de mercancías rojo. Lo perdimos en una mudanza al año siguiente. Llevo años buscándolo en mercadillos y en internet, y nunca lo había vuelto a ver."
+        },
+        {
+          "s": 1,
+          "text": "¿Y por qué no me lo habías contado?"
+        },
+        {
+          "s": 0,
+          "text": "Porque pensaba que era una tontería de mayor. ¿Quieres que te enseñe a cambiar las vías con la palanca?"
+        },
+        {
+          "s": 1,
+          "text": "Vale. Pero esta vez, si te pierdes, te dejo aquí. Y el tren no te lo compramos, que en casa no cabe. Puedes venir a verlo cuando quieras, como a un amigo."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Por qué se disculpa Rubén?",
+          "options": [
+            "Rompió el tren de la maqueta",
+            "Su hija tuvo que llamarle por megafonía",
+            "Llegó tarde a recogerla"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cuánto tiempo estuvo quieto, según Alba?",
+          "options": [
+            "Diez minutos",
+            "Una hora entera",
+            "Media hora"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Dónde ha buscado Rubén el tren?",
+          "options": [
+            "En casa de sus padres",
+            "En las tiendas de juguetes de otras ciudades",
+            "En mercadillos e internet"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué amenaza le hace Alba al final?",
+          "options": [
+            "Contárselo a su madre",
+            "Dejarle allí si se pierde",
+            "No volver nunca más a la tienda con él"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué objeto de tu infancia buscarías durante años?",
+          "model": "Buscaría una caja de música que tenía mi abuela."
+        },
+        {
+          "q": "¿Por qué a los adultos nos da vergüenza emocionarnos con juguetes?",
+          "model": "Porque pensamos que la nostalgia es infantil."
+        },
+        {
+          "q": "¿Qué aprenden los niños cuando ven a sus padres disfrutar como ellos?",
+          "model": "Aprenden que jugar no tiene edad."
+        }
+      ],
+      "gaps": "Lo perdimos en una [mudanza] al año siguiente. Llevo años buscándolo en [mercadillos] y en [internet], y nunca lo había vuelto a [ver].",
+      "glossary": [
+        {
+          "word": "maqueta",
+          "meaning": "modelo pequeño de un lugar o un objeto"
+        },
+        {
+          "word": "paralizado",
+          "meaning": "sin poder moverse"
+        },
+        {
+          "word": "mercadillos",
+          "meaning": "mercados de la calle con cosas usadas"
+        }
+      ]
+    },
+    {
+      "id": "almacen",
+      "title": "Tres años de silencio",
+      "place": "El almacén, tercera planta",
+      "context": "La jefa del almacén deja un mensaje en el contestador del albergue de la esquina.",
+      "speakers": [
+        {
+          "name": "Yolanda",
+          "country": "República Dominicana",
+          "voice": "es-DO-RamonaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Buenas tardes, llamo desde Almacenes Ferrer. Soy Yolanda Pérez, la jefa del almacén. Hace tres años les escribimos para ofrecerles nuestras devoluciones, y entonces la dirección no contestó. Hoy no voy a esperar más."
+        },
+        {
+          "s": 0,
+          "text": "Tengo trescientos artículos que no se pueden vender como nuevos porque tienen el envase abierto o han perdido la etiqueta: abrigos, mantas, juguetes, algún pequeño electrodoméstico. La norma de la empresa es destruirlos, y el contenedor viene a la una y media."
+        },
+        {
+          "s": 0,
+          "text": "Así que, si les parece bien, a la una les llevamos todo en la furgoneta de Ramiro, nuestro vigilante. Entraríamos por la puerta de atrás del albergue. Si hay algún problema, llámenme al almacén antes de la una. Si no, entiendo que su silencio es un sí. Hay mantas para todo el invierno y abrigos de casi todas las tallas. Muchas gracias, y perdonen las prisas."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué pasó hace tres años?",
+          "options": [
+            "El albergue rechazó la oferta",
+            "La dirección no contestó",
+            "Cerró el almacén durante unos meses por obras"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Por qué no se pueden vender los artículos?",
+          "options": [
+            "Tienen el envase abierto o sin etiqueta",
+            "Están rotos o muy sucios",
+            "Son de temporadas antiguas que ya no se llevan"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cómo piensan transportarlos?",
+          "options": [
+            "En la furgoneta de Ramiro, el vigilante",
+            "En el contenedor de la empresa",
+            "En taxis, en varios viajes"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cómo interpretará Yolanda que no la llamen?",
+          "options": [
+            "Como un sí",
+            "Como un no definitivo",
+            "Como que no han oído el mensaje del contestador"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué opinas de destruir productos nuevos por razones comerciales?",
+          "model": "Me parece un desperdicio que debería estar prohibido."
+        },
+        {
+          "q": "¿Cuándo es razonable interpretar un silencio como un permiso?",
+          "model": "Solo cuando avisas claramente y das un plazo."
+        },
+        {
+          "q": "¿Qué organización de tu ciudad aceptaría donaciones de una tienda?",
+          "model": "Un comedor social del centro las aceptaría encantado."
+        }
+      ],
+      "gaps": "La norma de la empresa es [destruirlos], y el [contenedor] viene a la una y [media]. Así que, si les parece [bien]",
+      "glossary": [
+        {
+          "word": "envase",
+          "meaning": "caja o paquete de un producto"
+        },
+        {
+          "word": "electrodoméstico",
+          "meaning": "aparato eléctrico de casa"
+        },
+        {
+          "word": "furgoneta",
+          "meaning": "vehículo para llevar cosas"
+        }
+      ]
+    },
+    {
+      "id": "piano",
+      "title": "El pianista que no oye",
+      "place": "El atrio, bajo la cúpula",
+      "context": "Un pianista mayor habla con el chico del almacén que le ha ayudado a apartar una mesa.",
+      "speakers": [
+        {
+          "name": "Teo",
+          "country": "Argentina",
+          "voice": "es-AR-TomasNeural"
+        },
+        {
+          "name": "Bruno",
+          "country": "España",
+          "voice": "es-ES-AlvaroNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 1,
+          "text": "Ya está, Don Teo. La mesa de los cinco euros está en el pasillo. Ya puede abrir la tapa."
+        },
+        {
+          "s": 0,
+          "text": "Gracias, muchacho. Llevo tocando este piano cada primer día de rebajas desde 1975, y nunca nadie lo había tapado así. Este piano es de 1924, del mismo año que la tienda. Es casi de la familia."
+        },
+        {
+          "s": 1,
+          "text": "¿Quiere que pida que bajen la música de los altavoces?"
+        },
+        {
+          "s": 0,
+          "text": "Te voy a contar algo, pero no se lo digas a la dirección. Desde hace dos años oigo muy poco. Toco de memoria y la música me llega por la madera y por el suelo. Por eso me da igual el ruido: el murmullo de la gente siempre ha sido parte de la orquesta."
+        },
+        {
+          "s": 1,
+          "text": "Entonces, ¿por qué no toca descalzo? Así la notará mejor."
+        },
+        {
+          "s": 0,
+          "text": "¡Descalzo en Almacenes Ferrer! A mis setenta y cuatro años. Me parece una idea magnífica."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué ha hecho Bruno con la mesa?",
+          "options": [
+            "La ha guardado en el almacén",
+            "La ha puesto al lado del piano",
+            "La ha llevado al pasillo"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Por qué dice Teo que el piano es «casi de la familia»?",
+          "options": [
+            "Lo compró su padre",
+            "Es del mismo año que la tienda",
+            "Lo trajeron de su casa"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué le pide Teo a Bruno?",
+          "options": [
+            "Que baje la música de los altavoces",
+            "Que guarde el secreto y no se lo cuente a la dirección",
+            "Que le traiga una silla más alta para tocar mejor"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué le propone Bruno?",
+          "options": [
+            "Tocar descalzo",
+            "Tocar con auriculares",
+            "Ir al médico antes de tocar en el atrio"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué tradición de tu ciudad se mantiene gracias a una sola persona?",
+          "model": "La banda del pueblo sigue gracias a un director jubilado."
+        },
+        {
+          "q": "¿Qué te parece ocultar un problema de salud para seguir haciendo lo que amas?",
+          "model": "Lo entiendo, aunque puede ser arriesgado."
+        },
+        {
+          "q": "¿Qué otros sentidos usamos para disfrutar de la música?",
+          "model": "El tacto: sentimos las vibraciones en el cuerpo."
+        }
+      ],
+      "gaps": "Desde hace dos años oigo muy [poco]. Toco de [memoria] y la música me llega por la [madera] y por el [suelo].",
+      "glossary": [
+        {
+          "word": "tapa",
+          "meaning": "parte que cubre las teclas"
+        },
+        {
+          "word": "murmullo",
+          "meaning": "ruido suave de muchas voces"
+        },
+        {
+          "word": "descalzo",
+          "meaning": "sin zapatos"
+        }
+      ]
+    },
+    {
+      "id": "comedor",
+      "title": "Seis meses de incógnito",
+      "place": "El comedor del personal",
+      "context": "Un chico del almacén habla con su padre por videollamada desde el comedor.",
+      "speakers": [
+        {
+          "name": "Bruno",
+          "country": "España",
+          "voice": "es-ES-AlvaroNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Papá, ya sé que esta noche se acaba el plazo. Te propuse seis meses trabajando en el almacén con el apellido de mamá, Ruiz, para ver si valía la pena salvar la tienda, y hoy te tengo que dar una respuesta."
+        },
+        {
+          "s": 0,
+          "text": "Te voy a ser sincero: hoy ha sido un día horrible. Tres clientes me han gritado, el montacargas se ha averiado y he subido cien cajas por la escalera. A mediodía estaba decidido a dejarlo."
+        },
+        {
+          "s": 0,
+          "text": "Pero luego he visto a Yolanda salvar trescientas devoluciones del contenedor, a Don Teo tocar descalzo en el atrio, a Pilar despedirse después de cuarenta y seis años. Papá, tú conoces los números de esta casa. Yo conozco a la gente que hay detrás. No la vendas todavía. Dame un año más y te demuestro que puede funcionar. Y esta vez quiero trabajar con mi apellido de verdad."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué apellido ha usado Bruno en el trabajo?",
+          "options": [
+            "Uno inventado",
+            "El de su madre",
+            "El de su abuela paterna, Ferrer"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cómo se sentía Bruno a mediodía?",
+          "options": [
+            "Muy feliz",
+            "Decidido a dejarlo",
+            "Con ganas de hablar con su padre de inmediato"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué distingue a Bruno de su padre, según él?",
+          "options": [
+            "Él conoce a la gente; su padre, los números",
+            "Es más joven y moderno",
+            "Sabe vender mejor que nadie"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué pide Bruno al final?",
+          "options": [
+            "Un aumento de sueldo",
+            "Un puesto en la dirección de la tienda",
+            "Un año más"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué aprendiste en un trabajo humilde que te sirve todavía?",
+          "model": "Me enseñó a respetar el trabajo de todos."
+        },
+        {
+          "q": "¿Qué argumentos usarías para no vender un negocio familiar?",
+          "model": "Su historia, su gente y su papel en el barrio."
+        },
+        {
+          "q": "¿Qué ventajas tiene trabajar de incógnito en tu propia empresa?",
+          "model": "Ves los problemas reales sin que nadie los esconda."
+        }
+      ],
+      "gaps": "Papá, tú conoces los [números] de esta casa. Yo conozco a la [gente] que hay [detrás]. No la [vendas] todavía.",
+      "glossary": [
+        {
+          "word": "plazo",
+          "meaning": "tiempo límite"
+        },
+        {
+          "word": "montacargas",
+          "meaning": "ascensor para mercancías"
+        },
+        {
+          "word": "valía la pena",
+          "meaning": "de valer la pena: merecer el esfuerzo"
+        }
+      ]
+    },
+    {
+      "id": "cierre",
+      "title": "Sin discursos, por favor",
+      "place": "El atrio, bajo la cúpula",
+      "context": "Al cambio de turno, dos compañeras hablan antes de que una de ellas se marche para siempre.",
+      "speakers": [
+        {
+          "name": "Begoña",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        },
+        {
+          "name": "Pilar",
+          "country": "Costa Rica",
+          "voice": "es-CR-MariaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Pilar, son las dos. El turno de tarde ya está aquí y la tienda sigue llena. Tengo el libro de incidencias en la mano y, la verdad, me tiemblan las piernas."
+        },
+        {
+          "s": 1,
+          "text": "Begoña, te pido un favor de despedida: nada de discursos. En cuarenta y seis años he oído cientos y todos decían lo mismo: «trabajadora incansable, compañera ejemplar». Aburridísimo."
+        },
+        {
+          "s": 0,
+          "text": "Entonces, ¿qué quieres?"
+        },
+        {
+          "s": 1,
+          "text": "Quiero saber qué ha pasado hoy en mi casa. Léeme la página del día. El cero del cartel, Don Anselmo, los churros de Engracia, el abrigo verde, el chico del reno… Eso es lo que quiero llevarme."
+        },
+        {
+          "s": 0,
+          "text": "Me parece el mejor homenaje posible. Pero con una condición: la última línea la escribes tú."
+        },
+        {
+          "s": 1,
+          "text": "Trato hecho. Y luego me voy por la puerta principal, como una clienta más. Mañana vendré a comprar calcetines, y quiero que me atiendas tú."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cómo se siente Begoña al principio?",
+          "options": [
+            "Le tiemblan las piernas",
+            "Está muy tranquila",
+            "Está enfadada con el turno de tarde"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué critica Pilar de los discursos de despedida?",
+          "options": [
+            "Que todos decían lo mismo",
+            "Que eran muy largos",
+            "Que nadie los escuchaba hasta el final"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué condición pone Begoña?",
+          "options": [
+            "Que la línea final del libro la escriba Pilar",
+            "Que Pilar no llore delante de todos",
+            "Que vuelva a visitar la tienda cada mes"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cómo quiere salir Pilar?",
+          "options": [
+            "Por la puerta del personal",
+            "Sin que nadie la vea",
+            "Por la puerta principal, como una clienta"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué tipo de despedida te parece más sincera?",
+          "model": "Una comida pequeña con anécdotas reales."
+        },
+        {
+          "q": "¿Qué frases típicas de los discursos te parecen vacías?",
+          "model": "«Siempre tendrás un sitio aquí», que casi nunca es verdad."
+        },
+        {
+          "q": "¿Qué escribirías en la última línea de tu primer día de rebajas?",
+          "model": "Escribiría que lo más valioso no estaba a la venta."
+        }
+      ],
+      "gaps": "En cuarenta y seis años he oído [cientos] y todos decían lo [mismo]: «trabajadora [incansable], compañera [ejemplar]».",
+      "glossary": [
+        {
+          "word": "me tiemblan las piernas",
+          "meaning": "estoy muy nerviosa"
+        },
+        {
+          "word": "incansable",
+          "meaning": "que nunca se cansa"
+        },
+        {
+          "word": "homenaje",
+          "meaning": "acto para honrar a alguien"
+        }
+      ]
+    }
+  ]
+}
