@@ -283,3 +283,12 @@ test('unmount frees the GPU: texture slots, shadow map, composer passes, the PMR
   assert.match(cleanup, /renderer\.forceContextLoss\(\)/);
   assert.match(cleanup, /enableRealPeople\(false\)/);
 });
+
+test('nochevieja-cuenta-atras-2027: a held Nitro button stops when a scene opens or the game pauses (NB5)', () => {
+  // The touch controls unmount while a scene is open or the game is paused, so the
+  // button's pointerup is lost; clear() must drop the Nitro flag itself.
+  const src = readFileSync('app/nochevieja-cuenta-atras-2027/World3D.tsx', 'utf8');
+  assert.match(src, /function clear\(\) \{[^}]*touchNitro\.on = false;[^}]*\}/, 'a held Nitro button must not keep sprinting after a scene or pause');
+  assert.match(src, /if \(props\.paused \|\| props\.sceneId\) api\.current\?\.clear\(\)/);
+  assert.match(src, /const onBlur = \(\) => clear\(\);/);
+});

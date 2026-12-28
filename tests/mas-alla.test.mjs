@@ -190,3 +190,12 @@ test('nobody is inside an object: the death scene, the dock, the dais and the qu
   for (const e of inf.extras) assert.ok(!infierno.includes(`cylinder(0.05, 0.05, 3.3, iron, ${e.x}, 1.65, `) || Math.abs(e.z - 30.05) > 0.4, 'a pole goes through someone in the queue');
   assert.match(readFileSync('app/mas-alla/figures3d.ts', 'utf8'), /person\.root\.position\.set\(path\[0\]\.x, 0, path\[0\]\.z\)/, 'walkers start on their path');
 });
+
+test('mas-alla: a held Nitro button stops when a scene opens or the game pauses (NB5)', () => {
+  // The touch controls unmount while a scene is open or the game is paused, so the
+  // button's pointerup is lost; clear() must drop the Nitro flag itself.
+  const src = readFileSync('app/mas-alla/World3D.tsx', 'utf8');
+  assert.match(src, /function clear\(\) \{[^}]*touchNitro\.on = false;[^}]*\}/, 'a held Nitro button must not keep sprinting after a scene or pause');
+  assert.match(src, /if \(props\.paused \|\| props\.spotOpen\) api\.current\?\.clear\(\)/);
+  assert.match(src, /const onBlur = \(\) => clear\(\);/);
+});

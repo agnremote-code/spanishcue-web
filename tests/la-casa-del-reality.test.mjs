@@ -350,3 +350,12 @@ test('A1 student production in La casa stays at A1: no conditional or past in `s
   for (const s of [...says, ...talks]) for (const w of words(s)) if (!notPast.has(w) && (past.has(w) || preterite.test(w) || imperfect.test(w))) found.push(`past: ${w}: ${s}`);
   assert.deepEqual(found, []);
 });
+
+test('la-casa-del-reality: a held Nitro button stops when a scene opens or the game pauses (NB5)', () => {
+  // The touch controls unmount while a scene is open or the game is paused, so the
+  // button's pointerup is lost; clear() must drop the Nitro flag itself.
+  const src = readFileSync('app/la-casa-del-reality/World3D.tsx', 'utf8');
+  assert.match(src, /function clear\(\) \{[^}]*touchNitro\.on = false;[^}]*\}/, 'a held Nitro button must not keep sprinting after a scene or pause');
+  assert.match(src, /if \(props\.paused \|\| props\.sceneId\) api\.current\?\.clear\(\)/);
+  assert.match(src, /const onBlur = \(\) => clear\(\);/);
+});

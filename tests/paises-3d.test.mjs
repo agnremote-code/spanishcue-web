@@ -74,3 +74,12 @@ test('the zone template keeps people out of solid objects', () => {
   assert.match(world,/keepPeopleClear\(builder\(/);
   assert.match(readFileSync('app/mundo-3d/kit3d.ts','utf8'),/export function keepPeopleClear/);
 });
+
+test('mundo-3d: a held Nitro button stops when a scene opens or the game pauses (NB5)', () => {
+  // The touch controls unmount while a scene is open or the game is paused, so the
+  // button's pointerup is lost; clear() must drop the Nitro flag itself.
+  const src = readFileSync('app/mundo-3d/World3D.tsx', 'utf8');
+  assert.match(src, /function clear\(\) \{[^}]*touchNitro\.on = false;[^}]*\}/, 'a held Nitro button must not keep sprinting after a scene or pause');
+  assert.match(src, /if \(props\.paused \|\| props\.spotOpen\) api\.current\?\.clear\(\)/);
+  assert.match(src, /const onBlur = \(\) => clear\(\);/);
+});
