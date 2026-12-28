@@ -5,12 +5,15 @@ import { GiftPitch, GiftSignupForm, rememberGiftPopup } from './GiftSignup';
 import styles from './newsletter.module.css';
 import { trialHintEnd } from '../prueba/trial';
 import { isTrialView } from '../prueba/trial-client';
+import { isStudentView } from '../marketing/student-view';
 
 const SNOOZE_DAYS = 14;
 
 function shouldAsk() {
   // During the free trial there is nothing to ask for: everything is already open (app/prueba/trial.ts).
   if (isTrialView()) return false;
+  // A teacher's student came to do an exercise: the teacher newsletter is not for them.
+  if (isStudentView()) return false;
   // The fichas have their own exit modal (day pass, owner 2026-12-01).
   if (/^\/material-ele\/(fichas-gratis|fichas-para-profes|ficha|fichas)(\/|$)/.test(window.location.pathname)) return false;
   try {
