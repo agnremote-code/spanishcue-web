@@ -208,7 +208,7 @@ export default {
     title: t("Un jersey con un reno", "A jumper with a reindeer"),
     line: t("Son las doce menos cuarto. Estás en la ventanilla de devoluciones. Un chico de dieciséis años tiene un jersey gris con un reno.", "It is a quarter to twelve. You are at the returns window. A sixteen-year-old boy has a grey jumper with a reindeer."),
     dialogue: [
-      ["hugo", t("Hola. Soy Hugo. Tengo dieciséis años. Mi madre me regaló este jersey ayer, por Reyes. Cuesta 45 euros. Quiero el dinero, por favor.", "Hi. I am Hugo. I am sixteen. My mother gave me this jumper yesterday, for the Three Kings. It costs 45 euros. I want the money, please.")],
+      ["hugo", t("Hola. Soy Hugo. Tengo dieciséis años. Mi madre me regaló este jersey ayer, por Reyes. Quiero el dinero, por favor.", "Hi. I am Hugo. I am sixteen. My mother gave me this jumper yesterday, for the Three Kings. I want the money, please.")],
       ["hugo", t("¿Con ticket regalo no hay dinero? ¿Solo un vale? Quiero comprar un regalo para mi madre. Yo no le regalé nada.", "With a gift receipt there is no money? Only a voucher? I want to buy a present for my mother. I did not give her anything.")],
     ],
     ask: t("Hugo no quiere devolver el jersey por él. ¿Qué le dices?", "Hugo does not want to return the jumper for himself. What do you tell him?"),
