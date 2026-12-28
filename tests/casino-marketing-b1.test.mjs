@@ -289,3 +289,12 @@ test('people are solid and yell when Valentina crashes into them, and the mute b
   assert.match(build,/rgba\(200,20,20/);
   for(const f of FLOORS) for(const p of peopleAt(f.id)) for(const s of SCENES.filter(s=>s.floor===f.id)) assert.ok(Math.hypot(p.x-s.spot.x,p.z-s.spot.z)>=PERSON_RADIUS+0.3,`nobody stands in the ${s.id} circle`);
 });
+
+test('marketing-de-casinos: a held Nitro button stops when a scene opens or the game pauses (NB5)', () => {
+  // The touch controls unmount while a scene is open or the game is paused, so the
+  // button's pointerup is lost; clear() must drop the Nitro flag itself.
+  const src = readFileSync('app/marketing-de-casinos/World3D.tsx', 'utf8');
+  assert.match(src, /function clear\(\) \{[^}]*touchNitro\.on = false;[^}]*\}/, 'a held Nitro button must not keep sprinting after a scene or pause');
+  assert.match(src, /if \(props\.paused \|\| props\.sceneId\) api\.current\?\.clear\(\)/);
+  assert.match(src, /const onBlur = \(\) => clear\(\);/);
+});

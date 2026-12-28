@@ -222,3 +222,12 @@ test('the guests get real bodies on computers; the children and the bride keep t
   assert.match(world.slice(world.lastIndexOf('return () => {')), /enableRealPeople\(false\)/, 'switched off on unmount');
   assert.match(readFileSync('app/la-boda/layout.mjs', 'utf8'), /const BRIDE = L\([^)]*'dress', '#fbf8f2'/, 'BRIDE_GOWN matches the bride in layout.mjs');
 });
+
+test('la-boda: a held Nitro button stops when a scene opens or the game pauses (NB5)', () => {
+  // The touch controls unmount while a scene is open or the game is paused, so the
+  // button's pointerup is lost; clear() must drop the Nitro flag itself.
+  const src = readFileSync('app/la-boda/World3D.tsx', 'utf8');
+  assert.match(src, /function clear\(\) \{[^}]*touchNitro\.on = false;[^}]*\}/, 'a held Nitro button must not keep sprinting after a scene or pause');
+  assert.match(src, /if \(props\.paused \|\| props\.sceneId\) api\.current\?\.clear\(\)/);
+  assert.match(src, /const onBlur = \(\) => clear\(\);/);
+});
