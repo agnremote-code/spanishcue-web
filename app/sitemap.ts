@@ -24,6 +24,7 @@ import { CLEANUP_PILOT_SLUGS } from "./material-ele/piloto-limpieza";
 import { PLANTILLAS_PATH, plantillaFiles, plantillas } from "./material-ele/plantillas";
 import { LECTURA_OG, LECTURA_PATH, lecturaLevelPages } from "./material-ele/lecturas";
 import { DICTADOS_PATH, dictadoLevelPages } from "./material-ele/dictados";
+import { ESCRITURA_PATH, escrituraLevelPages } from "./material-ele/escritura";
 import { TABLEROS_PATH, tableros } from "./material-ele/tableros";
 import { NIVEL_OG, NIVEL_PATH } from "./material-ele/prueba-nivel";
 import { CONJUGACION_PATH, verbPath, verbos } from "./conjugacion/verbos";
@@ -151,6 +152,9 @@ const curatedRoutes: { path: string; priority: number; changeFrequency: Frequenc
   // Dictations by level (2026-12-22): one URL per level, the thirty texts live inside them.
   { path: DICTADOS_PATH, priority: 0.85, changeFrequency: "monthly" },
   ...dictadoLevelPages.map((page) => ({ path: page.path, priority: 0.8, changeFrequency: "monthly" as Frequency })),
+  // Writing tasks by level (2026-12-29): one URL per level, the thirty tasks live inside them.
+  { path: ESCRITURA_PATH, priority: 0.85, changeFrequency: "monthly" },
+  ...escrituraLevelPages.map((page) => ({ path: page.path, priority: 0.8, changeFrequency: "monthly" as Frequency })),
   // Board games for class (2026-12-28): a hub and one printable board per URL.
   { path: TABLEROS_PATH, priority: 0.85, changeFrequency: "monthly" },
   ...tableros.map((board) => ({ path: board.path, priority: 0.8, changeFrequency: "monthly" as Frequency })),

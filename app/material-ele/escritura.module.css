@@ -1,0 +1,62 @@
+/* Expresión escrita por nivel: the sheet a student is handed. The task is a box, the model text is a <details> a
+   teacher folds before sharing the screen or printing, and on paper every task starts its own page. */
+.meta { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; padding: 0; list-style: none; }
+.meta li { font-size: 13px; font-weight: 700; padding: 5px 11px; border-radius: 999px; background: var(--g-paper); border: 1px solid var(--g-line); color: var(--g-blue-dark); }
+.sheet {
+  margin-top: 18px; background: #fff; border: 1px solid var(--g-line); border-left: 5px solid var(--g-blue); border-radius: 16px;
+  padding: 18px 24px 20px; max-width: 900px;
+}
+.sheet h3 { margin: 0 0 8px; }
+.sheet > p { margin: 0 0 10px; color: var(--g-ink); font-size: 17px; line-height: 1.6; }
+.sheet .label { margin: 14px 0 6px; font-weight: 800; font-size: 15px; }
+.points { margin: 0; padding-left: 22px; display: grid; gap: 4px; list-style: disc; font-size: 16px; }
+.sheet .length { margin: 14px 0 0; font-weight: 800; font-size: 15px; color: var(--g-blue-dark); }
+.task { margin-top: 22px; }
+.task h3 { margin: 0 0 8px; }
+.useful { margin: 0; display: grid; gap: 10px; max-width: 900px; }
+.useful div { margin: 0; display: grid; grid-template-columns: minmax(0, 230px) minmax(0, 1fr); gap: 2px 20px; }
+.useful dt { font-weight: 800; }
+.useful dd { margin: 0; color: var(--g-muted); }
+.modelBox { margin-top: 22px; background: var(--g-paper); border: 1px solid var(--g-line); border-radius: 16px; padding: 0 24px 18px; max-width: 900px; }
+.modelBox summary { cursor: pointer; padding: 14px 0 10px; font-weight: 800; font-size: 14px; color: var(--g-blue-dark); }
+.modelBox:not([open]) { padding-bottom: 0; }
+.model { font-size: 17px; line-height: 1.7; color: var(--g-ink); }
+.model p { margin: 0 0 10px; max-width: 72ch; }
+.model p:last-child { margin: 0; }
+.model .heading { font-weight: 800; margin-top: 14px; }
+.model .heading:first-child { margin-top: 0; }
+.check { margin: 0; padding-left: 22px; display: grid; gap: 4px; list-style: disc; max-width: 900px; }
+.steps { margin: 0; padding-left: 22px; display: grid; gap: 8px; list-style: decimal; }
+.steps li { padding-left: 4px; }
+.mark { font-size: 18px; font-weight: 800; color: var(--g-blue-dark); }
+.note { margin: 14px 0 0; font-size: 14px; color: var(--g-muted); max-width: 900px; }
+@media (max-width: 640px) {
+  .sheet { padding: 16px 16px 18px; } .modelBox { padding: 0 16px 16px; } .model { font-size: 16px; }
+  .useful div { grid-template-columns: 1fr; }
+}
+@media print {
+  /* Every task opens a sheet. The student's part (task, phrases, checklist) is kept under one US Letter page, the
+     shorter of the two papers, and the model follows on the same sheet when it fits and whole on the next when not. */
+  .page { break-before: page; }
+  .page > section { padding-top: 0; }
+  .page > section > p { margin-bottom: 8px; font-size: 10.5pt; }
+  .meta { margin-bottom: 8px; }
+  .meta li { padding: 3px 9px; font-size: 9.5pt; }
+  .sheet, .modelBox { border-color: #06152f; background: #fff; max-width: none; }
+  .sheet { margin-top: 10px; padding: 12px 18px 14px; break-inside: avoid; }
+  .sheet > p { font-size: 12pt; line-height: 1.5; margin-bottom: 6px; }
+  .sheet .label { margin: 8px 0 4px; }
+  .points { font-size: 11.5pt; gap: 2px; }
+  .sheet .length { margin-top: 8px; }
+  .task { margin-top: 14px; break-inside: avoid; }
+  .task h3 { margin-bottom: 5px; }
+  .useful { gap: 5px; font-size: 11pt; max-width: none; }
+  .useful div { grid-template-columns: minmax(0, 190px) minmax(0, 1fr); gap: 2px 14px; }
+  .useful dd { color: #06152f; }
+  .check { gap: 2px; font-size: 11pt; max-width: none; }
+  .modelBox { margin-top: 14px; padding: 0 18px 14px; }
+  .modelBox:not([open]) { display: none; }
+  .modelBox summary { padding: 10px 0 6px; }
+  .model { font-size: 12pt; line-height: 1.5; }
+  .model p { margin-bottom: 7px; max-width: none; }
+}

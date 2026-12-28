@@ -58,7 +58,7 @@ for (const path of ["/conjugacion", "/conjugacion/tener", "/conjugacion/ser", "/
 for (const path of [
   "/material-ele", "/material-ele/fichas", "/material-ele/fichas-gratis", "/material-ele/fichas-para-profes", "/material-ele/ficha/estar-gerundio",
   "/material-ele/conjugador-para-tu-web", "/material-ele/condicional", "/material-ele/ejercicio/futuro",
-  "/material-ele/guia/actividades-de-navidad-para-clase-de-espanol", "/material-ele/comprension-lectora/a1", "/material-ele/dictados/a1", "/material-ele/tableros/preterito-indefinido",
+  "/material-ele/guia/actividades-de-navidad-para-clase-de-espanol", "/material-ele/comprension-lectora/a1", "/material-ele/dictados/a1", "/material-ele/expresion-escrita/a1", "/material-ele/tableros/preterito-indefinido",
   "/material-ele/prueba-de-nivel-de-espanol", "/descargas", "/descargas/material-ele-de-navidad",
 ]) {
   freeLessons.push({ id: `public ${path}`, path });
