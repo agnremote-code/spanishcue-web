@@ -1,7 +1,7 @@
 // Ale, 2026-12-22 («necesitamos CTA que venda») and 2026-12-28 («más CTA»): a landing page sells the finished class
 // of what the teacher searched, beside the title, with one button that starts the free trial inside it
-// (tests/cta-que-venda.test.mjs). The dictation pages and the conversation boards hang from level guides that mostly
-// list grammar classes, so their class comes from the whole catalog: app/material-ele/clase-afin.ts.
+// (tests/cta-que-venda.test.mjs). The dictation pages, the reading pages and the conversation boards hang from level
+// guides that mostly list grammar classes, so their class comes from the whole catalog: app/material-ele/clase-afin.ts.
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import {readFile} from 'node:fs/promises';
@@ -12,7 +12,7 @@ const stub={name:'stub',setup(b){
  b.onResolve({filter:/^(next\/|server-only$|client-only$)|\.css$/},(a)=>({path:a.path,namespace:'stub'}));
  b.onLoad({filter:/.*/,namespace:'stub'},()=>({contents:'const f=()=>null; module.exports=new Proxy(f,{get:(t,k)=>k==="__esModule"?false:f});',loader:'js'}));
 }};
-const r=await build({stdin:{contents:'export {skillClassFor} from "./app/material-ele/clase-afin.ts"; export {lessons} from "./app/lesson-catalog.ts"; export {tablerosDeConversacion,TABLEROS_PATH} from "./app/material-ele/tableros.ts"; export {dictadoLevelPages,DICTADOS_PATH} from "./app/material-ele/dictados.ts";',resolveDir:process.cwd()},bundle:true,write:false,platform:'node',format:'esm',jsx:'automatic',loader:{'.json':'json'},plugins:[stub],logLevel:'silent'});
+const r=await build({stdin:{contents:'export {skillClassFor} from "./app/material-ele/clase-afin.ts"; export {lessons} from "./app/lesson-catalog.ts"; export {tablerosDeConversacion,TABLEROS_PATH} from "./app/material-ele/tableros.ts"; export {dictadoLevelPages,DICTADOS_PATH} from "./app/material-ele/dictados.ts"; export {lecturaLevelPages,LECTURA_PATH} from "./app/material-ele/lecturas.ts";',resolveDir:process.cwd()},bundle:true,write:false,platform:'node',format:'esm',jsx:'automatic',loader:{'.json':'json'},plugins:[stub],logLevel:'silent'});
 const m=await import('data:text/javascript;base64,'+Buffer.from(r.outputFiles[0].text).toString('base64'));
 const lesson=(id)=>m.lessons.find((item)=>item.id===id);
 const world=(item)=>item.conversationMode==='play'||/(^|[^A-Za-z0-9])3D([^A-Za-z0-9]|$)/.test(item.tag??'');
@@ -45,9 +45,17 @@ test('a dictation page shows the listening class of its level',()=>{
  sells(m.skillClassFor('A2','Escucha',m.DICTADOS_PATH),'A2','Escucha',m.DICTADOS_PATH);
 });
 
-test('the four page templates put that class beside the title and end the trial inside it',async()=>{
- const [board,boardHub,level,hub,helper]=await Promise.all(['app/material-ele/tableros/[tablero]/page.tsx','app/material-ele/tableros/page.tsx','app/material-ele/dictados/[nivel]/page.tsx','app/material-ele/dictados/page.tsx','app/material-ele/clase-afin.ts'].map((file)=>readFile(file,'utf8')));
- for(const [name,source] of Object.entries({board,boardHub,level,hub})){
+// The catalog has no reading class: a teacher who looks for texts with questions is shown the other comprehension
+// class of that level, the listening one, and not the general grammar offer.
+test('a reading page shows the comprehension class of its level',()=>{
+ assert.deepEqual(m.lecturaLevelPages.map((page)=>page.level),['A1','A2','B1','B2','C1']);
+ for(const page of m.lecturaLevelPages)sells(m.skillClassFor(page.level,'Escucha',page.path),page.level,'Escucha',page.path);
+ sells(m.skillClassFor('A2','Escucha',m.LECTURA_PATH),'A2','Escucha',m.LECTURA_PATH);
+});
+
+test('the six page templates put that class beside the title and end the trial inside it',async()=>{
+ const [board,boardHub,level,hub,reading,readingHub,helper]=await Promise.all(['app/material-ele/tableros/[tablero]/page.tsx','app/material-ele/tableros/page.tsx','app/material-ele/dictados/[nivel]/page.tsx','app/material-ele/dictados/page.tsx','app/material-ele/comprension-lectora/[nivel]/page.tsx','app/material-ele/comprension-lectora/page.tsx','app/material-ele/clase-afin.ts'].map((file)=>readFile(file,'utf8')));
+ for(const [name,source] of Object.entries({board,boardHub,level,hub,reading,readingHub})){
   assert.match(source,/<HeroWithClass lesson=\{heroClass\}>/,name);
   assert.match(source,/<InlineProOffer [^>]*trialReturnTo=\{heroClass\?\.lessonPath\}/,name);
   assert.match(source,/<EleBuyBand [^>]*trialReturnTo=\{heroClass\?\.lessonPath\}/,name);
@@ -61,6 +69,7 @@ test('the four page templates put that class beside the title and end the trial 
  // A grammar board sells the grammar class of its own topic, as the page of that topic does.
  assert.match(board,/const heroClass = grammar \? \(topic \? heroClassFor\(topic\.lessonIds, board\.path\) : undefined\) : skillClassFor\(board\.band, "Conversación", board\.path, "Tableros"\);/);
  assert.match(level,/const heroClass = skillClassFor\(page\.level, "Escucha", page\.path\);/);
+ assert.match(reading,/const heroClass = skillClassFor\(page\.level, "Escucha", page\.path\);/);
  // Prices, counts and offers stay in the shared card: the helper only chooses the class.
  assert.doesNotMatch(helper,/US\$|prueba|gratis|pase/i);
 });

@@ -503,11 +503,13 @@ function build(input: TableroInput): Tablero {
   return {
     ...input, path, name,
     label: `${name}${level}`,
-    title: `${name}${level} en PDF para clase de ELE`,
+    // Teachers search these as a game more often than as a board (Google autocomplete, 28/12: «juego subjuntivo»,
+    // «juego para practicar ser y estar», «pretérito perfecto juego de mesa»), so the title carries both words.
+    title: `${name}: juego en PDF para ELE${level}`,
     description: grammar
-      ? `${name} en PDF o para jugar en pantalla: ${TABLERO_FRASES} frases para ${input.frases}, con soluciones y reglas. Nivel ${input.level}.`
-      : `${name} en PDF o para jugar en pantalla: ${TABLERO_FRASES} temas para hablar ${input.seconds} segundos cada uno, con frases de apoyo, reglas y dado en la página.`,
-    h1: `${name}: juego de ${TABLERO_CASILLAS} casillas para clase de ELE${level}`,
+      ? `Juego de mesa ${input.de} en PDF o en pantalla: tablero de ${TABLERO_FRASES} frases para ${input.frases}, con soluciones. Nivel ${input.level}.`
+      : `Juego de mesa ${input.de} en PDF o en pantalla: tablero de ${TABLERO_FRASES} temas para hablar ${input.seconds} segundos cada uno, con frases de apoyo y dado en la página.`,
+    h1: `${name}: juego de mesa de ${TABLERO_CASILLAS} casillas para clase de ELE${level}`,
     answer: grammar
       ? `El ${name.toLowerCase()} es un juego de recorrido de ${TABLERO_CASILLAS} casillas (${input.level}): el jugador tira el dado, ${input.does} y avanza hacia la meta. Incluye soluciones.`
       : `El ${name.toLowerCase().replace(/ (a1|a2|b1|b2)$/, (level) => level.toUpperCase())} es un juego de recorrido de ${TABLERO_CASILLAS} casillas: el jugador tira el dado y ${input.does}. Incluye frases de apoyo y se puede imprimir.`,

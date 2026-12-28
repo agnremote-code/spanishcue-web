@@ -1,12 +1,15 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { HeroWithClass } from "../../../marketing/ClassOffer";
 import InlineProOffer from "../../../marketing/InlineProOffer";
 import { Breadcrumbs, Faq, GrowthFooter, JsonLd, Section } from "../../../growth/components";
 import { faqPageSchema, learningResourceSchema, webPageSchema } from "../../../growth/schema";
 import { isPrunedNoindexPath, isPrunedPath } from "../../../seo-prune";
 import { ejercicioBySlug, preguntasPages } from "../../actividades";
+import { skillClassFor } from "../../clase-afin";
 import { EleBuyBand, ElePageDates, EleTopbar, eleMetadata } from "../../components";
 import { MATERIAL_ELE_PATH, eleLevels } from "../../data";
+import { dictadoLevelBySlug } from "../../dictados";
 import { pageDates } from "../../indice";
 import { ListoParaClase, Respuesta } from "../../ListoParaClase";
 import { EleNewsletterInline } from "../../PopularLinks";
@@ -31,8 +34,10 @@ function sameLevel(level: string) {
   const exercise = ejercicioBySlug.get(slug);
   const questions = preguntasPages.find((page) => page.level === level);
   const guide = eleLevels.find((page) => page.code === level);
+  const dictation = dictadoLevelBySlug.get(slug);
   return [
     temaLevelPageByPath.has(listening) ? { href: listening, label: `Comprensión auditiva ${level}`, note: "Audios con preguntas y transcripción" } : null,
+    dictation ? { href: dictation.path, label: `Dictados de español ${level}`, note: "Textos cortos para dictar, con las pausas marcadas" } : null,
     exercise ? { href: exercise.path, label: `Ejercicio ${level} con soluciones`, note: "Para repasar la gramática del nivel" } : null,
     questions ? { href: questions.path, label: `Preguntas de conversación ${level}`, note: "Para seguir hablando después de leer" } : null,
     guide ? { href: guide.path, label: guide.label, note: "Clases y actividades del nivel" } : null,
@@ -43,6 +48,8 @@ export default async function LecturaLevelRoute({ params }: Props) {
   const page = lecturaLevelBySlug.get((await params).nivel);
   if (!page) notFound();
   const dates = pageDates(page.path);
+  // Reading has no class of its own in the catalog: the nearest finished class is the comprehension class of the level.
+  const heroClass = skillClassFor(page.level, "Escucha", page.path);
   const count = page.texts.length;
   const questions = lecturaQuestionCount(page.texts);
   const links = sameLevel(page.level);
@@ -66,6 +73,7 @@ export default async function LecturaLevelRoute({ params }: Props) {
             <strong>Ficha de SpanishCue · Comprensión lectora {page.level}</strong><br />
             Más material: spanishcue.com{page.path}
           </p>
+          <HeroWithClass lesson={heroClass}>
           <section className={styles.hero}>
             <p className={styles.eyebrow}>Comprensión lectora · {page.level}</p>
             <h1 className={styles.title}>{page.h1}</h1>
@@ -78,6 +86,7 @@ export default async function LecturaLevelRoute({ params }: Props) {
             </div>
             <ElePageDates dates={dates} />
           </section>
+          </HeroWithClass>
 
           <Section id="textos" title={`Los ${count} textos de ${page.level}`} intro={page.grammar}>
             <LecturaTable page={page} />
@@ -88,7 +97,7 @@ export default async function LecturaLevelRoute({ params }: Props) {
           {page.texts.map((text, index) => (
             <div key={text.slug}>
               <LecturaBlock text={text} number={index + 1} />
-              {index === 1 ? <div className={print.noPrint}><InlineProOffer path={page.path} /></div> : null}
+              {index === 1 ? <div className={print.noPrint}><InlineProOffer path={page.path} trialReturnTo={heroClass?.lessonPath} /></div> : null}
             </div>
           ))}
 
@@ -121,7 +130,7 @@ export default async function LecturaLevelRoute({ params }: Props) {
 
           <Section title="Preguntas frecuentes"><Faq items={page.faq} /></Section>
           <div className={print.noPrint}><Section title="Compartir"><ShareSnippet path={page.path} title={`Comprensión lectora ${page.level}: textos con preguntas`} description={page.description} /></Section></div>
-          <div className={print.noPrint}><EleBuyBand path={page.path} /></div>
+          <div className={print.noPrint}><EleBuyBand path={page.path} trialReturnTo={heroClass?.lessonPath} /></div>
         </div>
       </main>
       <GrowthFooter />

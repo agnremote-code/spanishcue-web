@@ -1,7 +1,9 @@
 import Link from "next/link";
 import { Breadcrumbs, Faq, GrowthFooter, JsonLd, Section } from "../../growth/components";
 import { collectionPageSchema, faqPageSchema, webPageSchema } from "../../growth/schema";
+import { HeroWithClass } from "../../marketing/ClassOffer";
 import InlineProOffer from "../../marketing/InlineProOffer";
+import { skillClassFor } from "../clase-afin";
 import { EleBuyBand, ElePageDates, EleTopbar, eleMetadata } from "../components";
 import { MATERIAL_ELE_PATH } from "../data";
 import { pageDates } from "../indice";
@@ -23,6 +25,7 @@ const listening = LECTURA_LEVELS.map((level) => ({ level, path: `${MATERIAL_ELE_
 
 export default function LecturaHubPage() {
   const dates = pageDates(LECTURA_PATH);
+  const heroClass = skillClassFor("A2", "Escucha", LECTURA_PATH);
   const questions = lecturaQuestionCount(lecturas);
   return (
     <>
@@ -33,6 +36,7 @@ export default function LecturaHubPage() {
           <JsonLd data={faqPageSchema(lecturaHub.faq, "es")} />
           <EleTopbar current={MATERIAL_ELE_PATH} />
           <Breadcrumbs items={[{ name: "SpanishCue", href: "/" }, { name: "Material ELE", href: MATERIAL_ELE_PATH }, { name: "Comprensión lectora", href: LECTURA_PATH }]} />
+          <HeroWithClass lesson={heroClass}>
           <section className={styles.hero}>
             <p className={styles.eyebrow}>Material ELE · Comprensión lectora</p>
             <h1 className={styles.title}>{lecturaHub.h1}</h1>
@@ -43,6 +47,7 @@ export default function LecturaHubPage() {
             </div>
             <ElePageDates dates={dates} />
           </section>
+          </HeroWithClass>
 
           <Section id="por-nivel" title={`Textos de comprensión lectora por nivel, de ${first} a ${last}`} intro={`${lecturas.length} textos y ${questions} preguntas. Cada nivel tiene su página, con los textos, las preguntas y las soluciones.`}>
             <div className={ele.tableWrap}>
@@ -74,7 +79,7 @@ export default function LecturaHubPage() {
             </Section>
           ))}
 
-          <div className={print.noPrint}><InlineProOffer path={LECTURA_PATH} /></div>
+          <div className={print.noPrint}><InlineProOffer path={LECTURA_PATH} trialReturnTo={heroClass?.lessonPath} /></div>
 
           <Section id="en-clase" title="Cómo trabajar un texto en 15 o 20 minutos" intro="La misma secuencia sirve para todos los niveles; solo cambia el tiempo de lectura.">
             <div className={styles.panel}>
@@ -107,7 +112,7 @@ export default function LecturaHubPage() {
           <Section title="Todos los niveles"><LecturaLevelCards /></Section>
           <Section title="Preguntas frecuentes"><Faq items={lecturaHub.faq} /></Section>
           <p>Más material para la clase: <Link href={`${MATERIAL_ELE_PATH}/actividades`}>banco de actividades ELE</Link>, <Link href={`${MATERIAL_ELE_PATH}/guia/ejercicios-ele-con-soluciones`}>ejercicios ELE con soluciones</Link>, <Link href={`${MATERIAL_ELE_PATH}/prueba-de-nivel-de-espanol`}>prueba de nivel de español</Link> y <Link href="/descargas">descargas gratis en PDF</Link>.</p>
-          <div className={print.noPrint}><EleBuyBand path={LECTURA_PATH} /></div>
+          <div className={print.noPrint}><EleBuyBand path={LECTURA_PATH} trialReturnTo={heroClass?.lessonPath} /></div>
         </div>
       </main>
       <GrowthFooter />

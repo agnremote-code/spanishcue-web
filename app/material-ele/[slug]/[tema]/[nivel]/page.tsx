@@ -17,6 +17,7 @@ import { isPrunedPath, livePath } from "../../../../seo-prune";
 import { retiredTemaLevelPaths, temaGroupById, temaLevelPageByPath, temaLevelPages, temaLevelsOf } from "../../../temas";
 import { EleFichaLinks } from "../../../ficha-links";
 import { fillCount, pageRewrites } from "../../../seo-rewrites";
+import { dictadoLevelBySlug } from "../../../dictados";
 import { lecturaLevelBySlug } from "../../../lecturas";
 import { RewriteSections } from "../../../rewrite-components";
 import styles from "../../../../growth/growth.module.css";
@@ -55,6 +56,7 @@ export default async function TemaLevelRoute({ params }: Props) {
   const audios = page.group === "formatos" && page.slug === "comprension-auditiva" ? freeAudiosForLevel(page.level) : [];
   // The other receptive skill of the same level (2026-12-22): listening pages are the family with the most clicks per page.
   const lectura = page.slug === "comprension-auditiva" ? lecturaLevelBySlug.get(page.level.toLowerCase()) : undefined;
+  const dictado = page.slug === "comprension-auditiva" ? dictadoLevelBySlug.get(page.level.toLowerCase()) : undefined;
   const topicGuide = topic?.kind === "topic" ? topic : null;
   const dates = pageDates(page.path);
   const extract = temaLevelExtractable(page);
@@ -121,9 +123,10 @@ export default async function TemaLevelRoute({ params }: Props) {
             </Section>
           ) : null}
           {lectura ? (
-            <Section title={`Después de escuchar, leer: comprensión lectora ${page.level}`} intro="La otra destreza de comprensión, con el mismo nivel y el mismo formato: preguntas con solución y la frase que la justifica.">
+            <Section title={dictado ? `Después de escuchar, leer y escribir: comprensión lectora y dictados ${page.level}` : `Después de escuchar, leer: comprensión lectora ${page.level}`} intro={`La otra destreza de comprensión, con el mismo nivel y el mismo formato: preguntas con solución y la frase que la justifica.${dictado ? " Y los dictados del nivel, para pasar del oído al papel." : ""}`}>
               <div className={styles.cardGrid}>
                 <Link className={styles.levelCard} href={lectura.path}><em>{lectura.level}</em><b>Comprensión lectora {lectura.level}</b><span>{lectura.texts.length} textos con preguntas, vocabulario y soluciones</span></Link>
+                {dictado ? <Link className={styles.levelCard} href={dictado.path}><em>{dictado.level}</em><b>Dictados de español {dictado.level}</b><span>{dictado.items.length} textos cortos para escuchar y escribir, con las pausas marcadas</span></Link> : null}
               </div>
             </Section>
           ) : null}
