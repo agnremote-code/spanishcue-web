@@ -129,7 +129,7 @@ export default {
       "¿Quién se preocupa demasiado por ti?",
       "¿Qué cosas compras para otras personas?",
       "¿Cómo controlas el dinero que gastas en rebajas?",
-      "¿Qué secreto bonito has guardado mucho tiempo?",
+      "¿Qué sorpresa has preparado durante semanas para alguien?",
     ],
     words: ["los ahorros", "el vecino", "el sobre", "revisar", "tachar"],
   },
@@ -260,7 +260,7 @@ export default {
       { say: "Es mejor ir paso a paso: primero el piso y después los muebles.", reply: "Tienes razón. Primero, el piso; si funciona, el sofá.", end: "Compran solo cuatro cojines y se van riendo por el pasillo.", mood: "laugh" },
     ],
     talk: [
-      "¿Cómo decidiste con quién vivir?",
+      "¿Qué costumbre de otra persona aprendiste al compartir casa?",
       "¿Qué mueble has comprado con otra persona?",
       "¿Qué cosa no soportas de compartir piso?",
       "¿Qué decisión importante tomaste en una tienda?",

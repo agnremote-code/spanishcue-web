@@ -87,7 +87,7 @@ export default {
       t("¿Qué receta de tu familia sabes hacer?", "Which family recipe can you make?"),
       t("¿Qué vista bonita hay cerca de tu casa?", "What nice view is there near your home?"),
       t("¿A qué lugar vas cada año?", "What place do you go to every year?"),
-      t("¿Qué desayunas el domingo?", "What do you have for breakfast on Sunday?"),
+      t("¿Qué desayunas en un día de fiesta?", "What do you have for breakfast on a holiday?"),
     ],
     words: [t("la azotea", "the roof terrace"), t("los churros", "churros"), t("la carta", "the menu"), t("la receta", "the recipe"), t("la camarera", "the waitress")],
   },
@@ -196,7 +196,7 @@ export default {
       { say: t("Usted dobla una camisa. La última.", "You fold a shirt. The last one."), reply: t("A la Ferrer: siete movimientos. Mira.", "The Ferrer way: seven moves. Look."), end: t("Toda la cola mira a Pilar. Nadie está enfadado.", "The whole queue watches Pilar. Nobody is angry."), mood: "love" },
     ],
     talk: [
-      t("¿Qué máquina usas cada día?", "What machine do you use every day?"),
+      t("¿Qué aparato compras en rebajas?", "Which appliance do you buy in the sales?"),
       t("¿Cómo pagas en las tiendas?", "How do you pay in shops?"),
       t("¿Qué trabajo hace una máquina en tu casa?", "What job does a machine do in your home?"),
       t("¿Qué voz de tu familia reconoces en el teléfono?", "Which voice in your family do you recognise on the phone?"),
@@ -353,7 +353,7 @@ export default {
     ],
     talk: [
       t("¿Qué música escuchas en las tiendas?", "What music do you hear in shops?"),
-      t("¿Qué instrumento quieres tocar?", "What instrument do you want to play?"),
+      t("¿Qué canción suena en tu casa los domingos?", "What song plays in your home on Sundays?"),
       t("¿Qué canción sabes de memoria?", "What song do you know by heart?"),
       t("¿Dónde escuchas música en silencio?", "Where do you listen to music in silence?"),
       t("¿Qué haces cada enero, desde hace años?", "What do you do every January, for years now?"),

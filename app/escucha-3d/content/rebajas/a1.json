@@ -474,7 +474,7 @@
           "model": "Me gustaría empezar clase de baile."
         },
         {
-          "q": "¿Qué haces con los zapatos que ya no usas?",
+          "q": "¿Dónde dejas los zapatos viejos cuando compras otros?",
           "model": "Los llevo a un contenedor de ropa."
         }
       ],
@@ -1240,8 +1240,8 @@
           "model": "Me arrepiento de un reloj caro."
         },
         {
-          "q": "¿Qué vídeos de compras miras en el móvil?",
-          "model": "Miro vídeos de ropa barata."
+          "q": "¿Qué compras te enseñan tus amigos en el móvil?",
+          "model": "Me enseñan ropa barata."
         }
       ],
       "gaps": "Ay. La [tarjeta] no [pasa]. Tengo trescientos diez mil [seguidores], pero también una [deuda]",
