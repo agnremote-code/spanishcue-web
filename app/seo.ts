@@ -37,10 +37,12 @@ export function canonicalUrl(pathname: string): string {
  * is a single-language document and gets no hreflang at all.
  */
 export const languagePairs: ReadonlyArray<{ es: string; en: string }> = [
-  // Empty on purpose (2026-10-07): /ele-recursos-profesores is a campaign
+  // Few on purpose (2026-10-07): /ele-recursos-profesores is a campaign
   // landing while /spanish-teacher-resources is a content hub, so they are not
   // translations of each other. Add a pair only when both URLs carry the same
   // content in two languages; the sitemap and metadata pick it up automatically.
+  // Homework for a teacher's students: one component, two languages (app/deberes, 2026-12-28).
+  { es: "/deberes-de-espanol-para-alumnos", en: "/spanish-homework-for-tutors" },
 ];
 
 export function languageAlternates(pathname: string): Record<string, string> | undefined {
@@ -157,6 +159,8 @@ export function isEdgeCacheablePath(pathname: string): boolean {
     path.startsWith("/guides/") ||
     path === "/spanish-teacher-resources" ||
     path === "/ready-to-teach-spanish-lessons" ||
+    path === "/deberes-de-espanol-para-alumnos" ||
+    path === "/spanish-homework-for-tutors" ||
     path === "/spanishcue-pricing" ||
     path === "/spanishcue-reviews" ||
     path === "/material-ele-para-profesores-de-preply-e-italki" ||

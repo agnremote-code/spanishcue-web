@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "authorization": "Owner standing project rule of 2026-12-04 (project instructions: «todo texto en inglés … está APROBADO SIEMPRE … si el repo exige manifiesto de aprobación, registrar esta regla como la aprobación») and Ale 2026-12-28 (plan for 10 sales in 20 days). Homework per student with weekly progress, named on the trial, pricing and Autoestudio pages, plus /spanish-homework-for-tutors.",
+  "additions": [
+    {
+      "path": "app/autoestudio/AutoestudioLanding.tsx",
+      "text": "Do you teach Spanish?"
+    },
+    {
+      "path": "app/autoestudio/AutoestudioLanding.tsx",
+      "text": "Give these weeks as homework: one link per student, and you see their progress and mistakes. "
+    },
+    {
+      "path": "app/autoestudio/AutoestudioLanding.tsx",
+      "text": "How it works →"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "text": "Homework for unlimited students, with progress"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "text": "Homework with progress for ${FREE_PLAN_HOMEWORK_STUDENTS} students"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "text": "Can I give my students homework?"
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "text": "Yes. You send each student a link, they study with no sign-up and you see their progress and mistakes. Free for ${FREE_PLAN_HOMEWORK_STUDENTS} students with the sample weeks; PRO has unlimited students and every week. "
+    },
+    {
+      "path": "app/pricing/page.tsx",
+      "text": "See how it works"
+    },
+    {
+      "path": "app/prueba/TrialOpened.tsx",
+      "text": "Give a student homework and see their progress →"
+    },
+    {
+      "path": "app/prueba/page.tsx",
+      "text": "With the free account, also: the full PDF of every grammar topic."
+    },
+    {
+      "path": "app/prueba/page.tsx",
+      "text": "Homework for your students: one link each, they study with no sign-up and you see their progress and mistakes. "
+    },
+    {
+      "path": "app/prueba/page.tsx",
+      "text": "How it works →"
+    }
+  ]
+}

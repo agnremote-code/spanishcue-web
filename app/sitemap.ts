@@ -115,6 +115,7 @@ const curatedRoutes: { path: string; priority: number; changeFrequency: Frequenc
   { path: "/alternativa-a-profedeele", priority: 0.8, changeFrequency: "monthly" },
   ...comparativaPaths.map((path) => ({ path, priority: path === COMPARATIVAS_PATH ? 0.8 : 0.7, changeFrequency: "monthly" as Frequency, lastModified: COMPARATIVAS_DATE })),
   { path: "/clases-de-espanol-listas-para-dar", priority: 0.85, changeFrequency: "monthly", lastModified: "2026-12-08" },
+  ...["/deberes-de-espanol-para-alumnos", "/spanish-homework-for-tutors"].map((path) => ({ path, priority: 0.9, changeFrequency: "monthly" as Frequency, lastModified: "2026-12-28" })),
   { path: "/spanishcue", priority: 0.9, changeFrequency: "monthly", lastModified: "2026-12-08" },
   { path: "/material-ele-por-nivel", priority: 0.85, changeFrequency: "monthly", lastModified: "2026-12-08" },
   { path: "/recursos-para-dar-clases-de-espanol-online", priority: 0.8, changeFrequency: "monthly", lastModified: "2026-12-08" },
