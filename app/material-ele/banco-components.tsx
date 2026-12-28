@@ -17,12 +17,14 @@ import print from "./print.module.css";
 import type { ReactNode } from "react";
 
 /** Shared frame of every activity-bank page: metadata, breadcrumbs, print line, hero, parent guide and classes. */
-export function BancoFrame({ path, title, description, h1, level, kicker, parent, faq, children, about, extract, resource }: {
+export function BancoFrame({ path, title, description, h1, level, kicker, parent, faq, children, about, extract, resource, offerAfter = false }: {
   path: string; title: string; description: string; h1: string; level: string; kicker: string; parent: ElePage; faq: { question: string; answer: string }[]; children: ReactNode; about: string[];
   /** Phase 2 (citability): literal answer under the H1 and the «Listo para clase» block. */
   extract?: Extractable;
   /** LearningResource markup (schema audit 2026-12-03): what kind of free resource the page is. */
   resource?: { type: string; interactivity: "active" | "expositive" | "mixed"; teaches: string[] };
+  /** Exercise pages: the exercise comes first and the general offer after it, so nothing but the class card is sold before the page is useful. */
+  offerAfter?: boolean;
 }) {
   const lessons = eleLessonCards(parent.lessonIds);
   const featured = featuredLessonFor(parent.lessonIds, path);
@@ -55,8 +57,9 @@ export function BancoFrame({ path, title, description, h1, level, kicker, parent
             </div>
           </section>
           </HeroWithClass>
+          {offerAfter ? children : null}
           <InlineProOffer path={path} trialReturnTo={heroClass?.lessonPath} />
-          {children}
+          {offerAfter ? null : children}
           {featured ? <div className={print.noPrint}><EleFeaturedLesson lesson={featured} /></div> : null}
           {lessons.length ? (
             <Section title="Clases interactivas del mismo tema" intro="Para dar el tema entero en pantalla: teoría visual, práctica con corrección y conversación.">

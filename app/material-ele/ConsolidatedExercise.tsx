@@ -12,7 +12,7 @@ export function ConsolidatedExercise({ slug }: { slug: string }) {
   if (!page) return null;
   return (
     <Section id="ficha-con-soluciones" title={`Ficha con soluciones: ${page.exercise.items.length} frases (${page.level})`} intro="Para hacer en clase o mandar de tarea: el alumno escribe en cada hueco, comprueba y ve la solución explicada.">
-      <EleExerciseBlock exercise={page.exercise} />
+      <EleExerciseBlock exercise={page.exercise} topic={page.parent.label} />
     </Section>
   );
 }
