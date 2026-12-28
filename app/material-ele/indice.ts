@@ -11,6 +11,7 @@ import { FICHAS_GRATIS_LEVELS, FICHAS_GRATIS_PATH, fichasGratis, fichasGratisDes
 import { PLANTILLAS_PATH, plantillas, plantillasDescription, plantillasPublished, plantillasTitle } from "./plantillas";
 import { LECTURA_PATH, lecturaHub, lecturaLevelPages, lecturasPublished } from "./lecturas";
 import { DICTADOS_PATH, dictadoHub, dictadoLevelPages, dictadosPublished } from "./dictados";
+import { ESCRITURA_PATH, escrituraHub, escrituraLevelPages, escrituraPublished } from "./escritura";
 import { TABLEROS_PATH, tableroHub, tableros, tablerosPublished } from "./tableros";
 import { NIVEL_PATH, nivelPage, nivelPublished } from "./prueba-nivel";
 
@@ -64,6 +65,7 @@ const allIndiceSections: { id: string; title: string; entries: IndiceEntry[] }[]
   { id: "preguntas", title: "Preguntas de conversación por nivel", entries: preguntasPages.map((page) => row(page.path, page.title, page.description, "Preguntas", published.banco)) },
   { id: "lecturas", title: "Comprensión lectora por nivel", entries: [row(LECTURA_PATH, lecturaHub.title, lecturaHub.description, "Comprensión lectora", lecturasPublished), ...lecturaLevelPages.map((page) => row(page.path, page.title, page.description, "Comprensión lectora", lecturasPublished))] },
   { id: "dictados", title: "Dictados por nivel", entries: [row(DICTADOS_PATH, dictadoHub.title, dictadoHub.description, "Dictados", dictadosPublished), ...dictadoLevelPages.map((page) => row(page.path, page.title, page.description, "Dictados", dictadosPublished))] },
+  { id: "escritura", title: "Expresión escrita por nivel", entries: [row(ESCRITURA_PATH, escrituraHub.title, escrituraHub.description, "Expresión escrita", escrituraPublished), ...escrituraLevelPages.map((page) => row(page.path, page.title, page.description, "Expresión escrita", escrituraPublished))] },
   { id: "tableros", title: "Tableros para clase", entries: [row(TABLEROS_PATH, tableroHub.title, tableroHub.description, "Tableros", tablerosPublished), ...tableros.map((board) => row(board.path, board.title, board.description, "Tableros", tablerosPublished))] },
   { id: "prueba-de-nivel", title: "Prueba de nivel", entries: [row(NIVEL_PATH, nivelPage.title, nivelPage.description, "Prueba de nivel", nivelPublished)] },
 ];

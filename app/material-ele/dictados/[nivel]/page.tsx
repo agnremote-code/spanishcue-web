@@ -16,6 +16,7 @@ import PrintButton from "../../PrintButton";
 import ShareSnippet from "../../ShareSnippet";
 import { temaLevelPageByPath } from "../../temas";
 import { lecturaLevelBySlug } from "../../lecturas";
+import { escrituraLevelBySlug } from "../../escritura";
 import { DictadoBlock, DictadoLevelCards, DictadoTable } from "../../dictado-components";
 import { DICTADOS_PATH, dictadoLevelBySlug, dictadoLevelPages, dictadoRange, dictadoSigns } from "../../dictados";
 import styles from "../../../growth/growth.module.css";
@@ -33,12 +34,14 @@ export async function generateMetadata({ params }: Props) {
 function sameLevel(level: string) {
   const slug = level.toLowerCase();
   const reading = lecturaLevelBySlug.get(slug);
+  const writing = escrituraLevelBySlug.get(slug);
   const listening = `${MATERIAL_ELE_PATH}/formatos/comprension-auditiva/${slug}`;
   const exercise = ejercicioBySlug.get(slug);
   const questions = preguntasPages.find((page) => page.level === level);
   const guide = eleLevels.find((page) => page.code === level);
   return [
     reading ? { href: reading.path, label: `Comprensión lectora ${level}`, note: "Textos con preguntas y soluciones" } : null,
+    writing ? { href: writing.path, label: `Expresión escrita ${level}`, note: "Tareas de escritura con frases útiles y texto modelo" } : null,
     temaLevelPageByPath.has(listening) ? { href: listening, label: `Comprensión auditiva ${level}`, note: "Audios con preguntas y transcripción" } : null,
     exercise ? { href: exercise.path, label: `Ejercicio ${level} con soluciones`, note: "Para repasar la gramática del nivel" } : null,
     questions ? { href: questions.path, label: `Preguntas de conversación ${level}`, note: "Para hablar después de escribir" } : null,
