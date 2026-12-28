@@ -181,6 +181,8 @@ test('wiring: the board renders whole from the server, prints, and its die is a 
  // What only makes sense on a screen stays off the paper.
  for(const block of ['<ListoParaClase ','<Faq ','<ShareSnippet ','<EleBuyBand ','<InlineProOffer ','<EleNewsletterInline '])assert.match(board,new RegExp(`className=\\{print\\.noPrint\\}>(<Section [^>]*>)?${block}`),block);
  assert.match(guide,/tableroByTopic\.get\(page\.slug\)/);
+ // The guide that ranks for «juegos de gramática» sends its readers to the boards.
+ assert.match(await readFile('app/material-ele/guias-growth-2026-12-09.ts','utf8'),/\[tableros para clase de ELE\]\(\/material-ele\/tableros\)/);
  assert.match(home,/href=\{TABLEROS_PATH\}/);
  assert.match(popular,/"\/material-ele\/tableros"/);
  assert.ok(JSON.parse(pkg).scripts['test:seo'].includes('tests/material-ele-tableros.test.mjs'));

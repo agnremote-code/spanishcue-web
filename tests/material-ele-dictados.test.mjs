@@ -121,6 +121,12 @@ test('wiring: level pages render every dictation, print, and the links that feed
  for(const root of ['app/material-ele/PrintButton.tsx','app/material-ele/ShareSnippet.tsx','app/descargas/DownloadSignup.tsx'])assert.ok(protect.includes(`"${root}"`),root);
  assert.doesNotMatch(level+hub+parts,/"use client"/);
  assert.match(guide,/dictadoLevelBySlug\.get\(page\.slug\)/);
+ // The listening and the reading pages of a level get Google's visits today: each one links to the dictations of its level.
+ const [listening,reading]=await Promise.all(['app/material-ele/[slug]/[tema]/[nivel]/page.tsx','app/material-ele/comprension-lectora/[nivel]/page.tsx'].map(file=>readFile(file,'utf8')));
+ assert.match(listening,/dictadoLevelBySlug\.get\(page\.level\.toLowerCase\(\)\)/);
+ assert.match(listening,/href=\{dictado\.path\}/);
+ assert.match(reading,/dictadoLevelBySlug\.get\(slug\)/);
+ assert.match(reading,/href: dictation\.path/);
  assert.match(home,/href=\{DICTADOS_PATH\}/);
  assert.match(popular,/"\/material-ele\/dictados"/);
  assert.ok(JSON.parse(pkg).scripts['test:seo'].includes('tests/material-ele-dictados.test.mjs'));

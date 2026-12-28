@@ -150,6 +150,7 @@ export const growthGuias: GuiaPage[] = [
             "**Funciona con uno o con veinte.** En clase online casi siempre tienes un solo alumno: el profesor juega como rival.",
           ] },
           { type: "p", text: `La página de [juegos para clase de español](/material-ele/juegos-para-clase-de-espanol) reúne clases enteras pensadas como juego, y la de [juegos de conversación](/material-ele/formatos/juegos-de-conversacion) agrupa los formatos por nivel.` },
+          { type: "p", text: "Para un juego de mesa de un solo punto gramatical están los [tableros para clase de ELE](/material-ele/tableros): un recorrido con dado y fichas por tema, del presente al subjuntivo, con las soluciones en hoja aparte. Se imprimen o se juegan en pantalla compartida." },
         ],
       },
       {

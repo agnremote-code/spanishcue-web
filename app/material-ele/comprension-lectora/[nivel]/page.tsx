@@ -9,6 +9,7 @@ import { ejercicioBySlug, preguntasPages } from "../../actividades";
 import { skillClassFor } from "../../clase-afin";
 import { EleBuyBand, ElePageDates, EleTopbar, eleMetadata } from "../../components";
 import { MATERIAL_ELE_PATH, eleLevels } from "../../data";
+import { dictadoLevelBySlug } from "../../dictados";
 import { pageDates } from "../../indice";
 import { ListoParaClase, Respuesta } from "../../ListoParaClase";
 import { EleNewsletterInline } from "../../PopularLinks";
@@ -33,8 +34,10 @@ function sameLevel(level: string) {
   const exercise = ejercicioBySlug.get(slug);
   const questions = preguntasPages.find((page) => page.level === level);
   const guide = eleLevels.find((page) => page.code === level);
+  const dictation = dictadoLevelBySlug.get(slug);
   return [
     temaLevelPageByPath.has(listening) ? { href: listening, label: `Comprensión auditiva ${level}`, note: "Audios con preguntas y transcripción" } : null,
+    dictation ? { href: dictation.path, label: `Dictados de español ${level}`, note: "Textos cortos para dictar, con las pausas marcadas" } : null,
     exercise ? { href: exercise.path, label: `Ejercicio ${level} con soluciones`, note: "Para repasar la gramática del nivel" } : null,
     questions ? { href: questions.path, label: `Preguntas de conversación ${level}`, note: "Para seguir hablando después de leer" } : null,
     guide ? { href: guide.path, label: guide.label, note: "Clases y actividades del nivel" } : null,
