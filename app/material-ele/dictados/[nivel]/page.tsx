@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { HeroWithClass } from "../../../marketing/ClassOffer";
 import InlineProOffer from "../../../marketing/InlineProOffer";
+import { skillClassFor } from "../../clase-afin";
 import { Breadcrumbs, Faq, GrowthFooter, JsonLd, Section } from "../../../growth/components";
 import { faqPageSchema, learningResourceSchema, webPageSchema } from "../../../growth/schema";
 import { isPrunedNoindexPath, isPrunedPath } from "../../../seo-prune";
@@ -52,6 +54,9 @@ export default async function DictadoLevelRoute({ params }: Props) {
   const [min, max] = dictadoRange(page.level);
   const signs = dictadoSigns(page.level);
   const links = sameLevel(page.level);
+  // A dictation is listening practice: the class beside the title is the listening class of the same level, and its
+  // button starts the free trial inside that class.
+  const heroClass = skillClassFor(page.level, "Escucha", page.path);
   const listo = [
     `Dictados de español ${page.level}: ${count} textos de ${min} a ${max} palabras.`,
     "1. Antes (1 min): las palabras difíciles en la pizarra y el tema del texto.",
@@ -72,6 +77,7 @@ export default async function DictadoLevelRoute({ params }: Props) {
             <strong>Ficha de SpanishCue · Dictados de español {page.level}</strong><br />
             Más material: spanishcue.com{page.path}
           </p>
+          <HeroWithClass lesson={heroClass}>
           <section className={styles.hero}>
             <p className={styles.eyebrow}>Dictados · {page.level}</p>
             <h1 className={styles.title}>{page.h1}</h1>
@@ -84,6 +90,7 @@ export default async function DictadoLevelRoute({ params }: Props) {
             </div>
             <ElePageDates dates={dates} />
           </section>
+          </HeroWithClass>
 
           <Section id="dictados" title={`Los ${count} dictados de ${page.level}`} intro={page.focus}>
             <DictadoTable page={page} />
@@ -93,7 +100,7 @@ export default async function DictadoLevelRoute({ params }: Props) {
             <div key={item.slug}>
               <DictadoBlock item={item} number={index + 1} />
               {index === 0 ? <div className={print.noPrint}><EleNewsletterInline source={page.path} /></div> : null}
-              {index === 2 ? <div className={print.noPrint}><InlineProOffer path={page.path} /></div> : null}
+              {index === 2 ? <div className={print.noPrint}><InlineProOffer path={page.path} trialReturnTo={heroClass?.lessonPath} /></div> : null}
             </div>
           ))}
 
@@ -131,7 +138,7 @@ export default async function DictadoLevelRoute({ params }: Props) {
 
           <Section title="Preguntas frecuentes"><Faq items={page.faq} /></Section>
           <div className={print.noPrint}><Section title="Compartir"><ShareSnippet path={page.path} title={`Dictados de español ${page.level} para clase de ELE`} description={page.description} /></Section></div>
-          <div className={print.noPrint}><EleBuyBand path={page.path} /></div>
+          <div className={print.noPrint}><EleBuyBand path={page.path} trialReturnTo={heroClass?.lessonPath} /></div>
         </div>
       </main>
       <GrowthFooter />

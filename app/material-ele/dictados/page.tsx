@@ -1,7 +1,9 @@
 import Link from "next/link";
 import { Breadcrumbs, Faq, GrowthFooter, JsonLd, Section } from "../../growth/components";
 import { collectionPageSchema, faqPageSchema, webPageSchema } from "../../growth/schema";
+import { HeroWithClass } from "../../marketing/ClassOffer";
 import InlineProOffer from "../../marketing/InlineProOffer";
+import { skillClassFor } from "../clase-afin";
 import { EleBuyBand, ElePageDates, EleTopbar, eleMetadata } from "../components";
 import { MATERIAL_ELE_PATH } from "../data";
 import { pageDates } from "../indice";
@@ -24,6 +26,9 @@ const listening = DICTADO_LEVELS.map((level) => ({ level, path: `${MATERIAL_ELE_
 
 export default function DictadosHubPage() {
   const dates = pageDates(DICTADOS_PATH);
+  // A dictation is listening practice: a listening class stands beside the title (A2, the level most dictations are
+  // looked for), and its button starts the free trial inside that class.
+  const heroClass = skillClassFor("A2", "Escucha", DICTADOS_PATH);
   return (
     <>
       <main className={styles.page} lang="es">
@@ -33,6 +38,7 @@ export default function DictadosHubPage() {
           <JsonLd data={faqPageSchema(dictadoHub.faq, "es")} />
           <EleTopbar current={MATERIAL_ELE_PATH} />
           <Breadcrumbs items={[{ name: "SpanishCue", href: "/" }, { name: "Material ELE", href: MATERIAL_ELE_PATH }, { name: "Dictados", href: DICTADOS_PATH }]} />
+          <HeroWithClass lesson={heroClass}>
           <section className={styles.hero}>
             <p className={styles.eyebrow}>Material ELE · Dictados</p>
             <h1 className={styles.title}>{dictadoHub.h1}</h1>
@@ -44,6 +50,7 @@ export default function DictadosHubPage() {
             </div>
             <ElePageDates dates={dates} />
           </section>
+          </HeroWithClass>
 
           <Section id="por-nivel" title={`Dictados de español por nivel, de ${first} a ${last}`} intro={`${dictados.length} dictados. Cada nivel tiene su página, con los textos, las pausas, las palabras difíciles y una tarea para después.`}>
             <div className={ele.tableWrap}>
@@ -68,7 +75,7 @@ export default function DictadosHubPage() {
             </Section>
           ))}
 
-          <div className={print.noPrint}><InlineProOffer path={DICTADOS_PATH} /></div>
+          <div className={print.noPrint}><InlineProOffer path={DICTADOS_PATH} trialReturnTo={heroClass?.lessonPath} /></div>
 
           <Section id="como-dictar" title="Cómo hacer un dictado en clase en 10 minutos" intro="La misma secuencia sirve para todos los niveles; cambian la velocidad, las repeticiones y los signos que se nombran.">
             <div className={styles.panel}>
@@ -116,7 +123,7 @@ export default function DictadosHubPage() {
           <Section title="Todos los niveles"><DictadoLevelCards /></Section>
           <Section title="Preguntas frecuentes"><Faq items={dictadoHub.faq} /></Section>
           <p>Más material para la clase: <Link href={`${MATERIAL_ELE_PATH}/actividades`}>banco de actividades ELE</Link>, <Link href={`${MATERIAL_ELE_PATH}/guia/ejercicios-ele-con-soluciones`}>ejercicios ELE con soluciones</Link>, <Link href={`${MATERIAL_ELE_PATH}/acentuacion`}>acentuación</Link>, <Link href={`${MATERIAL_ELE_PATH}/prueba-de-nivel-de-espanol`}>prueba de nivel de español</Link> y <Link href="/descargas">descargas gratis en PDF</Link>.</p>
-          <div className={print.noPrint}><EleBuyBand path={DICTADOS_PATH} /></div>
+          <div className={print.noPrint}><EleBuyBand path={DICTADOS_PATH} trialReturnTo={heroClass?.lessonPath} /></div>
         </div>
       </main>
       <GrowthFooter />

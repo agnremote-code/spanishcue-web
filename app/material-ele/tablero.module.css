@@ -1,0 +1,107 @@
+/* Tableros para clase: thirty squares from SALIDA to META. On a phone the squares are a list in two columns, read
+   in order; from a tablet up, and on paper, they sit on a grid of five columns and the path turns like a snake. */
+.game { margin-top: 6px; }
+.controls {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin: 0 0 14px; padding: 14px 16px;
+  background: var(--g-paper); border: 1px solid var(--g-line); border-radius: 16px;
+}
+.players { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 700; }
+.players button {
+  width: 34px; height: 34px; border-radius: 10px; border: 1px solid var(--g-line); background: #fff; color: var(--g-ink);
+  font-weight: 800; font-size: 14px; cursor: pointer;
+}
+.players button[aria-pressed="true"] { background: var(--g-blue-dark); border-color: var(--g-blue-dark); color: #fff; }
+.roll { padding: 12px 20px; border-radius: 12px; border: 0; background: var(--g-blue); color: #fff; font-weight: 800; font-size: 15px; cursor: pointer; }
+.roll:disabled { opacity: 0.45; cursor: default; }
+.status { margin: 0; flex: 1 1 240px; font-weight: 700; font-size: 15px; color: var(--g-ink); }
+.reset { padding: 8px 12px; border-radius: 10px; border: 1px solid var(--g-line); background: #fff; color: var(--g-muted); font-weight: 700; font-size: 13px; cursor: pointer; }
+.now { margin: 0 0 14px; padding: 16px 20px 18px; background: #fff; border: 2px solid var(--g-blue); border-radius: 16px; }
+.nowLabel { margin: 0 0 6px; font-size: 13px; font-weight: 800; color: var(--g-blue-dark); }
+.nowText { margin: 0 0 10px; font-size: 24px; line-height: 1.3; font-weight: 800; color: var(--g-ink); }
+.now details { margin: 0 0 12px; }
+.now summary { cursor: pointer; font-weight: 700; font-size: 14px; color: var(--g-blue-dark); }
+.now details p { margin: 6px 0 0; font-size: 20px; font-weight: 800; }
+.clock { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin: 0 0 12px; }
+.clock button { padding: 9px 14px; border-radius: 12px; border: 1px solid var(--g-blue); background: #fff; color: var(--g-blue-dark); font-weight: 800; font-size: 14px; cursor: pointer; }
+.clock span { min-width: 92px; font-size: 26px; font-weight: 900; font-variant-numeric: tabular-nums; color: var(--g-ink); }
+.clock span[data-done] { color: #b91c1c; }
+.verdict { display: flex; flex-wrap: wrap; gap: 10px; }
+.verdict button { padding: 10px 16px; border-radius: 12px; border: 1px solid var(--g-line); background: var(--g-paper); color: var(--g-ink); font-weight: 800; font-size: 14px; cursor: pointer; }
+.verdict button:first-child { background: var(--g-blue-dark); border-color: var(--g-blue-dark); color: #fff; }
+.task { margin: 0 0 12px; font-weight: 700; color: var(--g-ink); max-width: 760px; }
+.end {
+  position: relative; margin: 0; padding: 9px 14px; min-height: 40px; border-radius: 12px; background: var(--g-blue-dark); color: #fff;
+  font-weight: 800; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase;
+}
+.end[data-end="start"] { margin-bottom: 8px; }
+.end[data-end="goal"] { margin-top: 8px; }
+.board { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: 0; padding: 0; list-style: none; }
+.cell {
+  position: relative; display: flex; align-items: center; min-height: 104px; padding: 28px 12px 12px; background: #fff;
+  border: 2px solid var(--g-line); border-radius: 14px;
+}
+.cell[data-effect] { background: var(--g-paper); border-style: dashed; border-color: var(--g-blue); }
+.cell[data-active] { border-color: var(--g-blue); box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.22); }
+.number { position: absolute; top: 7px; left: 11px; font-size: 13px; font-weight: 800; color: var(--g-blue-dark); }
+.text { font-size: 15px; line-height: 1.3; font-weight: 700; color: var(--g-ink); overflow-wrap: anywhere; }
+.cell[data-effect] .text { color: var(--g-blue-dark); }
+.tokens { position: absolute; top: 6px; right: 8px; display: flex; gap: 3px; }
+.token { display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; color: #fff; font-size: 12px; font-weight: 800; letter-spacing: 0; }
+.token[data-player="0"] { background: #1d4ed8; }
+.token[data-player="1"] { background: #c2410c; }
+.token[data-player="2"] { background: #047857; }
+.token[data-player="3"] { background: #7e22ce; }
+.end .token { box-shadow: 0 0 0 2px #fff; }
+.key td:last-child { font-weight: 800; }
+.wrong { color: var(--g-muted); text-decoration: line-through; }
+.support { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 8px; }
+.support li { padding: 10px 14px; background: #fff; border: 1px solid var(--g-line); border-radius: 12px; font-weight: 700; }
+.steps { margin: 0; padding-left: 22px; display: grid; gap: 8px; list-style: decimal; }
+.steps li { padding-left: 4px; }
+
+@media (min-width: 720px) {
+  .board { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .cell { grid-row: var(--row); grid-column: var(--column); min-height: 118px; }
+  /* The arrow of the path sits beside the number, where the text of a long square never reaches it. The second
+     `content` gives it an empty spoken text where the browser knows that syntax. */
+  .cell[data-next] .number::after { margin-left: 7px; color: var(--g-blue); opacity: 0.75; }
+  .cell[data-next="right"] .number::after { content: "→"; content: "→" / ""; }
+  .cell[data-next="left"] .number::after { content: "←"; content: "←" / ""; }
+  .cell[data-next="down"] .number::after { content: "↓"; content: "↓" / ""; }
+}
+@media print {
+  /* First sheet: source line, title, task and the board, down to META. It has to fit a US Letter page too, which is
+     18 mm shorter than A4, so the squares are 26 mm tall and nothing else is printed above them. */
+  /* The hero sits in the frame that puts a class beside the title on screen; on paper that frame has no room of its own. */
+  .heroSheet :global(.hero-with-class) { display: block; padding: 0; }
+  .compact { padding: 0 0 1mm; gap: 0; max-width: none; }
+  .compact :global(h1) { font-size: 15pt; line-height: 1.2; margin: 0 0 1mm; letter-spacing: 0; }
+  .boardSheet :global(section) { padding: 0; }
+  .boardSheet :global(section) > :global(h2) { display: none; }
+  .task { margin: 0 0 2.5mm; font-size: 10.5pt; max-width: none; }
+  .end { padding: 1.5mm 3mm; min-height: 0; font-size: 9pt; background: #06152f; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .end[data-end="start"] { margin-bottom: 2mm; }
+  .end[data-end="goal"] { margin-top: 2mm; }
+  .board { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 2mm; break-inside: avoid; }
+  .cell { grid-row: var(--row); grid-column: var(--column); min-height: 26mm; padding: 6.5mm 2.5mm 2mm; border: 1.2pt solid #06152f; border-radius: 3mm; box-shadow: none; }
+  .cell[data-effect] { border-style: dashed; background: #eef3fb; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .number { top: 1.3mm; left: 2.5mm; font-size: 9pt; color: #06152f; }
+  .text { font-size: 10pt; line-height: 1.22; }
+  .cell[data-next] .number::after { margin-left: 1.5mm; color: #06152f; opacity: 1; }
+  .cell[data-next="right"] .number::after { content: "→"; content: "→" / ""; }
+  .cell[data-next="left"] .number::after { content: "←"; content: "←" / ""; }
+  .cell[data-next="down"] .number::after { content: "↓"; content: "↓" / ""; }
+  /* Second sheet: the rules, the errors or the support phrases, and the task for afterwards. Third sheet, on grammar
+     boards: the answer key. Both are set tight enough to stay on one page each, on US Letter too. */
+  .sheet { break-before: page; font-size: 10.5pt; line-height: 1.4; }
+  .sheet :global(section) { padding: 5mm 0 0; }
+  .sheet > :global(section):first-child { padding-top: 0; }
+  .sheet :global(section) > :global(h2) { font-size: 14pt; margin: 0 0 1.5mm; }
+  .sheet :global(section) > :global(p) { margin: 0 0 2.5mm; max-width: none; }
+  div.rules { padding: 3mm 4mm; }
+  .steps { gap: 1.2mm; }
+  table.paper { min-width: 0; font-size: 10pt; line-height: 1.3; }
+  table.paper :global(th), table.paper :global(td) { padding: 1.3mm 3mm; }
+  .support { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2mm; }
+  .support li { padding: 1.6mm 3mm; }
+}

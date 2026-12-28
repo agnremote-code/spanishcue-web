@@ -20,6 +20,7 @@ import { EleFichaLinks } from "../ficha-links";
 import { fillCount, pageRewrites } from "../seo-rewrites";
 import { LECTURA_PATH, lecturaLevelBySlug, lecturas } from "../lecturas";
 import { DICTADOS_PATH, dictadoLevelBySlug, dictados } from "../dictados";
+import { TABLEROS_PATH, tableroByTopic, tableros } from "../tableros";
 import { NIVEL_PATH, nivelItemCount } from "../prueba-nivel";
 import { RewriteSections } from "../rewrite-components";
 import styles from "../../growth/growth.module.css";
@@ -88,6 +89,7 @@ export default async function ElePage({ params }: Props) {
   const ejercicio = ejercicioBySlug.get(page.slug);
   const lectura = page.kind === "level" ? lecturaLevelBySlug.get(page.slug) : undefined;
   const dictado = page.kind === "level" ? dictadoLevelBySlug.get(page.slug) : undefined;
+  const tablero = tableroByTopic.get(page.slug);
   // A long topic exercise lives in full on its own page (the one built for «ejercicios de …» searches);
   // the guide shows the first sentences so the two pages are not duplicates of each other.
   const exercisePreview = page.kind === "topic" && ejercicio && page.exercise && page.exercise.items.length > 12 ? { ...page.exercise, items: page.exercise.items.slice(0, 8) } : undefined;
@@ -196,6 +198,8 @@ export default async function ElePage({ params }: Props) {
               ))}
               {lectura ? <p>Para leer en clase: <Link className={styles.textLink} href={lectura.path}>Comprensión lectora {lectura.level}: {lectura.texts.length} textos con preguntas y soluciones →</Link></p> : null}
               {dictado ? <p>Para escribir al dictado: <Link className={styles.textLink} href={dictado.path}>Dictados de español {dictado.level}: {dictado.items.length} textos cortos con las pausas marcadas →</Link></p> : null}
+              {tablero ? <p>{tablero.kind === "conversacion" ? "Para hablar jugando" : "Para practicarlo jugando"}: <Link className={styles.textLink} href={tablero.path}>{tablero.name}: juego de 30 casillas para imprimir o jugar en pantalla →</Link></p> : null}
+              {page.slug === "juegos-para-clase-de-espanol" ? <p>Juegos de mesa listos para imprimir: <Link className={styles.textLink} href={TABLEROS_PATH}>Tableros para clase de ELE: {tableros.length} juegos de gramática y conversación →</Link></p> : null}
               {page.slug === "acentuacion" ? <p>Para practicar las tildes escribiendo: <Link className={styles.textLink} href={DICTADOS_PATH}>Dictados en español por nivel: {dictados.length} textos de A1 a C1 →</Link></p> : null}
               {page.kind === "level" ? <p>Para colocar a un alumno nuevo: <Link className={styles.textLink} href={NIVEL_PATH}>Prueba de nivel de español: {nivelItemCount} preguntas de A1 a C1 con soluciones y PDF →</Link></p> : null}
               {page.slug === "comprension-auditiva" ? <p>La otra destreza de comprensión: <Link className={styles.textLink} href={LECTURA_PATH}>Comprensión lectora por nivel: {lecturas.length} textos con preguntas y soluciones →</Link></p> : null}

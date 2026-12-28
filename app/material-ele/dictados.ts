@@ -12,7 +12,7 @@ import { MATERIAL_ELE_PATH } from "./data";
  */
 export const DICTADOS_PATH = `${MATERIAL_ELE_PATH}/dictados`;
 /** Production day of the family (UTC), for the visible date line, the WebPage schema, the sitemap and the feed. */
-export const dictadosPublished = "2026-12-22";
+export const dictadosPublished = "2026-12-28";
 
 export type DictadoLevel = "A1" | "A2" | "B1" | "B2" | "C1";
 export type Dictado = {
