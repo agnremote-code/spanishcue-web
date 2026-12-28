@@ -18,7 +18,7 @@ export default {
       "¿Qué cartel con un error recuerdas?",
       "¿Qué ropa te pones el primer día de un trabajo?",
       "¿Qué tienda de tu ciudad tiene un escaparate bonito?",
-      "¿En qué tienda de tu barrio te conocen por tu nombre?",
+      "¿A qué persona del barrio saludas cada día?",
       "¿Qué haces cuando hay mucha gente en un sitio?",
     ],
     words: [w("el escaparate", "the shop window"), w("el cartel", "the sign"), w("caerse", "to fall off"), w("la multitud", "the crowd"), w("la jefa de planta", "the floor manager")],

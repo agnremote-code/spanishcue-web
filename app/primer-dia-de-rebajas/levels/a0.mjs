@@ -64,7 +64,7 @@ export default {
       t("¿Con qué amigos del colegio hablas todavía?", "Which school friends do you still talk to?"),
       t("¿Qué juego del colegio recuerdas?", "What school game do you remember?"),
       t("¿Qué haces cuando no sabes un nombre?", "What do you do when you do not know a name?"),
-      t("¿En qué tienda conocen tu nombre?", "In which shop do they know your name?"),
+      t("¿Qué nombre es difícil para ti?", "What name is difficult for you?"),
     ],
     words: [t("el vigilante", "the guard"), t("la puerta", "the door"), t("el nombre", "the name"), t("la pista", "the clue"), t("acordarse", "to remember")],
   },
