@@ -247,6 +247,7 @@ export const APPROVAL_MANIFESTS = [
   'docs/audits/refugio-de-montana-english-additions-20261207.json',
   'docs/audits/noche-de-los-museos-english-additions-20261214.json',
   'docs/audits/sabado-en-el-mercado-english-additions-20261221.json',
+  'docs/audits/primer-dia-de-rebajas-english-additions-20261228.json',
   'docs/audits/habla-ya-presentarte-english-additions-20261208.json',
   'docs/audits/habla-ya-restaurante-english-additions-20261208.json',
   'docs/audits/habla-ya-presentarte-todo-junto-english-additions-20261209.json',
