@@ -69,6 +69,7 @@ const WORLDS = [
   ['refugio-de-montana', 'public/refugio-de-montana/portada.webp'],
   ['noche-de-los-museos', 'public/noche-de-los-museos/portada.webp'],
   ['sabado-en-el-mercado', 'public/sabado-en-el-mercado/portada.webp'],
+  ['primer-dia-de-rebajas', 'public/primer-dia-de-rebajas/portada.webp'],
 ];
 if (name === 'mas-alla' || name === 'mundos') {
   for (const [art, path, fit = 'cover16x10'] of WORLDS) {

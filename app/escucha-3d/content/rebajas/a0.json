@@ -1,0 +1,2000 @@
+{
+  "game": "rebajas",
+  "level": "A0",
+  "items": [
+    {
+      "id": "apertura",
+      "title": "Un número menos",
+      "place": "El escaparate principal",
+      "context": "La jefa de planta mira el escaparate antes de abrir.",
+      "contextEn": "The floor manager looks at the shop window before opening.",
+      "speakers": [
+        {
+          "name": "Begoña",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Buenos días. Soy Begoña. Hoy es el primer día de rebajas.",
+          "en": "Good morning. I am Begoña. Today is the first day of the sales."
+        },
+        {
+          "s": 0,
+          "text": "Mira el cartel: dice menos cinco por ciento. ¡Es un error!",
+          "en": "Look at the sign: it says minus five percent. It is a mistake!"
+        },
+        {
+          "s": 0,
+          "text": "El cero está en el suelo, al lado de un maniquí.",
+          "en": "The zero is on the floor, next to a mannequin."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué día es hoy?",
+          "qEn": "What day is today?",
+          "options": [
+            "El primer día de rebajas",
+            "El último día del año",
+            "Un domingo sin clientes"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué número falta en el cartel?",
+          "qEn": "What number is missing on the sign?",
+          "options": [
+            "El número cinco",
+            "El cero",
+            "El número diez"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Dónde está el cero?",
+          "qEn": "Where is the zero?",
+          "options": [
+            "En la puerta de la calle",
+            "En la caja",
+            "En el suelo"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué dice el cartel ahora?",
+          "qEn": "What does the sign say now?",
+          "options": [
+            "Menos cinco por ciento",
+            "Menos cincuenta",
+            "Todo gratis"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué día te gusta para ir de compras?",
+          "qEn": "What day do you like for shopping?",
+          "model": "Me gusta el sábado por la mañana."
+        },
+        {
+          "q": "¿Lees los carteles de las tiendas?",
+          "qEn": "Do you read the signs in shops?",
+          "model": "Sí, leo los precios grandes."
+        },
+        {
+          "q": "¿Qué tienda grande hay en tu ciudad?",
+          "qEn": "What big store is there in your city?",
+          "model": "Hay una tienda de ropa en el centro."
+        }
+      ],
+      "gaps": "Mira el [cartel]: dice menos [cinco] por ciento. ¡Es un [error]! El [cero] está en el suelo",
+      "glossary": [
+        {
+          "word": "cartel",
+          "meaning": "papel grande con letras",
+          "en": "sign"
+        },
+        {
+          "word": "rebajas",
+          "meaning": "días con precios bajos",
+          "en": "sales"
+        },
+        {
+          "word": "maniquí",
+          "meaning": "figura de plástico con ropa",
+          "en": "mannequin"
+        }
+      ]
+    },
+    {
+      "id": "cola",
+      "title": "El primero de la fila",
+      "place": "La calle, delante de la puerta",
+      "context": "Un señor mayor espera en la calle con un termo.",
+      "contextEn": "An older man waits in the street with a thermos.",
+      "speakers": [
+        {
+          "name": "Anselmo",
+          "country": "Cuba",
+          "voice": "es-CU-ManuelNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Me llamo Anselmo. Llego a las seis de la mañana.",
+          "en": "My name is Anselmo. I arrive at six in the morning."
+        },
+        {
+          "s": 0,
+          "text": "Hace frío, pero tengo café en un termo.",
+          "en": "It is cold, but I have coffee in a thermos."
+        },
+        {
+          "s": 0,
+          "text": "Quiero un televisor grande. Cuesta doscientos noventa y nueve euros.",
+          "en": "I want a big television. It costs two hundred and ninety-nine euros."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿A qué hora llega Anselmo?",
+          "qEn": "What time does Anselmo arrive?",
+          "options": [
+            "A las diez y media",
+            "A las seis de la mañana",
+            "A las doce del mediodía"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué tiene en el termo?",
+          "qEn": "What does he have in the thermos?",
+          "options": [
+            "Café caliente",
+            "Agua fría",
+            "Leche con chocolate"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué quiere comprar?",
+          "qEn": "What does he want to buy?",
+          "options": [
+            "Un televisor",
+            "Un abrigo",
+            "Unos zapatos negros"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cómo es el día?",
+          "qEn": "What is the day like?",
+          "options": [
+            "Hace mucho calor",
+            "Hace un frío terrible",
+            "Llueve mucho hoy"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿A qué hora sales de casa los días de compras?",
+          "qEn": "What time do you leave home on shopping days?",
+          "model": "Salgo a las diez."
+        },
+        {
+          "q": "¿Qué bebida llevas a una cola larga?",
+          "qEn": "What drink do you take to a long queue?",
+          "model": "Bebo un té caliente."
+        },
+        {
+          "q": "¿Tienes un televisor grande en tu casa?",
+          "qEn": "Do you have a big television at home?",
+          "model": "No, tengo un televisor pequeño."
+        }
+      ],
+      "gaps": "Hace [frío], pero tengo [café] en un [termo]. Quiero un [televisor] grande.",
+      "glossary": [
+        {
+          "word": "termo",
+          "meaning": "botella para bebidas calientes",
+          "en": "thermos"
+        },
+        {
+          "word": "televisor",
+          "meaning": "aparato para ver la tele",
+          "en": "television set"
+        },
+        {
+          "word": "frío",
+          "meaning": "temperatura baja",
+          "en": "cold"
+        }
+      ]
+    },
+    {
+      "id": "puertas",
+      "title": "Hola, Ramiro",
+      "place": "Las puertas de latón",
+      "context": "El vigilante saluda a la gente que entra.",
+      "contextEn": "The guard greets the people who come in.",
+      "speakers": [
+        {
+          "name": "Ramiro",
+          "country": "México",
+          "voice": "es-MX-JorgeNeural"
+        },
+        {
+          "name": "Lucía",
+          "country": "Argentina",
+          "voice": "es-AR-ElenaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "¡Buenos días, señora Carmen! Las medias están en la planta baja.",
+          "en": "Good morning, Mrs Carmen! The tights are on the ground floor."
+        },
+        {
+          "s": 1,
+          "text": "¡Hola, Ramiro! ¿Me conoces? Vivo en Argentina.",
+          "en": "Hi, Ramiro! Do you know me? I live in Argentina."
+        },
+        {
+          "s": 0,
+          "text": "Perdón, señora. No me acuerdo de su nombre.",
+          "en": "Sorry, madam. I do not remember your name."
+        },
+        {
+          "s": 1,
+          "text": "Soy Lucía. ¡Del colegio!",
+          "en": "I am Lucía. From school!"
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Dónde están las medias?",
+          "qEn": "Where are the tights?",
+          "options": [
+            "En la azotea",
+            "En la planta baja",
+            "En la tercera planta"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Dónde vive la señora?",
+          "qEn": "Where does the woman live?",
+          "options": [
+            "En México",
+            "En Argentina",
+            "En España"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué no recuerda Ramiro?",
+          "qEn": "What does Ramiro not remember?",
+          "options": [
+            "La puerta de la tienda",
+            "El precio",
+            "El nombre de ella"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿De dónde conoce Lucía a Ramiro?",
+          "qEn": "Where does Lucía know Ramiro from?",
+          "options": [
+            "Del colegio",
+            "De la tienda de ropa",
+            "Del tren"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Recuerdas bien los nombres de la gente?",
+          "qEn": "Do you remember people’s names well?",
+          "model": "No, recuerdo mejor las caras."
+        },
+        {
+          "q": "¿Quién te saluda en tu calle por la mañana?",
+          "qEn": "Who greets you in your street in the morning?",
+          "model": "Me saluda el vecino del bar."
+        },
+        {
+          "q": "¿Tienes amigos del colegio todavía?",
+          "qEn": "Do you still have friends from school?",
+          "model": "Sí, tengo dos amigas del colegio."
+        }
+      ],
+      "gaps": "¡Hola, [Ramiro]! ¿Me [conoces]? Vivo en [Argentina]. Perdón, [señora].",
+      "glossary": [
+        {
+          "word": "medias",
+          "meaning": "ropa fina para las piernas",
+          "en": "tights"
+        },
+        {
+          "word": "planta baja",
+          "meaning": "el piso de la calle",
+          "en": "ground floor"
+        },
+        {
+          "word": "colegio",
+          "meaning": "escuela de niños",
+          "en": "school"
+        }
+      ]
+    },
+    {
+      "id": "cafe",
+      "title": "Una carta nueva",
+      "place": "El Café Mirador, en la azotea",
+      "context": "Una señora mayor pide su desayuno en el café de arriba.",
+      "contextEn": "An older woman orders her breakfast in the café upstairs.",
+      "speakers": [
+        {
+          "name": "Engracia",
+          "country": "Colombia",
+          "voice": "es-CO-SalomeNeural"
+        },
+        {
+          "name": "Joel",
+          "country": "Puerto Rico",
+          "voice": "es-PR-VictorNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Hola. Un chocolate y churros, por favor. Mesa siete.",
+          "en": "Hello. A hot chocolate and churros, please. Table seven."
+        },
+        {
+          "s": 1,
+          "text": "Lo siento, señora. Ya no hay churros.",
+          "en": "I am sorry, madam. There are no churros anymore."
+        },
+        {
+          "s": 0,
+          "text": "¿No? ¿Y qué hay?",
+          "en": "No? And what is there?"
+        },
+        {
+          "s": 1,
+          "text": "Hay tostadas con aguacate y zumo verde.",
+          "en": "There is toast with avocado and green juice."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué mesa quiere la señora?",
+          "qEn": "Which table does the woman want?",
+          "options": [
+            "La número uno",
+            "La mesa diez",
+            "La mesa número siete"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué pide la señora?",
+          "qEn": "What does the woman order?",
+          "options": [
+            "Chocolate y churros",
+            "Té con leche y pan",
+            "Zumo de naranja"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué no hay ahora?",
+          "qEn": "What is there not now?",
+          "options": [
+            "Churros",
+            "Sillas",
+            "Café con leche"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué hay con las tostadas?",
+          "qEn": "What comes with the toast?",
+          "options": [
+            "Jamón y queso",
+            "Mantequilla",
+            "Aguacate"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué desayunas cuando sales a la calle?",
+          "qEn": "What do you have for breakfast when you go out?",
+          "model": "Desayuno un café y una tostada."
+        },
+        {
+          "q": "¿Qué pides en un café con vistas?",
+          "qEn": "What do you order in a café with a view?",
+          "model": "Pido un café con leche."
+        },
+        {
+          "q": "¿Tienes una mesa favorita en un café?",
+          "qEn": "Do you have a favourite table in a café?",
+          "model": "Sí, la mesa de la ventana."
+        }
+      ],
+      "gaps": "Lo siento, [señora]. Ya no hay [churros]. ¿No? ¿Y qué [hay]? Hay [tostadas] con aguacate",
+      "glossary": [
+        {
+          "word": "churros",
+          "meaning": "dulce frito largo",
+          "en": "churros"
+        },
+        {
+          "word": "aguacate",
+          "meaning": "fruta verde y suave",
+          "en": "avocado"
+        },
+        {
+          "word": "zumo",
+          "meaning": "bebida de fruta",
+          "en": "juice"
+        }
+      ]
+    },
+    {
+      "id": "zapatos",
+      "title": "Zapatos sin estrenar",
+      "place": "La zapatería",
+      "context": "Un señor trae una caja amarilla a la zapatería.",
+      "contextEn": "A man brings a yellow box to the shoe shop.",
+      "speakers": [
+        {
+          "name": "Fermín",
+          "country": "Paraguay",
+          "voice": "es-PY-MarioNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Hola. Me llamo Fermín. Tengo estos zapatos negros de 1987.",
+          "en": "Hello. My name is Fermín. I have these black shoes from 1987."
+        },
+        {
+          "s": 0,
+          "text": "Son nuevos, pero son pequeños. Son del cuarenta y uno.",
+          "en": "They are new, but they are small. They are size forty-one."
+        },
+        {
+          "s": 0,
+          "text": "Ahora uso el cuarenta y dos. ¡Y me caso en febrero!",
+          "en": "Now I wear size forty-two. And I am getting married in February!"
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿De qué color son los zapatos?",
+          "qEn": "What colour are the shoes?",
+          "options": [
+            "Marrones",
+            "Blancos y rojos",
+            "Negros"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿De qué año son los zapatos?",
+          "qEn": "What year are the shoes from?",
+          "options": [
+            "De 2020",
+            "De 1987",
+            "De 1975"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué número usa Fermín ahora?",
+          "qEn": "What size does Fermín wear now?",
+          "options": [
+            "El cuarenta",
+            "El treinta y nueve",
+            "El cuarenta y dos"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cuándo se casa Fermín?",
+          "qEn": "When does Fermín get married?",
+          "options": [
+            "En agosto, en la playa",
+            "Mañana",
+            "En febrero"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué número de zapatos usas?",
+          "qEn": "What shoe size do you wear?",
+          "model": "Uso el treinta y ocho."
+        },
+        {
+          "q": "¿Tienes ropa nueva en el armario sin usar?",
+          "qEn": "Do you have new clothes in the wardrobe you have not worn?",
+          "model": "Sí, tengo una camisa nueva."
+        },
+        {
+          "q": "¿Qué zapatos llevas a una boda?",
+          "qEn": "What shoes do you wear to a wedding?",
+          "model": "Llevo zapatos negros."
+        }
+      ],
+      "gaps": "Son [nuevos], pero son [pequeños]. Son del [cuarenta] y [uno].",
+      "glossary": [
+        {
+          "word": "zapatos",
+          "meaning": "ropa para los pies",
+          "en": "shoes"
+        },
+        {
+          "word": "caso",
+          "meaning": "de casarse: hacer una boda",
+          "en": "get married"
+        },
+        {
+          "word": "pequeños",
+          "meaning": "no grandes",
+          "en": "small"
+        }
+      ]
+    },
+    {
+      "id": "bolsos",
+      "title": "Muchas bolsas",
+      "place": "La sección de bolsos",
+      "context": "Una mujer paga con muchas bolsas en los brazos.",
+      "contextEn": "A woman pays with many bags on her arms.",
+      "speakers": [
+        {
+          "name": "Maite",
+          "country": "España",
+          "voice": "es-ES-XimenaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Soy Maite. Tengo catorce bolsas. ¡Pesan mucho!",
+          "en": "I am Maite. I have fourteen bags. They are very heavy!"
+        },
+        {
+          "s": 0,
+          "text": "No son para mí. Son para mis vecinos mayores.",
+          "en": "They are not for me. They are for my older neighbours."
+        },
+        {
+          "s": 0,
+          "text": "Mi hija me llama por teléfono. Está preocupada.",
+          "en": "My daughter calls me on the phone. She is worried."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuántas bolsas tiene Maite?",
+          "qEn": "How many bags does Maite have?",
+          "options": [
+            "Catorce",
+            "Cuatro",
+            "Cuarenta"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Para quién son las bolsas?",
+          "qEn": "Who are the bags for?",
+          "options": [
+            "Para su hija",
+            "Para los vecinos",
+            "Para ella"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Quién llama por teléfono?",
+          "qEn": "Who calls on the phone?",
+          "options": [
+            "Un vecino joven",
+            "Su madre",
+            "Su hija"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cómo está la hija?",
+          "qEn": "How is the daughter?",
+          "options": [
+            "Preocupada",
+            "Contenta y tranquila",
+            "Muy enferma"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Haces compras para otras personas?",
+          "qEn": "Do you do shopping for other people?",
+          "model": "Sí, compro pan para mi vecina."
+        },
+        {
+          "q": "¿Qué bolsa usas para comprar?",
+          "qEn": "What bag do you use for shopping?",
+          "model": "Uso una bolsa de tela."
+        },
+        {
+          "q": "¿Ayudas a los vecinos de tu edificio?",
+          "qEn": "Do you help the neighbours in your building?",
+          "model": "Sí, hablo con la vecina del segundo."
+        }
+      ],
+      "gaps": "No son para [mí]. Son para mis [vecinos] mayores. Mi [hija] me llama por [teléfono].",
+      "glossary": [
+        {
+          "word": "bolsas",
+          "meaning": "para llevar las compras",
+          "en": "bags"
+        },
+        {
+          "word": "vecinos",
+          "meaning": "personas de tu edificio",
+          "en": "neighbours"
+        },
+        {
+          "word": "pesan",
+          "meaning": "de pesar: tener mucho peso",
+          "en": "they weigh"
+        }
+      ]
+    },
+    {
+      "id": "abrigo",
+      "title": "Un abrigo, dos manos",
+      "place": "Moda mujer, primera planta",
+      "context": "Dos mujeres tiran del mismo abrigo.",
+      "contextEn": "Two women pull the same green coat.",
+      "speakers": [
+        {
+          "name": "Marisa",
+          "country": "México",
+          "voice": "es-MX-DaliaNeural"
+        },
+        {
+          "name": "Paloma",
+          "country": "Chile",
+          "voice": "es-CL-CatalinaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "¡Este abrigo es para mí! Es verde y cuesta ochenta y siete euros.",
+          "en": "This coat is for me! It is green and costs eighty-seven euros."
+        },
+        {
+          "s": 1,
+          "text": "¡No! Es para mí. ¡Yo lo vi primero!",
+          "en": "No! It is for me. I saw it first!"
+        },
+        {
+          "s": 0,
+          "text": "Un momento… ¿Paloma? ¿Del colegio San Isidro?",
+          "en": "Wait a moment… Paloma? From San Isidro school?"
+        },
+        {
+          "s": 1,
+          "text": "¡Marisa!",
+          "en": "Marisa!"
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿De qué color es el abrigo?",
+          "qEn": "What colour is the coat?",
+          "options": [
+            "Rojo",
+            "Azul oscuro",
+            "Verde"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cuánto cuesta el abrigo?",
+          "qEn": "How much does the coat cost?",
+          "options": [
+            "Doscientos euros",
+            "Ochenta y siete euros",
+            "Diez euros"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cómo se llama el colegio?",
+          "qEn": "What is the school called?",
+          "options": [
+            "San Pedro",
+            "Santa Ana del Río",
+            "San Isidro"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Quién dice «¡Yo lo vi primero!»?",
+          "qEn": "Who says “I saw it first!”?",
+          "options": [
+            "Paloma",
+            "Una dependienta",
+            "Marisa"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué color de abrigo te gusta?",
+          "qEn": "What colour of coat do you like?",
+          "model": "Me gusta el abrigo negro."
+        },
+        {
+          "q": "¿Te encuentras amigos del colegio en la calle?",
+          "qEn": "Do you meet school friends in the street?",
+          "model": "Sí, a veces en el supermercado."
+        },
+        {
+          "q": "¿Cuánto cuesta un abrigo bueno en tu país?",
+          "qEn": "How much does a good coat cost in your country?",
+          "model": "Cuesta unos cien euros."
+        }
+      ],
+      "gaps": "¡No! Es para [mí]. ¡Yo lo vi [primero]! Un [momento]… ¿Paloma? ¿Del [colegio] San Isidro?",
+      "glossary": [
+        {
+          "word": "abrigo",
+          "meaning": "ropa gruesa para el frío",
+          "en": "coat"
+        },
+        {
+          "word": "primero",
+          "meaning": "antes que otra persona",
+          "en": "first"
+        },
+        {
+          "word": "verde",
+          "meaning": "color de la hierba",
+          "en": "green"
+        }
+      ]
+    },
+    {
+      "id": "probador",
+      "title": "Un pantalón pequeño",
+      "place": "Los probadores",
+      "context": "Un hombre habla desde dentro de un probador.",
+      "contextEn": "A man speaks from inside a fitting room.",
+      "speakers": [
+        {
+          "name": "Jacinto",
+          "country": "Chile",
+          "voice": "es-CL-LorenzoNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Hola. Me llamo Jacinto. Estoy en el probador.",
+          "en": "Hello. My name is Jacinto. I am in the fitting room."
+        },
+        {
+          "s": 0,
+          "text": "El pantalón es pequeño y la cremallera no sube.",
+          "en": "The trousers are small and the zip does not go up."
+        },
+        {
+          "s": 0,
+          "text": "Mañana a las nueve tengo una entrevista de trabajo. ¡Ayuda, por favor!",
+          "en": "Tomorrow at nine I have a job interview. Help, please!"
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cómo se llama el hombre?",
+          "qEn": "What is the man called?",
+          "options": [
+            "Joaquín",
+            "Jacinto",
+            "Julián"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué no sube?",
+          "qEn": "What does not go up?",
+          "options": [
+            "La puerta",
+            "El ascensor",
+            "La cremallera"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué tiene Jacinto mañana?",
+          "qEn": "What does Jacinto have tomorrow?",
+          "options": [
+            "Una entrevista",
+            "Una boda",
+            "Una fiesta"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿A qué hora es la entrevista?",
+          "qEn": "What time is the interview?",
+          "options": [
+            "A las cinco de la tarde",
+            "A las doce",
+            "A las nueve"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué ropa llevas a una entrevista de trabajo?",
+          "qEn": "What clothes do you wear to a job interview?",
+          "model": "Llevo una camisa y un pantalón negro."
+        },
+        {
+          "q": "¿Te pruebas la ropa antes de comprarla?",
+          "qEn": "Do you try clothes on before buying them?",
+          "model": "Sí, siempre me la pruebo."
+        },
+        {
+          "q": "¿Qué haces la noche antes de una entrevista?",
+          "qEn": "What do you do the night before an interview?",
+          "model": "Preparo la ropa y leo mis notas."
+        }
+      ],
+      "gaps": "El [pantalón] es pequeño y la [cremallera] no [sube]. Mañana a las [nueve]",
+      "glossary": [
+        {
+          "word": "probador",
+          "meaning": "sitio para probar la ropa",
+          "en": "fitting room"
+        },
+        {
+          "word": "cremallera",
+          "meaning": "cierre de metal en la ropa",
+          "en": "zip"
+        },
+        {
+          "word": "entrevista",
+          "meaning": "reunión para un trabajo",
+          "en": "interview"
+        }
+      ]
+    },
+    {
+      "id": "caja",
+      "title": "La voz de la máquina",
+      "place": "Las cajas de moda hombre",
+      "context": "Una dependienta mira las máquinas nuevas para pagar.",
+      "contextEn": "A shop assistant looks at the new machines for paying.",
+      "speakers": [
+        {
+          "name": "Pilar",
+          "country": "Costa Rica",
+          "voice": "es-CR-MariaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Soy Pilar. Trabajo aquí desde 1980. Hoy es mi último día.",
+          "en": "I am Pilar. I have worked here since 1980. Today is my last day."
+        },
+        {
+          "s": 0,
+          "text": "Mira: tres máquinas nuevas para pagar.",
+          "en": "Look: three new machines for paying."
+        },
+        {
+          "s": 0,
+          "text": "La máquina dice «gracias por su compra». ¡Es mi voz!",
+          "en": "The machine says “thank you for your purchase”. It is my voice!"
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Desde qué año trabaja Pilar aquí?",
+          "qEn": "Since what year has Pilar worked here?",
+          "options": [
+            "Desde 1980",
+            "Desde 1990",
+            "Desde 2010"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué día es para Pilar?",
+          "qEn": "What day is it for Pilar?",
+          "options": [
+            "El primero",
+            "Un día de vacaciones",
+            "El último"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cuántas máquinas hay?",
+          "qEn": "How many machines are there?",
+          "options": [
+            "Una",
+            "Tres",
+            "Diez máquinas"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿De quién es la voz de la máquina?",
+          "qEn": "Whose is the voice of the machine?",
+          "options": [
+            "De un actor de cine",
+            "De un chico",
+            "De Pilar"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Pagas en máquinas o con personas en el supermercado?",
+          "qEn": "Do you pay at machines or with people at the supermarket?",
+          "model": "Pago con personas, me gusta hablar."
+        },
+        {
+          "q": "¿Desde qué año trabajas o estudias en tu sitio?",
+          "qEn": "Since what year have you worked or studied at your place?",
+          "model": "Trabajo allí desde 2019."
+        },
+        {
+          "q": "¿Qué dices a la gente en tu último día de trabajo?",
+          "qEn": "What do you say to people on your last day of work?",
+          "model": "Digo gracias a todos."
+        }
+      ],
+      "gaps": "Mira: tres [máquinas] nuevas para [pagar]. La máquina dice «[gracias] por su [compra]».",
+      "glossary": [
+        {
+          "word": "máquina",
+          "meaning": "aparato que hace un trabajo",
+          "en": "machine"
+        },
+        {
+          "word": "voz",
+          "meaning": "el sonido de una persona al hablar",
+          "en": "voice"
+        },
+        {
+          "word": "último",
+          "meaning": "el final",
+          "en": "last"
+        }
+      ]
+    },
+    {
+      "id": "jersey",
+      "title": "Un regalo con luz",
+      "place": "Devoluciones, planta baja",
+      "context": "Un chico joven quiere devolver un regalo.",
+      "contextEn": "A young boy wants to return a present.",
+      "speakers": [
+        {
+          "name": "Hugo",
+          "country": "Perú",
+          "voice": "es-PE-AlexNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Hola. Soy Hugo. Tengo dieciséis años.",
+          "en": "Hello. I am Hugo. I am sixteen."
+        },
+        {
+          "s": 0,
+          "text": "Este jersey es un regalo de mi madre. Tiene un reno con la nariz roja.",
+          "en": "This jumper is a present from my mother. It has a reindeer with a red nose."
+        },
+        {
+          "s": 0,
+          "text": "Quiero el dinero, cuarenta y cinco euros. Es para comprarle un regalo a mi madre.",
+          "en": "I want the money, forty-five euros. It is to buy a present for my mother."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuántos años tiene Hugo?",
+          "qEn": "How old is Hugo?",
+          "options": [
+            "Doce años",
+            "Dieciséis",
+            "Veinte años"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué animal tiene el jersey?",
+          "qEn": "What animal does the jumper have?",
+          "options": [
+            "Un gato",
+            "Un perro grande",
+            "Un reno"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿De qué color es la nariz?",
+          "qEn": "What colour is the nose?",
+          "options": [
+            "Negra",
+            "Roja",
+            "Azul"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cuánto cuesta el jersey?",
+          "qEn": "How much does the jumper cost?",
+          "options": [
+            "Quince euros",
+            "Cien euros",
+            "Cuarenta y cinco euros"
+          ],
+          "answer": 2
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Devuelves los regalos que no te gustan?",
+          "qEn": "Do you return presents you do not like?",
+          "model": "No, los guardo en el armario."
+        },
+        {
+          "q": "¿Qué regalo te da tu familia en invierno?",
+          "qEn": "What present does your family give you in winter?",
+          "model": "Me da ropa, como un jersey."
+        },
+        {
+          "q": "¿Qué le regalas a tu madre?",
+          "qEn": "What do you give your mother?",
+          "model": "Le regalo flores."
+        }
+      ],
+      "gaps": "Este [jersey] es un [regalo] de mi madre. Tiene un [reno] con la nariz [roja].",
+      "glossary": [
+        {
+          "word": "jersey",
+          "meaning": "ropa de lana para el frío",
+          "en": "jumper"
+        },
+        {
+          "word": "reno",
+          "meaning": "animal de Navidad con cuernos",
+          "en": "reindeer"
+        },
+        {
+          "word": "nariz",
+          "meaning": "parte de la cara para oler",
+          "en": "nose"
+        }
+      ]
+    },
+    {
+      "id": "reyes",
+      "title": "Un pintor de noche",
+      "place": "Atención al cliente",
+      "context": "Un hombre de traje trae pinturas al mostrador.",
+      "contextEn": "A man in a suit brings paints to the desk.",
+      "speakers": [
+        {
+          "name": "Gonzalo",
+          "country": "Colombia",
+          "voice": "es-CO-GonzaloNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Buenos días. Soy Gonzalo. Soy contable.",
+          "en": "Good morning. I am Gonzalo. I am an accountant."
+        },
+        {
+          "s": 0,
+          "text": "Mi mujer me regala pinturas. Quiero devolverlas.",
+          "en": "My wife gives me paints. I want to return them."
+        },
+        {
+          "s": 0,
+          "text": "Pero anoche pinto tres cuadros… ¡y me gusta mucho!",
+          "en": "But last night I paint three pictures… and I like it a lot!"
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué trabajo tiene Gonzalo?",
+          "qEn": "What job does Gonzalo have?",
+          "options": [
+            "Pintor",
+            "Contable",
+            "Médico de familia"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Quién le regala las pinturas?",
+          "qEn": "Who gives him the paints?",
+          "options": [
+            "Su mujer",
+            "Su hija pequeña",
+            "Su madre"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cuántos cuadros pinta?",
+          "qEn": "How many pictures does he paint?",
+          "options": [
+            "Uno",
+            "Siete cuadros",
+            "Tres"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cuándo pinta los cuadros?",
+          "qEn": "When does he paint the pictures?",
+          "options": [
+            "El domingo",
+            "Anoche",
+            "Esta mañana"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Pintas, dibujas o haces fotos en tu tiempo libre?",
+          "qEn": "Do you paint, draw or take photos in your free time?",
+          "model": "Hago fotos con el móvil."
+        },
+        {
+          "q": "¿Qué regalo de Reyes te gusta este año?",
+          "qEn": "What Three Kings present do you like this year?",
+          "model": "Me gusta un libro."
+        },
+        {
+          "q": "¿Qué regalo raro te da tu familia?",
+          "qEn": "What strange present does your family give you?",
+          "model": "Me da calcetines de colores."
+        }
+      ],
+      "gaps": "Mi [mujer] me regala [pinturas]. Quiero [devolverlas]. Pero [anoche] pinto tres cuadros",
+      "glossary": [
+        {
+          "word": "contable",
+          "meaning": "persona que trabaja con números y dinero",
+          "en": "accountant"
+        },
+        {
+          "word": "pinturas",
+          "meaning": "colores para pintar",
+          "en": "paints"
+        },
+        {
+          "word": "cuadros",
+          "meaning": "pinturas en una tela",
+          "en": "paintings"
+        }
+      ]
+    },
+    {
+      "id": "sofa",
+      "title": "Un sofá y unas llaves",
+      "place": "Hogar y muebles, segunda planta",
+      "context": "Una pareja joven mira un sofá gris.",
+      "contextEn": "A young couple looks at a grey sofa.",
+      "speakers": [
+        {
+          "name": "Nerea",
+          "country": "Uruguay",
+          "voice": "es-UY-ValentinaNeural"
+        },
+        {
+          "name": "Andrés",
+          "country": "Uruguay",
+          "voice": "es-UY-MateoNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 1,
+          "text": "Este sofá es perfecto. Mide dos metros cuarenta.",
+          "en": "This sofa is perfect. It is two metres forty long."
+        },
+        {
+          "s": 0,
+          "text": "Andrés, tú no tienes salón. ¿Por qué un sofá?",
+          "en": "Andrés, you do not have a living room. Why a sofa?"
+        },
+        {
+          "s": 1,
+          "text": "Mira estas llaves. Son de un piso nuevo. ¿Vienes a vivir conmigo?",
+          "en": "Look at these keys. They are from a new flat. Will you come and live with me?"
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuánto mide el sofá?",
+          "qEn": "How long is the sofa?",
+          "options": [
+            "Dos metros cuarenta",
+            "Un metro y medio",
+            "Cuatro metros"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué no tiene Andrés?",
+          "qEn": "What does Andrés not have?",
+          "options": [
+            "Salón",
+            "Coche",
+            "Una bicicleta vieja"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿De qué son las llaves?",
+          "qEn": "What are the keys for?",
+          "options": [
+            "De un piso",
+            "De un coche rojo",
+            "De una tienda"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué pregunta Andrés?",
+          "qEn": "What does Andrés ask?",
+          "options": [
+            "¿Vienes a vivir conmigo?",
+            "¿Cuánto cuesta el sofá?",
+            "¿Nos vamos?"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Dónde te sientas en casa por la noche?",
+          "qEn": "Where do you sit at home in the evening?",
+          "model": "Me siento en mi sofá azul."
+        },
+        {
+          "q": "¿De qué color es el sofá de tu casa?",
+          "qEn": "What colour is the sofa in your home?",
+          "model": "Es gris, como este."
+        },
+        {
+          "q": "¿Con quién vives ahora?",
+          "qEn": "Who do you live with now?",
+          "model": "Vivo con mi familia."
+        }
+      ],
+      "gaps": "Mira estas [llaves]. Son de un [piso] nuevo. ¿Vienes a [vivir] [conmigo]?",
+      "glossary": [
+        {
+          "word": "sofá",
+          "meaning": "asiento grande para varias personas",
+          "en": "sofa"
+        },
+        {
+          "word": "llaves",
+          "meaning": "objetos para abrir la puerta",
+          "en": "keys"
+        },
+        {
+          "word": "salón",
+          "meaning": "habitación grande de la casa",
+          "en": "living room"
+        }
+      ]
+    },
+    {
+      "id": "haul",
+      "title": "Un vídeo de compras",
+      "place": "Electrónica, segunda planta",
+      "context": "Una chica joven graba con su móvil.",
+      "contextEn": "A young woman films with her phone.",
+      "speakers": [
+        {
+          "name": "Vera",
+          "country": "Venezuela",
+          "voice": "es-VE-PaolaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "¡Hola a todos! Soy Vera. Hoy compro unos auriculares.",
+          "en": "Hello everyone! I am Vera. Today I buy some headphones."
+        },
+        {
+          "s": 0,
+          "text": "Cuestan doscientos cuarenta y nueve euros.",
+          "en": "They cost two hundred and forty-nine euros."
+        },
+        {
+          "s": 0,
+          "text": "Ay, no. La tarjeta no funciona. Tengo una deuda grande.",
+          "en": "Oh no. The card does not work. I have a big debt."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué compra Vera?",
+          "qEn": "What does Vera buy?",
+          "options": [
+            "Un teléfono",
+            "Un reloj de oro",
+            "Unos auriculares"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cuánto cuestan?",
+          "qEn": "How much do they cost?",
+          "options": [
+            "Cuarenta y nueve euros",
+            "Doscientos cuarenta y nueve euros",
+            "Mil quinientos euros"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué no funciona?",
+          "qEn": "What does not work?",
+          "options": [
+            "El teléfono móvil",
+            "La luz",
+            "La tarjeta"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué tiene Vera?",
+          "qEn": "What does Vera have?",
+          "options": [
+            "Una deuda",
+            "Un perro pequeño",
+            "Un coche"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Grabas vídeos con tu móvil?",
+          "qEn": "Do you record videos with your phone?",
+          "model": "Sí, grabo vídeos de mi familia."
+        },
+        {
+          "q": "¿Qué compras con tarjeta en una tienda grande?",
+          "qEn": "What do you buy by card in a big store?",
+          "model": "Compro ropa con tarjeta."
+        },
+        {
+          "q": "¿Qué aparato quieres comprar este año?",
+          "qEn": "What device do you want to buy this year?",
+          "model": "Quiero comprar unos auriculares."
+        }
+      ],
+      "gaps": "Ay, no. La [tarjeta] no [funciona]. Tengo una [deuda] [grande].",
+      "glossary": [
+        {
+          "word": "auriculares",
+          "meaning": "aparato para escuchar música",
+          "en": "headphones"
+        },
+        {
+          "word": "tarjeta",
+          "meaning": "plástico para pagar",
+          "en": "card"
+        },
+        {
+          "word": "deuda",
+          "meaning": "dinero que debes",
+          "en": "debt"
+        }
+      ]
+    },
+    {
+      "id": "juguetes",
+      "title": "Papá no está",
+      "place": "Juguetes, tercera planta",
+      "context": "Una niña pequeña habla en el mostrador.",
+      "contextEn": "A little girl speaks at the counter.",
+      "speakers": [
+        {
+          "name": "Alba",
+          "country": "Panamá",
+          "voice": "es-PA-MargaritaNeural"
+        },
+        {
+          "name": "Rubén",
+          "country": "Panamá",
+          "voice": "es-PA-RobertoNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Hola. Me llamo Alba. Tengo seis años. Mi papá no está.",
+          "en": "Hello. My name is Alba. I am six. My dad is not here."
+        },
+        {
+          "s": 0,
+          "text": "Es alto y tiene un abrigo azul.",
+          "en": "He is tall and he has a blue coat."
+        },
+        {
+          "s": 1,
+          "text": "¡Mira este tren! Es como mi tren de niño, de 1995.",
+          "en": "Look at this train! It is like my train as a child, from 1995."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuántos años tiene Alba?",
+          "qEn": "How old is Alba?",
+          "options": [
+            "Nueve",
+            "Tres años",
+            "Seis"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿De qué color es el abrigo del padre?",
+          "qEn": "What colour is the father’s coat?",
+          "options": [
+            "Azul",
+            "Negro",
+            "Gris oscuro"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué mira el padre?",
+          "qEn": "What is the father looking at?",
+          "options": [
+            "Una muñeca",
+            "Un libro de dibujos",
+            "Un tren"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿De qué año es el tren del padre?",
+          "qEn": "What year is the father’s train from?",
+          "options": [
+            "De 2005",
+            "De 1995",
+            "De 1985"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué juguete tienes de tu infancia?",
+          "qEn": "What toy do you have from your childhood?",
+          "model": "Tengo un coche pequeño."
+        },
+        {
+          "q": "¿Te pierdes en las tiendas grandes?",
+          "qEn": "Do you get lost in big stores?",
+          "model": "Sí, a veces me pierdo."
+        },
+        {
+          "q": "¿Qué juguete tiene tu familia todavía?",
+          "qEn": "What toy does your family still have?",
+          "model": "Mi madre tiene mi primer coche."
+        }
+      ],
+      "gaps": "Mi [papá] no está. Es [alto] y tiene un [abrigo] [azul].",
+      "glossary": [
+        {
+          "word": "tren",
+          "meaning": "transporte sobre vías",
+          "en": "train"
+        },
+        {
+          "word": "alto",
+          "meaning": "no bajo",
+          "en": "tall"
+        },
+        {
+          "word": "papá",
+          "meaning": "forma cariñosa de decir padre",
+          "en": "dad"
+        }
+      ]
+    },
+    {
+      "id": "almacen",
+      "title": "Una montaña de cajas",
+      "place": "El almacén, tercera planta",
+      "context": "Una jefa enseña una montaña de cajas.",
+      "contextEn": "The stockroom manager shows a mountain of boxes.",
+      "speakers": [
+        {
+          "name": "Yolanda",
+          "country": "República Dominicana",
+          "voice": "es-DO-RamonaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Soy Yolanda. Trabajo en el almacén.",
+          "en": "I am Yolanda. I work in the stockroom."
+        },
+        {
+          "s": 0,
+          "text": "Aquí hay trescientas devoluciones: ropa, juguetes y abrigos.",
+          "en": "Here there are three hundred returns: clothes, toys and coats."
+        },
+        {
+          "s": 0,
+          "text": "La regla dice: a la basura. Yo quiero darlo a un albergue.",
+          "en": "The rule says: in the bin. I want to give it to a shelter."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Dónde trabaja Yolanda?",
+          "qEn": "Where does Yolanda work?",
+          "options": [
+            "En el almacén",
+            "En la caja",
+            "En la azotea"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cuántas devoluciones hay?",
+          "qEn": "How many returns are there?",
+          "options": [
+            "Trescientas",
+            "Treinta",
+            "Tres mil cosas"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué dice la regla?",
+          "qEn": "What does the rule say?",
+          "options": [
+            "A la basura",
+            "A la tienda otra vez",
+            "A casa"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué quiere Yolanda?",
+          "qEn": "What does Yolanda want?",
+          "options": [
+            "Venderlo barato",
+            "Darlo a un albergue",
+            "Guardarlo"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué haces con la ropa vieja?",
+          "qEn": "What do you do with old clothes?",
+          "model": "La doy a una iglesia."
+        },
+        {
+          "q": "¿Tiras cosas que funcionan?",
+          "qEn": "Do you throw away things that work?",
+          "model": "No, las regalo."
+        },
+        {
+          "q": "¿Hay un albergue en tu ciudad?",
+          "qEn": "Is there a shelter in your city?",
+          "model": "Sí, hay uno cerca de la estación."
+        }
+      ],
+      "gaps": "La [regla] dice: a la [basura]. Yo quiero [darlo] a un [albergue].",
+      "glossary": [
+        {
+          "word": "almacén",
+          "meaning": "sitio para guardar cosas",
+          "en": "stockroom"
+        },
+        {
+          "word": "devoluciones",
+          "meaning": "cosas que la gente trae otra vez",
+          "en": "returns"
+        },
+        {
+          "word": "albergue",
+          "meaning": "casa para personas sin hogar",
+          "en": "shelter"
+        }
+      ]
+    },
+    {
+      "id": "piano",
+      "title": "El piano no se abre",
+      "place": "El atrio, bajo la cúpula",
+      "context": "Un señor con pajarita mira un piano viejo.",
+      "contextEn": "A man with a bow tie looks at an old piano.",
+      "speakers": [
+        {
+          "name": "Teo",
+          "country": "Argentina",
+          "voice": "es-AR-TomasNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Me llamo Teo. Toco este piano desde 1975.",
+          "en": "My name is Teo. I have played this piano since 1975."
+        },
+        {
+          "s": 0,
+          "text": "Hoy hay una mesa delante. No puedo abrir el piano.",
+          "en": "Today there is a table in front. I cannot open the piano."
+        },
+        {
+          "s": 0,
+          "text": "Y un secreto: no oigo bien. Siento la música en el suelo.",
+          "en": "And a secret: I do not hear well. I feel the music in the floor."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Desde qué año toca Teo?",
+          "qEn": "Since what year has Teo played?",
+          "options": [
+            "Desde 2015",
+            "Desde 1957",
+            "Desde 1975"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué hay delante del piano?",
+          "qEn": "What is in front of the piano?",
+          "options": [
+            "Una silla rota",
+            "Un árbol",
+            "Una mesa"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué no hace bien Teo?",
+          "qEn": "What does Teo not do well?",
+          "options": [
+            "Andar",
+            "Oír",
+            "Ver de cerca"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Dónde siente la música?",
+          "qEn": "Where does he feel the music?",
+          "options": [
+            "En las manos frías",
+            "En el suelo",
+            "En la cabeza"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Hay un piano en tu edificio?",
+          "qEn": "Is there a piano in your building?",
+          "model": "No, pero hay una guitarra."
+        },
+        {
+          "q": "¿Qué música te gusta por la mañana?",
+          "qEn": "What music do you like in the morning?",
+          "model": "Me gusta la radio."
+        },
+        {
+          "q": "¿Qué música te gusta en la tienda?",
+          "qEn": "What music do you like in the shop?",
+          "model": "Me gusta la música tranquila."
+        }
+      ],
+      "gaps": "Y un [secreto]: no [oigo] bien. Siento la [música] en el [suelo].",
+      "glossary": [
+        {
+          "word": "piano",
+          "meaning": "instrumento grande con teclas",
+          "en": "piano"
+        },
+        {
+          "word": "oigo",
+          "meaning": "de oír: escuchar sonidos",
+          "en": "I hear"
+        },
+        {
+          "word": "suelo",
+          "meaning": "parte de abajo de la casa",
+          "en": "floor"
+        }
+      ]
+    },
+    {
+      "id": "comedor",
+      "title": "Un apellido secreto",
+      "place": "El comedor del personal",
+      "context": "Un chico del almacén está solo en una mesa.",
+      "contextEn": "A young man from the stockroom eats alone.",
+      "speakers": [
+        {
+          "name": "Bruno",
+          "country": "España",
+          "voice": "es-ES-AlvaroNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Hola. Soy Bruno. Trabajo en el almacén. Como lentejas.",
+          "en": "Hello. I am Bruno. I work in the stockroom. I am eating lentils."
+        },
+        {
+          "s": 0,
+          "text": "Un secreto: mi apellido no es Ruiz. Es Ferrer.",
+          "en": "A secret: my surname is not Ruiz. It is Ferrer."
+        },
+        {
+          "s": 0,
+          "text": "Mi bisabuelo abrió esta tienda en 1924.",
+          "en": "My great-grandfather opened this store in 1924."
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Qué come Bruno?",
+          "qEn": "What is Bruno eating?",
+          "options": [
+            "Pescado con patatas",
+            "Lentejas",
+            "Pizza"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cuál es su apellido de verdad?",
+          "qEn": "What is his real surname?",
+          "options": [
+            "Ruiz",
+            "Ferrer",
+            "Pérez"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Quién abrió la tienda?",
+          "qEn": "Who opened the store?",
+          "options": [
+            "Su bisabuelo",
+            "Su padre",
+            "Un amigo de su abuela"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿En qué año abrió la tienda?",
+          "qEn": "In what year did the store open?",
+          "options": [
+            "En 1924",
+            "En 1942",
+            "En 1980"
+          ],
+          "answer": 0
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué comes en el trabajo o en clase?",
+          "qEn": "What do you eat at work or at school?",
+          "model": "Como un bocadillo."
+        },
+        {
+          "q": "¿Con quién comes en el trabajo?",
+          "qEn": "Who do you eat with at work?",
+          "model": "Como con dos compañeras."
+        },
+        {
+          "q": "¿Cuántos años tiene la tienda más vieja de tu calle?",
+          "qEn": "How old is the oldest shop in your street?",
+          "model": "Tiene unos cincuenta años."
+        }
+      ],
+      "gaps": "Un [secreto]: mi [apellido] no es Ruiz. Es [Ferrer]. Mi [bisabuelo] abrió",
+      "glossary": [
+        {
+          "word": "lentejas",
+          "meaning": "legumbre pequeña y marrón",
+          "en": "lentils"
+        },
+        {
+          "word": "apellido",
+          "meaning": "nombre de familia",
+          "en": "surname"
+        },
+        {
+          "word": "bisabuelo",
+          "meaning": "el padre de tu abuelo",
+          "en": "great-grandfather"
+        }
+      ]
+    },
+    {
+      "id": "cierre",
+      "title": "Adiós, Pilar",
+      "place": "El atrio, bajo la cúpula",
+      "context": "Dos compañeras hablan a las dos de la tarde.",
+      "contextEn": "Two colleagues talk at two in the afternoon.",
+      "speakers": [
+        {
+          "name": "Begoña",
+          "country": "España",
+          "voice": "es-ES-ElviraNeural"
+        },
+        {
+          "name": "Pilar",
+          "country": "Costa Rica",
+          "voice": "es-CR-MariaNeural"
+        }
+      ],
+      "lines": [
+        {
+          "s": 0,
+          "text": "Son las dos. Leo el libro de hoy, ¿vale?",
+          "en": "It is two o’clock. I read today’s book, OK?"
+        },
+        {
+          "s": 1,
+          "text": "Sí, Begoña. Pero no quiero un discurso.",
+          "en": "Yes, Begoña. But I do not want a speech."
+        },
+        {
+          "s": 0,
+          "text": "Vale. Gracias, Pilar, por cuarenta y seis años.",
+          "en": "OK. Thank you, Pilar, for forty-six years."
+        },
+        {
+          "s": 1,
+          "text": "Gracias a ti. ¡Adiós a todos!",
+          "en": "Thank you. Goodbye, everyone!"
+        }
+      ],
+      "choice": [
+        {
+          "q": "¿Cuándo lee Begoña el libro?",
+          "qEn": "When does Begoña read the book?",
+          "options": [
+            "Por la mañana",
+            "Mañana",
+            "Ahora"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué lee Begoña?",
+          "qEn": "What does Begoña read?",
+          "options": [
+            "Un periódico",
+            "El libro de hoy",
+            "Una carta de amor"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué no quiere Pilar?",
+          "qEn": "What does Pilar not want?",
+          "options": [
+            "Un pastel",
+            "Un discurso",
+            "Una canción"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cuántos años trabaja Pilar?",
+          "qEn": "How many years does Pilar work?",
+          "options": [
+            "Dieciséis",
+            "Cuarenta y seis",
+            "Seis años"
+          ],
+          "answer": 1
+        }
+      ],
+      "open": [
+        {
+          "q": "¿Qué dices a un compañero en su último día?",
+          "qEn": "What do you say to a colleague on their last day?",
+          "model": "Le digo: gracias por todo."
+        },
+        {
+          "q": "¿Te gustan los discursos?",
+          "qEn": "Do you like speeches?",
+          "model": "No, son muy largos."
+        },
+        {
+          "q": "¿Qué haces a las dos de la tarde?",
+          "qEn": "What do you do at two in the afternoon?",
+          "model": "Como con mi familia."
+        }
+      ],
+      "gaps": "Sí, Begoña. Pero no [quiero] un [discurso]. Vale. [Gracias], Pilar, por [cuarenta] y seis años.",
+      "glossary": [
+        {
+          "word": "discurso",
+          "meaning": "palabras largas para todos",
+          "en": "speech"
+        },
+        {
+          "word": "libro",
+          "meaning": "muchas páginas con letras",
+          "en": "book"
+        },
+        {
+          "word": "adiós",
+          "meaning": "palabra para despedirse",
+          "en": "goodbye"
+        }
+      ]
+    }
+  ]
+}

@@ -9985,6 +9985,636 @@
    "seconds": 93.07,
    "src": "/audio/escucha-3d/reality-c2-veredicto.mp3"
   },
+  "rebajas/a0-abrigo": {
+   "hash": "507291b70dd795c38896",
+   "seconds": 25.07,
+   "src": "/audio/escucha-3d/rebajas-a0-abrigo.mp3"
+  },
+  "rebajas/a0-almacen": {
+   "hash": "37c4f2ffbbad111497b4",
+   "seconds": 20.07,
+   "src": "/audio/escucha-3d/rebajas-a0-almacen.mp3"
+  },
+  "rebajas/a0-apertura": {
+   "hash": "d5124c57ca656675334e",
+   "seconds": 21.42,
+   "src": "/audio/escucha-3d/rebajas-a0-apertura.mp3"
+  },
+  "rebajas/a0-bolsos": {
+   "hash": "1dea385efd28025b93e9",
+   "seconds": 20.77,
+   "src": "/audio/escucha-3d/rebajas-a0-bolsos.mp3"
+  },
+  "rebajas/a0-cafe": {
+   "hash": "3eb094a68e319568590d",
+   "seconds": 24.38,
+   "src": "/audio/escucha-3d/rebajas-a0-cafe.mp3"
+  },
+  "rebajas/a0-caja": {
+   "hash": "578e2bada6b45927dc78",
+   "seconds": 21.51,
+   "src": "/audio/escucha-3d/rebajas-a0-caja.mp3"
+  },
+  "rebajas/a0-cierre": {
+   "hash": "204f8bb18f232412df4e",
+   "seconds": 26.01,
+   "src": "/audio/escucha-3d/rebajas-a0-cierre.mp3"
+  },
+  "rebajas/a0-cola": {
+   "hash": "92d3ede4400683169db8",
+   "seconds": 18.32,
+   "src": "/audio/escucha-3d/rebajas-a0-cola.mp3"
+  },
+  "rebajas/a0-comedor": {
+   "hash": "f36f75aac68cdb75bf00",
+   "seconds": 22.09,
+   "src": "/audio/escucha-3d/rebajas-a0-comedor.mp3"
+  },
+  "rebajas/a0-haul": {
+   "hash": "aad69879feadae5d1419",
+   "seconds": 22.09,
+   "src": "/audio/escucha-3d/rebajas-a0-haul.mp3"
+  },
+  "rebajas/a0-jersey": {
+   "hash": "d71d25bb634012b5d85c",
+   "seconds": 23.46,
+   "src": "/audio/escucha-3d/rebajas-a0-jersey.mp3"
+  },
+  "rebajas/a0-juguetes": {
+   "hash": "b6657d96ce25d190efd0",
+   "seconds": 22.7,
+   "src": "/audio/escucha-3d/rebajas-a0-juguetes.mp3"
+  },
+  "rebajas/a0-piano": {
+   "hash": "9841d61442ce0ee65eff",
+   "seconds": 21.37,
+   "src": "/audio/escucha-3d/rebajas-a0-piano.mp3"
+  },
+  "rebajas/a0-probador": {
+   "hash": "7628880c3f0379909c88",
+   "seconds": 20.65,
+   "src": "/audio/escucha-3d/rebajas-a0-probador.mp3"
+  },
+  "rebajas/a0-puertas": {
+   "hash": "36fc05b9d7b7fcfe60c5",
+   "seconds": 27.9,
+   "src": "/audio/escucha-3d/rebajas-a0-puertas.mp3"
+  },
+  "rebajas/a0-reyes": {
+   "hash": "52be2a1ef67fe9e16fa8",
+   "seconds": 19.16,
+   "src": "/audio/escucha-3d/rebajas-a0-reyes.mp3"
+  },
+  "rebajas/a0-sofa": {
+   "hash": "4f224e21b2377f14feb4",
+   "seconds": 22.62,
+   "src": "/audio/escucha-3d/rebajas-a0-sofa.mp3"
+  },
+  "rebajas/a0-zapatos": {
+   "hash": "e9cd76b639d225fb03b5",
+   "seconds": 23.36,
+   "src": "/audio/escucha-3d/rebajas-a0-zapatos.mp3"
+  },
+  "rebajas/a1-abrigo": {
+   "hash": "81287b3874e6d82c7f86",
+   "seconds": 34.58,
+   "src": "/audio/escucha-3d/rebajas-a1-abrigo.mp3"
+  },
+  "rebajas/a1-almacen": {
+   "hash": "f6192181d16aa7838a74",
+   "seconds": 29.53,
+   "src": "/audio/escucha-3d/rebajas-a1-almacen.mp3"
+  },
+  "rebajas/a1-apertura": {
+   "hash": "b6a2d43be54178fe8e19",
+   "seconds": 29.7,
+   "src": "/audio/escucha-3d/rebajas-a1-apertura.mp3"
+  },
+  "rebajas/a1-bolsos": {
+   "hash": "f1b9cec673cb3effe61c",
+   "seconds": 28.11,
+   "src": "/audio/escucha-3d/rebajas-a1-bolsos.mp3"
+  },
+  "rebajas/a1-cafe": {
+   "hash": "3cfc9e4053d20f9c914a",
+   "seconds": 34.7,
+   "src": "/audio/escucha-3d/rebajas-a1-cafe.mp3"
+  },
+  "rebajas/a1-caja": {
+   "hash": "3cf1ec3aa7564a412dfc",
+   "seconds": 29.36,
+   "src": "/audio/escucha-3d/rebajas-a1-caja.mp3"
+  },
+  "rebajas/a1-cierre": {
+   "hash": "d715384e92ca53d317d0",
+   "seconds": 34.07,
+   "src": "/audio/escucha-3d/rebajas-a1-cierre.mp3"
+  },
+  "rebajas/a1-cola": {
+   "hash": "85346eba4136eb356c6b",
+   "seconds": 30.22,
+   "src": "/audio/escucha-3d/rebajas-a1-cola.mp3"
+  },
+  "rebajas/a1-comedor": {
+   "hash": "b8e775dae9b56628c9d9",
+   "seconds": 29.1,
+   "src": "/audio/escucha-3d/rebajas-a1-comedor.mp3"
+  },
+  "rebajas/a1-haul": {
+   "hash": "7b37b9e077f9e6930bc4",
+   "seconds": 30.87,
+   "src": "/audio/escucha-3d/rebajas-a1-haul.mp3"
+  },
+  "rebajas/a1-jersey": {
+   "hash": "24bfdff68afc0e5342fe",
+   "seconds": 27.37,
+   "src": "/audio/escucha-3d/rebajas-a1-jersey.mp3"
+  },
+  "rebajas/a1-juguetes": {
+   "hash": "d0fa4a723a37c7e769aa",
+   "seconds": 31.97,
+   "src": "/audio/escucha-3d/rebajas-a1-juguetes.mp3"
+  },
+  "rebajas/a1-piano": {
+   "hash": "ce7ea7dc29fb370426a4",
+   "seconds": 26.5,
+   "src": "/audio/escucha-3d/rebajas-a1-piano.mp3"
+  },
+  "rebajas/a1-probador": {
+   "hash": "4acf72f031ccf2eb4e55",
+   "seconds": 29.82,
+   "src": "/audio/escucha-3d/rebajas-a1-probador.mp3"
+  },
+  "rebajas/a1-puertas": {
+   "hash": "048e83a43b9c40aabd7e",
+   "seconds": 38.85,
+   "src": "/audio/escucha-3d/rebajas-a1-puertas.mp3"
+  },
+  "rebajas/a1-reyes": {
+   "hash": "583bc7ace205da583636",
+   "seconds": 29.72,
+   "src": "/audio/escucha-3d/rebajas-a1-reyes.mp3"
+  },
+  "rebajas/a1-sofa": {
+   "hash": "4b3302ee4abb4f3fc2fb",
+   "seconds": 30.83,
+   "src": "/audio/escucha-3d/rebajas-a1-sofa.mp3"
+  },
+  "rebajas/a1-zapatos": {
+   "hash": "69c6a87b8d5e6eb9d2c1",
+   "seconds": 30.78,
+   "src": "/audio/escucha-3d/rebajas-a1-zapatos.mp3"
+  },
+  "rebajas/a2-abrigo": {
+   "hash": "0e1adc29a03ebc447dc4",
+   "seconds": 44.28,
+   "src": "/audio/escucha-3d/rebajas-a2-abrigo.mp3"
+  },
+  "rebajas/a2-almacen": {
+   "hash": "7b7e46c071e0f3f720a8",
+   "seconds": 38.89,
+   "src": "/audio/escucha-3d/rebajas-a2-almacen.mp3"
+  },
+  "rebajas/a2-apertura": {
+   "hash": "ca9b5126110efe000904",
+   "seconds": 44.4,
+   "src": "/audio/escucha-3d/rebajas-a2-apertura.mp3"
+  },
+  "rebajas/a2-bolsos": {
+   "hash": "bfb8996aecd1271f05c9",
+   "seconds": 37.86,
+   "src": "/audio/escucha-3d/rebajas-a2-bolsos.mp3"
+  },
+  "rebajas/a2-cafe": {
+   "hash": "d696ae6e937cbee55436",
+   "seconds": 43.52,
+   "src": "/audio/escucha-3d/rebajas-a2-cafe.mp3"
+  },
+  "rebajas/a2-caja": {
+   "hash": "bad9cc4804303dfb6b83",
+   "seconds": 42.37,
+   "src": "/audio/escucha-3d/rebajas-a2-caja.mp3"
+  },
+  "rebajas/a2-cierre": {
+   "hash": "eed4027314c3526baba8",
+   "seconds": 39.47,
+   "src": "/audio/escucha-3d/rebajas-a2-cierre.mp3"
+  },
+  "rebajas/a2-cola": {
+   "hash": "6d41880f19a4a9b07bdb",
+   "seconds": 44.08,
+   "src": "/audio/escucha-3d/rebajas-a2-cola.mp3"
+  },
+  "rebajas/a2-comedor": {
+   "hash": "0cb3180e70fb30fb04d2",
+   "seconds": 40.36,
+   "src": "/audio/escucha-3d/rebajas-a2-comedor.mp3"
+  },
+  "rebajas/a2-haul": {
+   "hash": "20eeed6ffc88b61655ff",
+   "seconds": 41.12,
+   "src": "/audio/escucha-3d/rebajas-a2-haul.mp3"
+  },
+  "rebajas/a2-jersey": {
+   "hash": "3abbb3a38ff58907c1e9",
+   "seconds": 38.65,
+   "src": "/audio/escucha-3d/rebajas-a2-jersey.mp3"
+  },
+  "rebajas/a2-juguetes": {
+   "hash": "c8702ff5f9f1b097d469",
+   "seconds": 43.48,
+   "src": "/audio/escucha-3d/rebajas-a2-juguetes.mp3"
+  },
+  "rebajas/a2-piano": {
+   "hash": "f5b3de819f6a90f3bec1",
+   "seconds": 39.25,
+   "src": "/audio/escucha-3d/rebajas-a2-piano.mp3"
+  },
+  "rebajas/a2-probador": {
+   "hash": "10944061417896bf1dfd",
+   "seconds": 38.48,
+   "src": "/audio/escucha-3d/rebajas-a2-probador.mp3"
+  },
+  "rebajas/a2-puertas": {
+   "hash": "653ee35a17439287dc4e",
+   "seconds": 46.95,
+   "src": "/audio/escucha-3d/rebajas-a2-puertas.mp3"
+  },
+  "rebajas/a2-reyes": {
+   "hash": "d8a6e15488edceb19929",
+   "seconds": 41.36,
+   "src": "/audio/escucha-3d/rebajas-a2-reyes.mp3"
+  },
+  "rebajas/a2-sofa": {
+   "hash": "6fd77ee05f518f9ed23b",
+   "seconds": 48.12,
+   "src": "/audio/escucha-3d/rebajas-a2-sofa.mp3"
+  },
+  "rebajas/a2-zapatos": {
+   "hash": "953c3c350849bfd64234",
+   "seconds": 37.38,
+   "src": "/audio/escucha-3d/rebajas-a2-zapatos.mp3"
+  },
+  "rebajas/b1-abrigo": {
+   "hash": "002aee5da00d0ab2e2fc",
+   "seconds": 46.02,
+   "src": "/audio/escucha-3d/rebajas-b1-abrigo.mp3"
+  },
+  "rebajas/b1-almacen": {
+   "hash": "c5ca943cc7a94d0067f2",
+   "seconds": 47.86,
+   "src": "/audio/escucha-3d/rebajas-b1-almacen.mp3"
+  },
+  "rebajas/b1-apertura": {
+   "hash": "4b540a135ba9c2a00505",
+   "seconds": 46.79,
+   "src": "/audio/escucha-3d/rebajas-b1-apertura.mp3"
+  },
+  "rebajas/b1-bolsos": {
+   "hash": "bffaaed9067d5c9b4a57",
+   "seconds": 48.18,
+   "src": "/audio/escucha-3d/rebajas-b1-bolsos.mp3"
+  },
+  "rebajas/b1-cafe": {
+   "hash": "87947f5cb812d350cae8",
+   "seconds": 47.77,
+   "src": "/audio/escucha-3d/rebajas-b1-cafe.mp3"
+  },
+  "rebajas/b1-caja": {
+   "hash": "745ebba271febc528687",
+   "seconds": 44.63,
+   "src": "/audio/escucha-3d/rebajas-b1-caja.mp3"
+  },
+  "rebajas/b1-cierre": {
+   "hash": "feb23df88e011819011d",
+   "seconds": 51.47,
+   "src": "/audio/escucha-3d/rebajas-b1-cierre.mp3"
+  },
+  "rebajas/b1-cola": {
+   "hash": "ca4b3601d220db341164",
+   "seconds": 47.53,
+   "src": "/audio/escucha-3d/rebajas-b1-cola.mp3"
+  },
+  "rebajas/b1-comedor": {
+   "hash": "d1843201bdf72af545ac",
+   "seconds": 51.47,
+   "src": "/audio/escucha-3d/rebajas-b1-comedor.mp3"
+  },
+  "rebajas/b1-haul": {
+   "hash": "eca1276068b39a1f80f8",
+   "seconds": 43.26,
+   "src": "/audio/escucha-3d/rebajas-b1-haul.mp3"
+  },
+  "rebajas/b1-jersey": {
+   "hash": "5e6306702a1ae3d7bfae",
+   "seconds": 41.7,
+   "src": "/audio/escucha-3d/rebajas-b1-jersey.mp3"
+  },
+  "rebajas/b1-juguetes": {
+   "hash": "5b4b131b8254c7caafde",
+   "seconds": 49.69,
+   "src": "/audio/escucha-3d/rebajas-b1-juguetes.mp3"
+  },
+  "rebajas/b1-piano": {
+   "hash": "712ab182c991dce1b768",
+   "seconds": 46.81,
+   "src": "/audio/escucha-3d/rebajas-b1-piano.mp3"
+  },
+  "rebajas/b1-probador": {
+   "hash": "6bd13edc90e78ae72c6a",
+   "seconds": 46.33,
+   "src": "/audio/escucha-3d/rebajas-b1-probador.mp3"
+  },
+  "rebajas/b1-puertas": {
+   "hash": "0041ea9deea1b762c2e8",
+   "seconds": 50.24,
+   "src": "/audio/escucha-3d/rebajas-b1-puertas.mp3"
+  },
+  "rebajas/b1-reyes": {
+   "hash": "2585545f3ac4eb1fade1",
+   "seconds": 45.92,
+   "src": "/audio/escucha-3d/rebajas-b1-reyes.mp3"
+  },
+  "rebajas/b1-sofa": {
+   "hash": "e5b44cd4691f8839fa47",
+   "seconds": 53.28,
+   "src": "/audio/escucha-3d/rebajas-b1-sofa.mp3"
+  },
+  "rebajas/b1-zapatos": {
+   "hash": "45517d266d44eaa6451b",
+   "seconds": 43.91,
+   "src": "/audio/escucha-3d/rebajas-b1-zapatos.mp3"
+  },
+  "rebajas/b2-abrigo": {
+   "hash": "ceea4b24f76587968898",
+   "seconds": 61.61,
+   "src": "/audio/escucha-3d/rebajas-b2-abrigo.mp3"
+  },
+  "rebajas/b2-almacen": {
+   "hash": "62d7cf00690555a3a666",
+   "seconds": 59.96,
+   "src": "/audio/escucha-3d/rebajas-b2-almacen.mp3"
+  },
+  "rebajas/b2-apertura": {
+   "hash": "cde4e3960786722322dd",
+   "seconds": 52.14,
+   "src": "/audio/escucha-3d/rebajas-b2-apertura.mp3"
+  },
+  "rebajas/b2-bolsos": {
+   "hash": "18e5ec8bdb8c53ff3d96",
+   "seconds": 47.77,
+   "src": "/audio/escucha-3d/rebajas-b2-bolsos.mp3"
+  },
+  "rebajas/b2-cafe": {
+   "hash": "9066132ca54859c36a68",
+   "seconds": 59.44,
+   "src": "/audio/escucha-3d/rebajas-b2-cafe.mp3"
+  },
+  "rebajas/b2-caja": {
+   "hash": "00b49284935fae75ebe8",
+   "seconds": 59.05,
+   "src": "/audio/escucha-3d/rebajas-b2-caja.mp3"
+  },
+  "rebajas/b2-cierre": {
+   "hash": "fc855438473d7a72f01a",
+   "seconds": 64.37,
+   "src": "/audio/escucha-3d/rebajas-b2-cierre.mp3"
+  },
+  "rebajas/b2-cola": {
+   "hash": "03d50b6ec55a53ae0dd5",
+   "seconds": 59.93,
+   "src": "/audio/escucha-3d/rebajas-b2-cola.mp3"
+  },
+  "rebajas/b2-comedor": {
+   "hash": "bee7c8796fcf6d4e5ca2",
+   "seconds": 54.32,
+   "src": "/audio/escucha-3d/rebajas-b2-comedor.mp3"
+  },
+  "rebajas/b2-haul": {
+   "hash": "dcaf2dd3d5cf21338a1f",
+   "seconds": 62.52,
+   "src": "/audio/escucha-3d/rebajas-b2-haul.mp3"
+  },
+  "rebajas/b2-jersey": {
+   "hash": "1fafdaa4bfc156160717",
+   "seconds": 59.38,
+   "src": "/audio/escucha-3d/rebajas-b2-jersey.mp3"
+  },
+  "rebajas/b2-juguetes": {
+   "hash": "2263fd0d2e3769082207",
+   "seconds": 59.16,
+   "src": "/audio/escucha-3d/rebajas-b2-juguetes.mp3"
+  },
+  "rebajas/b2-piano": {
+   "hash": "281eddabaa09786a5e00",
+   "seconds": 62.33,
+   "src": "/audio/escucha-3d/rebajas-b2-piano.mp3"
+  },
+  "rebajas/b2-probador": {
+   "hash": "af8ae5de5147ce8ee6a4",
+   "seconds": 59.86,
+   "src": "/audio/escucha-3d/rebajas-b2-probador.mp3"
+  },
+  "rebajas/b2-puertas": {
+   "hash": "18dec7309b620b8cc07a",
+   "seconds": 71.15,
+   "src": "/audio/escucha-3d/rebajas-b2-puertas.mp3"
+  },
+  "rebajas/b2-reyes": {
+   "hash": "2a958da6b8afe37ec6ea",
+   "seconds": 56.36,
+   "src": "/audio/escucha-3d/rebajas-b2-reyes.mp3"
+  },
+  "rebajas/b2-sofa": {
+   "hash": "18ff8ba4d89e79ee2a1a",
+   "seconds": 55.57,
+   "src": "/audio/escucha-3d/rebajas-b2-sofa.mp3"
+  },
+  "rebajas/b2-zapatos": {
+   "hash": "b81a8d500161d013ba3b",
+   "seconds": 57.28,
+   "src": "/audio/escucha-3d/rebajas-b2-zapatos.mp3"
+  },
+  "rebajas/c1-abrigo": {
+   "hash": "7ecf933b868e700c5f33",
+   "seconds": 65.17,
+   "src": "/audio/escucha-3d/rebajas-c1-abrigo.mp3"
+  },
+  "rebajas/c1-almacen": {
+   "hash": "0bd06eb2535fcc1038dd",
+   "seconds": 81.17,
+   "src": "/audio/escucha-3d/rebajas-c1-almacen.mp3"
+  },
+  "rebajas/c1-apertura": {
+   "hash": "bc7dc6b9976411a0ac08",
+   "seconds": 66.66,
+   "src": "/audio/escucha-3d/rebajas-c1-apertura.mp3"
+  },
+  "rebajas/c1-bolsos": {
+   "hash": "220b4014833e49a7c147",
+   "seconds": 65.17,
+   "src": "/audio/escucha-3d/rebajas-c1-bolsos.mp3"
+  },
+  "rebajas/c1-cafe": {
+   "hash": "a54fab4d09af380b159c",
+   "seconds": 73.96,
+   "src": "/audio/escucha-3d/rebajas-c1-cafe.mp3"
+  },
+  "rebajas/c1-caja": {
+   "hash": "8e05e75d538aa58ce6cb",
+   "seconds": 67.14,
+   "src": "/audio/escucha-3d/rebajas-c1-caja.mp3"
+  },
+  "rebajas/c1-cierre": {
+   "hash": "afb58a55a675b3d4b60b",
+   "seconds": 71.99,
+   "src": "/audio/escucha-3d/rebajas-c1-cierre.mp3"
+  },
+  "rebajas/c1-cola": {
+   "hash": "d720970bbc1e1e2739d7",
+   "seconds": 64.07,
+   "src": "/audio/escucha-3d/rebajas-c1-cola.mp3"
+  },
+  "rebajas/c1-comedor": {
+   "hash": "0376598c90a47519f746",
+   "seconds": 76.53,
+   "src": "/audio/escucha-3d/rebajas-c1-comedor.mp3"
+  },
+  "rebajas/c1-haul": {
+   "hash": "3c5ed1a4c73966d4e9de",
+   "seconds": 64.43,
+   "src": "/audio/escucha-3d/rebajas-c1-haul.mp3"
+  },
+  "rebajas/c1-jersey": {
+   "hash": "042851cdc52d4ddf8de3",
+   "seconds": 69.2,
+   "src": "/audio/escucha-3d/rebajas-c1-jersey.mp3"
+  },
+  "rebajas/c1-juguetes": {
+   "hash": "cf53ec41943c56c4390d",
+   "seconds": 70.11,
+   "src": "/audio/escucha-3d/rebajas-c1-juguetes.mp3"
+  },
+  "rebajas/c1-piano": {
+   "hash": "17b1e23e59480041faf6",
+   "seconds": 68.8,
+   "src": "/audio/escucha-3d/rebajas-c1-piano.mp3"
+  },
+  "rebajas/c1-probador": {
+   "hash": "9f14df6670617340e738",
+   "seconds": 67.74,
+   "src": "/audio/escucha-3d/rebajas-c1-probador.mp3"
+  },
+  "rebajas/c1-puertas": {
+   "hash": "31dc9ebf8a1a7b20cde2",
+   "seconds": 77.11,
+   "src": "/audio/escucha-3d/rebajas-c1-puertas.mp3"
+  },
+  "rebajas/c1-reyes": {
+   "hash": "9f3fa45856cc5cf25391",
+   "seconds": 69.28,
+   "src": "/audio/escucha-3d/rebajas-c1-reyes.mp3"
+  },
+  "rebajas/c1-sofa": {
+   "hash": "f04a8ab97e14f1d3d05c",
+   "seconds": 69.25,
+   "src": "/audio/escucha-3d/rebajas-c1-sofa.mp3"
+  },
+  "rebajas/c1-zapatos": {
+   "hash": "0e2bb1591027da5e99b1",
+   "seconds": 65.92,
+   "src": "/audio/escucha-3d/rebajas-c1-zapatos.mp3"
+  },
+  "rebajas/c2-abrigo": {
+   "hash": "6f8bb0628813d7dcbacf",
+   "seconds": 74.22,
+   "src": "/audio/escucha-3d/rebajas-c2-abrigo.mp3"
+  },
+  "rebajas/c2-almacen": {
+   "hash": "a1ac5411cebaad05cf45",
+   "seconds": 93.41,
+   "src": "/audio/escucha-3d/rebajas-c2-almacen.mp3"
+  },
+  "rebajas/c2-apertura": {
+   "hash": "1fc0424f2b10b1ba9c5e",
+   "seconds": 79.64,
+   "src": "/audio/escucha-3d/rebajas-c2-apertura.mp3"
+  },
+  "rebajas/c2-bolsos": {
+   "hash": "3a8a5afaa4a5e6f61b93",
+   "seconds": 72.68,
+   "src": "/audio/escucha-3d/rebajas-c2-bolsos.mp3"
+  },
+  "rebajas/c2-cafe": {
+   "hash": "6c31b6a21e7ba6db0013",
+   "seconds": 76.38,
+   "src": "/audio/escucha-3d/rebajas-c2-cafe.mp3"
+  },
+  "rebajas/c2-caja": {
+   "hash": "6f86fe688ecec481791d",
+   "seconds": 75.4,
+   "src": "/audio/escucha-3d/rebajas-c2-caja.mp3"
+  },
+  "rebajas/c2-cierre": {
+   "hash": "b0c23815b81995721fdd",
+   "seconds": 75.85,
+   "src": "/audio/escucha-3d/rebajas-c2-cierre.mp3"
+  },
+  "rebajas/c2-cola": {
+   "hash": "a38744edac38782f898c",
+   "seconds": 75.08,
+   "src": "/audio/escucha-3d/rebajas-c2-cola.mp3"
+  },
+  "rebajas/c2-comedor": {
+   "hash": "0870f45dfb0d73311b74",
+   "seconds": 76.98,
+   "src": "/audio/escucha-3d/rebajas-c2-comedor.mp3"
+  },
+  "rebajas/c2-haul": {
+   "hash": "0c0f0f532c84be8388f9",
+   "seconds": 73.62,
+   "src": "/audio/escucha-3d/rebajas-c2-haul.mp3"
+  },
+  "rebajas/c2-jersey": {
+   "hash": "5c4523d89dc3f1d7992f",
+   "seconds": 77.24,
+   "src": "/audio/escucha-3d/rebajas-c2-jersey.mp3"
+  },
+  "rebajas/c2-juguetes": {
+   "hash": "48ca92fe874f9691fd07",
+   "seconds": 80.44,
+   "src": "/audio/escucha-3d/rebajas-c2-juguetes.mp3"
+  },
+  "rebajas/c2-piano": {
+   "hash": "0dcba8a28e4f52ec325b",
+   "seconds": 77.2,
+   "src": "/audio/escucha-3d/rebajas-c2-piano.mp3"
+  },
+  "rebajas/c2-probador": {
+   "hash": "7e9795127eeee24f1eb4",
+   "seconds": 72.04,
+   "src": "/audio/escucha-3d/rebajas-c2-probador.mp3"
+  },
+  "rebajas/c2-puertas": {
+   "hash": "44729044b0899daccdc0",
+   "seconds": 90.34,
+   "src": "/audio/escucha-3d/rebajas-c2-puertas.mp3"
+  },
+  "rebajas/c2-reyes": {
+   "hash": "b9b609f5857fdfa8acfe",
+   "seconds": 77.27,
+   "src": "/audio/escucha-3d/rebajas-c2-reyes.mp3"
+  },
+  "rebajas/c2-sofa": {
+   "hash": "c195a7c46298eef6aa14",
+   "seconds": 81.92,
+   "src": "/audio/escucha-3d/rebajas-c2-sofa.mp3"
+  },
+  "rebajas/c2-zapatos": {
+   "hash": "834359fd11c3e5eea43a",
+   "seconds": 76.57,
+   "src": "/audio/escucha-3d/rebajas-c2-zapatos.mp3"
+  },
   "refugio/a0-amanecer": {
    "hash": "a183932b57a0fbb3d078",
    "seconds": 31.37,

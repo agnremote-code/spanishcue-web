@@ -354,6 +354,18 @@ export const GAMES = {
     ownListening: true,
     bilingualA0: true,
   },
+  // Primer día de rebajas: every circle of the first sales morning in
+  // Almacenes Ferrer, from the shop window at half past nine to the shift
+  // change at two, has its own listening at each level, voiced by the same
+  // people who speak there. PRO lesson (ID 618).
+  rebajas: {
+    title: 'Primer día de rebajas',
+    levels: ['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'],
+    spots: ['apertura', 'cola', 'puertas', 'cafe', 'zapatos', 'bolsos', 'abrigo', 'probador', 'caja', 'jersey',
+      'reyes', 'sofa', 'haul', 'juguetes', 'almacen', 'piano', 'comedor', 'cierre'],
+    ownListening: true,
+    bilingualA0: true,
+  },
 };
 
 // Transcript length in words for each level.

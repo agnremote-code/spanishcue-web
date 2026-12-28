@@ -287,6 +287,23 @@ export const CASTS = {
     r('Una vecina que saluda a todo el mundo', 'Tarda una hora en cruzar el pasillo: conoce a cada vendedor.', ['calle', 'persona']),
     r('Un repartidor con una carretilla', 'Pide paso con una sonrisa: «¡Cuidado, que voy cargado!».', ['transporte', 'trabajo']),
   ],
+  // Primer día de rebajas: the shoppers and staff of Almacenes Ferrer without a scene of their own.
+  rebajas: [
+    r('Una señora con cuatro bolsas en cada mano', 'Hace equilibrio en la escalera mecánica: «Ya solo me falta una cosa».', ['dinero', 'familia']),
+    r('Un dependiente que dobla jerséis sin parar', 'Dobla el mismo jersey por quinta vez: «En cuanto lo dejo, alguien lo deshace».', ['trabajo', 'tiempo']),
+    r('Un chico que compara dos chaquetas iguales', 'Las mira al sol de la ventana: «Esta es más negra, ¿no?».', ['persona', 'dinero']),
+    r('Una abuela que prueba todos los perfumes', 'Huele su muñeca y arruga la nariz: «Ya no sé cuál es cuál».', ['persona', 'tiempo']),
+    r('Un padre con un carrito y una niña dormida', 'Habla en susurros con todo el mundo para no despertarla.', ['familia', 'infancia']),
+    r('Una cajera que cuenta monedas a toda velocidad', 'No levanta la vista: «Siguiente, por favor».', ['trabajo', 'dinero']),
+    r('Un vigilante joven en la puerta', 'Cuenta a la gente que entra con un aparato que hace clic.', ['trabajo', 'calle']),
+    r('Una pareja que discute por una lámpara', 'Ella la quiere roja, él no la quiere. Al final compran dos.', ['amor', 'dinero']),
+    r('Un niño escondido entre los abrigos', 'Asoma la cabeza y se ríe: su madre todavía no lo ha encontrado.', ['infancia', 'juego']),
+    r('Una turista que pregunta por las tallas', 'Enseña su talla en el móvil: «En mi país es diferente».', ['viaje', 'persona']),
+    r('Un señor que solo ha venido a mirar', 'Lleva dos horas mirando y no ha comprado nada. Está feliz.', ['persona', 'tiempo']),
+    r('Una dependienta con un alfiletero en la muñeca', 'Marca un bajo con alfileres sin dejar de hablar.', ['trabajo', 'arte']),
+    r('Un repartidor con cajas hasta la barbilla', 'Pide paso entre la gente: «¡Que no veo!».', ['transporte', 'trabajo']),
+    r('Una chica que graba un vídeo de sus compras', 'Enseña cada prenda a la cámara con mucha emoción.', ['tecnologia', 'dinero']),
+  ],
   // La casa del reality: the housemates and crew without a scene of their own.
   reality: [
     r('Una concursante que habla con la cámara', 'Le cuenta sus planes a la cámara siete como si fuera su diario.', ['tecnologia', 'soledad']),

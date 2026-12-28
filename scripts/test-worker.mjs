@@ -39,6 +39,7 @@ try{
  await run(['--test','tests/refugio-de-montana.test.mjs']);
  await run(['--test','tests/noche-de-los-museos.test.mjs']);
  await run(['--test','tests/sabado-en-el-mercado.test.mjs']);
+ await run(['--test','tests/primer-dia-de-rebajas.test.mjs']);
  await run(['--test','tests/navidad-calle-de-la-estrella.test.mjs']);
  await run(['--test','tests/nochevieja-cuenta-atras-2027.test.mjs']);
  await run(['--test','tests/gimnasio-la-estacion.test.mjs']);

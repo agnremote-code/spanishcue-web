@@ -1,0 +1,3554 @@
+{
+  "version": 1,
+  "authorization": "Owner approvals cmsg_01Gr5R4j3t2Yet65UcmhcVhADwvzg9kA9GinuWu3D7FSfe and cmsg_01Gr5R4j3t2Yet65UcmhcVhAAAbp6kqDfMqxzNm3PL6f5g (2026-12-28): «Primer día de rebajas» (ID 618), a new A0–C2 3D conversation and listening class on the morning of the first day of the January sales in an old department store, where the student helps at the customer-service desk, whose A0 level is fully bilingual (conversation, people in the store, choices, the story, the incident book and listening) and whose A1 level glosses its key words in English, plus one English line for the academies listing. This manifest approves only the exact English literals listed below; it cannot exempt any edit or deletion of existing English copy.",
+  "additions": [
+    {
+      "path": "app/academias/page.tsx",
+      "text": "The first day of the January sales in a 1924 department store, in 3D: the student helps at the customer service desk with eighteen problems among shoes, coats, fitting rooms and toys, in Spanish."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "The floor manager looks at the shop window before opening."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Good morning. I am Begoña. Today is the first day of the sales."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Look at the sign: it says minus five percent. It is a mistake!"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "The zero is on the floor, next to a mannequin."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What day is today?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What number is missing on the sign?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Where is the zero?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What does the sign say now?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What day do you like for shopping?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Do you read the signs in shops?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What big store is there in your city?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "sign"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "sales"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "mannequin"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "An older man waits in the street with a thermos."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "My name is Anselmo. I arrive at six in the morning."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "It is cold, but I have coffee in a thermos."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "I want a big television. It costs two hundred and ninety-nine euros."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What time does Anselmo arrive?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What does he have in the thermos?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What does he want to buy?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What is the day like?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What time do you leave home on shopping days?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What drink do you take to a long queue?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Do you have a big television at home?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "thermos"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "television set"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "cold"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "The guard greets the people who come in."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Good morning, Mrs Carmen! The tights are on the ground floor."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Hi, Ramiro! Do you know me? I live in Argentina."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Sorry, madam. I do not remember your name."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "I am Lucía. From school!"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Where are the tights?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Where does the woman live?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What does Ramiro not remember?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Where does Lucía know Ramiro from?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Do you remember people’s names well?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Who greets you in your street in the morning?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Do you still have friends from school?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "tights"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "ground floor"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "school"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "An older woman orders her breakfast in the café upstairs."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Hello. A hot chocolate and churros, please. Table seven."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "I am sorry, madam. There are no churros anymore."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "No? And what is there?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "There is toast with avocado and green juice."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Which table does the woman want?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What does the woman order?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What is there not now?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What comes with the toast?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What do you have for breakfast when you go out?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What do you order in a café with a view?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Do you have a favourite table in a café?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "churros"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "avocado"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "juice"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "A man brings a yellow box to the shoe shop."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Hello. My name is Fermín. I have these black shoes from 1987."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "They are new, but they are small. They are size forty-one."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Now I wear size forty-two. And I am getting married in February!"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What colour are the shoes?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What year are the shoes from?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What size does Fermín wear now?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "When does Fermín get married?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What shoe size do you wear?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Do you have new clothes in the wardrobe you have not worn?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What shoes do you wear to a wedding?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "shoes"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "get married"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "small"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "A woman pays with many bags on her arms."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "I am Maite. I have fourteen bags. They are very heavy!"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "They are not for me. They are for my older neighbours."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "My daughter calls me on the phone. She is worried."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "How many bags does Maite have?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Who are the bags for?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Who calls on the phone?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "How is the daughter?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Do you do shopping for other people?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What bag do you use for shopping?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Do you help the neighbours in your building?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "bags"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "neighbours"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "they weigh"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Two women pull the same green coat."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "This coat is for me! It is green and costs eighty-seven euros."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "No! It is for me. I saw it first!"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Wait a moment… Paloma? From San Isidro school?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Marisa!"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What colour is the coat?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "How much does the coat cost?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What is the school called?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Who says “I saw it first!”?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What colour of coat do you like?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Do you meet school friends in the street?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "How much does a good coat cost in your country?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "coat"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "first"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "green"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "A man speaks from inside a fitting room."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Hello. My name is Jacinto. I am in the fitting room."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "The trousers are small and the zip does not go up."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Tomorrow at nine I have a job interview. Help, please!"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What is the man called?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What does not go up?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What does Jacinto have tomorrow?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What time is the interview?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What clothes do you wear to a job interview?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Do you try clothes on before buying them?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What do you do the night before an interview?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "fitting room"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "zip"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "interview"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "A shop assistant looks at the new machines for paying."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "I am Pilar. I have worked here since 1980. Today is my last day."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Look: three new machines for paying."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "The machine says “thank you for your purchase”. It is my voice!"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Since what year has Pilar worked here?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What day is it for Pilar?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "How many machines are there?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Whose is the voice of the machine?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Do you pay at machines or with people at the supermarket?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Since what year have you worked or studied at your place?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What do you say to people on your last day of work?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "machine"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "voice"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "last"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "A young boy wants to return a present."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Hello. I am Hugo. I am sixteen."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "This jumper is a present from my mother. It has a reindeer with a red nose."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "I want the money, forty-five euros. It is to buy a present for my mother."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "How old is Hugo?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What animal does the jumper have?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What colour is the nose?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "How much does the jumper cost?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Do you return presents you do not like?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What present does your family give you in winter?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What do you give your mother?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "jumper"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "reindeer"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "nose"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "A man in a suit brings paints to the desk."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Good morning. I am Gonzalo. I am an accountant."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "My wife gives me paints. I want to return them."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "But last night I paint three pictures… and I like it a lot!"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What job does Gonzalo have?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Who gives him the paints?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "How many pictures does he paint?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "When does he paint the pictures?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Do you paint, draw or take photos in your free time?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What Three Kings present do you like this year?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What strange present does your family give you?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "accountant"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "paints"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "paintings"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "A young couple looks at a grey sofa."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "This sofa is perfect. It is two metres forty long."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Andrés, you do not have a living room. Why a sofa?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Look at these keys. They are from a new flat. Will you come and live with me?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "How long is the sofa?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What does Andrés not have?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What are the keys for?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What does Andrés ask?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Where do you sit at home in the evening?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What colour is the sofa in your home?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Who do you live with now?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "sofa"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "keys"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "living room"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "A young woman films with her phone."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Hello everyone! I am Vera. Today I buy some headphones."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "They cost two hundred and forty-nine euros."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Oh no. The card does not work. I have a big debt."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What does Vera buy?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "How much do they cost?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What does not work?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What does Vera have?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Do you record videos with your phone?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What do you buy by card in a big store?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What device do you want to buy this year?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "headphones"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "card"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "debt"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "A little girl speaks at the counter."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Hello. My name is Alba. I am six. My dad is not here."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "He is tall and he has a blue coat."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Look at this train! It is like my train as a child, from 1995."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "How old is Alba?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What colour is the father’s coat?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What is the father looking at?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What year is the father’s train from?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What toy do you have from your childhood?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Do you get lost in big stores?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What toy does your family still have?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "train"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "tall"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "dad"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "The stockroom manager shows a mountain of boxes."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "I am Yolanda. I work in the stockroom."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Here there are three hundred returns: clothes, toys and coats."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "The rule says: in the bin. I want to give it to a shelter."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Where does Yolanda work?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "How many returns are there?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What does the rule say?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What does Yolanda want?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What do you do with old clothes?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Do you throw away things that work?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Is there a shelter in your city?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "stockroom"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "returns"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "shelter"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "A man with a bow tie looks at an old piano."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "My name is Teo. I have played this piano since 1975."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Today there is a table in front. I cannot open the piano."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "And a secret: I do not hear well. I feel the music in the floor."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Since what year has Teo played?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What is in front of the piano?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What does Teo not do well?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Where does he feel the music?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Is there a piano in your building?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What music do you like in the morning?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What music do you like in the shop?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "piano"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "I hear"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "floor"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "A young man from the stockroom eats alone."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Hello. I am Bruno. I work in the stockroom. I am eating lentils."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "A secret: my surname is not Ruiz. It is Ferrer."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "My great-grandfather opened this store in 1924."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What is Bruno eating?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What is his real surname?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Who opened the store?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "In what year did the store open?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What do you eat at work or at school?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Who do you eat with at work?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "How old is the oldest shop in your street?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "lentils"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "surname"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Two colleagues talk at two in the afternoon."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "It is two o’clock. I read today’s book, OK?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Yes, Begoña. But I do not want a speech."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "OK. Thank you, Pilar, for forty-six years."
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Thank you. Goodbye, everyone!"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "When does Begoña read the book?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What does Begoña read?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What does Pilar not want?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "How many years does Pilar work?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What do you say to a colleague on their last day?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "Do you like speeches?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "What do you do at two in the afternoon?"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "speech"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "book"
+    },
+    {
+      "path": "app/escucha-3d/content/rebajas/a0.json",
+      "text": "goodbye"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "Customer in the queue, with her folding stool"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "I am second in the queue. Always behind Don Anselmo. I bring my stool, a blanket and a flask of coffee. Do you want some?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "What do you queue for without complaining?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "Bike courier, at the staff door"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "I am a courier. I bring parcels on my bike. Today there are lots of parcels and lots of returns. It is cold, but I like the street."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "Do you prefer to buy in a shop or online?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "Window dresser of the store since 1999"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "I decorate the shop windows. I dress the mannequins and set up the lights. Last night a zero fell off the sign. What a disaster!"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "Which shop window in your town do you like to look at?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "Perfume promoter on the ground floor"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "I sell perfumes. Do you want to try one? This one smells of the sea and this one of wood. Today they are all thirty percent cheaper."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "What smell in a shop do you like?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "Shoe shop assistant for thirty years"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "I work in the shoe shop. I measure customers’ feet. In the afternoon feet are bigger. It is true! Buy shoes in the afternoon."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "Which shoes do you wear most often, and why?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "Gift wrapper next to the escalator"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "I wrap presents with paper and ribbons. Yesterday, for Reyes, I wrapped three hundred. Today I wrap few: people buy for themselves."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "Who wraps the presents in your home?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "Technician of the 1958 escalators"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "I look after the escalators. They are from 1958 and made of brass. They are the oldest in the city. Every day I clean and check them."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "What old object in your home still works?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "Tourist from Lima, photographing the dome"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "I am from Lima, in Peru. I am on holiday. Look at the dome! It has glass of many colours. It is very beautiful. I take lots of photos."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "Which building in your town do you show to tourists?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "Loyal customer of women’s fashion"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "Every year I buy the same coat in three colours: black, grey and blue. I like it. It is warm and pretty. Why change?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "Which piece of clothing do you have in several colours?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "Alterations tailor, first floor"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "I am a tailor. I alter trousers and jackets. I measure with my tape. Today I have forty alterations. That is a lot!"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "Can you sew on a button or mend some clothes?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "Student, temporary sales assistant"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "I am a History student. I only work here during the sales. I fold T-shirts all day. My feet hurt, but I earn money."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "What job did you do to earn your first money?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "Retired man who tries the armchairs every year"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "I come to try the armchairs. I do not buy anything. I sit in each one for five minutes. This red one is the best. Sit down!"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "What is your favourite place to read or rest?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "Electronics saleswoman, second floor"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "I sell televisions, phones and headphones. Today there are no cheap televisions left. They were sold online. People are very angry!"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "Which device in your home always breaks down?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "Toy demonstrator, third floor"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "I show toys to children. I play with spinning tops, cars and trains. It is my job. I have the best job in the world!"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "Which toy did you play with most as a child?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "Cook of the staff canteen"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "I cook for the staff. Today there are lentils and Spanish omelette. They eat at half past one. Everyone is very hungry during the sales."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "What food gives you energy on a long day?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "Glazier who looks after the coloured dome"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "I look after the glass dome. It has two thousand coloured pieces. I clean it from the roof. It is from 1924 and it is my treasure."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "Which colour do you like most on a building?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "Customer of the Café Mirador, writing postcards"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "I write postcards in the rooftop café. I send them to my friends. From here you can see the cathedral and the river. What a view!"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/invitados.mjs",
+      "text": "Who would you send a postcard to today?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "A zero is missing"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "It is half past nine. It is the first day of the sales. Today you help at customer service. You are at the shop window with the boss."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Hello, good morning. I am Begoña, the floor manager. Today are my first sales as boss."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Look at the sign! It says «up to -5 %». The zero is missing. It is on the floor. There are three hundred people in the queue!"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Begoña is very nervous. What do you say?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "I make a paper zero. It is easy."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Yes! There is red paper and scissors here."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "The sign says «-50 %» again. People clap."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "It is no problem. It is funny."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Funny? Well… yes, a little."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "People read «-5 %» and laugh in the queue."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "You go out and talk to the people."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Me? With three hundred people? Okay. Give me the megaphone."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Begoña explains about the zero. People are calm."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What sign do you see every day on your street?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What do you do before a difficult day?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What number brings you luck?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What do you buy in January?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Who goes to the sales with you?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the shop window"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the sign"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the sales"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the queue"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the zero"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "The first in the queue"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "It is a quarter to ten. You are in the street. It is cold. There is a very long queue. An old man is the first."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Good morning. I am Anselmo. I am seventy-one. I have been here since six."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "I want the big TV: it costs 299 euros. There are none? Sold online? Oh! And now my phone is ringing. It is my grandson Dani."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Dani says: «Grandpa, the TV is yours. I bought it, last night». What do you say?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What a good grandson! You have a TV."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Oh, Dani… I am very happy. And a bit silly."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Don Anselmo cries a little in the queue. It is a good day."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "You are the first. You go in first."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Yes. I always go in first. Since 1979."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Don Anselmo goes in first and buys nothing. He is happy."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "You have coffee. Is there coffee for everyone?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Of course! I have a big thermos."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Don Anselmo gives coffee to the first ten in the queue."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What do you queue a long time for?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What do you buy online?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "How many TVs are there in your home?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What do you carry in your thermos?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Who gives you nice presents?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the TV"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the grandson"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the cold"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the thermos"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "sold"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "The guard does not remember"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "It is ten o'clock. The doors open. Many people come in. Ramiro, the guard, greets everyone by name."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Good morning, Doña Carmen! Hello, Don Luis! I know the names of four hundred customers."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Hello, Ramiro! How nice!"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "(Very quietly) Who is she? I do not know her name. Help!"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Ramiro looks at you. What do you tell him?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Tell the truth: «I do not remember»."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Sorry, madam… I do not remember your name."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "She laughs: «I am Lucía. Your girlfriend from school». Ramiro is red."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Ask for a clue."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "A clue, please?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "She says: «1981, school». Ramiro shouts: «Lucía!»."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Invite her for a coffee."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "A coffee on the roof, at eleven?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "She says yes. Ramiro smiles all day."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What names do you forget easily?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Which school friends do you still talk to?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What school game do you remember?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What do you do when you do not know a name?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What name is difficult for you?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the guard"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the door"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the name"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the clue"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "to remember"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "There are no churros"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "It is a quarter past ten. You are on the roof, in the Café Mirador. There is a nice view of the city. An old lady is sad."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "I am Engracia. I am eighty-six. I worked here, as a waitress, in 1958. I come every year for hot chocolate with churros."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "I am sorry, madam. The menu changed in November. There is toast and juice. There are no churros."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "I know the recipe."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Joel does not know what to do. What do you say?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Doña Engracia goes into the kitchen."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Okay. Teach me, please!"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Doña Engracia and Joel make churros. It smells very good!"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Doña Engracia's churros go on the menu."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Good idea! «Churros of 1958»."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Joel writes the recipe. Doña Engracia signs."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Joel sits with her."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "One moment… Yes. A hot chocolate for two."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Doña Engracia talks about her husband. Joel listens."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What do you have in a café?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Which family recipe can you make?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What nice view is there near your home?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What place do you go to every year?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What do you have for breakfast on a holiday?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the roof terrace"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "churros"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the menu"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the recipe"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the waitress"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Shoes for an occasion"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "It is half past ten. You are in the shoe shop. A man has a very old box."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Good morning. I am Fermín. I am seventy-nine. I bought these shoes here, in 1987."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "They are black, patent leather. Size forty-one. They are new: they are for a special occasion. Now I wear a forty-two."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "And the special occasion is in February: I am getting married!"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Don Fermín wants to exchange the shoes. What do you say?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "You need a forty-two. Here they are."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Perfect! For my wedding with Rosa."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Don Fermín leaves with new size forty-two shoes."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "A shoemaker can make them bigger."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Really? I want these. They have history."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Don Fermín takes his 1987 shoes to the shoemaker."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Congratulations! The shop gives the laces for free."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "How kind! Thank you."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Don Fermín leaves with new laces and a smile."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What shoe size are you?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What clothes do you keep for a special occasion?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Which shoes are your favourites?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What old thing do you keep in a box?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What colour of shoes do you like?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the shoes"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the size (shoes)"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the special occasion"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "to exchange"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "to get married"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Fourteen bags"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "It is a quarter to eleven. You are in bags and accessories. A lady has fourteen bags. Her phone is ringing."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Hi. I am Maite. It is my daughter, Irene. She is worried: she says «Mum, a lot of money!»."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "But the bags are not for me. They are for nine old neighbours. Each neighbour has a list and an envelope with money."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Maite cannot carry all the bags. What do you say?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "You talk to Irene. She does not know the truth."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "You are right. Irene, listen…"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Irene listens and says: «Mum, you are amazing»."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "A store trolley takes the bags."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "To my house? How great!"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "A trolley takes the fourteen bags to calle del Olmo."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Are there more lists?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "One more: Don Paco's. Socks!"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Maite buys the socks. The nine neighbours have their things."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Which neighbour do you know well?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What do you buy for another person?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "How many bags do you carry when you go shopping?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Who worries about you?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What things do you write on a list?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the bag"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the neighbour"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the list"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the envelope"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "worried"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "The last green coat"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "It is eleven o'clock. You are in women's fashion, on the first floor. Two women are pulling a green coat. It is the last one."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "It is mine! It costs 87 euros. Before, 174."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "No, it is mine! But… it is a size forty. I wear a forty-six."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "And I, a thirty-six… Wait a moment. Paloma? From San Isidro school?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "The two look at each other. What do you say?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "The coat is not important. You are."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "You are right. A coffee, Marisa?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "The coat stays on the hanger. They have a coffee."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Why do you want a green coat?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "In 1992 I lost your green coat, Marisa. Sorry."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Paloma buys the coat and gives it to Marisa."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "The size is not important. You are both beautiful."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Thank you. My size is my size, and that is fine."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "They both laugh. The coat goes back to the window."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What green clothes do you have?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What item of clothing do you buy in the sales?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What do you remember about your first school?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What clothes do you buy in January?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What coat do you wear in winter?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the coat"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the size (clothes)"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "to pull"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the hanger"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "green"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Nobody comes out of the fitting room"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "It is a quarter past eleven. You are at the fitting rooms, on the first floor. One fitting room has been closed for twenty minutes."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "(Inside) Hi… I am Jacinto. I have a problem. The trouser zip does not close."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Tomorrow at nine I have a job interview. Here, in this store. But now I weigh nine kilos more. I am ashamed to come out."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Jacinto does not open the door. What do you say?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Pilar knows how to fix zips."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Pilar? Okay… one moment."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Pilar fixes the zip in one minute. Jacinto laughs."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "I bring you another size. A size is not a problem."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Thank you. The fifty-two, please."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Jacinto comes out in a suit of his size. He looks very handsome."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Let's practise the interview. Why do you want the job?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Because I like helping people."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Jacinto opens the door and practises in front of the mirror."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What clothes do you wear to an interview?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What clothes do you never wear?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "How long are you in a fitting room?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What clothes are comfortable for you?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Who helps you before something important?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the fitting room"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the zip"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the interview"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "embarrassment"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the suit"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "The machine talks like Pilar"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "It is half past eleven. You are in men's fashion, on the first floor. There are three new tills, without people. One till does not work. There are twenty customers in the queue."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Hello. I am Pilar. I have worked here since 1980. Today is my last day. And today these machines arrive."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "«Thank you for your purchase.»"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Do you hear the voice? It is my voice. I recorded it in December."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "The queue is angry. What do you say?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "You take the payments by hand, as always."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Of course! Twenty people is nothing."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Pilar serves everyone, with her real voice."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "You teach the young staff the machine."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Well. Red button, green button. Done!"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "The machine works. The young staff applaud Pilar."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "You fold a shirt. The last one."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "The Ferrer way: seven moves. Look."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "The whole queue watches Pilar. Nobody is angry."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Which appliance do you buy in the sales?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "How do you pay in shops?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What job does a machine do in your home?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Which voice in your family do you recognise on the phone?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What do you do well with your hands?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the till"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the machine"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "to charge"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the voice"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "to fold"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "A jumper with a reindeer"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "It is a quarter to twelve. You are at the returns window. A sixteen-year-old boy has a grey jumper with a reindeer."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Hi. I am Hugo. I am sixteen. My mother gave me this jumper yesterday, for the Three Kings. I want the money, please."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "With a gift receipt there is no money? Only a voucher? I want to buy a present for my mother. I did not give her anything."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Hugo does not want to return the jumper for himself. What do you tell him?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "With the voucher you buy a present for her."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Oh! A scarf? She likes blue."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Hugo buys a blue scarf for his mother."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Your mother wants to see you in the jumper."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "It is horrible… but it is very warm."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Hugo keeps the jumper and writes a letter for his mother."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "A present without money: breakfast."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "My mother works at night. She gets home at eight."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Hugo makes breakfast for his mother. It is the best present."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What ugly present do you have at home?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What present makes you happy on Three Kings Day?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What present without money do you like?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What clothes does your family give you?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What present do you exchange in a shop?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the jumper"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the gift receipt"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the voucher"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "to return"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the present"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "A useless present"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "It is twelve o'clock. You are at the customer service desk. A man brings a big box of paints."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Good morning. I am Gonzalo. I am fifty-two. I am an accountant. My wife gave me these paints for the Three Kings. They cost 120 euros."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "I am not a painter. I want to return them. Well… last night I painted three pictures. Until four! Look, on my phone."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "The pictures are nice. What do you say?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "You are a painter! Do not return the paints."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Really? Then… I want a bigger canvas."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Gonzalo buys a big canvas. He returns nothing."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Show the pictures to the people."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Here? Well… this is my kitchen."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "The people in the queue look at the pictures and clap."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Call your wife."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Ana… thank you. I love your present."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Gonzalo thanks Ana. She is very happy."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What do you do at night, at home?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What new thing do you want to learn this year?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What Three Kings or Christmas present do you like a lot?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What picture is there in your home?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What do you do with your hands at weekends?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the paints"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the picture"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the painter"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the canvas"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the accountant"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "A sofa for two"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "It is a quarter past twelve. You are in home and furniture, on the second floor. A couple is looking at a grey sofa. It costs 600 euros. Before, 1,200."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Hi. I am Nerea and he is Andrés. We have been a couple for four years. I live with my mother."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "And I live with two friends. The sofa is two metres forty. A four-metre living room… it is perfect."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What living room, Andrés?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Andrés has some keys in his hand. What do you say?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Andrés, what are those keys?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "They are for a flat. Will you live with me, Nerea?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Nerea looks at the keys and says: «Yes!»."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "It is a good price. Do you pay half each?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Yes. Three hundred and three hundred."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Nerea and Andrés buy the grey sofa, half each."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "First the flat. The sofa, later."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "You are right. First, some cushions."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Nerea and Andrés only buy cushions. They laugh a lot."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Who do you share your home with?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Which piece of furniture do you want to change at home?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What things do you pay half each?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What is the living room in your home like?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What do you buy for a new home?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the sofa"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the living room"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the keys"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "half each"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "to measure"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "The card does not go through"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "It is half past twelve. You are in electronics, on the second floor. There are many TVs. A young woman is filming a video with her phone."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Hi everyone! I am Vera. I have three hundred and ten thousand followers. Today I am buying headphones: 249 euros."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "(Very quietly) The card does not go through. I have a debt of four thousand euros. After filming, I return almost everything."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Vera is scared. What do you say?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Film another video: «What I did not buy»."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Without shopping? It is different! I like it."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Vera films «What I did not buy». She spends nothing."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Leave the headphones and switch off the camera."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Okay. One hour without the camera."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Vera returns the headphones and has a coffee on her own."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Tell your followers the truth."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Hi everyone… I have a debt."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Thousands of people write to Vera: «Thank you»."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What videos do you watch on your phone?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What do you buy and then do not use?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What electronic device do you use a lot?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What do you do without your phone?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What expensive thing do you buy once a year?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the headphones"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the card"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the debt"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "to film"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the followers"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Daddy is lost"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "It is a quarter to one. You are in toys, on the third floor. A six-year-old girl arrives very calmly."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Hello. My name is Alba. I am six. My daddy is lost."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "His name is Rubén. He is tall. He is wearing a blue coat. Oh! I know his phone number."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "(Far away, in front of an electric train) It is my train… it is my train from 1995…"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "You see a man in a blue coat. What do you say?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Alba, look at the train. Is that your daddy?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Daddy! I found you."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Alba finds her father. He has red eyes."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Rubén, will you play with Alba?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Alba, look: this button. The train is moving!"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Father and daughter play with the train for ten minutes."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Alba, will you talk on the microphone?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "«Rubén Castaño, your daughter is waiting for you.»"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "The whole store hears Alba. Rubén runs, very red."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What toy do you have in your memory?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Which phone numbers do you know by heart?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What do you do when you get lost in a shop?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What do you play with the children in your family?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What toy do you buy for a child?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the toy"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "to get lost"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the electric train"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "calm"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the microphone"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Three hundred things in the bin"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "It is one o'clock. You are in the stockroom, on the third floor. There are many boxes. Yolanda, the stockroom manager, is very serious."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Hi. I am Yolanda. Look: three hundred returns. They are open or without a tag. We cannot sell them as new."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "The rule says: in the bin. The container arrives at half past one. But there is a shelter nearby: Casa Abierta."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Yolanda looks at the clock. What do you say?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "The things go to the shelter, not to the bin."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Yes. Ramiro has a van."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "The three hundred things go to Casa Abierta."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "We write to the management with Begoña."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Okay. With two signatures it is easier."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Yolanda and Begoña sign a letter to the management."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "A «second chance» table: everything at one euro."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "At one euro! People are going to run."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "The one-euro table is empty in ten minutes."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What things do you throw away?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What things do you give to other people?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What do you buy second-hand?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What do you carry in your bag for work?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What old thing do you fix at home?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the stockroom"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the return"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the bin"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the shelter"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the rule"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "The piano behind the table"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "It is a quarter past one. You are in the atrium, on the ground floor. There is a piano from 1924. In front of the piano there is a table: «EVERYTHING AT 5 €»."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Good afternoon. I am Teo. I am seventy-four. I play the piano here every year, since 1975."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "This year there is a table and loudspeaker music. And another thing: I hear little. I play from memory. I feel the music in the floor."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Don Teo looks at the piano. What do you say?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Let's move the table to the aisle."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Thank you! Now I can open the piano."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Don Teo plays. People put down their bags and listen."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Let's switch off the loudspeakers."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Silence in the sales? How lovely!"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "The atrium is silent. Only the piano plays."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "You play without shoes."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Good idea! That way I feel the floor better."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Don Teo plays barefoot. The children laugh and dance."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What music do you hear in shops?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What song plays in your home on Sundays?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What song do you know by heart?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Where do you listen to music in silence?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What do you do every January, for years now?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the piano"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the atrium"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the loudspeakers"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "from memory"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the floor"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "A secret surname"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "It is half past one. You are in the staff canteen, on the third floor. A young man is eating alone. His name is Bruno. He works in the stockroom."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Hi. I am tired. I want to quit the job."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "A secret: my surname is not Ruiz. My name is Bruno Ferrer. My great-grandfather opened this store in 1924. My father wants to sell it."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Bruno looks at you. What do you say?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Tell your colleagues your real name."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Now? Okay… Hi everyone. I am Bruno Ferrer."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "The colleagues are surprised. They all eat with Bruno."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Talk to your father tonight."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Yes. And I am not quitting the job."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Bruno finishes his meal. Tonight he talks to his father."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Write why you like the store."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "One: the people. Two: the piano. Three: the churros…"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Bruno writes a long list. He smiles."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Where do you eat at work?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What family secret is funny?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What jobs are there in your family?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Who do you eat with on Mondays?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What do you eat on a very busy day?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the canteen"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the surname"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the great-grandfather"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "to sell"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "to quit the job"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "The page of the morning"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "It is two o'clock. You are in the atrium, under the dome. The morning shift ends. The afternoon shift arrives. Pilar is leaving today."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Thank you for this morning. Now I am going to read the incident book. And I say a few words for Pilar… but I cannot speak in public."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Begoña, I do not want speeches. I only want to hear today's page."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Begoña has the book in her hand. What do you say?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "You read the book, slowly."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Okay. Today's page, 7 January…"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Begoña reads. Pilar listens with her eyes closed."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Pilar reads the book."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Me? Well… it is my last day."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Pilar reads the page. Everyone claps. Don Teo plays the piano."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "I read, and you listen."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "Very good. You read."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "You read the page aloud. Pilar leaves through the main door."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What time does your work or school day end?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What do you write down on your phone?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What do you say at a farewell?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What good thing happens in your life today?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "What new thing do you start in January?"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the incident book"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the dome"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the shift"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "the farewell"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a0.mjs",
+      "text": "to read"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the shop window"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the sign"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "to fall off"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the crowd"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the floor manager"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the queue"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the first one"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the television"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "sold"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the inch"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the security guard"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "to greet"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the clue"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "to remember"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the break"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the roof terrace"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the menu"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the recipe"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the waitress"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "churros (fried dough)"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the shoe shop"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "patent leather"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the pair"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "to stretch, to widen"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the laces"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the bag"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the neighbour"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the envelope"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "to spend"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "to cross off"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the sleeve"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the size"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "to let go"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "to fit, to suit"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "wool"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the fitting room"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the zip"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "stuck"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the interview"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "to weigh"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the self-checkout"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "stuck, frozen"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "to take payment"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "to record"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "to fold"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the jumper"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the reindeer"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the gift receipt"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the voucher"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "to keep warm"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "oil paints"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the easel"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the canvas"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "to paint"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "to return"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the sofa"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the seats"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "to measure"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "half each"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "to sign"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the headphones"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the credit card"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "to owe"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the follower"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "to film"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the toy"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "to get lost"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the electric train"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the PA system"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "by heart"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the stockroom"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the shelving"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the return"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "to destroy"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the shelter"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the grand piano"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the dome"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the loudspeakers"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "barefoot"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "wood"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the staff canteen"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the surname"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the great-grandfather"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "to quit, to leave"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the chain (of shops)"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the shift"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the incident book"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the speech"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "the farewell"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/levels/a1.mjs",
+      "text": "aloud"
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "A paper zero went back into the window: «UP TO -50 %», handwritten."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "The window said «-5 %» all morning, and people in the queue laughed."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "Begoña went out to the queue and explained about the zero in person, with a megaphone."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "Don Anselmo learned that his grandson bought him the TV at midnight, and cried in the queue."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "Don Anselmo went in first, as every year since 1979, and bought nothing."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "Don Anselmo shared the coffee from his thermos with the first ten in the queue."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "Ramiro told the truth: he did not remember. Lucía laughed and told him her name."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "Lucía gave Ramiro a clue, and he recognised her at the second try."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "Ramiro and Lucía arranged a coffee on the roof at his break."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "Doña Engracia went into the kitchen of the Café Mirador and taught Joel to make churros."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "Joel put Doña Engracia’s churros on the menu: «Churros of 1958»."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "Doña Engracia had her hot chocolate at table seven, and Joel sat with her."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "Don Fermín exchanged his 1987 shoes for a size forty-two pair for his wedding."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "Don Fermín took his 1987 shoes to a shoemaker to have them stretched."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "The shoe shop gave Don Fermín the new laces as a present: «For the special occasion»."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "Irene finally found out who her mother’s fourteen bags were for."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "A store trolley took Maite’s fourteen bags to calle del Olmo."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "Maite crossed off the last list: the nine neighbours have their things."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "Marisa and Paloma left the coat on the hanger and went for a drink together."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "Paloma bought the green coat and gave it to Marisa, thirty-five years late."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "The green coat stayed in the window, with a note: «For two friends»."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "Pilar saved Jacinto’s zip with a trick from 1980."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "Jacinto came out of the fitting room in a suit of his size and with his head held high."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "Jacinto practised tomorrow’s interview in front of the fitting room mirror."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "Pilar served the twenty people in the queue by hand, with her real voice."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "Pilar taught the young staff to unlock the machine that speaks with her voice."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "Pilar folded the last shirt of her life «the Ferrer way», in front of everyone."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "Hugo exchanged the jumper for a voucher and bought his mother a scarf."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "Hugo kept the reindeer jumper and wrote a letter for his mother."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "Hugo will wait for his mother at eight, when she leaves the hospital, with breakfast ready."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "Gonzalo did not return the oil paints: he bought a bigger canvas."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "Gonzalo showed his three paintings at the desk, and the queue applauded."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "Gonzalo phoned Ana to thank her for the present he did not want to return."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "Andrés showed Nerea the keys of the flat on calle Cervantes, next to the grey sofa."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "Nerea and Andrés bought the grey sofa and paid half each."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "Nerea and Andrés did not buy the sofa: first they will live together with cushions on the floor."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "Vera filmed «What I did not buy» and did not spend a single euro."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "Vera returned the headphones and switched off the camera for an hour."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "Vera told the truth about her debt live, and thousands of people wrote to her."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "Alba found her father in front of the 1995 electric train."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "Rubén and Alba ran the electric train together, for ten minutes."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "Alba called her father over the loudspeakers: «Rubén Castaño, your daughter is waiting for you»."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "The three hundred returns left for the Casa Abierta shelter, not for the container."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "Yolanda wrote to the management again, and this time Begoña signed with her."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "The stockroom opened a «second chance» table with the returns at 1 euro."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "The «EVERYTHING AT 5 €» table went to the aisle and Don Teo opened the piano."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "The loudspeakers were switched off and the atrium listened to Don Teo in silence."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "Don Teo played barefoot, to feel the music better through the floor."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "Bruno said his real surname in the canteen, and nobody stopped eating with him."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "Bruno did not quit: tonight he talks to his father."
+    },
+    {
+      "path": "app/primer-dia-de-rebajas/story.mjs",
+      "text": "Bruno wrote a list of reasons not to sell the store."
+    }
+  ]
+}
