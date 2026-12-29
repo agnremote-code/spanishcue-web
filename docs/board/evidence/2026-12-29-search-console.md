@@ -64,10 +64,10 @@ Pattern `/material-ele/{gramatica|vocabulario|funciones|cultura|formatos}/<topic
 |---|---|---|
 | Level pages with ≥1 impression | **75** | 73 / 71 |
 | Clicks | **192** | 207 / 215 |
-| Impressions | **1,707** | — / 1,954 |
+| Impressions | **1,707** | 1,848 / 1,954 |
 | Weighted position | **8.84** | 8.75 / 8.63 |
 | Share of site clicks | 192 / 2,380 = **8%** | — / 10% |
-| Level pages with impressions but 0 clicks | 40 of 75 | — / 35 of 71 |
+| Level pages with impressions but 0 clicks | 40 of 75 | 36 of 73 / 35 of 71 |
 
 - Top: `formatos/comprension-auditiva/a1` 30 / 315 / 9.7; `/a2` 24 / 209 / 9.6; `/b1` 21 / 195 / 9.5; `/b2` 18 / 97 / 8.9; `juegos-de-conversacion/c1` 10 / 96 / 7.5.
 - All `/material-ele/vocabulario/`: 23 URLs, 43 / 589 / 9.64.
@@ -83,4 +83,4 @@ Pattern `/material-ele/{gramatica|vocabulario|funciones|cultura|formatos}/<topic
 - `/conjugacion` (hub): 0 / 887 / 22.1.
 
 ## 7. No implementation this run
-The W01 plan gives this slot a method-only read. The recent Material ELE stream (#897–#899, 12-28) changed `/material-ele` pages again, so any linking change there is a rule-3 conflict until 01-04 at the earliest (VERIFIED from `git log origin/main`). Re-check in W02, when data should be readable again.
+The W01 plan gives this slot a method-only read. The recent Material ELE stream (#897–#899, 12-28) changed `/material-ele` pages again (#894, #897–#899, all 12-28), so any linking change there is a rule-3 conflict until 01-04 at the earliest (VERIFIED from `git log origin/main`). Re-check in W02, when data should be readable again.
