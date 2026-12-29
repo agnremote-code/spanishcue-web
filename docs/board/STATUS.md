@@ -93,7 +93,7 @@ All five run on `claude-opus-5-5`, follow [ROUTINES.md](ROUTINES.md), and each i
 
 ## Current work and next action
 - **2026-12-28 (Monday 3D routine): NO new 3D world or level. W01 item 1, NB5 batch 2, is a code repair in PR #889** (branch `claude/board-mon-nb5-20261228`, base main `171d7967`). Run-start marker `docs/board/runs/2026-12-28-monday.md` pushed at 02:08Z. Subscription usage: **UNKNOWN**.
-  - **W01 item 0 (VERIFIED, pulls API):** #885 (`db833979`) and its records PR #886 (merged 12-25 03:37:52Z as `b5e1d144`) are on main. #861's release facts are already in the 12-25 entry (`d31ad972`, production 50958083259). No board PR was open and red.
+  - **W01 item 0 (VERIFIED, pulls API):** #885 (`db833979`) and its records PR #886 (merged 12-25 03:37:53Z as `b5e1d144`) are on main. #861's release facts are already in the 12-25 entry (`d31ad972`, production 50958083259). No board PR was open and red.
   - **Why no unit (VERIFIED):** every 3D backlog item is still blocked. Taller (#510) is held by R5 (Codex #209 is still open, last updated 10-16), B4 and B5. Ascensor (#282) is held by R4. A new world cannot pass §9.2 while the STT workflow is blocked. The weekly unit count is unchanged.
   - **Board:** the facilitator did Sofia's implementer role, as recorded under the W52 rule. One fresh subagent as Alejandro reviewed the code. Martin was not convened because no content changed. The executives did not message each other, so there is no transcript.
   - **Repair:** in 19 worlds, `clear()` in `app/<world>/World3D.tsx` now also sets `touchNitro.on = false`. This is the same one-line port as #836 and #875. The worlds: el-consorcio, el-mundo-en-blanco, el-tren-de-las-2340, estudio-de-tatuajes, gimnasio-la-estacion, hr-crisis, la-boda, la-casa-del-reality, la-vendimia, lluvia-de-estrellas, marketing-de-casinos, mas-alla, mundo-3d, noche-de-los-museos, nochevieja-cuenta-atras-2027, objetos-perdidos, refugio-de-montana, ultimo-crucero and vuelo-cancelado.
@@ -105,8 +105,16 @@ All five run on `claude-opus-5-5`, follow [ROUTINES.md](ROUTINES.md), and each i
       - (3) Opening a list or map now also drops Nitro, the same as the keyboard.
       - (4) The source-regex tests are brittle, as in #836 and #875.
   - **Checks (local, Linux):** full `npm test` at `3eb71eb6` (full history, `SPANISHCUE_TEST_WORKER_TIMEOUT_MS=180000`): exit 0, **2,757 pass, 0 fail, 0 todo** across 51 test runs. `git diff --check` clean. `tsc --noEmit` and lint were not run (a one-line change inside an existing function, plus tests).
-  - **Release:** the pipeline check comes before marking #889 ready. The merge, staging and production facts go in this run's records PR (`claude/board-mon-records-20261228`). If this run is cut short, the next run (Tue 12-29) must check that those facts exist.
+  - **Release of #889 (VERIFIED, runs and pulls API):**
+    - Pipeline check at 02:25:44Z: no `automation/merge-lock`, no workflow run in progress or queued, and main `171d7967`. The other non-draft PRs (#209, #257, #275, #283, #324, #556, #756) are non-board and idle; the PR was `clean`. Marked ready at 02:25:45Z, after the full suite passed and the review was resolved.
+    - Process slip, fixed before release: the reviewer's read-only `git checkout 3eb71eb6` left the facilitator's checkout detached, so the STATUS commit `a0dc62f5` first went nowhere. The branch was fast-forwarded and pushed before the PR was marked ready. Next time, give a reviewer its own worktree.
+    - CI + Auto Merge [52209402502](https://github.com/agnremote-code/spanishcue-web/actions/runs/52209402502) succeeded. Merged at 02:56:53Z as **`c1412b29`**; its tree is identical to PR head `a0dc62f5`.
+    - Staging [52213194438](https://github.com/agnremote-code/spanishcue-web/actions/runs/52213194438) succeeded.
+    - Production [52213785653](https://github.com/agnremote-code/spanishcue-web/actions/runs/52213785653) (job 161463556478) succeeded: "Deploy production Worker" finished 03:07:22Z, "Production smoke" passed 03:07:49Z, and the rollback was skipped. **main = production = `c1412b29`.**
+    - **Changed-URL smoke not done:** the proxy refuses spanishcue.com (`connect_rejected, HTTP 403`, 03:09Z). The fix changes touch input, so a page load would not show it anyway; it needs a real touch device (HYPOTHESIS). Nothing goes in PUBLISHED.md, because this is a code repair, not a lesson or level.
+    - Records: this docs-only PR #890 from `claude/board-mon-records-20261228`. A fresh agent as Alejandro checked it against the REST API: APPROVE WITH CHANGES (#886 merged at 03:37:53Z, not :52Z), applied.
   - **Next action:**
+    0. If this records PR is still a draft at the next run, run the pipeline check and mark it ready (docs only).
     1. NB5 for the last two worlds, `sabado-en-el-mercado` (eligible from 12-28 12:18Z) and `navidad-calle-de-la-estrella` (from 12-29 00:21Z): first action of Wed 12-30, after the rule-3 re-check. Review note (1) (`props.finale` in gimnasio and nochevieja) goes in that same small PR if time allows.
     2. Tue 12-29: W01 items 2 (BD-011 vote) and 6 (light SEO read).
     3. Owner list items 1–7, R5 first.
