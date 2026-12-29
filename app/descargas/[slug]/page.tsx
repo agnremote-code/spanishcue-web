@@ -8,6 +8,9 @@ import { EleBuyBand, ElePageDates, EleTopbar, eleMetadata } from "../../material
 import { Respuesta } from "../../material-ele/ListoParaClase";
 import { canonicalUrl } from "../../seo";
 import DownloadSignup from "../DownloadSignup";
+import TrialLink, { CtaLink } from "../../prueba/TrialLink";
+import { SITE_CLASS_COUNT } from "../../site-facts";
+import { TRIAL_DAYS } from "../../prueba/trial";
 import { DESCARGAS_PATH, LICENSE_URL, descargaBySlug, descargaDate, descargaLabel, descargaPath, descargas } from "../data";
 import door from "../pdf-door.module.css";
 import styles from "../../growth/growth.module.css";
@@ -65,6 +68,16 @@ export default async function DescargaPage({ params }: Props) {
             <p className={styles.sectionIntro}><strong>Qué es:</strong> {item.definition}</p>
             <ElePageDates dates={dates} />
           </section>
+          {item.upNext ? (
+            <aside className={door.upNext} aria-label={item.upNext.title}>
+              <p className={door.upNextTitle}>{item.upNext.title}</p>
+              <p className={door.lead}>{item.upNext.lead}</p>
+              <div className={door.upNextLinks}>
+                {item.upNext.links.map((link) => <CtaLink key={link.href} className={door.upNextLink} href={link.href} placement="descarga_up_next" ctaType="pdf">{link.label}</CtaLink>)}
+              </div>
+              <p className={`${door.more} trial-cta`}>¿Quieres la clase ya hecha para proyectar? <TrialLink placement="descarga_up_next_trial">Abre las {SITE_CLASS_COUNT} clases {TRIAL_DAYS} días gratis, sin tarjeta →</TrialLink></p>
+            </aside>
+          ) : null}
           <Section id="descargar" title="Recíbelo gratis" intro="Deja tu email y el PDF se descarga al instante; también te lo enviamos por email. Lo usamos para la newsletter de SpanishCue para profes de ELE (una o dos veces al mes); puedes darte de baja cuando quieras.">
             <div className={`${door.door} ${door.top}`} data-pdf-door={item.key}>
               <div className={door.copy}><DownloadSignup source={path} slug={item.slug} file={item.file} label={label} /></div>
