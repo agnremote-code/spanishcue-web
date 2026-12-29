@@ -685,3 +685,43 @@
 @keyframes fx-vel-card{from{transform:perspective(900px) rotateY(-70deg);opacity:0}to{transform:none;opacity:1}}
 @media (max-width:860px){.fx-velas{grid-template-columns:minmax(0,1fr)}.fx-vel-scene{min-height:0}}
 @media (prefers-reduced-motion:reduce){.fx-velas *{animation:none!important;transition:none!important}}
+
+/* 🎯 Diana de dardos */
+.fx-dardos{display:grid;grid-template-columns:minmax(320px,480px) 1fr;gap:clamp(16px,2.4vw,32px);align-items:stretch;width:100%;max-width:1180px;margin:0 auto}
+.fx-dart-wall{position:relative;overflow:hidden;display:grid;align-content:center;gap:20px;min-height:clamp(560px,70vh,680px);padding:28px 20px 24px;border-radius:30px;background:radial-gradient(90% 70% at 50% 38%,#c79a63 0%,#a8773f 55%,#7c5328 100%);box-shadow:inset 0 0 0 1px rgba(255,255,255,.08),inset 0 0 80px rgba(60,30,5,.45),0 34px 80px -40px rgba(40,20,5,.8)}
+.fx-dart-wall::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 20% 30%,rgba(0,0,0,.12) 0 1px,transparent 2px) 0 0/9px 11px,radial-gradient(circle at 70% 60%,rgba(255,255,255,.12) 0 1px,transparent 2px) 0 0/13px 7px;pointer-events:none}
+.fx-dart-board{position:relative;width:min(100%,380px);aspect-ratio:1;margin:0 auto;border-radius:50%;filter:drop-shadow(0 22px 26px rgba(40,18,0,.55))}
+.fx-dart-board svg{display:block;width:100%;height:100%}
+.fx-dart-rim{fill:#1d1b22;stroke:#3a3742;stroke-width:3}
+.fx-dart-wedge{cursor:pointer;transition:filter .25s}
+.fx-dart-wedge .is-outer{fill:color-mix(in srgb,var(--ink) 82%,#fff);stroke:#1d1b22;stroke-width:1.6;transition:fill .25s}
+.fx-dart-wedge:nth-child(odd) .is-outer{fill:color-mix(in srgb,var(--ink) 62%,#fff)}
+.fx-dart-wedge .is-ring{fill:#1d1b22;opacity:.85;pointer-events:none}
+.fx-dart-wedge:hover{filter:brightness(1.08)}
+.fx-dart-wedge.is-on .is-outer{fill:var(--ink)}
+.fx-dart-wedge.is-on .is-ring{fill:#fff;opacity:.9}
+.fx-dart-bull{fill:#1f8a5b;stroke:#1d1b22;stroke-width:1.6;pointer-events:none}
+.fx-dart-eye{fill:#d63b3b;pointer-events:none}
+.fx-dart-ico{font-size:17px;text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.fx-dart{position:absolute;z-index:3;width:0;height:0;pointer-events:none;animation:fx-dart-in .42s cubic-bezier(.2,.7,.3,1) both}
+.fx-dart i{position:absolute;left:-3px;top:-3px;width:96px;height:6px;border-radius:3px;transform-origin:3px 3px;transform:rotate(-38deg);background:linear-gradient(90deg,#c8ccd6 0 10%,#2b2a33 10% 62%,transparent 62%);animation:fx-dart-wobble .7s ease-out .42s both}
+.fx-dart i::after{content:"";position:absolute;right:0;top:-9px;width:34px;height:24px;clip-path:polygon(0 50%,100% 0,82% 50%,100% 100%);background:var(--cx-accent,#b4233c)}
+.fx-dart::before{content:"";position:absolute;left:-5px;top:-5px;width:10px;height:10px;border-radius:50%;background:rgba(0,0,0,.35);filter:blur(2px)}
+.fx-dart-sectors{position:relative;z-index:2;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.es .fx-dart-sector{display:flex;align-items:center;gap:8px;min-height:44px;padding:8px 12px;border:0;border-radius:14px;background:rgba(255,255,255,.94);color:#2a1f1a;cursor:pointer;font:800 clamp(13px,1.2vw,15px)/1.15 var(--es-label,inherit);text-align:left;box-shadow:inset 4px 0 0 var(--ink);transition:transform .25s,background .25s,color .25s}
+.es .fx-dart-sector:hover{transform:translateY(-2px)}
+.es .fx-dart-sector.is-on{background:var(--ink);color:#fff;box-shadow:none}
+.fx-dart-sector i{font-style:normal;font-size:17px}
+.fx-dart-side{display:grid;align-items:center}
+.fx-dart-score{position:relative;display:grid;gap:16px;padding:clamp(24px,3vw,42px);border-radius:24px;background:linear-gradient(160deg,#24423a,#1a302a);color:#f4f1e8;border:10px solid #8a5a2b;box-shadow:inset 0 0 60px rgba(0,0,0,.35),0 30px 70px -36px rgba(20,10,0,.7);animation:fx-dart-card .5s cubic-bezier(.2,.8,.3,1) both}
+.fx-dart-score h2{margin:0;font-family:var(--es-display);font-size:clamp(28px,3.2vw,46px);line-height:1.12;text-wrap:balance;color:#fffdf6;text-shadow:0 0 1px rgba(255,255,255,.4)}
+.fx-dart-score .fx-starters li{background:rgba(255,255,255,.1);color:#f4f1e8;border-color:rgba(255,255,255,.18)}
+.fx-dart-score .es-btn{background:#fffdf6;color:#1a302a}
+.fx-dart-head{display:flex;align-items:center;gap:10px;margin:0;font:800 15px/1.2 var(--es-label,inherit);color:color-mix(in srgb,var(--ink) 45%,#fff)}
+.fx-dart-head i{font-style:normal;display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:var(--ink);font-size:19px}
+.fx-dart-head em{margin-left:auto;padding:5px 12px;border-radius:999px;background:#fffdf6;color:#1a302a;font:700 13px/1 ui-monospace,Menlo,monospace;font-style:normal;white-space:nowrap}
+@keyframes fx-dart-in{from{transform:translate(220px,-180px) scale(1.6);opacity:0}to{transform:none;opacity:1}}
+@keyframes fx-dart-wobble{0%{transform:rotate(-38deg)}25%{transform:rotate(-31deg)}50%{transform:rotate(-42deg)}75%{transform:rotate(-36deg)}100%{transform:rotate(-38deg)}}
+@keyframes fx-dart-card{from{transform:translateY(18px) rotate(-1.5deg);opacity:0}to{transform:none;opacity:1}}
+@media (max-width:860px){.fx-dardos{grid-template-columns:minmax(0,1fr)}.fx-dart-wall{min-height:0}}
+@media (prefers-reduced-motion:reduce){.fx-dardos *{animation:none!important;transition:none!important}}

@@ -14,6 +14,20 @@ const courseLessons=[...readFileSync(new URL('../../app/grammar-classroom/catalo
 const additions = [
   ...courseLessons,
   {
+    // 2026-12-29: Dar en el blanco (ID 619, A0–C2), daily new classic on the escenas engine (formato diana de dardos), 42 different life topics, question banks like IDs 246–255.
+    id:619,path:'/dar-en-el-blanco',files:/^(?:app\/dar-en-el-blanco\/|public\/conversation-classics\/dar-en-el-blanco\.webp$|scripts\/covers\/art\/dar-en-el-blanco\.webp$|public\/conversation-previews\/619\.mp4$|docs\/audits\/dar-en-el-blanco-english-additions-20261229\.json$)/,
+    edits:{
+      'app/lesson-catalog.ts':[text=>{
+        const lines=text.split('\n');
+        const at=lines.flatMap((line,i)=>line.startsWith('  {id:619,')&&line.includes('path:"/dar-en-el-blanco"')?[i]:[]);
+        assert.equal(at.length,1,'one dar-en-el-blanco catalog entry');lines.splice(at[0],1);return lines.join('\n');
+      },[',600,601,602,603,604,605,606,607,608,609,610,611,612,613,614,615,616,617,618,619],',',600,601,602,603,604,605,606,607,608,609,610,611,612,613,614,615,616,617,618],']],
+      'scripts/check-english-copy.mjs':[["\n  'docs/audits/dar-en-el-blanco-english-additions-20261229.json',",'']],
+      'tests/level-cleanup.test.mjs':[['assert.equal(lessons.length, 406);','assert.equal(lessons.length, 405);'],['615,616,617,618,619].includes(lesson.id)','615,616,617,618].includes(lesson.id)'],["l.levels?.includes('A0')).length,75);","l.levels?.includes('A0')).length,74);"],['assert.equal(a1Lessons.length, 155);','assert.equal(a1Lessons.length, 154);'],["relative.startsWith('app/dar-en-el-blanco/')||",'']],
+      'tests/rendered-html.test.mjs':[['assert.match(html,/399(?:<!-- -->|\\s)+clases totales/);','assert.match(html,/398(?:<!-- -->|\\s)+clases totales/);']],
+    },
+  },
+  {
     // 2026-12-28: Primer día de rebajas (ID 618, A0–C2), a PRO 3D morning in a 1924 department store on the first day of the January sales, where the student helps at the customer-service desk, wired like Sábado en el mercado.
     id:618,path:'/primer-dia-de-rebajas',files:/^(?:app\/primer-dia-de-rebajas\/|app\/escucha-3d\/content\/rebajas\/|public\/primer-dia-de-rebajas\/|public\/audio\/escucha-3d\/rebajas-|tests\/primer-dia-de-rebajas\.test\.mjs$|scripts\/check-primer-dia-de-rebajas\.mjs$|scripts\/covers\/art\/primer-dia-de-rebajas\.webp$|public\/conversation-previews\/618\.mp4$|docs\/audits\/primer-dia-de-rebajas-english-additions-20261228\.json$)/,
     edits:{
@@ -1380,7 +1394,7 @@ export function withoutApprovedAdditions(path, bytes) {
     bytes = Buffer.from(text);
   }
   // Undo the latest additive lessons in reverse order before the grammar snapshot.
-  for (const addition of additions.filter(item=>item.id===618||item.id===617||item.id===616||item.id===615||item.id===614||item.id===613||item.id===612||item.id===611||item.id===610||item.id===609||item.id===608||item.id===607||item.id===606||item.id===286||item.id===287||item.id===288||item.id===289||item.id===290||item.id===291||item.id===292||item.id===293||item.id===294||item.id===295||item.id===296||item.id===297||item.id===298||item.id===301||item.id===302||item.id===603||item.id===604||item.id===605||item.id===600||(item.id>=265&&item.id<=284)||item.id===300||item.id===264||item.id===263||item.id===262||item.id===260||item.id===261||item.id===258||item.id===259||item.id===256||item.id===257||(item.id>=246&&item.id<=255)||item.id===245||item.id===244||item.id===243||item.id===242||item.id===241||item.id===240||item.id===239||item.id===238||item.id===237||item.id===236)) {
+  for (const addition of additions.filter(item=>item.id===619||item.id===618||item.id===617||item.id===616||item.id===615||item.id===614||item.id===613||item.id===612||item.id===611||item.id===610||item.id===609||item.id===608||item.id===607||item.id===606||item.id===286||item.id===287||item.id===288||item.id===289||item.id===290||item.id===291||item.id===292||item.id===293||item.id===294||item.id===295||item.id===296||item.id===297||item.id===298||item.id===301||item.id===302||item.id===603||item.id===604||item.id===605||item.id===600||(item.id>=265&&item.id<=284)||item.id===300||item.id===264||item.id===263||item.id===262||item.id===260||item.id===261||item.id===258||item.id===259||item.id===256||item.id===257||(item.id>=246&&item.id<=255)||item.id===245||item.id===244||item.id===243||item.id===242||item.id===241||item.id===240||item.id===239||item.id===238||item.id===237||item.id===236)) {
     const latestSteps=addition.edits[path]||[];
     if(!latestSteps.length)continue;
     let latest=bytes.toString('utf8');
