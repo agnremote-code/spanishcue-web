@@ -13,7 +13,7 @@ const bundle = async (contents) => {
   const r = await build({ stdin: { contents, resolveDir: process.cwd(), loader: 'ts' }, bundle: true, write: false, format: 'esm', platform: 'node', loader: { '.css': 'empty' }, external: ['cloudflare:workers'] });
   return import('data:text/javascript;base64,' + Buffer.from(r.outputFiles[0].text).toString('base64'));
 };
-const m = await bundle(`export * as panel from './app/deberes/guest-panel.ts'; export {startHomework} from './app/deberes/start-homework.ts'; export {panelEmail} from './app/deberes/panel-mail.ts'; export {homeworkMessage} from './app/deberes/message.ts';
+const m = await bundle(`export * as panel from './app/deberes/guest-panel.ts'; export {createPass as startHomework} from './app/autoestudio/share/server.ts'; export {panelEmail} from './app/deberes/panel-mail.ts'; export {homeworkMessage} from './app/deberes/message.ts';
  export * as share from './app/autoestudio/share/server.ts'; export * as trial from './app/prueba/trial.ts'; export {adoptGuestLearners} from './db/guest-learners.ts'; export {studentWorldPass} from './app/jugar/student-pass.ts';
  export {authenticatedRequestHeaders} from './app/firebase-session.ts'; export {learnerErrors} from './app/autoestudio/errors/server.ts'; export {pickStudent,studentLine,studentName} from './app/deberes/student-status.ts'; export {isSearchPrivatePath,isEdgeCacheablePath} from './app/seo.ts';`);
 
@@ -38,7 +38,7 @@ const subscriber = (letter, seconds = now(), status = 'active') => {
 const trialCookie = async (id, end) => `${m.trial.TRIAL_COOKIE}=${await m.trial.trialToken(SECRET, id, end)}`;
 const mails = [];
 const fetcher = async (url, init) => { mails.push({ url, body: JSON.parse(init.body) }); return new Response('{}', { status: 200 }); };
-const request = (body, headers = {}) => new Request(`${ORIGIN}/api/autoestudio/empezar`, { method: body ? 'POST' : 'GET', headers: { origin: ORIGIN, 'content-type': 'application/json', ...headers }, ...(body ? { body: JSON.stringify(body) } : {}) });
+const request = (body, headers = {}) => new Request(`${ORIGIN}/api/autoestudio/passes`, { method: body ? 'POST' : 'GET', headers: { origin: ORIGIN, 'content-type': 'application/json', ...headers }, ...(body ? { body: JSON.stringify(body) } : {}) });
 const call = async (fn) => { try { return await fn(); } catch (e) { return m.share.shareError(e); } };
 const start = (body, headers) => call(() => m.startHomework(request(body, headers), env, fetcher));
 /** What the Worker does: verified cookies become headers, the browser's own are erased. */

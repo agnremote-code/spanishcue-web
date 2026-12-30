@@ -140,7 +140,7 @@ test('the link of the mails opens the class in one click on any device, and a ba
 test('homework without an account: the email gives a student a link, its panel opens only for that browser and by its mail', { skip: !enabled }, async () => {
   const signup = await fetch(`${origin}/api/newsletter`, { method: 'POST', headers: { origin, 'content-type': 'application/json' }, body: JSON.stringify({ email: 'deberes-sin-cuenta@example.test', consent: true, source: '/mis-alumnos' }) });
   const trial = signup.headers.getSetCookie().find((cookie) => cookie.startsWith('__Host-sc-prueba=')).split(';')[0];
-  const begin = (cookie, body = { level: 'a2', alias: 'Ana' }) => fetch(`${origin}/api/autoestudio/empezar`, { method: 'POST', headers: { origin, 'content-type': 'application/json', ...(cookie ? { cookie } : {}) }, body: JSON.stringify(body) });
+  const begin = (cookie, body = { level: 'a2', alias: 'Ana' }) => fetch(`${origin}/api/autoestudio/passes`, { method: 'POST', headers: { origin, 'content-type': 'application/json', ...(cookie ? { cookie } : {}) }, body: JSON.stringify(body) });
   assert.equal((await begin('')).status, 401);
   const made = await begin(trial);
   assert.equal(made.status, 201);

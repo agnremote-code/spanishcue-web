@@ -1,6 +1,8 @@
-import { getUserSessionFromHeaders } from '../../access-policy';
-import { PANEL_HINT_SET, guestTeacherFromHeaders } from '../../deberes/guest-panel';
-import { trialExpiresFromHeaders } from '../../prueba/trial';
+import { getUserSessionFromHeaders, signedInFromHeaders } from '../../access-policy';
+import { PANEL_HINT_SET, guestOwnerRange, guestTeacherFromHeaders, newGuestOwner, panelSetCookies } from '../../deberes/guest-panel';
+import { sendPanelMail } from '../../deberes/panel-mail';
+import type { Fetcher, NewsletterEnvironment } from '../../newsletter/server';
+import { trialExpiresFromHeaders, trialFromCookie, trialToken } from '../../prueba/trial';
 import { TRIAL_EMAIL_HOMEWORK_STUDENTS } from '../../site-facts';
 import { SECTION_ORDER, type SectionKey } from '../curriculum/types';
 import { levelProgress, levelWeekIds, requiredSectionsDone, type ModuleProgress, type ProgressState } from '../progress/model';
@@ -207,9 +209,44 @@ function summarize(level:string,rows:{module_id:string;sections:string;last_sect
   return {started:p.started,completed:p.completed,inProgress:p.started-p.completed,percent:p.percent,sectionsCompleted:p.sectionsCompleted,sectionsTotal:p.sectionsTotal,coursePercent:p.coursePercent,
     lastModule:latest?.module_id??null,lastSection:latest?.last_section??null,lastModuleSections:latest?requiredSectionsDone(state.modules[latest.module_id]):0,lastActivity:latest?.updated_at??null};
 }
-export async function createPass(request: Request,env: ShareEnvironment) {
-  sameOrigin(request);const access=teacherAccess(request);configured(env);await rateLimit(env,`mint:${access.ownerId}`,20);
+/**
+ * POST /api/autoestudio/passes {level, learnerId?, alias?}. A session or this browser's panel mints one more link; with
+ * neither, the signed cookie of a running trial (an email) opens this browser's panel with its first student.
+ */
+export async function createPass(request: Request,env: ShareEnvironment & Pick<NewsletterEnvironment,'RESEND_API_KEY'>,fetcher: Fetcher=(input,init)=>fetch(input,init)) {
+  sameOrigin(request);
+  if(!signedInFromHeaders(request.headers) && !guestTeacherFromHeaders(request.headers))return openGuestPanel(request,env,fetcher);
+  const access=teacherAccess(request);configured(env);await rateLimit(env,`mint:${access.ownerId}`,20);
   return response(await mintPass(new URL(request.url).origin,env,access,await readJson(request)),201);
+}
+/** Panels one email may open (one per browser or device; the mail opens the same one elsewhere). */
+export const PANELS_PER_EMAIL = 3;
+/**
+ * The first homework of a teacher who only left an email. No Firebase UID here: the owner id is born random and lives in
+ * this browser's signed cookie and in the mail to that address (../../deberes/guest-panel.ts). An email typed in a form,
+ * by itself, opens nobody's students: without the cookie of a running trial this is 401.
+ */
+async function openGuestPanel(request: Request,env: ShareEnvironment & Pick<NewsletterEnvironment,'RESEND_API_KEY'>,fetcher: Fetcher) {
+  configured(env);
+  const origin=new URL(request.url).origin, now=Math.floor(Date.now()/1000);
+  const trial=await trialFromCookie(request.headers.get('cookie'),env.AUTOESTUDIO_SHARE_SECRET);
+  if(!trial || trial.end<=now)fail(401,'sign_in_required');
+  await rateLimit(env,`panel:${trial.subscriberId}`,10);
+  const subscriber=await env.DB.prepare('SELECT email,status,unsubscribe_token AS leave FROM newsletter_subscribers WHERE id=?').bind(trial.subscriberId).first<{email:string;status:string;leave:string}>();
+  if(!subscriber)fail(401,'sign_in_required');
+  const [from,to]=guestOwnerRange(trial.subscriberId);
+  const panels=await env.DB.prepare('SELECT COUNT(DISTINCT owner_id) AS n FROM autoestudio_learners WHERE owner_id >= ? AND owner_id < ?').bind(from,to).first<{n:number}>();
+  if((panels?.n??0)>=PANELS_PER_EMAIL)fail(403,'panel_limit');
+  const access: TeacherAccess={ownerId:newGuestOwner(trial.subscriberId),full:true,guest:true};
+  const created=await mintPass(origin,env,access,await readJson(request));
+  const answer=response(created,201);
+  for(const cookie of await panelSetCookies(env.AUTOESTUDIO_SHARE_SECRET,access.ownerId,now))answer.headers.append('set-cookie',cookie);
+  // Best effort: the panel already works in this browser.
+  if(subscriber.status==='active'){
+    const token=await trialToken(env.AUTOESTUDIO_SHARE_SECRET,trial.subscriberId,trial.end);
+    await sendPanelMail(env,fetcher,origin,{email:subscriber.email,unsubscribeToken:subscriber.leave,ownerId:access.ownerId,trial:token,alias:created.pass.alias,level:created.pass.level,link:created.link},now).catch(()=>console.warn('homework_panel_mail',{sent:false}));
+  }
+  return answer;
 }
 /** One link for one learner of `access.ownerId`. The caller has already verified who that is. */
 export async function mintPass(origin: string,env: ShareEnvironment,{ownerId:owner,full,guest}: TeacherAccess,data: Record<string,unknown>) {

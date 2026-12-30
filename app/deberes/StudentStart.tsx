@@ -9,7 +9,7 @@ import { forgetStudentStatus } from "./student-status";
 /**
  * «¿A quién le das clase esta semana?»: a name, a level and the link is ready to send. Shown the moment an email opens
  * the trial (app/prueba/TrialOpened.tsx) and on /mis-alumnos. No password: the server ties the student to this
- * browser's panel (app/deberes/start-homework.ts). Optional everywhere: the classes are open either way.
+ * browser's panel (POST /api/autoestudio/passes). Optional everywhere: the classes are open either way.
  */
 export default function StudentStart({ locale = "es", placement, onCreated }: { locale?: "es" | "en"; placement: string; onCreated?: () => void }) {
   const es = locale === "es";
@@ -26,9 +26,9 @@ export default function StudentStart({ locale = "es", placement, onCreated }: { 
     const alias = String(new FormData(event.currentTarget).get("alias") ?? "").trim();
     setBusy(true); setError("");
     try {
-      const response = await fetch("/api/autoestudio/empezar", { method: "POST", credentials: "same-origin", headers: { "content-type": "application/json" }, body: JSON.stringify({ level, ...(alias ? { alias } : {}) }) });
+      const response = await fetch("/api/autoestudio/passes", { method: "POST", credentials: "same-origin", headers: { "content-type": "application/json" }, body: JSON.stringify({ level, ...(alias ? { alias } : {}) }) });
       const data = (await response.json().catch(() => ({}))) as { link?: string; error?: string; pass?: { alias: string | null } };
-      if (!response.ok || !data.link) { setError(es ? shareMessage(data.error) : data.error === "invalid_alias" ? "Use 2 to 24 letters: a first name or a nickname." : data.error === "guest_learner_limit" || data.error === "free_learner_limit" ? "You have reached the limit of students. Create your free account to keep them." : "We could not create the homework. Please try again."); return; }
+      if (!response.ok || !data.link) { setError(es ? shareMessage(data.error === "sign_in_required" ? "trial_required" : data.error) : data.error === "invalid_alias" ? "Use 2 to 24 letters: a first name or a nickname." : data.error === "guest_learner_limit" || data.error === "free_learner_limit" ? "You have reached the limit of students. Create your free account to keep them." : "We could not create the homework. Please try again."); return; }
       track("homework_created", PANEL_PATH);
       setMade({ alias: data.pass?.alias ?? null, message: homeworkMessage(data.pass?.alias, data.link) });
       forgetStudentStatus();
