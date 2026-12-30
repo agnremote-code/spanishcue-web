@@ -141,11 +141,13 @@ test('homework without an account: the email gives a student a link, its panel o
   const signup = await fetch(`${origin}/api/newsletter`, { method: 'POST', headers: { origin, 'content-type': 'application/json' }, body: JSON.stringify({ email: 'deberes-sin-cuenta@example.test', consent: true, source: '/mis-alumnos' }) });
   const trial = signup.headers.getSetCookie().find((cookie) => cookie.startsWith('__Host-sc-prueba=')).split(';')[0];
   const begin = (cookie, body = { level: 'a2', alias: 'Ana' }) => fetch(`${origin}/api/autoestudio/passes`, { method: 'POST', headers: { origin, 'content-type': 'application/json', ...(cookie ? { cookie } : {}) }, body: JSON.stringify(body) });
-  assert.equal((await begin('')).status, 401);
   const made = await begin(trial);
   assert.equal(made.status, 201);
   const { link } = await made.json();
   const panel = made.headers.getSetCookie().find((cookie) => cookie.startsWith('__Host-sc-panel=')).split(';')[0];
+  // Refused before its body is read. `wrangler dev`'s local proxy then answers 503 («Your worker restarted mid-request»)
+  // to the next POST on that connection, so this is the last POST here; a GET is retried by the proxy itself.
+  assert.equal((await begin('')).status, 401);
 
   // The student: straight to the level, with a PRO week open.
   const opened = await get(new URL(link).pathname);
