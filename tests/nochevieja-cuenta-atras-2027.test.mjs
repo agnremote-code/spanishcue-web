@@ -289,6 +289,7 @@ test('nochevieja-cuenta-atras-2027: a held Nitro button stops when a scene opens
   // button's pointerup is lost; clear() must drop the Nitro flag itself.
   const src = readFileSync('app/nochevieja-cuenta-atras-2027/World3D.tsx', 'utf8');
   assert.match(src, /function clear\(\) \{[^}]*touchNitro\.on = false;[^}]*\}/, 'a held Nitro button must not keep sprinting after a scene or pause');
-  assert.match(src, /if \(props\.paused \|\| props\.sceneId\) api\.current\?\.clear\(\)/);
+  // The finale also unmounts the touch controls, and closing it returns to free play.
+  assert.match(src, /if \(props\.paused \|\| props\.sceneId \|\| props\.finale\) api\.current\?\.clear\(\); \}, \[props\.paused, props\.sceneId, props\.finale\]\)/);
   assert.match(src, /const onBlur = \(\) => clear\(\);/);
 });
