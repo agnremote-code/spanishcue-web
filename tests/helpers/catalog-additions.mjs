@@ -22,6 +22,7 @@ const additions = [
         const at=lines.flatMap((line,i)=>line.startsWith('  {id:620,')&&line.includes('path:"/como-pez-en-el-agua"')?[i]:[]);
         assert.equal(at.length,1,'one como-pez-en-el-agua catalog entry');lines.splice(at[0],1);return lines.join('\n');
       },[',615,616,617,618,619,620],',',615,616,617,618,619],']],
+      'app/conversation-preview-videos.ts':[[',616,617,618,619,620]);',',616,617,618,619]);']],
       'scripts/check-english-copy.mjs':[["\n  'docs/audits/como-pez-en-el-agua-english-additions-20261230.json',",'']],
       'tests/level-cleanup.test.mjs':[['assert.equal(lessons.length, 407);','assert.equal(lessons.length, 406);'],['615,616,617,618,619,620].includes(lesson.id)','615,616,617,618,619].includes(lesson.id)'],["l.levels?.includes('A0')).length,76);","l.levels?.includes('A0')).length,75);"],['assert.equal(a1Lessons.length, 156);','assert.equal(a1Lessons.length, 155);'],["relative.startsWith('app/como-pez-en-el-agua/')||",'']],
       'tests/rendered-html.test.mjs':[['assert.match(html,/400(?:<!-- -->|\\s)+clases totales/);','assert.match(html,/399(?:<!-- -->|\\s)+clases totales/);']],
@@ -36,6 +37,7 @@ const additions = [
         const at=lines.flatMap((line,i)=>line.startsWith('  {id:619,')&&line.includes('path:"/dar-en-el-blanco"')?[i]:[]);
         assert.equal(at.length,1,'one dar-en-el-blanco catalog entry');lines.splice(at[0],1);return lines.join('\n');
       },[',600,601,602,603,604,605,606,607,608,609,610,611,612,613,614,615,616,617,618,619],',',600,601,602,603,604,605,606,607,608,609,610,611,612,613,614,615,616,617,618],']],
+      'app/conversation-preview-videos.ts':[[',616,617,618,619]);',',616,617,618]);']],
       'scripts/check-english-copy.mjs':[["\n  'docs/audits/dar-en-el-blanco-english-additions-20261229.json',",'']],
       'tests/level-cleanup.test.mjs':[['assert.equal(lessons.length, 406);','assert.equal(lessons.length, 405);'],['615,616,617,618,619].includes(lesson.id)','615,616,617,618].includes(lesson.id)'],["l.levels?.includes('A0')).length,75);","l.levels?.includes('A0')).length,74);"],['assert.equal(a1Lessons.length, 155);','assert.equal(a1Lessons.length, 154);'],["relative.startsWith('app/dar-en-el-blanco/')||",'']],
       'tests/rendered-html.test.mjs':[['assert.match(html,/399(?:<!-- -->|\\s)+clases totales/);','assert.match(html,/398(?:<!-- -->|\\s)+clases totales/);']],
