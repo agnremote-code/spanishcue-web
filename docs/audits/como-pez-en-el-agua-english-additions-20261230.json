@@ -1,0 +1,1558 @@
+{
+  "version": 1,
+  "authorization": "Owner approval (Ale), in his own messages: «te dejo OK ya de antemano apra textos en ingles» (cmsg_01Gr5R4j3t2Yet65UcmhcVhA9ysGcmGLWfTqy4snHtLJiH, 2026-12-03) and «basta con el OK del ingles APROBA SIEMPRE NO RPEUGNTES» (cmsg_01Gr5R4j3t2Yet65UcmhcVhALBTk5STdszKv3aM46dToPJ, 2026-12-04), recorded as the standing SpanishCue project rule of 2026-12-04 («todo texto en inglés … está APROBADO SIEMPRE … si el repo exige manifiesto de aprobación, registrar esta regla como la aprobación»). English under every Spanish line of A0–C2 (intro, topic titles, questions, sentence starters; shown with the EN switch) of the daily classic class Como pez en el agua (620), plus the English labels of its new game format «La pecera» (aquarium with six topic fish and a catch card).",
+  "additions": [
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Catch a fish"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Fish no. ${caught}"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Catch another on this topic"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "Like a fish in water is only the starting point: feeling good, lemons, doing the laundry, stairs, the sofa and eggs. Catch a fish and talk about your life."
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "Feeling good"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "Who do you feel very calm with?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "Which room in your home are you most comfortable in?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "What old jumper do you put on to feel cosy?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "At what time of day are you in the best mood?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "What song do you put on to relax after work?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "I feel at ease with…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "I feel comfortable in…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "What puts me in a good mood is…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "Lemons"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "Do you squeeze lemon on fish or on salad?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "What face do you make with a very sour lemon?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "Are there lemons in your fridge right now?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "Do you make homemade lemonade when it's hot?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "Did your grandparents have a lemon tree in the yard?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "With lemon I have…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "In my fridge there is…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "In summer I drink…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "Doing the laundry"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "Which day of the week do you do the washing?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "Do you hang the washing in the sun or indoors?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "Who does the ironing at your place?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "Which of your clothes came out of the washing machine pink?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "Do you fold the clothes straight away or leave them on a chair?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "I do the washing on…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "At my place the ironing is done by…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "I leave the clothes…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "Stairs"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "How many steps are there up to your door?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "What floor do you live on and how many flights do you walk up?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "Do you sit on the stairs to chat?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "Which staircase in your city is very long?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "Do you get tired walking up three floors?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "Up to my door there are…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "I usually go up by…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "In my city there is a staircase…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "The sofa"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "Who do you sit with on the sofa on Sunday afternoons?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "Which side of the sofa is yours?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "Who takes up the most space on your sofa?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "What do you find under the sofa cushions?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "Do you fall asleep on the sofa watching a film?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "On my sofa there's room for…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "My side of the sofa is…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "Under the cushions there is…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "Eggs"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "Fried, boiled or scrambled eggs?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "How many eggs do you eat a week?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "Which dish from your country has lots of eggs?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "Eggs for breakfast or for dinner?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "Who makes the best fried eggs in your family?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "I prefer my eggs…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "The best eggs are made by…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a0.mjs",
+      "text": "In my country, a dish with eggs is…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "Six everyday topics: your favourite corner, the way to work, ice cream, singing, the supermarket and Mondays. Catch a fish and tell how you live."
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "Your favourite corner"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "In which corner of your neighbourhood do you feel at home?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "Which café knows your name and your order?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "Which place from your childhood still gives you peace?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "Where do you read or think without anyone bothering you?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "What object makes your room really yours?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "I feel at home in…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "They know me there because…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "My room is mine because of…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "The way to work"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "Do you go to work on foot, by bike or by public transport?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "What do you listen to on the way in the morning?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "What familiar face do you see every day on the journey?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "Do you prefer a longer but prettier route?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "What story from the bus or train still makes you laugh?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "It takes me about…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "On the way I listen to…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "Every day I see…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "Ice cream"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "Which two scoops of ice cream do you combine in one cone?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "Who do you share an ice cream with at the beach or in the park?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "Which ice cream shop in your city has a queue in summer?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "Cone or cup for your ice cream?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "Which ice cream from your childhood isn't sold anymore?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "My usual flavour is…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "In my city there's an ice cream shop…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "Once I tried…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "Singing"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "What song do you sing when nobody can hear you?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "Who sings really well in your family?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "Have you ever sung at karaoke with friends?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "What school anthem or song do you still remember?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "Do you sing in the car with the music loud?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "When nobody can hear me I sing…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "In my family the good singer is…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "In my country we sing…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "The supermarket"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "Which day do you go to the supermarket for the big shop?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "Do you take a list or shop from memory?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "What product do you always put in the trolley without thinking?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "Do you go to the supermarket hungry or after eating?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "Which supermarket aisle do you spend most time in?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "I do the shopping on…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "I always buy…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "Last time I bought…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "Mondays"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "What kind of face do you arrive at the office or class with on Mondays?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "What little treat do you give yourself to survive Monday?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "What do you almost always have for dinner on Mondays?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "What series or show do you look forward to on Monday nights?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "Which friend sends you memes on Monday mornings?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "On Mondays I get up…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "To start the week well…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a1.mjs",
+      "text": "The best thing about my Monday is…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "Six life topics: feeling out of place, sleeping away from home, packing a suitcase, ordering food delivery, video games and phone calls."
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "Out of place"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "At what party did you feel like a fish out of water?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "What do you do with your hands when you don't know anyone at a gathering?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "What clothes did you once wear that had nothing to do with the place?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "With what group of people do you never know what to talk about?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "What kind gesture from a stranger made you feel welcome?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "Once I was out of place at…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "At a gathering with no one I know, I…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "The one who helped me feel part of it was…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "Sleeping away from home"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "How do you sleep the first night in a bed that isn't yours?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "At which friend's house did you sleep over as a child?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "What do you always take to sleep well in a hotel?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "What was the strangest place where you spent a night?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "What do you miss about home when you sleep away for several days?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "The first night away I…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "As a child I stayed over at…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "The strangest thing was sleeping in…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "The suitcase"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "Do you pack a week before or the night before?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "What did you put in your suitcase and never use on the trip?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "What did you forget on a trip and have to buy there?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "Who in your family always takes too much luggage?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "What souvenir do you always bring back in your suitcase?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "I pack…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "Once I forgot…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "I always bring back…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "Food delivery"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "Which local restaurant brings you dinner when you're tired?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "What dish do you order when you don't feel like cooking at all?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "How long do you wait before calling if the order doesn't arrive?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "What order once arrived completely wrong?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "How much do you tip the delivery person on a rainy day?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "I order food on…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "When I don't want to cook I order…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "Once I got…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "Video games"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "What video game once cost you hours of sleep?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "Who did you play on the console with at weekends?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "What phone game do you open when you're waiting in a queue?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "Which video game character seems like a good friend to you?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "What does your family think about video games?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "As a teenager I played…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "In a queue I open…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "In my family they think that…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "Phone calls"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "Who do you phone instead of texting?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "How long did the longest call of your life last?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "What do you do when the phone rings with an unknown number?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "What important call did you wait for nervously?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "What were calls to your family like when you lived far away?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "I prefer to call…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "With an unknown number I…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/a2.mjs",
+      "text": "I nervously waited for the call from…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "Six topics to tell and give opinions on: fitting into a new group, shyness, advice nobody asked for, family holidays, eating alone and the habits we copy from others."
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "Fitting into a new group"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "How long did it take you to feel at home in your last job or group?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "What do you do in the first days so new people get to know you?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "Which group in-joke took you weeks to understand?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "Which person opened the door for you into a group where you knew nobody?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "What part of yourself do you hide a little at first to fit in?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "It took me quite a while to fit in because…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "In the first days I usually…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "At first I hide…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "Shyness"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "In what situations does your shyest side come out even though you usually talk a lot?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "What opportunity did you let slip because you were too embarrassed to take the first step?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "How shy was someone in your life as a child who is very outgoing today?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "What trick do you use to talk to someone who intimidates you?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "Why do you think we sometimes mistake shyness for unfriendliness?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "I become shy when…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "I let … slip out of embarrassment"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "My trick is…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "Advice nobody asked for"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "What unrequested advice do you hear every time you see a certain relative?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "What advice that you didn't ask for ended up being very useful to you?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "How do you respond politely when someone comments on your life without you asking?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "On what topic do you give advice even when nobody asks for it?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "What is the difference between helping with advice and meddling in someone else's life?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "They always tell me that…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "In the end it helped me because…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "I give advice on…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "Family holidays"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "Which family trip from your childhood is still told about at meals?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "Who organised the holidays in your house and how did they do it?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "What typical argument happened in the car on the way to the beach or the village?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "How do family holidays change when the children are already adults?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "Which summer tradition in your family would you like to keep forever?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "In my family people still tell about…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "In the car we always…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "I would like to keep…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "Eating alone"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "How do you feel when you eat alone in a restaurant full of people?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "What do you do while eating alone: phone, book or people-watching?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "What are the advantages of eating without company now and then?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "In which countries or cities is eating alone more accepted?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "What dish do you make just for yourself when nobody is watching?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "When I eat alone…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "The good thing about eating alone is…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "Just for myself I make…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "The habits we copy"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "What word or expression did you pick up from a friend without noticing?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "Which gesture of your father or mother do you now repeat yourself?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "What custom from another country did you adopt after a trip?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "What habit did your partner or flatmate pass on to you?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "Why do you think we end up resembling the people we live with?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "Without realising I copied…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "Now I repeat the gesture of…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b1.mjs",
+      "text": "After a trip I started to…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "Six topics to debate with nuance: impostor syndrome, friendships of convenience, the open-plan office, being another person in another language, comparing yourself with others and too much choice."
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "Impostor syndrome"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "At what moment in your life, even while doing well, did you feel you could be found out at any moment?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "Why do you think so many competent people find it so hard to believe in their own achievements?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "What would you tell yourself today on the first day of that job that felt too big for you?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "To what extent does a little insecurity make us work better?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "What signs told you that you were finally at home in a new field?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "I felt I would be found out when…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "I would tell myself that…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "I knew I was finally comfortable because…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "Friendships of convenience"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "How did you once realise that someone only came to you when they needed something?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "What friendship that started out of convenience ended up being sincere?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "Where do you draw the line between networking and using people?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "What do you expect to receive from a friend, even though you never say it out loud?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "Why do we find it so hard to walk away from a relationship that only drains our energy?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "I realised because…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "For me the line is…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "From a friend I expect…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "The open-plan office"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "How does working surrounded by other people's conversations affect your concentration?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "What noise or habit of a colleague drove you up the wall in a shared space?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "What do companies gain and lose by getting rid of private offices?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "What would your ideal workplace be like if you could design it from scratch?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "What unwritten rules should exist in a space where forty people work together?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "I concentrate better when…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "It drove me crazy that…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "My ideal place would have…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "Being another person in another language"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "Which trait of your personality changes when you speak a language that isn't yours?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "Which emotion do you find easier to express in a foreign language than in your own?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "How do people who only know you in your second language see you?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "What do we lose of ourselves when we can't find the exact word?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "When did you first feel that a new language was a little bit yours?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "In another language I'm more…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "I find it easier to say…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "The language started to be mine when…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "Comparing yourself"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "Who did you secretly compare yourself with when you were younger, and why that person?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "Which comparison motivated you to improve instead of bringing you down?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "How have social networks changed our habit of measuring ourselves against others?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "In what area have you finally stopped comparing yourself, and what helped?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "What would happen in a family if parents stopped comparing siblings?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "I compared myself with … because…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "It motivated me to see that…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "I stopped comparing myself when…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "Too much choice"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "How much time do you waste choosing what to watch before actually watching something?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "What small decision exhausts you because there are too many alternatives?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "Why are we sometimes happier when we're given less to choose from?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "What part of your routine have you simplified so you don't have to decide every day?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "How does too much choice affect the way people look for a partner today?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "I waste time choosing…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "It wears me out to decide…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/b2.mjs",
+      "text": "I simplified … so as not to decide"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "Six topics to argue in depth: belonging, the bubbles we live in, peer pressure, uprootedness, introversion in a noisy world and gentrification."
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "Belonging"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "Which community do you feel you truly belong to, beyond the country where you were born?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "What would you be willing to sacrifice of your personality just to feel part of a group?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "Why can the desire to belong be both a refuge and a trap?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "Which place or group made you feel at home just when you needed it most?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "To what extent is it possible to belong to several worlds at once without feeling divided?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "I feel I belong to…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "Belonging can be a trap when…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "What saved me was feeling part of…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "Bubbles"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "When was the last time you had a serious conversation with someone who thinks radically differently from you?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "What part of your worldview is due to the neighbourhood, profession or generation you live in?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "What responsibility do digital platforms have for everyone living shut inside their own bubble?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "What discomfort is worth leaving your circle to hear other realities?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "What recent news or experience burst one of your certainties?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "The last time I talked with someone very different…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "My worldview depends on…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "One of my certainties broke when…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "Peer pressure"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "In what adult situation did you give in to group pressure even though you knew it wasn't right?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "Why do we think peer pressure is a teenage thing when it also rules in companies and families?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "What does it take to be the first person to say «no» in a meeting where everyone is nodding?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "What positive social pressure helped you change something in your life for the better?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "To what extent are our opinions our own and not an echo of our surroundings?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "I gave in to pressure when…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "To say no you need…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "A positive pressure was…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "Uprootedness"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "What does a person take with them when they leave the place where they grew up, and what do they leave behind forever?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "How does your relationship with your hometown change when you only go back to visit?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "What ritual or custom do people living far away keep so as not to lose their roots completely?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "Can uprootedness turn into a form of freedom over the years?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "What responsibility do host societies have so that nobody feels like a foreigner forever?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "When you leave you take…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "When I go back to visit…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "Uprootedness frees you when…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "Introversion"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "Why do so many schools and companies reward whoever speaks loudest instead of whoever thinks best?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "What misunderstandings do introverts suffer in a culture that values constant sociability?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "How do you recharge after a week full of people and commitments?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "What do quiet people bring to a team that extroverts tend not to see?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "In what context do you find yourself more introverted or more extroverted than you thought?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "The loud ones are rewarded because…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "I recharge…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "Quiet people bring…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "Gentrification"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "What has changed in your neighbourhood in the last ten years, and who has come out ahead from those changes?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "At what point does renewing a neighbourhood stop being improvement and become expulsion?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "What responsibility does someone moving to a trendy neighbourhood have towards the long-time residents?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "What is lost when lifelong shops are replaced by cafés that are the same in every city?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "What measures seem fair to you so that living in the centre isn't a luxury for the few?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "In my neighbourhood … has changed"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "It stops being improvement when…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c1.mjs",
+      "text": "A fair measure would be…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "Six topics to think aloud about: being in your element, what we call normal, exile, nonconformity, in praise of discomfort and the figure of the foreigner."
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "Being in your element"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "What do the hours that fly by without you noticing reveal about your identity?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "What comes first: the talent that makes us feel at home, or the feeling of being in our place that makes it flourish?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "What happens to a person who spends their whole working life far from what makes them come alive?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "To what extent can a society be organised so that everyone finds their element?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "What risk does someone run who only moves in the areas where they already feel safe?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "I lose track of time when…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "I tend to think that talent…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "Someone who never leaves their own ground…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "What is normal"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "Who decides what is normal in an era, and what price do those left outside that definition pay?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "Which custom we consider normal today will seem scandalous in fifty years?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "In what sense does normality work as a silent form of social control?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "What aspect of your life do others find strange that is perfectly natural to you?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "Do societies need a shared idea of normality in order to function?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "What is normal is decided by…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "In fifty years … will scandalise people"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "Others find it strange that I…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "Exile"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "What distinguishes exile from a simple move, if in both cases you leave your land behind?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "How has exile shaped the literature and music of the Spanish-speaking world?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "What happens to the language of someone who spends decades far from the place where they learned it?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "Is there an inner exile, that of someone who feels like a foreigner without ever having left home?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "What is owed to someone who had to leave when they can finally come back?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "The difference lies in…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "In Hispanic literature exile…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "Inner exile is…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "Nonconformity"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "When does nonconformity stop being genuine rebellion and become just another market pose?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "Which nonconformists of the past, despised in their time, do we admire today without reservation?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "In what area of your life do you refuse to go with the flow even if it costs you?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "Can a society progress without a minority that makes the majority uncomfortable?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "What is the difference between the nonconformist and the mere contrarian?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "It becomes a pose when…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "Today we admire…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "I refuse to go with the flow in…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "In praise of discomfort"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "What decisive lesson in your life was only possible because you were uncomfortable?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "Have we turned comfort into a moral value, as if feeling good were always the right thing?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "What would art and science lose in a world designed not to make anyone uncomfortable?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "Where is the boundary between the discomfort that makes you grow and pointless suffering?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "What discomfort do you choose voluntarily because you know it makes you better?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "Discomfort taught me…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "Comfort is not a value when…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "The boundary lies in…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "The foreigner"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "Why does a foreigner's gaze often see a culture's oddities more clearly than its own inhabitants do?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "What does the way a society treats newcomers reveal about it?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "How many years does it take to stop being a foreigner, or is it a condition you never fully lose?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "What did you discover about your own country the first time you looked at it from outside?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "In what sense are we all foreigners at some stage of our own lives?"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "The foreigner sees more because…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "A society reveals itself when…"
+    },
+    {
+      "path": "app/como-pez-en-el-agua/content/c2.mjs",
+      "text": "Seen from outside, my country…"
+    }
+  ]
+}

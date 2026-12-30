@@ -63,7 +63,7 @@ test("PDF doors: each download has a key, a preview and an offer line, and pages
   for (const path of ["/material-ele/ejercicio/ser-y-estar", "/material-ele/subjuntivo", "/ser-o-estar", "/conjugacion/tener?x=1", "/material-ele/a1"]) assert.equal(door(path), D.DEFAULT_DOOR_SLUG, path);
   assert.ok(D.descargaBySlug.has(D.DEFAULT_DOOR_SLUG));
   // Only the seasonal PDFs take the slot under the hero of their guide.
-  assert.deepEqual(D.descargas.filter((item) => item.top).map((item) => item.key), ["navidad", "reyes", "ano-nuevo", "san-valentin", "carnaval"]);
+  assert.deepEqual(D.descargas.filter((item) => item.top).map((item) => item.key), ["navidad", "reyes", "ano-nuevo", "san-valentin", "carnaval", "mujer"]);
 
   // The numbers the new pages state come from the data the PDFs are built from (scripts/descargas/build-captacion.mjs).
   const exercises = mod.ejercicioPages.filter((page) => page.slug !== "comprension-auditiva");

@@ -235,6 +235,15 @@ export const guiaRespuestas: Record<string, { answer: string; steps: string[] }>
       "Cierra con las normas del carnaval de la clase o con una chirigota de cuatro versos.",
     ],
   },
+  "actividades-del-dia-de-la-mujer-para-clase-de-espanol": {
+    answer:
+      "Para el Día de la Mujer en clase de español funcionan las actividades que parten de personas concretas: profesiones en femenino, una mujer cercana, biografías y la vida de antes y la de ahora, de A1 a C1. Las opiniones llegan al final, con valoraciones en subjuntivo en B1 y un debate sobre la lengua en C1.",
+    steps: [
+      "Empieza con «Profesiones en femenino» para activar el vocabulario sin exponer a nadie.",
+      "Reparte una biografía por grupo y pide que la cuenten en indefinido.",
+      "Cierra con «Es injusto que…» o con el debate, según el nivel del grupo.",
+    ],
+  },
   "clase-de-prueba-de-espanol-online": {
     answer:
       "Una buena clase de prueba de español dura unos 30 minutos y hace tres cosas: diagnostica con preguntas abiertas, enseña una sola cosa que el alumno note al momento y cierra con un plan de cuatro semanas dicho en voz alta. Hablar poco y corregir solo dos o tres errores es lo que más convierte.",

@@ -15,7 +15,7 @@ import './formatos.css';
 
 export type FormatoNuevo =
   | 'metro' | 'polaroid' | 'puertas' | 'tragamonedas' | 'chat' | 'jenga' | 'linterna' | 'playlist' | 'bingo'
-  | 'stories' | 'rasca' | 'buzon' | 'noticias' | 'estrellas' | 'swipe' | 'pinata' | 'memoria' | 'galleta' | 'chicles' | 'globos' | 'ascensor' | 'pasaporte' | 'gps' | 'poste' | 'capsula' | 'velas';
+  | 'stories' | 'rasca' | 'buzon' | 'noticias' | 'estrellas' | 'swipe' | 'pinata' | 'memoria' | 'galleta' | 'chicles' | 'globos' | 'ascensor' | 'pasaporte' | 'gps' | 'poste' | 'capsula' | 'velas' | 'dardos' | 'pecera';
 
 export const FORMATOS_NUEVOS: Record<FormatoNuevo, { label: string; cta: string; ctaEn: string }> = {
   metro: { label: '🚇 Línea de metro', cta: 'Subir al metro', ctaEn: 'Get on the metro' },
@@ -44,6 +44,8 @@ export const FORMATOS_NUEVOS: Record<FormatoNuevo, { label: string; cta: string;
   poste: { label: '🪧 Cruce de caminos', cta: 'Elegir un camino', ctaEn: 'Choose a path' },
   capsula: { label: '⏳ Cápsula del tiempo', cta: 'Abrir la cápsula', ctaEn: 'Open the capsule' },
   velas: { label: '🎂 Tarta con velas', cta: 'Soplar una vela', ctaEn: 'Blow out a candle' },
+  dardos: { label: '🎯 Diana de dardos', cta: 'Tirar un dardo', ctaEn: 'Throw a dart' },
+  pecera: { label: '🐟 La pecera', cta: 'Pescar un pez', ctaEn: 'Catch a fish' },
 };
 
 type P = { cats: Categoria[]; deck: Deck; level: LevelId };
@@ -1160,10 +1162,121 @@ function Velas({ cats, deck }: P) {
   </div>;
 }
 
+/* 🎯 Diana de dardos: a modern dartboard on a cork wall, cut into six coloured sectors, one per topic. Tap a sector
+   (on the board or on its label below): a dart flies in from the corner, sticks in that sector with a wobble and
+   the chalk scoreboard beside it writes the question, «tiro nº N» and the points. Same sector again → another dart,
+   another question on that topic. */
+const DART_PTS = [20, 50, 25, 60, 40, 30];
+function wedgePath(i: number, n: number, r0: number, r1: number) {
+  const a0 = ((i / n) * 360 - 90) * (Math.PI / 180), a1 = (((i + 1) / n) * 360 - 90) * (Math.PI / 180);
+  const p = (r: number, a: number) => `${(100 + r * Math.cos(a)).toFixed(2)} ${(100 + r * Math.sin(a)).toFixed(2)}`;
+  return `M${p(r0, a0)} L${p(r1, a0)} A${r1} ${r1} 0 0 1 ${p(r1, a1)} L${p(r0, a1)} A${r0} ${r0} 0 0 0 ${p(r0, a0)} Z`;
+}
+function Dardos({ cats, deck }: P) {
+  const [open, setOpen] = useState<number | null>(null);
+  const [shots, setShots] = useState(0);
+  const [hit, setHit] = useState<{ x: number; y: number } | null>(null);
+  const n = cats.length;
+  const pick = (c: number) => {
+    if (open === c) deck.next(c); else { if (open !== null) deck.next(open); setOpen(c); }
+    const a = (((c + 0.5) / n) * 360 - 90 + (rand(21) - 10)) * (Math.PI / 180);
+    const r = 46 + rand(26);
+    setHit({ x: 50 + (r * Math.cos(a)) / 2, y: 50 + (r * Math.sin(a)) / 2 });
+    setShots((k) => k + 1);
+  };
+  return <div className={`es-game fx-dardos${open !== null ? ' is-open' : ''}`}>
+    <div className="fx-dart-wall">
+      <div className="fx-dart-board">
+        <svg viewBox="0 0 200 200" aria-hidden="true">
+          <circle cx="100" cy="100" r="98" className="fx-dart-rim" />
+          {cats.map((_, i) => <g key={i} className={`fx-dart-wedge${open === i ? ' is-on' : ''}`} style={{ '--ink': colour(i) } as CSSProperties} onClick={() => pick(i)}>
+            <path d={wedgePath(i, n, 18, 88)} className="is-outer" />
+            <path d={wedgePath(i, n, 52, 60)} className="is-ring" />
+          </g>)}
+          <circle cx="100" cy="100" r="18" className="fx-dart-bull" />
+          <circle cx="100" cy="100" r="7" className="fx-dart-eye" />
+          {cats.map((cat, i) => { const a = (((i + 0.5) / n) * 360 - 90) * (Math.PI / 180); return <text key={i} x={100 + 72 * Math.cos(a)} y={100 + 72 * Math.sin(a)} className="fx-dart-ico">{cat.icon}</text>; })}
+        </svg>
+        {hit && <span key={shots} className="fx-dart" style={{ left: `${hit.x}%`, top: `${hit.y}%` } as CSSProperties} aria-hidden="true"><i /></span>}
+      </div>
+      <div className="fx-dart-sectors">
+        {cats.map((cat, i) => <button key={i} type="button" className={`fx-dart-sector${open === i ? ' is-on' : ''}`} onClick={() => pick(i)}
+          style={{ '--ink': colour(i) } as CSSProperties}><i aria-hidden="true">{cat.icon}</i><Text value={cat.title} as="b" /></button>)}
+      </div>
+    </div>
+    <div className="fx-dart-side" aria-live="polite">
+      {open === null
+        ? <Hint icon="🎯" />
+        : <div className="fx-dart-score" key={es(deck.question(open))} style={{ '--ink': colour(open) } as CSSProperties}>
+          <p className="fx-dart-head"><i aria-hidden="true">{cats[open].icon}</i><Text value={cats[open].title} /><em><L es={`Tiro nº ${shots}`} en={`Throw no. ${shots}`} /> · {DART_PTS[open % 6]}</em></p>
+          <Text value={deck.question(open)} as="h2" />
+          <Starters items={cats[open].starters} />
+          <div className="fx-actions"><button type="button" className="es-btn" onClick={() => pick(open)}><L es="Otro dardo a este tema" en="Another dart at this topic" /></button></div>
+        </div>}
+    </div>
+  </div>;
+}
+
+/* 🐟 La pecera: a glass aquarium with sand, swaying weed and rising bubbles; six fish in the topic colours swim
+   across at different depths, each wearing its topic icon. Tap a fish (or its tag under the tank): a fishing line
+   drops from the surface, the fish is hooked and lifted, and beside the tank a wet «ficha de pesca» card shows the
+   question, «pez nº N» and the catch. Same fish again → another question on that topic. */
+const FISH_LANES = [14, 30, 46, 22, 58, 38];
+function Fish({ ink }: { ink: string }) {
+  return <svg viewBox="0 0 120 64" aria-hidden="true">
+    <path d="M96 32 L118 12 L114 32 L118 52 Z" style={{ fill: ink }} opacity=".85" />
+    <ellipse cx="54" cy="32" rx="46" ry="26" style={{ fill: ink }} />
+    <path d="M30 10 Q54 -4 74 10" style={{ fill: ink }} opacity=".7" />
+    <ellipse cx="50" cy="40" rx="30" ry="12" fill="#fff" opacity=".16" />
+    <circle cx="24" cy="26" r="7" fill="#fff" /><circle cx="22" cy="26" r="3.4" fill="#132430" />
+    <path d="M10 36 Q14 40 18 36" stroke="#132430" strokeWidth="2.2" fill="none" strokeLinecap="round" />
+  </svg>;
+}
+function Pecera({ cats, deck }: P) {
+  const [open, setOpen] = useState<number | null>(null);
+  const [caught, setCaught] = useState(0);
+  const pick = (c: number) => {
+    if (open === c) deck.next(c); else { if (open !== null) deck.next(open); setOpen(c); }
+    setCaught((k) => k + 1);
+  };
+  return <div className={`es-game fx-pecera${open !== null ? ' is-open' : ''}`}>
+    <div className="fx-tank-wrap">
+      <div className="fx-tank">
+        <div className="fx-tank-water" aria-hidden="true">
+          {Array.from({ length: 9 }, (_, i) => <span key={i} className="fx-bubble" style={{ left: `${8 + i * 10.5}%`, animationDelay: `${(i * 0.83) % 5}s`, '--s': `${6 + (i % 4) * 3}px` } as CSSProperties} />)}
+          <i className="fx-weed is-a" /><i className="fx-weed is-b" /><i className="fx-weed is-c" />
+          <b className="fx-sand" />
+        </div>
+        {open !== null && <span key={`l${caught}`} className="fx-line" style={{ left: `${open % 2 ? 62 : 34}%`, '--depth': `${FISH_LANES[open % 6]}%` } as CSSProperties} aria-hidden="true" />}
+        {cats.map((cat, i) => <button key={i} type="button" aria-label={es(cat.title)}
+          className={`fx-fish${i % 2 ? ' is-left' : ''}${open === i ? ' is-hooked' : ''}`}
+          style={{ '--ink': colour(i), '--lane': `${FISH_LANES[i % 6]}%`, '--dur': `${11 + (i * 2.3) % 7}s`, '--delay': `${-i * 1.9}s`, '--x': `${open === i ? (i % 2 ? 62 : 34) : 0}%` } as CSSProperties}
+          onClick={() => pick(i)}>
+          <Fish ink={colour(i)} /><i aria-hidden="true">{cat.icon}</i>
+        </button>)}
+      </div>
+      <div className="fx-fish-tags">
+        {cats.map((cat, i) => <button key={i} type="button" className={`fx-fish-tag${open === i ? ' is-on' : ''}`} onClick={() => pick(i)}
+          style={{ '--ink': colour(i) } as CSSProperties}><i aria-hidden="true">{cat.icon}</i><Text value={cat.title} as="b" /></button>)}
+      </div>
+    </div>
+    <div className="fx-catch-side" aria-live="polite">
+      {open === null
+        ? <Hint icon="🎣" />
+        : <div className="fx-catch" key={es(deck.question(open))} style={{ '--ink': colour(open) } as CSSProperties}>
+          <p className="fx-catch-head"><i aria-hidden="true">{cats[open].icon}</i><Text value={cats[open].title} /><em><L es={`Pez nº ${caught}`} en={`Fish no. ${caught}`} /></em></p>
+          <Text value={deck.question(open)} as="h2" />
+          <Starters items={cats[open].starters} />
+          <div className="fx-actions"><button type="button" className="es-btn" onClick={() => pick(open)}><L es="Pescar otro de este tema" en="Catch another on this topic" /></button></div>
+        </div>}
+    </div>
+  </div>;
+}
+
 const GAMES: Record<FormatoNuevo, (p: P) => React.ReactNode> = {
   metro: Metro, polaroid: Polaroid, puertas: Puertas, tragamonedas: Tragamonedas, chat: Chat, jenga: Jenga, linterna: Linterna,
   playlist: Playlist, bingo: Bingo, stories: Stories, rasca: Rasca, buzon: Buzon, noticias: Noticias, estrellas: Estrellas,
-  swipe: Swipe, pinata: Pinata, memoria: Memoria, galleta: Galleta, chicles: Chicles, globos: Globos, ascensor: Ascensor, pasaporte: Pasaporte, gps: Gps, poste: Poste, capsula: Capsula, velas: Velas,
+  swipe: Swipe, pinata: Pinata, memoria: Memoria, galleta: Galleta, chicles: Chicles, globos: Globos, ascensor: Ascensor, pasaporte: Pasaporte, gps: Gps, poste: Poste, capsula: Capsula, velas: Velas, dardos: Dardos, pecera: Pecera,
 };
 
 export function NuevoFormato({ formato, ...p }: P & { formato: FormatoNuevo }) {

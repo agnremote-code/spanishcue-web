@@ -8,6 +8,7 @@ import { longtailGuias2 } from "./guias-longtail-ensenar";
 import { longtailGuias3 } from "./guias-longtail-ensenar-b";
 import { growthGuias } from "./guias-growth-2026-12-09";
 import { febreroGuias } from "./guias-febrero";
+import { marzoGuias } from "./guias-marzo";
 
 /**
  * Long-form guides of Material ELE: one page per pillar query a teacher types
@@ -3095,6 +3096,7 @@ export const guiaPages: GuiaPage[] = [
   ...longtailGuias3,
   ...growthGuias,
   ...febreroGuias,
+  ...marzoGuias,
 ];
 
 /** «Cómo enseñar…» guides that belong to a grammar topic page: the topic is
