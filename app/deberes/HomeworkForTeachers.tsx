@@ -5,7 +5,7 @@ import { faqPageSchema, webPageSchema } from "../growth/schema";
 import { EleTopbar } from "../material-ele/components";
 import TrialLink, { CtaLink } from "../prueba/TrialLink";
 import styles from "../growth/growth.module.css";
-import { HOMEWORK_START } from "./start";
+import { PANEL_PATH } from "./guest-panel";
 import { homeworkCopy, homeworkPaths, type HomeworkLocale } from "./copy";
 
 /**
@@ -17,7 +17,7 @@ import { homeworkCopy, homeworkPaths, type HomeworkLocale } from "./copy";
 export default function HomeworkForTeachers({ locale }: { locale: HomeworkLocale }) {
   const c = homeworkCopy(locale);
   const path = homeworkPaths[locale];
-  const start = (placement: string, label: ReactNode) => <TrialLink className={styles.primaryButton} href={HOMEWORK_START} placement={placement}>{label}</TrialLink>;
+  const start = (placement: string, label: ReactNode) => <TrialLink className={styles.primaryButton} href={PANEL_PATH} placement={placement}>{label}</TrialLink>;
   return (
     <>
       <main className={styles.page} lang={locale}>
@@ -90,7 +90,7 @@ export default function HomeworkForTeachers({ locale }: { locale: HomeworkLocale
           <Section title={c.faqTitle}><Faq items={c.faq} /></Section>
         </div>
       </main>
-      {/* One action on this page, the account: the email popup (trial of the lessons) would cover it. */}
+      {/* One action on this page, the first student (/mis-alumnos asks for the email and nothing else): the email popup (trial of the lessons) would cover it. */}
       <GrowthFooter emailGift={false} />
     </>
   );

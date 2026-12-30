@@ -1,4 +1,4 @@
-import { ANNUAL_CENTS, FREE_PLAN_HOMEWORK_STUDENTS, FREE_TRIAL_DAYS, MONTHLY_CENTS, SITE_CLASS_COUNT, usd } from "../site-facts";
+import { ANNUAL_CENTS, FREE_PLAN_HOMEWORK_STUDENTS, FREE_TRIAL_DAYS, MONTHLY_CENTS, SITE_CLASS_COUNT, TRIAL_EMAIL_HOMEWORK_STUDENTS, usd } from "../site-facts";
 
 export type HomeworkLocale = "es" | "en";
 export const homeworkPaths: Record<HomeworkLocale, string> = { es: "/deberes-de-espanol-para-alumnos", en: "/spanish-homework-for-tutors" };
@@ -21,14 +21,14 @@ function es() {
     lead: "Mandas un enlace a cada alumno. Estudia entre clases, sin registrarse, y antes de la siguiente clase ya sabes qué hizo, en qué se equivocó y qué conviene trabajar.",
     start: "Dar deberes a un alumno gratis",
     sample: "Ver una semana como la ve tu alumno",
-    startNote: `Sin tarjeta. Al crear la cuenta tienes ${FREE_TRIAL_DAYS} días con todo abierto; después, ${FREE_PLAN_HOMEWORK_STUDENTS} alumnos gratis.`,
+    startNote: `Solo pide tu email: sin tarjeta y sin contraseña. ${FREE_TRIAL_DAYS} días con todo abierto; después, ${FREE_PLAN_HOMEWORK_STUDENTS} alumnos gratis.`,
     shortTitle: "En pocas palabras",
     shortAnswer: `SpanishCue tiene deberes de español ya hechos para profesores particulares: ${HOMEWORK_WEEKS} semanas por nivel, de A1 a C2, con gramática, vocabulario, escucha, lectura, escritura y expresión oral. El profesor crea un enlace por alumno; el alumno elige un apodo y estudia sin cuenta. El profesor ve las semanas terminadas, los resultados y cada error con su explicación. ${free} Con PRO (${monthly} al mes o ${annual} al año) no hay límite de alumnos y se abren todas las semanas.`,
     stepsTitle: "Tu primer alumno con deberes, en tres pasos",
     steps: [
       { what: "Añade al alumno.", how: "Un nombre o un apodo y su nivel. Nada más." },
       { what: "Copia su enlace.", how: "Se lo mandas por WhatsApp, por email o por el chat de Preply o italki. Lo abre en el teléfono o en la computadora." },
-      { what: "Mira su progreso antes de la clase.", how: "En tu cuenta ves si estudió, por dónde va y qué le costó." },
+      { what: "Mira su progreso antes de la clase.", how: "En tu panel ves si estudió, por dónde va y qué le costó." },
     ],
     progressTitle: "Lo que ves tú: qué hizo y qué le falta",
     progressIntro: "Cada semana tiene doce partes. Ves las hechas, las pendientes, el resultado de cada quiz y el día en que estudió por última vez.",
@@ -46,7 +46,7 @@ function es() {
     priceTitle: "Cuánto cuesta",
     prices: [
       { name: "Gratis", what: `${FREE_PLAN_HOMEWORK_STUDENTS} alumnos, con las semanas de muestra de su nivel, su progreso y sus errores. Sin tarjeta.` },
-      { name: `Primeros ${FREE_TRIAL_DAYS} días`, what: `todo abierto al crear la cuenta: alumnos sin límite, las ${HOMEWORK_WEEKS} semanas de cada nivel y las ${SITE_CLASS_COUNT} clases para dar. No se cobra nada al terminar.` },
+      { name: `Primeros ${FREE_TRIAL_DAYS} días`, what: `todo abierto con solo tu email: hasta ${TRIAL_EMAIL_HOMEWORK_STUDENTS} alumnos (sin límite si creas la cuenta), las ${HOMEWORK_WEEKS} semanas de cada nivel y las ${SITE_CLASS_COUNT} clases para dar. No se cobra nada al terminar.` },
       { name: "PRO", what: `${monthly} al mes o ${annual} al año, el mismo precio con dos alumnos que con treinta. Incluye las ${SITE_CLASS_COUNT} clases. El primer pago tiene 30 días de garantía.` },
     ],
     plans: "Ver los planes",
@@ -77,14 +77,14 @@ function en(): ReturnType<typeof es> {
     lead: "Send each student one link. They study between lessons with no sign-up, and before the next lesson you know what they did, where they went wrong and what to work on.",
     start: "Give homework to one student, free",
     sample: "See a week the way your student does",
-    startNote: `No card. A new account has everything open for ${FREE_TRIAL_DAYS} days; after that, ${FREE_PLAN_HOMEWORK_STUDENTS} students stay free.`,
+    startNote: `Just your email: no card and no password. Everything is open for ${FREE_TRIAL_DAYS} days; after that, ${FREE_PLAN_HOMEWORK_STUDENTS} students stay free.`,
     shortTitle: "The short answer",
     shortAnswer: `SpanishCue has ready-made Spanish homework for private tutors: ${HOMEWORK_WEEKS} weeks per level, A1 to C2, covering grammar, vocabulary, listening, reading, writing and speaking. The tutor creates one link per student; the student picks a nickname and studies without an account. The tutor sees finished weeks, results and every mistake with its explanation. ${free} With PRO (${monthly} a month or ${annual} a year) there is no student limit and every week is open.`,
     stepsTitle: "Your first student with homework, in three steps",
     steps: [
       { what: "Add the student.", how: "A name or a nickname and their level. Nothing else." },
       { what: "Copy their link.", how: "Send it by WhatsApp, by email or in the Preply or italki chat. It opens on a phone or a computer." },
-      { what: "Check their progress before the lesson.", how: "Your account shows whether they studied, where they are and what they found hard." },
+      { what: "Check their progress before the lesson.", how: "Your panel shows whether they studied, where they are and what they found hard." },
     ],
     progressTitle: "What you see: what is done and what is left",
     progressIntro: "Each week has twelve parts. You see the finished ones, the pending ones, every quiz result and the last day they studied.",
@@ -102,7 +102,7 @@ function en(): ReturnType<typeof es> {
     priceTitle: "What it costs",
     prices: [
       { name: "Free", what: `${FREE_PLAN_HOMEWORK_STUDENTS} students, with the sample weeks of their level, their progress and their mistakes. No card.` },
-      { name: `First ${FREE_TRIAL_DAYS} days`, what: `everything open when you create the account: unlimited students, all ${HOMEWORK_WEEKS} weeks of each level and the ${SITE_CLASS_COUNT} lessons to teach. Nothing is charged when it ends.` },
+      { name: `First ${FREE_TRIAL_DAYS} days`, what: `everything open with just your email: up to ${TRIAL_EMAIL_HOMEWORK_STUDENTS} students (no limit with an account), all ${HOMEWORK_WEEKS} weeks of each level and the ${SITE_CLASS_COUNT} lessons to teach. Nothing is charged when it ends.` },
       { name: "PRO", what: `${monthly} a month or ${annual} a year, the same price with two students or thirty. It includes the ${SITE_CLASS_COUNT} lessons. Your first payment has a 30-day guarantee.` },
     ],
     plans: "See the plans",

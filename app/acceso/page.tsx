@@ -155,7 +155,7 @@ export default async function Access({
 
         <aside className="founder-card" aria-labelledby="founder-title">
           <div className="founder-card-shine" aria-hidden="true" />
-          <TrialOfferBlock offer={trial} returnTo={returnTo} locale={locale === "es" ? "es" : "en"} placement="paywall_trial" lessonTitle={requestedLesson?.title} />
+          <TrialOfferBlock offer={trial} returnTo={returnTo} locale={locale === "es" ? "es" : "en"} placement="paywall_trial" lessonTitle={requestedLesson?.title} plansHref={saleLesson ? "/pricing#planes" : "#founder-title"} />
           {trial.state === "signup" || trial.state === "start" ? <p className="trial-offer-or">{saleLesson ? (locale === "es" ? "O compra solo esta clase" : "Or buy just this lesson") : (locale === "es" ? "O suscríbete ahora" : "Or subscribe now")}</p> : null}
           {saleLesson ? <>
           <h2 id="founder-title">{saleLesson.title}</h2>

@@ -1,5 +1,6 @@
 import { firebaseConfig } from "./firebase-config";
 import type { AccountAccess } from "./account-types";
+import { GUEST_TEACHER_HEADER } from "./deberes/guest-panel";
 import { TRIAL_GRANT_SOURCE, TRIAL_GUEST_HEADER, TRIAL_HEADER } from "./prueba/trial";
 
 export const FIREBASE_SESSION_COOKIE = "__session";
@@ -144,6 +145,8 @@ export function authenticatedRequestHeaders(
   // Free trial (app/prueba/trial.ts): never trusted from the browser, set again below or by applyTrialHeaders.
   headers.delete(TRIAL_HEADER);
   headers.delete(TRIAL_GUEST_HEADER);
+  // Homework panel of a teacher without an account (app/deberes/guest-panel.ts): set only by the Worker.
+  headers.delete(GUEST_TEACHER_HEADER);
   if (user?.emailVerified) {
     headers.set(VERIFIED_UID_HEADER, user.uid);
     headers.set(VERIFIED_EMAIL_HEADER, user.email);

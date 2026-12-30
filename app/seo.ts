@@ -97,6 +97,7 @@ export function isSearchPrivatePath(pathname: string): boolean {
   return (
     path === "/ingresar" ||
     path === "/cuenta" ||
+    path === "/mis-alumnos" ||
     path === "/acceso" ||
     path === "/pro" ||
     path.startsWith("/pro/") ||

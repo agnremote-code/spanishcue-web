@@ -1,5 +1,6 @@
 import { env } from "cloudflare:workers";
 import { safeRelativeReturnPath } from "../../../access-policy";
+import { PANEL_PATH, panelSetCookies, readPanelToken } from "../../../deberes/guest-panel";
 import { TRIAL_PATH, readTrialToken, trialFromCookie, trialSetCookies } from "../../../prueba/trial";
 
 export const dynamic = "force-dynamic";
@@ -13,6 +14,9 @@ export const dynamic = "force-dynamic";
  * `returnTo` (a path of this site, never another origin or an API route): the class a mail of the series points to.
  * With a running trial the browser goes straight to it, so one click in the mail opens the class on any device;
  * otherwise /prueba keeps it for its own buttons.
+ *
+ * `p` (the mail of a homework panel, app/deberes/panel-mail.ts): a signed, expiring token that opens that teacher's
+ * students here. It opens /mis-alumnos also after the trial, where the teacher still sees what the students did.
  */
 export async function GET(request: Request) {
   const url = new URL(request.url);
@@ -24,11 +28,14 @@ export async function GET(request: Request) {
   const carried = await trialFromCookie(request.headers.get("cookie"), secret).catch(() => null);
   const keepCarried = Boolean(carried && carried.end > now && (!trial || carried.end >= trial.end));
   const open = active || keepCarried;
+  const panelOwner = await readPanelToken(url.searchParams.get("p"), secret, now).catch(() => null);
   const wanted = url.searchParams.get("returnTo");
   const next = wanted && wanted.length <= 300 ? safeRelativeReturnPath(wanted, "") : "";
   const toClass = Boolean(next) && next !== "/" && !next.startsWith("/api/") && !next.startsWith(TRIAL_PATH);
-  const target = new URL(open && toClass ? next : TRIAL_PATH, url.origin);
-  if (!(open && toClass)) {
+  const toPanel = Boolean(panelOwner) || (url.searchParams.has("p") && next === PANEL_PATH);
+  const target = new URL(toPanel ? PANEL_PATH : open && toClass ? next : TRIAL_PATH, url.origin);
+  if (toPanel && !panelOwner) target.searchParams.set("estado", "enlace");
+  if (!toPanel && !(open && toClass)) {
     target.searchParams.set("estado", open ? "abierta" : trial ? "terminada" : "enlace");
     if (toClass) target.searchParams.set("returnTo", next);
   }
@@ -37,5 +44,6 @@ export async function GET(request: Request) {
   const headers = new Headers({ location: `${target.pathname}${target.search}${target.hash}`, "cache-control": "private, no-store", "referrer-policy": "no-referrer" });
   // An ended one is stored too (when the browser has none): the walls then say it ended instead of offering it again.
   if (trial && !keepCarried && (active || !carried)) for (const cookie of trialSetCookies(url.searchParams.get("c")!, trial.end)) headers.append("set-cookie", cookie);
+  if (panelOwner) for (const cookie of await panelSetCookies(secret, panelOwner, now)) headers.append("set-cookie", cookie);
   return new Response(null, { status: 302, headers });
 }

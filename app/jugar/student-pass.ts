@@ -9,6 +9,8 @@ import { verifyShareOwner, type ShareEnvironment, type ShareSession } from "../a
 import { ownerIdentityFromEnvironment } from "../firebase-session";
 import type { FirebaseUser } from "../firebase-session";
 import { resolveFirebaseAccount } from "../../db/accounts";
+import { guestSubscriber } from "../deberes/guest-panel";
+import { listTrialEndFor, secondsFromIso, trialEndFor } from "../prueba/trial";
 import { HUB_PATH, HUB_WORLDS } from "./worlds.mjs";
 
 export type StudentPassEnvironment = ShareEnvironment & { CHESPANISH_OWNER_UID?: string; CHESPANISH_OWNER_EMAIL?: string };
@@ -44,6 +46,15 @@ export async function studentWorldPass(cookieHeader: string | null, env: Student
   const pass = await verifyShareOwner(cookieHeader, env);
   if (!pass) return null;
   if (pass.ownerId === ownerIdentityFromEnvironment(env).uid) return pass.session;
+  // A teacher without an account yet (app/deberes/guest-panel.ts): the student's weeks stay open while the free trial
+  // of that email runs, by the date in the database, never by anything the browsers carry.
+  const subscriber = guestSubscriber(pass.ownerId);
+  if (subscriber) {
+    const row = await env.DB.prepare("SELECT created_at AS createdAt FROM newsletter_subscribers WHERE id = ?").bind(subscriber).first<{ createdAt: string }>();
+    const now = Math.floor(Date.now() / 1000), firstSeen = secondsFromIso(row?.createdAt);
+    const end = trialEndFor(firstSeen) ?? listTrialEndFor(firstSeen, now);
+    return end && end > now ? pass.session : null;
+  }
   const teacher = await resolveFirebaseAccount(env.DB, { uid: pass.ownerId } as FirebaseUser);
   return teacher?.status === "active" && teacher.accessLevel === "full" ? pass.session : null;
 }

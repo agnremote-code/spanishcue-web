@@ -1,4 +1,7 @@
 import { getUserSessionFromHeaders } from '../../access-policy';
+import { PANEL_HINT_SET, guestTeacherFromHeaders } from '../../deberes/guest-panel';
+import { trialExpiresFromHeaders } from '../../prueba/trial';
+import { TRIAL_EMAIL_HOMEWORK_STUDENTS } from '../../site-facts';
 import { SECTION_ORDER, type SectionKey } from '../curriculum/types';
 import { levelProgress, levelWeekIds, requiredSectionsDone, type ModuleProgress, type ProgressState } from '../progress/model';
 
@@ -111,11 +114,17 @@ function readOrigin(request: Request) {
  * checks the issuing teacher's access before any PRO week or topic opens.
  */
 export const FREE_HOMEWORK_LEARNERS = 2;
-export function teacherAccess(request: Request) {
+/** Learners of a teacher who only left an email, while the trial runs. More than that is an account's. */
+export const GUEST_HOMEWORK_LEARNERS = TRIAL_EMAIL_HOMEWORK_STUDENTS;
+export type TeacherAccess = {ownerId:string;full:boolean;guest:boolean};
+export function teacherAccess(request: Request): TeacherAccess {
   readOrigin(request);
   const user=getUserSessionFromHeaders(request.headers);
-  if(!user.isAuthenticated || !user.userId)fail(401,'sign_in_required');
-  return {ownerId:user.userId,full:Boolean(user.isPro || user.isOwner)};
+  if(user.isAuthenticated && user.userId)return {ownerId:user.userId,full:Boolean(user.isPro || user.isOwner),guest:false};
+  // No session: the panel this browser opened with an email (../../deberes/guest-panel.ts), verified by the Worker.
+  const guest=guestTeacherFromHeaders(request.headers);
+  if(!guest)fail(401,'sign_in_required');
+  return {ownerId:guest,full:trialExpiresFromHeaders(request.headers)!==null,guest:true};
 }
 export function teacher(request: Request) {
   return teacherAccess(request).ownerId;
@@ -140,6 +149,11 @@ export async function sessionResponse(request: Request, env: ShareEnvironment) {
   const state=await shareCookieState(request.headers.get('cookie'),env);
   return response({session:state&&!state.pending&&state.pass.alias?session(state.pass):null,pending:Boolean(state?.pending),...(state?{level:state.pass.level}:{}),...(state?.pending?{pendingPass:{passId:state.pass.id,revision:state.pass.revision,level:state.pass.level}}:{})});
 }
+function cleanAlias(value: unknown): string {
+  const alias=typeof value==='string'?value.normalize('NFC').trim():'';
+  if(Array.from(alias).length<2 || Array.from(alias).length>24 || !/^[\p{L}\p{N} _-]+$/u.test(alias) || !/\p{L}/u.test(alias) || /\d[\d _-]{5,}\d/.test(alias))fail(400,'invalid_alias');
+  return alias;
+}
 export async function claim(request: Request, env: ShareEnvironment) {
   sameOrigin(request);configured(env);
   const state=await shareCookieState(request.headers.get('cookie'),env);
@@ -150,8 +164,7 @@ export async function claim(request: Request, env: ShareEnvironment) {
   if(data.passId!==state.pass.id || data.revision!==state.pass.revision)fail(409,'session_changed');
   if(Object.keys(data).some(k=>!['alias','passId','revision'].includes(k)))fail(400,'invalid_alias');
   await rateLimit(env,`claim:${state.pass.id}`,20);
-  const alias=typeof data.alias==='string'?data.alias.normalize('NFC').trim():'';
-  if(Array.from(alias).length<2 || Array.from(alias).length>24 || !/^[\p{L}\p{N} _-]+$/u.test(alias) || !/\p{L}/u.test(alias) || /\d[\d _-]{5,}\d/.test(alias))fail(400,'invalid_alias');
+  const alias=cleanAlias(data.alias);
   // Conditional update is the claim lock: concurrent clients always resolve the winner.
   await env.DB.prepare(`UPDATE autoestudio_learners SET alias=? WHERE id=? AND owner_id=? AND alias IS NULL AND EXISTS(SELECT 1 FROM autoestudio_passes WHERE id=? AND revision=? AND revoked_at IS NULL)`).bind(alias,state.pass.learner_id,state.pass.owner_id,state.pass.id,state.pass.revision).run();
   const pass=await passById(env,state.pass.id);
@@ -160,7 +173,7 @@ export async function claim(request: Request, env: ShareEnvironment) {
 }
 const publicPass=(p:Pass)=>({id:p.id,learnerId:p.learner_id,level:p.level,revision:p.revision,revokedAt:p.revoked_at,createdAt:p.created_at,alias:p.alias});
 export async function listPasses(request: Request,env: ShareEnvironment) {
-  const {ownerId:owner,full}=teacherAccess(request);configured(env);await rateLimit(env,`teacher:${owner}`);
+  const {ownerId:owner,full,guest}=teacherAccess(request);configured(env);await rateLimit(env,`teacher:${owner}`);
   const passes=await env.DB.prepare('SELECT p.*,l.alias FROM autoestudio_passes p JOIN autoestudio_learners l ON l.id=p.learner_id AND l.owner_id=p.owner_id WHERE p.owner_id=? ORDER BY p.created_at DESC LIMIT 500').bind(owner).all<Pass>();
   const learners=await env.DB.prepare('SELECT id,alias,created_at AS createdAt FROM autoestudio_learners WHERE owner_id=? ORDER BY created_at DESC LIMIT 500').bind(owner).all();
   // One read of every week row this teacher's learners have; summaries are derived with the
@@ -169,7 +182,7 @@ export async function listPasses(request: Request,env: ShareEnvironment) {
   const byLearner=new Map<string,typeof rows.results>();
   for(const row of rows.results){const list=byLearner.get(row.learner_id)??[];list.push(row);byLearner.set(row.learner_id,list);}
   const errors=await errorCounts(env,owner);
-  return response({passes:passes.results.map(p=>({...publicPass(p),summary:p.alias?summarize(p.level,(byLearner.get(p.learner_id)??[]).filter(r=>r.module_id.startsWith(`${p.level}-`))):null,errors:errors.get(p.learner_id)??null})),learners:learners.results,plan:full?"full":"free",freeLearnerLimit:FREE_HOMEWORK_LEARNERS});
+  return response({passes:passes.results.map(p=>({...publicPass(p),summary:p.alias?summarize(p.level,(byLearner.get(p.learner_id)??[]).filter(r=>r.module_id.startsWith(`${p.level}-`))):null,errors:errors.get(p.learner_id)??null})),learners:learners.results,plan:full?"full":"free",freeLearnerLimit:FREE_HOMEWORK_LEARNERS,...(guest?{guest:true}:{})},200,learners.results.length?{'set-cookie':PANEL_HINT_SET}:{});
 }
 /** Per-learner error totals for the list; a missing history table never hides the list itself. */
 async function errorCounts(env:ShareEnvironment,owner:string){
@@ -195,25 +208,30 @@ function summarize(level:string,rows:{module_id:string;sections:string;last_sect
     lastModule:latest?.module_id??null,lastSection:latest?.last_section??null,lastModuleSections:latest?requiredSectionsDone(state.modules[latest.module_id]):0,lastActivity:latest?.updated_at??null};
 }
 export async function createPass(request: Request,env: ShareEnvironment) {
-  sameOrigin(request);const {ownerId:owner,full}=teacherAccess(request);configured(env);await rateLimit(env,`mint:${owner}`,20);
-  const data=await readJson(request);
-  if(Object.keys(data).some(k=>!['level','learnerId'].includes(k)) || typeof data.level!=='string' || !levels.includes(data.level))fail(400,'invalid_level');
+  sameOrigin(request);const access=teacherAccess(request);configured(env);await rateLimit(env,`mint:${access.ownerId}`,20);
+  return response(await mintPass(new URL(request.url).origin,env,access,await readJson(request)),201);
+}
+/** One link for one learner of `access.ownerId`. The caller has already verified who that is. */
+export async function mintPass(origin: string,env: ShareEnvironment,{ownerId:owner,full,guest}: TeacherAccess,data: Record<string,unknown>) {
+  if(Object.keys(data).some(k=>!['level','learnerId','alias'].includes(k)) || typeof data.level!=='string' || !levels.includes(data.level))fail(400,'invalid_level');
   const existing=data.learnerId;
   if(existing!==undefined && (typeof existing!=='string' || !idPattern.test(existing)))fail(400,'invalid_learner');
+  // The teacher may name the learner; without a name the learner picks a nickname on opening the link.
+  const alias=!existing && typeof data.alias==='string' && data.alias.trim()?cleanAlias(data.alias):null;
   if(existing && !await env.DB.prepare('SELECT id FROM autoestudio_learners WHERE id=? AND owner_id=?').bind(existing,owner).first())fail(404,'learner_not_found');
-  if(!full && !existing){
+  if((!full || guest) && !existing){
     const learners=await env.DB.prepare('SELECT COUNT(*) AS n FROM autoestudio_learners WHERE owner_id=?').bind(owner).first<{n:number}>();
-    if((learners?.n??0)>=FREE_HOMEWORK_LEARNERS)fail(403,'free_learner_limit');
+    if(full?(learners?.n??0)>=GUEST_HOMEWORK_LEARNERS:(learners?.n??0)>=FREE_HOMEWORK_LEARNERS)fail(403,full?'guest_learner_limit':'free_learner_limit');
   }
   const count=await env.DB.prepare('SELECT COUNT(*) AS n FROM autoestudio_passes WHERE owner_id=?').bind(owner).first<{n:number}>();
   if((count?.n??0)>=500)fail(409,'pass_limit');
   const id=randomId(), learnerId=existing??randomId(), now=new Date().toISOString();
   const statements=[];
-  if(!existing)statements.push(env.DB.prepare('INSERT INTO autoestudio_learners(id,owner_id,created_at) VALUES(?,?,?)').bind(learnerId,owner,now));
+  if(!existing)statements.push(env.DB.prepare('INSERT INTO autoestudio_learners(id,owner_id,alias,created_at) VALUES(?,?,?,?)').bind(learnerId,owner,alias,now));
   statements.push(env.DB.prepare('INSERT INTO autoestudio_passes(id,owner_id,learner_id,level,created_at) VALUES(?,?,?,?,?)').bind(id,owner,learnerId,data.level,now));
   await env.DB.batch(statements);
   const pass=(await passById(env,id))!;
-  return response({pass:publicPass(pass),link:`${new URL(request.url).origin}/s/${await passToken(env,pass)}`},201);
+  return {pass:publicPass(pass),link:`${origin}/s/${await passToken(env,pass)}`};
 }
 export async function mutatePass(request: Request,id: string,env: ShareEnvironment) {
   sameOrigin(request);const owner=teacher(request);configured(env);await rateLimit(env,`mutate:${owner}`,60);

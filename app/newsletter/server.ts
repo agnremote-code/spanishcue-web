@@ -3,6 +3,7 @@ import { descargaBySlug, descargaLabel, type Descarga } from "../descargas/data"
 import { DISCOUNT_10_OFFERED, DISCOUNT_10_CENTS, DISCOUNT_10_PERCENT, DISCOUNT_10_THEN_CENTS, PROMO_WEEK_CENTS, PROMO_WEEK_DAYS, PROMO_WEEK_THEN_CENTS, PROMO_WEEK_UNTIL, promoWeekActive } from '../promo-config';
 import { withOrigin } from '../marketing/signup-origin';
 import { GIFT_AUDIO_PATH, GIFT_LESSON_ID, GIFT_LESSON_LEVEL, GIFT_LESSON_PATH, GIFT_LESSON_PITCH, GIFT_LESSON_TITLE } from './gift';
+import { PANEL_PATH } from '../deberes/guest-panel';
 import { TRIAL_DAYS, TRIAL_SECONDS, listTrialEndFor, secondsFromIso, trialEndFor, trialEndLabel, trialSetCookies, trialToken } from '../prueba/trial';
 
 // Imported only by route handlers and the Worker. Never import from a client component.
@@ -208,6 +209,10 @@ const freshTrial = (trial: MailTrial, nowSeconds = Math.floor(Date.now() / 1000)
 const trialMailLead = (trial: MailTrial) => freshTrial(trial) ? 'Además, desde hoy tienes' : 'Además, tienes';
 const trialMailTitle = (trial: MailTrial) => freshTrial(trial) ? TRIAL_MAIL_TITLE : 'SpanishCue PRO gratis, sin tarjeta';
 const trialMailCta = (trial: MailTrial) => freshTrial(trial) ? TRIAL_MAIL_CTA : 'Abrir todas las clases';
+/** One student with homework: what a trial teacher can do since 2026-12-30 without a password (app/deberes/guest-panel.ts). */
+const TRIAL_MAIL_HOMEWORK = '¿Tienes clase esta semana? Crea los deberes de un alumno en un paso: abre tu enlace, estudia y tú ves en qué se equivoca.';
+const TRIAL_MAIL_HOMEWORK_CTA = 'Crear los deberes de un alumno';
+const trialHomeworkLink = (origin: string, trial: MailTrial, campaign: string) => `${trialOpenLink(origin, trial, `${campaign}_alumno`)}&returnTo=${encodeURIComponent(PANEL_PATH)}`;
 const trialMailPlans = () => `Si después quieres quedarte, PRO cuesta ${usdLabel(ANNUAL_CENTS)} al año o ${usdLabel(MONTHLY_CENTS, "es")} al mes`;
 
 /** The welcome of a plain newsletter signup while the email's free trial runs: the 7 days first, the gift class as the place to start. */
@@ -217,7 +222,7 @@ export function trialWelcomeEmail(origin: string, unsubscribeToken: string, tria
   const leave = `${origin}/api/newsletter/baja?t=${unsubscribeToken}`;
   const subject = `Tus ${TRIAL_DAYS} días de SpanishCue PRO gratis`;
   const text = [
-    '¡Hola!',
+    'Hola:',
     '',
     `Gracias por sumarte a SpanishCue. Desde hoy tienes ${TRIAL_MAIL_TITLE}: ${trialMailBody(trial)}`,
     `${TRIAL_MAIL_CTA}: ${open}`,
@@ -225,6 +230,9 @@ export function trialWelcomeEmail(origin: string, unsubscribeToken: string, tria
     '',
     `Para empezar: «${GIFT_LESSON_TITLE}» (${GIFT_LESSON_LEVEL}). ${GIFT_LESSON_PITCH}`,
     `${origin}${GIFT_LESSON_PATH}`,
+    '',
+    TRIAL_MAIL_HOMEWORK,
+    `${TRIAL_MAIL_HOMEWORK_CTA}: ${trialHomeworkLink(origin, trial, 'prueba_d0')}`,
     '',
     `${trialMailPlans()}: ${pricing}`,
     '',
@@ -239,13 +247,14 @@ export function trialWelcomeEmail(origin: string, unsubscribeToken: string, tria
 <div style="max-width:560px;margin:0 auto;padding:28px 20px">
 <p style="font-size:13px;color:#2457c5;font-weight:bold;letter-spacing:.04em;margin:0 0 18px">SPANISHCUE</p>
 <div style="background:#fff;border-radius:14px;padding:28px 26px;border:1px solid #e3e8f2">
-<p style="font-size:17px;margin:0 0 14px">¡Hola!</p>
+<p style="font-size:17px;margin:0 0 14px">Hola:</p>
 <p style="font-size:15px;line-height:1.6;margin:0 0 8px">Gracias por sumarte a SpanishCue. Desde hoy tienes:</p>
 <p style="font-size:18px;line-height:1.4;margin:0 0 6px;font-weight:bold">${escapeHtml(TRIAL_MAIL_TITLE)}</p>
 <p style="font-size:15px;line-height:1.6;margin:0 0 18px;color:#4a5875">${escapeHtml(trialMailBody(trial).replace(/^l/, 'L'))}</p>
 <p style="margin:0 0 12px"><a href="${escapeHtml(open)}" style="display:inline-block;background:#2457c5;color:#fff;text-decoration:none;padding:13px 22px;border-radius:10px;font-size:15px;font-weight:bold">${escapeHtml(TRIAL_MAIL_CTA)}</a></p>
 <p style="font-size:13px;line-height:1.6;margin:0 0 22px;color:#4a5875">${escapeHtml(TRIAL_MAIL_NOTE)}</p>
 <p style="font-size:15px;line-height:1.6;margin:0 0 22px">Para empezar: <a href="${escapeHtml(`${origin}${GIFT_LESSON_PATH}`)}" style="color:#2457c5;font-weight:bold">${escapeHtml(GIFT_LESSON_TITLE)} (${GIFT_LESSON_LEVEL})</a>. ${escapeHtml(GIFT_LESSON_PITCH)}</p>
+<p style="font-size:15px;line-height:1.6;margin:0 0 22px">${escapeHtml(TRIAL_MAIL_HOMEWORK)} <a href="${escapeHtml(trialHomeworkLink(origin, trial, 'prueba_d0'))}" style="color:#2457c5;font-weight:bold">${escapeHtml(TRIAL_MAIL_HOMEWORK_CTA)}</a></p>
 <p style="font-size:14px;line-height:1.6;margin:0;color:#4a5875">${escapeHtml(trialMailPlans())}: <a href="${escapeHtml(pricing)}" style="color:#2457c5">ver los planes</a>.</p>
 <p style="font-size:15px;line-height:1.6;margin:22px 0 0">De vez en cuando te voy a escribir con ideas para tus clases de ELE y las clases nuevas de SpanishCue.</p>
 <p style="font-size:15px;line-height:1.6;margin:18px 0 0">Ale<br>SpanishCue</p>
@@ -261,7 +270,7 @@ export function welcomeEmail(origin: string, unsubscribeToken: string) {
   const pricing = `${origin}/pricing?utm_source=email&utm_medium=email&utm_campaign=nurture_d0`;
   const subject = `Tu clase de regalo: ${GIFT_LESSON_TITLE}`;
   const text = [
-    '¡Hola!',
+    'Hola:',
     '',
     `Gracias por sumarte a la newsletter de SpanishCue. Tu clase de gramática PRO ya está desbloqueada en este navegador: «${GIFT_LESSON_TITLE}» (${GIFT_LESSON_LEVEL}).`,
     `Es una clase completa para dar en vivo: explicación, práctica guiada, audio, conversación y escritura. ${GIFT_LESSON_PITCH}`,
@@ -283,7 +292,7 @@ export function welcomeEmail(origin: string, unsubscribeToken: string) {
 <div style="max-width:560px;margin:0 auto;padding:28px 20px">
 <p style="font-size:13px;color:#2457c5;font-weight:bold;letter-spacing:.04em;margin:0 0 18px">SPANISHCUE</p>
 <div style="background:#fff;border-radius:14px;padding:28px 26px;border:1px solid #e3e8f2">
-<p style="font-size:17px;margin:0 0 14px">¡Hola!</p>
+<p style="font-size:17px;margin:0 0 14px">Hola:</p>
 <p style="font-size:15px;line-height:1.6;margin:0 0 14px">Gracias por sumarte a la newsletter de SpanishCue. Tu clase de gramática PRO ya está desbloqueada en este navegador:</p>
 <p style="font-size:18px;line-height:1.4;margin:0 0 6px;font-weight:bold">${escapeHtml(GIFT_LESSON_TITLE)} · ${GIFT_LESSON_LEVEL}</p>
 <p style="font-size:15px;line-height:1.6;margin:0 0 22px;color:#4a5875">Una clase completa para dar en vivo: explicación, práctica guiada, audio, conversación y escritura. ${escapeHtml(GIFT_LESSON_PITCH)}</p>
@@ -322,7 +331,7 @@ export function downloadEmail(origin: string, unsubscribeToken: string, download
   const plans = `PRO cuesta ${usdLabel(ANNUAL_CENTS)} al año o ${usdLabel(MONTHLY_CENTS, "es")} al mes`;
   const subject = `Tu PDF: ${label}`;
   const text = [
-    '¡Hola!',
+    'Hola:',
     '',
     `Aquí tienes el PDF que pediste: «${label}» (${pages}, para imprimir).`,
     `Descargar el PDF: ${pdf}`,
@@ -331,6 +340,9 @@ export function downloadEmail(origin: string, unsubscribeToken: string, download
       `${trialMailLead(trial)} ${trialMailTitle(trial)}: ${trialMailBody(trial)}`,
       `${trialMailCta(trial)}: ${trialOpenLink(origin, trial, campaign)}`,
       TRIAL_MAIL_NOTE,
+      '',
+      TRIAL_MAIL_HOMEWORK,
+      `${TRIAL_MAIL_HOMEWORK_CTA}: ${trialHomeworkLink(origin, trial, campaign)}`,
       '',
       `${trialMailPlans()}: ${pricing}`,
     ] : [
@@ -354,7 +366,7 @@ export function downloadEmail(origin: string, unsubscribeToken: string, download
 <div style="max-width:560px;margin:0 auto;padding:28px 20px">
 <p style="font-size:13px;color:#2457c5;font-weight:bold;letter-spacing:.04em;margin:0 0 18px">SPANISHCUE</p>
 <div style="background:#fff;border-radius:14px;padding:28px 26px;border:1px solid #e3e8f2">
-<p style="font-size:17px;margin:0 0 14px">¡Hola!</p>
+<p style="font-size:17px;margin:0 0 14px">Hola:</p>
 <p style="font-size:15px;line-height:1.6;margin:0 0 8px">Aquí tienes el PDF que pediste:</p>
 <p style="font-size:18px;line-height:1.4;margin:0 0 6px;font-weight:bold">${escapeHtml(label)}</p>
 <p style="font-size:15px;line-height:1.6;margin:0 0 18px;color:#4a5875">${pages}, para imprimir.</p>
@@ -364,6 +376,7 @@ ${trial ? `<p style="font-size:15px;line-height:1.6;margin:0 0 6px">${escapeHtml
 <p style="font-size:15px;line-height:1.6;margin:0 0 16px;color:#4a5875">${escapeHtml(trialMailBody(trial).replace(/^l/, 'L'))}</p>
 <p style="margin:0 0 12px"><a href="${escapeHtml(trialOpenLink(origin, trial, campaign))}" style="display:inline-block;background:#f6c343;color:#06152f;text-decoration:none;padding:13px 22px;border-radius:10px;font-size:15px;font-weight:bold">${escapeHtml(trialMailCta(trial))}</a></p>
 <p style="font-size:13px;line-height:1.6;margin:0 0 14px;color:#4a5875">${escapeHtml(TRIAL_MAIL_NOTE)}</p>
+<p style="font-size:15px;line-height:1.6;margin:0 0 22px">${escapeHtml(TRIAL_MAIL_HOMEWORK)} <a href="${escapeHtml(trialHomeworkLink(origin, trial, campaign))}" style="color:#2457c5;font-weight:bold">${escapeHtml(TRIAL_MAIL_HOMEWORK_CTA)}</a></p>
 <p style="font-size:14px;line-height:1.6;margin:0;color:#4a5875">${escapeHtml(trialMailPlans())}: <a href="${escapeHtml(pricing)}" style="color:#2457c5">ver los planes</a>.</p>
 ` : `<p style="font-size:15px;line-height:1.6;margin:0 0 10px">Además tienes <strong>una clase de regalo</strong> abierta en el navegador donde dejaste tu email: «${escapeHtml(GIFT_LESSON_TITLE)}» (${GIFT_LESSON_LEVEL}). Es una clase completa para proyectar: explicación, audio, práctica con corrección y conversación.</p>
 <p style="font-size:15px;line-height:1.6;margin:0 0 10px"><a href="${escapeHtml(lesson)}" style="color:#2457c5;font-weight:bold">Abrir la clase de regalo</a></p>
@@ -406,7 +419,7 @@ export function accountWelcomeEmail(origin: string, unsubscribeToken: string, no
   const pricing = `${origin}/pricing?utm_source=email&utm_medium=email&utm_campaign=${offer.campaign}`;
   const subject = 'Tu cuenta de SpanishCue: por dónde empezar';
   const text = [
-    '¡Hola!',
+    'Hola:',
     '',
     'Gracias por crear tu cuenta gratis en SpanishCue, la biblioteca de clases de español listas para dar.',
     ...(trialEnd ? [`Tu cuenta nueva incluye ${TRIAL_MAIL_TITLE}: las ${SITE_CLASS_COUNT} clases completas están abiertas hasta ${trialUntil(trialEnd)}. Al terminar no se cobra nada: sigues con el plan gratis.`, `Abrir la biblioteca: ${library}`, ''] : []),
@@ -431,7 +444,7 @@ export function accountWelcomeEmail(origin: string, unsubscribeToken: string, no
 <div style="max-width:560px;margin:0 auto;padding:28px 20px">
 <p style="font-size:13px;color:#2457c5;font-weight:bold;letter-spacing:.04em;margin:0 0 18px">SPANISHCUE</p>
 <div style="background:#fff;border-radius:14px;padding:28px 26px;border:1px solid #e3e8f2">
-<p style="font-size:17px;margin:0 0 14px">¡Hola!</p>
+<p style="font-size:17px;margin:0 0 14px">Hola:</p>
 <p style="font-size:15px;line-height:1.6;margin:0 0 14px">Gracias por crear tu cuenta gratis en SpanishCue, la biblioteca de clases de español listas para dar.</p>
 ${trialEnd ? `<p style="font-size:15px;line-height:1.6;margin:0 0 14px">Tu cuenta nueva incluye <strong>${escapeHtml(TRIAL_MAIL_TITLE)}</strong>: las ${SITE_CLASS_COUNT} clases completas están abiertas hasta ${escapeHtml(trialUntil(trialEnd))}. Al terminar no se cobra nada: sigues con el plan gratis. <a href="${escapeHtml(library)}" style="color:#2457c5;font-weight:bold">Abrir la biblioteca</a></p>
 ` : ''}<p style="font-size:15px;line-height:1.6;margin:0 0 22px;color:#4a5875">El primer paso que más rinde: <strong>crea tu primer alumno y mándale sus deberes de esta semana</strong>. Tu alumno los hace desde el móvil, sin crear cuenta, y tú ves cómo avanza. Gratis para 2 alumnos.</p>

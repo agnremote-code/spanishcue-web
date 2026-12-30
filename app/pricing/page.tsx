@@ -130,12 +130,12 @@ export default async function PricingPage() {
     </section>
 
     {trial.state !== "paid" && <section className="pricing-trial" aria-label={es ? "Prueba gratis" : "Free trial"}>
-      <TrialOfferBlock offer={trial} returnTo="/" locale={es ? "es" : "en"} placement="pricing_trial" />
+      <TrialOfferBlock offer={trial} returnTo="/" locale={es ? "es" : "en"} placement="pricing_trial" plansHref="#planes" />
     </section>}
 
     {/* Three plans side by side, nothing else in the way: Free, Monthly, Annual (featured). One «Contratar» per paid plan
         opens the checkout in one click; PayPal is the quiet alternative (Ale, 2026-12-04). */}
-    <section className={`pricing-grid${cardCheckoutLive ? " pricing-grid-three" : ""}`} aria-label={es ? "Comparación de planes" : "Plan comparison"}>
+    <section id="planes" className={`pricing-grid${cardCheckoutLive ? " pricing-grid-three" : ""}`} aria-label={es ? "Comparación de planes" : "Plan comparison"}>
       <article className="pricing-free">
         <div className="pricing-card-label">{es ? "GRATIS" : "FREE"}</div>
         <h2>{es ? "Cuenta gratuita" : "Free account"}</h2>

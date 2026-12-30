@@ -197,4 +197,28 @@ html:not(.sc-trial-ended) .trial-ended-only{display:none!important}
 .trial-opened .trial-opened-links a{color:#0b56c4;font-weight:800;text-decoration:underline;text-underline-offset:3px}
 
 /* A teacher's student (app/marketing/student-view.ts): nothing that leads to a payment, anywhere (Ale, 2026-12-15). */
-html.sc-student .mk-free-version,html.sc-student .promo-sticky-bar,html.sc-student .site-exit,html.sc-student .ficha-pass-bar,html.sc-student .ficha-exit,html.sc-student .end-pro-offer,html.sc-student .inline-pro-offer,html.sc-student .class-offer,html.sc-student .im-discovery,html.sc-student .bauti,html.sc-student .mk-free-finish,html.sc-student .ae-upsell,html.sc-student .day-pass-banner,html.sc-student .checkout-plan-button,html.sc-student a[href^="/pricing"],html.sc-student a[href^="/acceso"],html.sc-student a[href="/pase"],html.sc-student a[href^="/pase?"],html.sc-student a[href^="/pase/"],html.sc-student a[href^="/packs"],html.sc-student .trial-bar,html.sc-student .trial-cta,html.sc-student .trial-ended-note,html.sc-student .trial-ended-only,html.sc-student .class-cta-open,html.sc-student .trial-offer,html.sc-student .trial-offer-or,html.sc-student .trial-opened,html.sc-student a[href^="/prueba"]{display:none!important}
+html.sc-student .mk-free-version,html.sc-student .promo-sticky-bar,html.sc-student .site-exit,html.sc-student .ficha-pass-bar,html.sc-student .ficha-exit,html.sc-student .end-pro-offer,html.sc-student .inline-pro-offer,html.sc-student .class-offer,html.sc-student .im-discovery,html.sc-student .bauti,html.sc-student .mk-free-finish,html.sc-student .ae-upsell,html.sc-student .day-pass-banner,html.sc-student .checkout-plan-button,html.sc-student a[href^="/pricing"],html.sc-student a[href^="/acceso"],html.sc-student a[href="/pase"],html.sc-student a[href^="/pase?"],html.sc-student a[href^="/pase/"],html.sc-student a[href^="/packs"],html.sc-student .trial-bar,html.sc-student .trial-cta,html.sc-student .trial-ended-note,html.sc-student .trial-ended-only,html.sc-student .class-cta-open,html.sc-student .trial-offer,html.sc-student .trial-offer-or,html.sc-student .trial-opened,html.sc-student .student-offer,html.sc-student a[href^="/prueba"]{display:none!important}
+/* «¿A quién le das clase esta semana?» (StudentStart.tsx) and the offer that names the teacher's student (StudentOffer.tsx). */
+.student-start{margin:14px 0 4px;padding:16px;border:1px solid #c9d9f0;border-radius:14px;background:#fff;color:#14223d;text-align:left}
+.student-start p{margin:0;font-size:14.5px;line-height:1.5}
+.student-start .student-start-title{font-size:18px;font-weight:850;line-height:1.3;margin-bottom:4px}
+.student-start-fields{display:grid;grid-template-columns:minmax(0,1fr) 92px;gap:10px;margin:12px 0 0;align-items:end}
+.student-start label{display:grid;gap:5px;font-size:13px;font-weight:700;color:#33456a}
+.student-start input,.student-start select,.student-start textarea{width:100%;box-sizing:border-box;min-height:46px;padding:10px 12px;border:1px solid #a9bcd8;border-radius:10px;background:#fff;color:#14223d;font:inherit;font-size:16px;font-weight:500}
+.student-start textarea{min-height:0;font-size:14.5px;line-height:1.5;resize:vertical;background:#f5f8fc}
+.student-start-fields button{grid-column:1/-1;min-height:48px;border:0;border-radius:10px;background:#ffc936;color:#06152f;font:inherit;font-size:16px;font-weight:850;cursor:pointer}
+.student-start-fields button:hover{background:#ffd75e}.student-start-fields button:disabled{opacity:.7;cursor:progress}
+.student-start-message{margin-top:10px}
+.student-start-actions{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}
+.student-start-actions button,.student-start .student-start-actions a{flex:1 1 200px;min-height:48px;display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;padding:10px 14px;border:0;border-radius:10px;background:#0b56c4;color:#fff;font:inherit;font-size:15px;font-weight:800;text-align:center;text-decoration:none;cursor:pointer}
+.student-start .student-start-actions a.is-whatsapp{background:#11734b}
+.student-start .student-start-note{font-size:13.5px;color:#3c4d6d}
+.student-start .student-start-error{margin-top:8px;color:#a3231b;font-weight:700}
+.student-start .student-start-links{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:10px}
+.student-start .student-start-links a,.student-start .student-start-links button{padding:0;border:0;background:none;color:#0b56c4;font:inherit;font-weight:800;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.student-start :is(input,select,textarea,button,a):focus-visible{outline:3px solid #0b56c4;outline-offset:2px}
+.student-offer{margin:12px 0;padding:16px;border-radius:14px;background:#06244f;color:#fff;text-align:left}
+.student-offer p{margin:0;color:#dcecff;font-size:14.5px;line-height:1.5}
+.student-offer .student-offer-title{color:#fff;font-size:18px;font-weight:850;line-height:1.3;margin-bottom:4px}
+.student-offer .student-offer-button{display:flex;align-items:center;justify-content:center;min-height:48px;margin:12px 0 0;padding:10px 16px;border-radius:10px;background:#ffc936;color:#06152f;font-size:16px;font-weight:850;text-align:center;text-decoration:none}
+.student-offer .student-offer-button:hover{background:#ffd75e}
