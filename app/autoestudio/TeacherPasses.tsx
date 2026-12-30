@@ -47,7 +47,8 @@ function activityOf(pass:Pass):Activity{
   return {tone:'idle',text:`Sin actividad hace ${days} días`};
 }
 
-export default function TeacherPasses({enabled}:{enabled:boolean}){
+/** `guest`: /mis-alumnos, whose own form creates the students (app/deberes/StudentStart.tsx); this is the list and the follow-up. */
+export default function TeacherPasses({enabled,guest=false}:{enabled:boolean;guest?:boolean}){
   const [passes,setPasses]=useState<Pass[]>([]);const [level,setLevel]=useState('a1');const [busy,setBusy]=useState(false);const [error,setError]=useState('');const [link,setLink]=useState('');const [notice,setNotice]=useState('');const [loading,setLoading]=useState(true);
   const [selected,setSelected]=useState<Pass|null>(null);const [detail,setDetail]=useState<DetailState>({status:'loading'});
   const request=useRef(0);const trigger=useRef<HTMLElement|null>(null);
@@ -77,20 +78,20 @@ export default function TeacherPasses({enabled}:{enabled:boolean}){
   const notStarted=learnersWithAlias.filter(p=>!p.summary?.lastActivity).length;
 
   return <section className="ae-teacher" aria-labelledby="teacher-autoestudio">
-    <header><div><p>AUTOESTUDIO · A1–C2</p><h2 id="teacher-autoestudio">Un enlace. Un alumno. Su progreso.</h2><p>Tu alumno elige un apodo y estudia sin registrarse.</p></div><img src="/brand/mascot/walking.webp" width="600" height="900" alt=""/></header>
+    {guest?<h2 id="teacher-autoestudio">Tus alumnos</h2>:<header><div><p>AUTOESTUDIO · A1–C2</p><h2 id="teacher-autoestudio">Un enlace. Un alumno. Su progreso.</h2><p>Tu alumno elige un apodo y estudia sin registrarse.</p></div><img src="/brand/mascot/walking.webp" width="600" height="900" alt=""/></header>}
     {!enabled?<p>Los accesos para alumnos están incluidos en SpanishCue PRO.</p>:<>
-      <div className="ae-create-pass"><label htmlFor="pass-level">Nivel</label><select id="pass-level" value={level} onChange={e=>setLevel(e.target.value)}>{levels.map(id=><option key={id} value={id}>{id.toUpperCase()}</option>)}</select><button type="button" disabled={busy} onClick={()=>void create()}>Crear acceso Autoestudio</button></div>
-      <p className="ae-teacher-help">Un enlace por alumno y nivel. Dura hasta que lo revoques. Quien tenga el enlace puede usarlo: compártelo de forma privada.</p>
+      {!guest&&<><div className="ae-create-pass"><label htmlFor="pass-level">Nivel</label><select id="pass-level" value={level} onChange={e=>setLevel(e.target.value)}>{levels.map(id=><option key={id} value={id}>{id.toUpperCase()}</option>)}</select><button type="button" disabled={busy} onClick={()=>void create()}>Crear acceso Autoestudio</button></div>
+      <p className="ae-teacher-help">Un enlace por alumno y nivel. Dura hasta que lo revoques. Quien tenga el enlace puede usarlo: compártelo de forma privada.</p></>}
       {link&&<div className="ae-copy-link"><label htmlFor="share-link">Enlace privado</label><input id="share-link" value={link} readOnly onFocus={e=>e.target.select()}/><button type="button" onClick={()=>void copy()}>Copiar link</button><p className="ae-copy-worlds">Con este mismo enlace tu alumno también juega los mundos 3D en su teléfono: después de abrirlo, entra en spanishcue.com/jugar.</p></div>}
       {notice&&<p role="status">{notice}</p>}
       {error&&<p role="alert" className="ae-share-error">{error} <button type="button" onClick={load}>Reintentar</button></p>}
-      {loading?<p role="status">Consultando accesos…</p>:passes.length===0?(!error&&<p>Todavía no creaste accesos.</p>):<>
-        <ul className="ae-teacher-totals" aria-label="Resumen de tus alumnos">
+      {loading?<p role="status">Consultando accesos…</p>:passes.length===0?(!error&&<p>{guest?'Todavía no diste deberes a ningún alumno.':'Todavía no creaste accesos.'}</p>):<>
+        {(!guest||passes.length>2)&&<ul className="ae-teacher-totals" aria-label="Resumen de tus alumnos">
           <li><b>{learnersWithAlias.length}</b> con apodo</li>
           <li className="is-active"><b>{studying}</b> estudiaron en los últimos {ACTIVE_DAYS} días</li>
           <li className="is-idle"><b>{idle}</b> dejaron de estudiar</li>
           <li><b>{notStarted}</b> todavía no empezaron</li>
-        </ul>
+        </ul>}
         <ul className="ae-pass-list">{passes.map(pass=>{
           const s=pass.summary;const activity=activityOf(pass);const next=levels[levels.indexOf(pass.level)+1];
           return <li key={pass.id}>

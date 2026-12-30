@@ -16,6 +16,8 @@ Decisión de Ale (2026-12-22): «Quien deja su email o crea cuenta abre todo 7 d
 
 ## Cómo funciona
 
+- **Deberes para un alumno, sin contraseña** (2026-12-30): lo primero que se ofrece al dejar el email. Reglas y seguridad en `docs/deberes-sin-cuenta.md`.
+
 - `app/prueba/trial.ts`: reglas, token y cookies. La cookie `__Host-sc-prueba` (HttpOnly) es `v1.<id del contacto>.<fin>.<HMAC>` firmada con `AUTOESTUDIO_SHARE_SECRET` (prefijo propio). La cookie legible `sc_prueba=<fin>` solo decide qué se muestra: no abre nada.
 - `worker/index.ts`: en las rutas que resuelven identidad, una cookie auténtica y vigente marca el pedido como acceso completo de prueba (`applyTrialHeaders`), nunca encima de un acceso pago ni para una cuenta deshabilitada. Los encabezados `x-chespanish-trial-*` que mande un navegador se borran antes.
 - `worker/private-asset-auth.ts`: la misma regla para audio y chunks privados.

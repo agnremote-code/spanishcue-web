@@ -6,6 +6,8 @@ import { billingConfig } from "../../../billing-config";
 import { paddleConfig } from "../../../paddle-config";
 import { deliverWelcome, enrollAccount, type NewsletterEnvironment } from "../../../newsletter/server";
 import { accountTrial, startAccountTrial } from "../../../../db/trial";
+import { adoptGuestLearners } from "../../../../db/guest-learners";
+import { PANEL_CLEAR, PANEL_COOKIE, PANEL_HINT_SET, panelFromCookie } from "../../../deberes/guest-panel";
 import { TRIAL_GRANT_SOURCE, TRIAL_HINT_CLEAR, activeTrialFromCookie, trialHintCookie, trialHintEnd } from "../../../prueba/trial";
 import {
   FIREBASE_SESSION_COOKIE,
@@ -129,6 +131,14 @@ export async function POST(request: Request) {
       } catch { console.warn("account_nurture", { enrolled: true, mail: false }); }
     }
   }
+  // Homework given before the account existed (app/deberes/guest-panel.ts): those students become this account's.
+  const cookies = request.headers.get("cookie");
+  const carriesPanel = Boolean(cookies?.includes(`${PANEL_COOKIE}=`));
+  let adopted = 0, panelSettled = carriesPanel;
+  try {
+    const cookieOwner = carriesPanel ? await panelFromCookie(cookies, (env as unknown as { AUTOESTUDIO_SHARE_SECRET?: string }).AUTOESTUDIO_SHARE_SECRET) : null;
+    adopted = await adoptGuestLearners(env.DB, { uid: user.uid, email: user.email, cookieOwner });
+  } catch { panelSettled = false; console.warn("guest_learners", { adopted: false }); }
   // An account that already has its trial, running or over, signing in on this browser: the readable end of the trial
   // (display only) lets the pages kept at the edge show the days left, or stop offering a trial that was already used.
   let trialHint = trialEndsAt;
@@ -141,6 +151,8 @@ export async function POST(request: Request) {
   const headers = new Headers({ "cache-control": "private, no-store" });
   headers.append("set-cookie", `${FIREBASE_SESSION_COOKIE}=${idToken}; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=3300`);
   if (trialHint) headers.append("set-cookie", trialHintCookie(trialHint));
+  if (panelSettled) headers.append("set-cookie", PANEL_CLEAR);
+  if (adopted) headers.append("set-cookie", PANEL_HINT_SET);
   return Response.json(
     {
       email: user.email,

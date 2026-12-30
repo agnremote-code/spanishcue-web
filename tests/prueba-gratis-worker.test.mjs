@@ -136,3 +136,46 @@ test('the link of the mails opens the class in one click on any device, and a ba
   const offsite = await get(`/api/prueba/abrir?c=${signed(end)}&returnTo=${encodeURIComponent('https://example.com/x')}`);
   assert.equal(offsite.headers.get('location'), '/prueba?estado=abierta');
 });
+
+test('homework without an account: the email gives a student a link, its panel opens only for that browser and by its mail', { skip: !enabled }, async () => {
+  const signup = await fetch(`${origin}/api/newsletter`, { method: 'POST', headers: { origin, 'content-type': 'application/json' }, body: JSON.stringify({ email: 'deberes-sin-cuenta@example.test', consent: true, source: '/mis-alumnos' }) });
+  const trial = signup.headers.getSetCookie().find((cookie) => cookie.startsWith('__Host-sc-prueba=')).split(';')[0];
+  const begin = (cookie, body = { level: 'a2', alias: 'Ana' }) => fetch(`${origin}/api/autoestudio/passes`, { method: 'POST', headers: { origin, 'content-type': 'application/json', ...(cookie ? { cookie } : {}) }, body: JSON.stringify(body) });
+  const made = await begin(trial);
+  assert.equal(made.status, 201);
+  const { link } = await made.json();
+  const panel = made.headers.getSetCookie().find((cookie) => cookie.startsWith('__Host-sc-panel=')).split(';')[0];
+  // Refused before its body is read. `wrangler dev`'s local proxy then answers 503 («Your worker restarted mid-request»)
+  // to the next POST on that connection, so this is the last POST here; a GET is retried by the proxy itself.
+  assert.equal((await begin('')).status, 401);
+
+  // The student: straight to the level, with a PRO week open.
+  const opened = await get(new URL(link).pathname);
+  assert.equal(new URL(opened.headers.get('location'), origin).pathname, '/autoestudio/a2');
+  const student = opened.headers.getSetCookie().map((cookie) => cookie.split(';')[0]).join('; ');
+  assert.equal((await get('/autoestudio/a2/semana-3', { cookie: student })).status, 200);
+  assert.equal((await get('/autoestudio/a2/semana-3')).status, 302, 'without the link the week stays PRO');
+
+  // The teacher: this browser's panel. The same email elsewhere, or a header the browser made up, sees nothing.
+  const passes = (headers) => get('/api/autoestudio/passes', headers);
+  const listing = await (await passes({ cookie: `${trial}; ${panel}` })).json();
+  assert.deepEqual(listing.learners.map((learner) => learner.alias), ['Ana']);
+  assert.equal((await passes({ cookie: trial })).status, 401);
+  assert.equal((await passes({ 'x-chespanish-guest-teacher': `prueba:${'a'.repeat(48)}:${'b'.repeat(32)}` })).status, 401);
+
+  // The page in each state, never indexed.
+  const page = await get('/mis-alumnos', { cookie: `${trial}; ${panel}` });
+  assert.equal(page.status, 200);
+  const html = await page.text();
+  assert.match(html, /data-my-students="panel"/);
+  assert.match(html, /noindex/);
+  assert.match(await (await get('/mis-alumnos')).text(), /data-my-students="signup"/);
+
+  // The link of the mail opens the panel in another browser, also when the trial is over; a forged one does not.
+  const mailed = await get(`/api/prueba/abrir?p=${panel.split('=')[1]}&returnTo=%2Fmis-alumnos`);
+  assert.equal(mailed.headers.get('location'), '/mis-alumnos');
+  assert.ok(mailed.headers.getSetCookie().some((cookie) => cookie.startsWith('__Host-sc-panel=g1.')));
+  const forged = await get(`/api/prueba/abrir?p=${panel.split('=')[1].slice(0, -3)}000&returnTo=%2Fmis-alumnos`);
+  assert.equal(forged.headers.get('location'), '/mis-alumnos?estado=enlace');
+  assert.deepEqual(forged.headers.getSetCookie(), []);
+});

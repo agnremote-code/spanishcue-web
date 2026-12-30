@@ -63,6 +63,8 @@ export const FREE_TRIAL_DAYS: number = 7;
 export const FREE_PLAN_3D_WORLDS: number = 1;
 /** Students a free teacher can give homework to (the server rule is FREE_HOMEWORK_LEARNERS, app/autoestudio/share/server.ts). */
 export const FREE_PLAN_HOMEWORK_STUDENTS = 2;
+/** Students a teacher may give homework to with only an email, while the free trial runs (app/deberes/guest-panel.ts). */
+export const TRIAL_EMAIL_HOMEWORK_STUDENTS = 6;
 
 /** Precio fundador: hasta 1.000 plazas por entorno (las restantes las calcula el servidor con
  * este límite: /api/billing/founder-status → remaining) y fecha de cierre. */

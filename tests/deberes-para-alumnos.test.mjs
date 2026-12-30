@@ -34,7 +34,8 @@ test('the button ends on the students tab and the offer is named where a teacher
  assert.equal(start.pathname,'/ingresar');
  assert.equal(start.searchParams.get('modo'),'registro');
  assert.equal(start.searchParams.get('returnTo'),'/cuenta?tab=alumnos');
- assert.match(read('app/prueba/TrialOpened.tsx'),/href=\{HOMEWORK_START\}/);
+ assert.match(read('app/prueba/TrialOpened.tsx'),/<StudentStart locale=\{locale\}/);
+ assert.match(read('app/deberes/HomeworkForTeachers.tsx'),/href=\{PANEL_PATH\}/);
  for(const page of ['app/prueba/page.tsx','app/pricing/page.tsx'])assert.match(read(page),/homeworkPaths/,page);
 });
 

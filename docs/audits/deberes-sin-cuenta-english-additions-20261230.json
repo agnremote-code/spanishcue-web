@@ -1,0 +1,206 @@
+{
+  "version": 1,
+  "authorization": "Owner standing project rule of 2026-12-04 (project instructions: «todo texto en inglés … está APROBADO SIEMPRE … si el repo exige manifiesto de aprobación, registrar esta regla como la aprobación») and Ale 2026-12-30 (more intensive calls to action after a debate with five AIs). Homework for a student right after the email, without a password.",
+  "additions": [
+    {
+      "path": "app/deberes/StudentOffer.tsx",
+      "text": "${ended && student.started ? \"Their progress is saved. \" : \"\"}With PRO they keep all ${HOMEWORK_WEEKS} weeks of ${level} and you see every mistake before the lesson. The same price for all your students."
+    },
+    {
+      "path": "app/deberes/StudentOffer.tsx",
+      "text": "Their progress is saved. "
+    },
+    {
+      "path": "app/deberes/StudentOffer.tsx",
+      "text": "Keep going with ${name}: ${monthly} a month or ${annual} a year"
+    },
+    {
+      "path": "app/deberes/StudentStart.tsx",
+      "text": "Use 2 to 24 letters: a first name or a nickname."
+    },
+    {
+      "path": "app/deberes/StudentStart.tsx",
+      "text": "You have reached the limit of students. Create your free account to keep them."
+    },
+    {
+      "path": "app/deberes/StudentStart.tsx",
+      "text": "We could not create the homework. Please try again."
+    },
+    {
+      "path": "app/deberes/StudentStart.tsx",
+      "text": "No connection. Please try again."
+    },
+    {
+      "path": "app/deberes/StudentStart.tsx",
+      "text": "${made.alias}'s homework is ready"
+    },
+    {
+      "path": "app/deberes/StudentStart.tsx",
+      "text": "The homework is ready"
+    },
+    {
+      "path": "app/deberes/StudentStart.tsx",
+      "text": "Send this message (in Spanish, ready to paste)"
+    },
+    {
+      "path": "app/deberes/StudentStart.tsx",
+      "text": "Message copied ✓"
+    },
+    {
+      "path": "app/deberes/StudentStart.tsx",
+      "text": "Copy for Preply, italki or email"
+    },
+    {
+      "path": "app/deberes/StudentStart.tsx",
+      "text": "Send on WhatsApp"
+    },
+    {
+      "path": "app/deberes/StudentStart.tsx",
+      "text": "That link belongs to your student: open it only on their phone. You see whether they started, and their mistakes, in your panel."
+    },
+    {
+      "path": "app/deberes/StudentStart.tsx",
+      "text": "See my students →"
+    },
+    {
+      "path": "app/deberes/StudentStart.tsx",
+      "text": "Give homework to another student"
+    },
+    {
+      "path": "app/deberes/StudentStart.tsx",
+      "text": "Who are you teaching this week?"
+    },
+    {
+      "path": "app/deberes/StudentStart.tsx",
+      "text": "Create their homework in one step: they study with no sign-up and you see their mistakes before the next lesson."
+    },
+    {
+      "path": "app/deberes/StudentStart.tsx",
+      "text": "First name or nickname (optional)"
+    },
+    {
+      "path": "app/deberes/StudentStart.tsx",
+      "text": "For example: Ana"
+    },
+    {
+      "path": "app/deberes/StudentStart.tsx",
+      "text": "Level"
+    },
+    {
+      "path": "app/deberes/StudentStart.tsx",
+      "text": "Creating…"
+    },
+    {
+      "path": "app/deberes/StudentStart.tsx",
+      "text": "Create the homework"
+    },
+    {
+      "path": "app/deberes/StudentStart.tsx",
+      "text": "See what your student will see →"
+    },
+    {
+      "path": "app/deberes/student-status.ts",
+      "text": "your ${status.level.toUpperCase()} student"
+    },
+    {
+      "path": "app/deberes/student-status.ts",
+      "text": "${who} has ${status.pending} ${status.pending === 1 ? \"mistake\" : \"mistakes\"} to review"
+    },
+    {
+      "path": "app/deberes/student-status.ts",
+      "text": "mistake"
+    },
+    {
+      "path": "app/deberes/student-status.ts",
+      "text": "mistakes"
+    },
+    {
+      "path": "app/deberes/student-status.ts",
+      "text": "${who} has started the homework"
+    },
+    {
+      "path": "app/deberes/student-status.ts",
+      "text": "${who} has not started the homework yet"
+    },
+    {
+      "path": "app/mis-alumnos/page.tsx",
+      "text": "Homework for your student, and you see their mistakes"
+    },
+    {
+      "path": "app/mis-alumnos/page.tsx",
+      "text": "Send one link and your student studies with no sign-up. Until ${until} all ${HOMEWORK_WEEKS} weeks of their level are open, free and with no card."
+    },
+    {
+      "path": "app/mis-alumnos/page.tsx",
+      "text": "Send one link, your student studies with no sign-up and you see whether they started, how much they did and every mistake with its correction."
+    },
+    {
+      "path": "app/mis-alumnos/page.tsx",
+      "text": "That link has expired or arrived incomplete. Create your free account with the same email and your students will be there."
+    },
+    {
+      "path": "app/mis-alumnos/page.tsx",
+      "text": "Create my free account: ${FREE_PLAN_HOMEWORK_STUDENTS} students"
+    },
+    {
+      "path": "app/mis-alumnos/page.tsx",
+      "text": "See plans"
+    },
+    {
+      "path": "app/mis-alumnos/page.tsx",
+      "text": "Keep your students"
+    },
+    {
+      "path": "app/mis-alumnos/page.tsx",
+      "text": "Your panel is open in this browser, and the email we sent with the first homework opens it in another one. A free account keeps it for good: use the same email and your students move by themselves. After the ${TRIAL_DAYS} days you stay free with ${FREE_PLAN_HOMEWORK_STUDENTS} students and the sample weeks."
+    },
+    {
+      "path": "app/mis-alumnos/page.tsx",
+      "text": "Save my students in a free account"
+    },
+    {
+      "path": "app/mis-alumnos/page.tsx",
+      "text": "How the homework works, with examples →"
+    },
+    {
+      "path": "app/prueba/TrialBar.tsx",
+      "text": "Plans"
+    },
+    {
+      "path": "app/prueba/TrialBar.tsx",
+      "text": "Give a student homework"
+    },
+    {
+      "path": "app/prueba/TrialBar.tsx",
+      "text": "See ${student.pending} ${student.pending === 1 ? \"mistake\" : \"mistakes\"}"
+    },
+    {
+      "path": "app/prueba/TrialBar.tsx",
+      "text": "mistake"
+    },
+    {
+      "path": "app/prueba/TrialBar.tsx",
+      "text": "mistakes"
+    },
+    {
+      "path": "app/prueba/TrialBar.tsx",
+      "text": "See my student"
+    },
+    {
+      "path": "app/prueba/TrialBar.tsx",
+      "text": "Give homework"
+    },
+    {
+      "path": "app/prueba/TrialBar.tsx",
+      "text": "Keep going with ${studentName(student, es)}"
+    },
+    {
+      "path": "app/prueba/TrialBar.tsx",
+      "text": ": ${usd(MONTHLY_CENTS, \"en\")}/mo"
+    },
+    {
+      "path": "app/prueba/TrialOpened.tsx",
+      "text": "See all ${SITE_CLASS_COUNT} lessons instead →"
+    }
+  ]
+}

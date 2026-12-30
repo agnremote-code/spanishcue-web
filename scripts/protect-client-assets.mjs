@@ -118,6 +118,11 @@ const publicRoots = new Set([
   "app/prueba/TrialOpened.tsx",
   "app/prueba/TrialLink.tsx",
   "app/prueba/TrialHintSync.tsx",
+  // Homework for a student right after the email, without an account (app/deberes/guest-panel.ts): the form, the offer
+  // that names the student and the list on /mis-alumnos. Copy and the teacher's own data from the API: no lesson content.
+  "app/deberes/StudentStart.tsx",
+  "app/deberes/StudentOffer.tsx",
+  "app/mis-alumnos/GuestStudents.tsx",
   // Material ELE share card (copy HTML / link) on public topic and activity pages.
   "app/material-ele/ShareSnippet.tsx",
   "app/immersive/PremiumPanel.tsx",

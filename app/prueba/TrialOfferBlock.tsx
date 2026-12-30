@@ -1,3 +1,4 @@
+import StudentOffer from "../deberes/StudentOffer";
 import { SITE_CLASS_COUNT } from "../site-facts";
 import TrialActivate from "./TrialActivate";
 import TrialHintSync from "./TrialHintSync";
@@ -11,7 +12,7 @@ import { TRIAL_DAYS } from "./trial";
  * visitor's real state (./state.ts), so nobody is offered a trial they cannot have.
  * `lessonTitle` is the PRO class the visitor wanted to open: the trial opens it.
  */
-export default function TrialOfferBlock({ offer, returnTo = "/", locale = "es", placement, lessonTitle }: { offer: TrialOffer; returnTo?: string; locale?: "es" | "en"; placement: string; lessonTitle?: string }) {
+export default function TrialOfferBlock({ offer, returnTo = "/", locale = "es", placement, lessonTitle, plansHref = "/pricing" }: { offer: TrialOffer; returnTo?: string; locale?: "es" | "en"; placement: string; lessonTitle?: string; plansHref?: string }) {
   const es = locale === "es";
   if (offer.state === "paid") return null;
   if (offer.state === "active") {
@@ -23,6 +24,7 @@ export default function TrialOfferBlock({ offer, returnTo = "/", locale = "es", 
       <p className="trial-offer-note">{es
         ? "Si te suscribes ahora, las clases siguen abiertas sin cortes cuando la prueba termine."
         : "Subscribe now and every lesson stays open when the trial ends."}</p>
+      <StudentOffer locale={locale} placement={placement} href={plansHref} />
     </div>;
   }
   if (offer.state === "ended") return <div className="trial-offer" data-trial-offer="ended">
@@ -31,6 +33,7 @@ export default function TrialOfferBlock({ offer, returnTo = "/", locale = "es", 
     <p className="trial-offer-note">{es
       ? `Para seguir con las ${SITE_CLASS_COUNT} clases, elige un plan. El plan gratis sigue abierto.`
       : `To keep all ${SITE_CLASS_COUNT} lessons, choose a plan. The free plan stays open.`}</p>
+    <StudentOffer locale={locale} placement={placement} ended href={plansHref} />
   </div>;
   const title = lessonTitle
     ? (es ? `Abre «${lessonTitle}» y todas las demás clases, gratis durante ${TRIAL_DAYS} días` : `Open «${lessonTitle}» and every other lesson, free for ${TRIAL_DAYS} days`)

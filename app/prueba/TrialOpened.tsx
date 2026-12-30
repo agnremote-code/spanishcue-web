@@ -1,7 +1,8 @@
 "use client";
 import Link from "next/link";
 import { useEffect } from "react";
-import { HOMEWORK_START } from "../deberes/start";
+import StudentOffer from "../deberes/StudentOffer";
+import StudentStart from "../deberes/StudentStart";
 import { trackMarketingEvent } from "../marketing/analytics";
 import { GIFT_LESSON_LEVEL, GIFT_LESSON_PATH, GIFT_LESSON_TITLE } from "../newsletter/gift";
 import { DAY_PASS_CENTS, DAY_PASS_HOURS, SITE_CLASS_COUNT, annualCentsAt, dollars, usd } from "../site-facts";
@@ -43,6 +44,7 @@ export default function TrialOpened({ trial, locale = "es", returnTo, placement,
     <div className="trial-opened" data-trial-state="ended">
       <p className="trial-opened-title">{es ? `Tu prueba gratis terminó${until ? ` el ${until}` : ""}` : `Your free trial ended${until ? ` on ${until}` : ""}`}</p>
       <p>{es ? `Para seguir con las ${SITE_CLASS_COUNT} clases: PRO por ${usd(annual, "es")} al año (${usd(Math.round(annual / 12), "es")}/mes), o el pase de ${DAY_PASS_HOURS} horas por ${dollars(DAY_PASS_CENTS)}.` : `To keep all ${SITE_CLASS_COUNT} lessons: PRO for ${usd(annual, "en")} a year (${usd(Math.round(annual / 12), "en")}/mo).`}</p>
+      <StudentOffer locale={locale} placement={placement} ended />
       <p className="trial-opened-links">
         <Link href="/pricing" onClick={track("buy", "/pricing")}>{es ? "Ver los planes →" : "See plans →"}</Link>
         {es && <Link href="/pase" onClick={track("day_pass", "/pase")}>Pase de {DAY_PASS_HOURS} h por {dollars(DAY_PASS_CENTS)} →</Link>}
@@ -55,13 +57,14 @@ export default function TrialOpened({ trial, locale = "es", returnTo, placement,
       <p>{es
         ? `Gratis y sin tarjeta${until ? `, hasta el ${until}` : ""}. Son clases completas para proyectar: explicación, audio, práctica con corrección y conversación. ${where}Al terminar vuelves al plan gratis.`
         : `Free, no card${until ? `, until ${until}` : ""}. Complete lessons to screen-share: explanation, audio, self-correcting practice and conversation. ${where}When it ends you go back to the free plan.`}</p>
+      {/* 2026-12-30: homework for one real student comes first, right here and without a password. It is what the renewing
+          client pays for, and until this day an email-only trial could not do it. The classes stay one tap below. */}
+      <StudentStart locale={locale} placement={`${placement}_homework`} />
       <p className="trial-opened-links">
         {returnTo && returnTo !== "/" ? <a href={returnTo} onClick={track("trial_class", returnTo)}>{es ? "Abrir la clase que querías →" : "Open the lesson you wanted →"}</a> : null}
         {/* eslint-disable-next-line @next/next/no-html-link-for-pages -- a full load on purpose: the library is rendered again, layout included, with the trial that just opened */}
-        <a href="/" onClick={track("trial_library", "/")}>{es ? `Ver las ${SITE_CLASS_COUNT} clases →` : `See all ${SITE_CLASS_COUNT} lessons →`}</a>
+        <a href="/" onClick={track("trial_library", "/")}>{es ? `Prefiero ver las ${SITE_CLASS_COUNT} clases →` : `See all ${SITE_CLASS_COUNT} lessons instead →`}</a>
         <a href={GIFT_LESSON_PATH} onClick={track("trial_first_class", GIFT_LESSON_PATH)}>{es ? `Empezar por «${GIFT_LESSON_TITLE}» (${GIFT_LESSON_LEVEL}) →` : `Start with «${GIFT_LESSON_TITLE}» (${GIFT_LESSON_LEVEL}) →`}</a>
-        {/* 2026-12-28: homework per student is what the renewing client pays for; it needs the free account, so the link ends there. */}
-        <a href={HOMEWORK_START} onClick={track("trial_homework", "/cuenta")}>{es ? "Dar deberes a un alumno y ver su progreso →" : "Give a student homework and see their progress →"}</a>
       </p>
     </div>
   );

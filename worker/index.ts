@@ -23,6 +23,7 @@ import {
   getFirebaseUserFromHeaders,
   ownerIdentityFromEnvironment,
 } from "../app/firebase-session";
+import { applyGuestTeacherHeader, panelFromCookie } from "../app/deberes/guest-panel";
 import { TRIAL_HINT_CLEAR, activeTrialFromCookie, trialExpiresFromHeaders, trialHintCookie, trialHintEnd, trialLicensee } from "../app/prueba/trial";
 import { resolveFirebaseAccount } from "../db/accounts";
 import { saveLessonProgress } from "../db/progress";
@@ -388,7 +389,7 @@ const app = {
     const audioPrefix = pathname.match(/^\/audio\/([^/]+)\//)?.[1] || null;
     const premiumAudio = Boolean(audioPrefix && !freeAudioPrefixes.has(audioPrefix));
     const administrative=(pathname==='/admin'||pathname.startsWith('/admin/'))||pathname.startsWith('/api/settings')||pathname.startsWith('/api/admin/');
-    const identityAware=pathname==='/'||pathname==='/api/verb-trainer/access'||pathname==='/ingresar'||pathname==='/cuenta'||pathname==='/acceso'||pathname==='/pricing'||pathname==='/prueba'||pathname==='/api/prueba'||pathname==='/pro'||pathname.startsWith('/pro/')||pathname==='/packs'||pathname.startsWith('/packs/')||pathname.startsWith('/api/progress')||pathname==='/api/lesson-reports'||pathname==='/api/grammar/clase-completa'||pathname==='/api/grammar/pdf'||pathname==='/api/favorites'||pathname==='/api/referrals'||pathname==='/api/academy'||pathname==='/academias/panel'||pathname==='/academias/unirse'||pathname==='/api/live-class'||pathname==='/api/roster'||pathname==='/api/students'||pathname.startsWith('/api/students/')||pathname==='/api/class-records'||pathname.startsWith('/api/class-records/')||pathname.startsWith('/api/founder-access')||pathname.startsWith('/api/billing/')||pathname==='/api/phonetics/speech-attempt'||pathname==='/demo/noche-abierta'||pathname==='/demo/hospital-san-casi-vivo'||pathname==='/sistema-verbal'||pathname==='/choose-conversation'||pathname==='/lp'||pathname.startsWith('/lp/')||administrative||premiumAudio||premiumBoard||autoestudio||shareApi||Boolean(lesson)||pathname==='/jugar';
+    const identityAware=pathname==='/'||pathname==='/api/verb-trainer/access'||pathname==='/ingresar'||pathname==='/cuenta'||pathname==='/acceso'||pathname==='/pricing'||pathname==='/prueba'||pathname==='/mis-alumnos'||pathname==='/api/prueba'||pathname==='/pro'||pathname.startsWith('/pro/')||pathname==='/packs'||pathname.startsWith('/packs/')||pathname.startsWith('/api/progress')||pathname==='/api/lesson-reports'||pathname==='/api/grammar/clase-completa'||pathname==='/api/grammar/pdf'||pathname==='/api/favorites'||pathname==='/api/referrals'||pathname==='/api/academy'||pathname==='/academias/panel'||pathname==='/academias/unirse'||pathname==='/api/live-class'||pathname==='/api/roster'||pathname==='/api/students'||pathname.startsWith('/api/students/')||pathname==='/api/class-records'||pathname.startsWith('/api/class-records/')||pathname.startsWith('/api/founder-access')||pathname.startsWith('/api/billing/')||pathname==='/api/phonetics/speech-attempt'||pathname==='/demo/noche-abierta'||pathname==='/demo/hospital-san-casi-vivo'||pathname==='/sistema-verbal'||pathname==='/choose-conversation'||pathname==='/lp'||pathname.startsWith('/lp/')||administrative||premiumAudio||premiumBoard||autoestudio||shareApi||Boolean(lesson)||pathname==='/jugar';
     // Pages only learn the visitor's session where it is resolved; elsewhere the
     // layout must not treat "no verified user" as "signed out" (AuthSessionSync).
     if(identityAware)routedHeaders.set("x-spanishcue-identity-checked","1");
@@ -406,6 +407,10 @@ const app = {
       ? await activeTrialFromCookie(routedHeaders.get("cookie"),env.AUTOESTUDIO_SHARE_SECRET).catch(()=>null)
       : null;
     if(cookieTrial)applyTrialHeaders(verifiedHeaders,cookieTrial.end,!verifiedUser);
+    // Homework without an account (app/deberes/guest-panel.ts): the signed panel cookie names its owner, never over a session.
+    applyGuestTeacherHeader(verifiedHeaders,identityAware&&!verifiedUser
+      ? await panelFromCookie(routedHeaders.get("cookie"),env.AUTOESTUDIO_SHARE_SECRET).catch(()=>null)
+      : null);
     // A Homework topic plays one class recording: a student pass opens that file and no other premium audio.
     const topicAudio=premiumAudio&&isHomeworkTopicAudio(pathname);
     const shareSession=(autoestudio || shareApi || topicAudio)
