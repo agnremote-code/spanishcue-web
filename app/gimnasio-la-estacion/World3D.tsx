@@ -69,7 +69,7 @@ export default function World3D(props: WorldProps) {
   const [touch, setTouch] = useState(false);
   const [fade, setFade] = useState(0);
 
-  useEffect(() => { if (props.paused || props.sceneId) api.current?.clear(); }, [props.paused, props.sceneId]);
+  useEffect(() => { if (props.paused || props.sceneId || props.finale) api.current?.clear(); }, [props.paused, props.sceneId, props.finale]);
 
   useEffect(() => {
     const host = mount.current;
