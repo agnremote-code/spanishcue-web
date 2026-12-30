@@ -1,0 +1,1550 @@
+{
+  "version": 1,
+  "authorization": "Owner approval (Ale), in his own messages: «te dejo OK ya de antemano apra textos en ingles» (cmsg_01Gr5R4j3t2Yet65UcmhcVhA9ysGcmGLWfTqy4snHtLJiH, 2026-12-03) and «basta con el OK del ingles APROBA SIEMPRE NO RPEUGNTES» (cmsg_01Gr5R4j3t2Yet65UcmhcVhALBTk5STdszKv3aM46dToPJ, 2026-12-04), recorded as the standing SpanishCue project rule of 2026-12-04 («todo texto en inglés … está APROBADO SIEMPRE … si el repo exige manifiesto de aprobación, registrar esta regla como la aprobación»). English under every Spanish line of A0–C2 (intro, topic titles, questions, sentence starters; shown with the EN switch) of the daily classic class Dar en el blanco (619), plus the English labels of its new game format «Diana de dardos» (dartboard with six topic sectors and a chalk scoreboard).",
+  "additions": [
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Throw a dart"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "Hitting the bullseye is only the starting point: getting it right, coats, dinner, trees, books and the balcony. Throw a dart and talk about your life."
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "Getting it right"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "Which game do you almost always get right?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "Who in your family guesses everything?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "Do you guess the endings of films?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "What easy present is always right for you?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "Do you pick the fastest line in the shop?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "I almost always get … right"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "In my family the one who guesses everything is…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "With me … is always right"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "Coats"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "Is your oldest coat still in the wardrobe?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "How many coats are there in your wardrobe?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "Do you wear a coat even when it's only a bit cold?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "Do you find forgotten money in your pockets?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "Who gave you a coat once?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "My favourite coat is…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "In my pockets I find…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "In my wardrobe there are…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "Dinner"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "Which dinner dish is never left over at your place?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "Do you have dinner at the table or on the sofa?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "What dinner do you make in ten minutes?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "Who sets the table at your place?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "Which dinner from your childhood do you still make today?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "At my place there is never any … left over"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "As a child I had … for dinner"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "At my place the table is set by…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "Trees"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "Which tree do you see when you leave your building?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "Have you ever planted a tree with your own hands?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "Did you climb trees as a child?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "Do you sit in the shade of a tree in summer?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "Do you pick fruit from trees in summer?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "Near my window there is…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "Once I planted…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "As a child, I…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "Books"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "Which book in your home is the most worn?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "Do you write your name inside your books?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "Where do you read most peacefully?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "Who recommends books to you?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "How many pages do you read before sleeping?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "The most worn book in my home is…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "I read most peacefully in…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "In my books I write…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "The balcony"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "Do you hang your washing on the balcony?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "What do you see from your balcony?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "Which plant lives on your balcony?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "Do you have breakfast on the balcony when it's sunny?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "Do you wave to the neighbours from the balcony?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "From my balcony I see…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "On my balcony there is…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a0.mjs",
+      "text": "On the balcony I like…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "Six topics from your everyday life: plans that work out, the beach, parcels, summer nights, running and board games."
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "Plans that work out"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "What Sunday plan never fails with you?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "What was the last perfect plan with your friends?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "Do you organise the plans or prefer to follow others?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "Who always cancels plans in your group?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "What Tuesday afternoon plan do you recommend?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "With me … never fails"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "When a plan goes wrong, I…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "A cheap, happy plan is…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "The beach"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "What do you always carry in your beach bag?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "Do you prefer the beach in the morning or at sunset?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "Which beach do you remember from your childhood?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "Do you read, sleep or swim when you go to the beach?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "What sandwich do you take onto the sand?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "In my beach bag I carry…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "As a child I went to the beach at…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "At the beach I eat…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "Parcels"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "What thing do you buy online every month?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "Which neighbour keeps your parcels for you?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "Do you open parcels at the door or at the table?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "What do you do with the empty boxes?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "Are you waiting for a parcel this week?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "Every month I buy…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "My parcels are received by…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "With the empty boxes…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "Summer nights"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "Where do you spend summer nights?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "Do you eat dinner outside when it's hot?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "What noise do you hear in your street on summer nights?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "Which friend calls you at midnight in August?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "What cold drink do you have at night?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "In summer, at night…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "In my street you can hear…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "I stay up talking with…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "Running"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "Do you run to catch the bus or for exercise?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "Which park do you choose to go running in?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "Which trainers do you use for running?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "How many minutes can you run without stopping?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "Do you run with friends or prefer to go without anyone?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "I run to…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "I like to run in…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "Without stopping I run…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "Board games"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "Which board game do you get out when friends come over?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "Who cheats when you play with your family?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "Which board game ends in an argument at your place?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "Which card game were you taught as a child?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "Do you play more with cards, dice or your phone?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "When friends come over, we get out…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "In my family the cheat is…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a1.mjs",
+      "text": "My grandparents taught me…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "Six life topics: getting a present right, friends' advice, surprise parties, travelling cheaply, the dish you're good at and small villages."
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "Getting a present right"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "What present did you get so right that the other person cried with joy?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "How do you find out what someone wants without asking them?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "What present did you receive that you didn't understand until years later?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "How do you look happy with an ugly present?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "Which of your friends gives the best presents, and why?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "I got it right when I gave…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "To find out, I…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "My friend who gives the best presents…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "Friends' advice"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "What piece of advice from a friend saved you from a big problem?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "Which friend do you call when you need to hear the truth?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "What advice did you give that turned out to be a mistake?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "Why do we sometimes ask for advice and then do the opposite?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "What advice do you repeat to everyone?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "A friend told me that…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "When I need the truth, I call…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "I always tell people that…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "Surprise parties"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "Which guest almost ruined a secret party you organised?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "How do you react when the surprise is for you?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "Who in your group can never keep a secret?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "What small surprise changed a bad day for you?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "What birthday surprise seemed like too much to you?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "It was almost ruined by…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "When the surprise is for me…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "A bad day changed when…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "Travelling cheaply"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "What was your cheapest and most fun trip?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "Where did you sleep on a trip with very little money?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "What trick do you use to spend less when you travel?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "What do you never save money on during a trip?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "Which place near your home have you still not visited?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "My cheapest trip was…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "To spend less, I…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "On a trip I never save on…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "The dish you're good at"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "What dish do you make so well that people always ask for it?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "Who taught you how to make your best recipe?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "What did you change in the original recipe to make it yours?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "What dish did you try many times and never get right?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "Who do you cook for when you want to make a great impression?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "People always ask me for…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "To make it mine, I changed…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "I never get … right"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "Small villages"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "Which small village did you visit and never forget?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "What are the advantages of living where everyone knows each other?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "Which city comfort would you gladly lose for some calm?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "What would it take for young people to return to the countryside?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "Which village festival would you like to see?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "I never forget the village of…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "For some calm I would give up…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/a2.mjs",
+      "text": "For them to come back, it would take…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "Six topics to tell and give opinions about: personal goals, difficult conversations, friends from work, caring for someone, taking part in your neighbourhood and grey days."
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "Personal goals"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "Which goal did you reach this year that once seemed impossible?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "How do you know a goal really deserves your effort?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "Which goal did you give up that you're glad about today?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "Who do you share your goals with so you don't give up?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "What would happen if you stopped setting yourself goals for a whole year?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "A while ago it seemed impossible to…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "I'm glad I gave up…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "A goal is worth it when…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "Difficult conversations"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "Which pending conversation have you been avoiding for months?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "How do you start talking about a topic that makes everyone uncomfortable?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "Which difficult conversation ended better than you expected?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "Why is it so hard for us to say what we feel face to face?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "Which phrase helps you lower the tension in an argument?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "I've been avoiding talking about…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "To start, I usually say…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "It ended better because…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "Friends from work"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "Which colleague became a real friend?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "What changes when a friend becomes your boss?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "How much of your private life do you tell your colleagues?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "How can you tell that a team gets on well outside the office?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "Which friendship from work ended when one of you left?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "A colleague who is now a friend…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "I tell my colleagues…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "You can tell when…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "Caring for someone"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "Who did you look after when they were ill, and what did you learn?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "What do you find hardest when you look after someone else?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "How do you like to be looked after when you feel bad?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "Who looks after the people who always look after others?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "What small gesture made you feel cared for this week?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "Caring for someone teaches me that…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "The hardest thing is…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "A gesture that makes me feel cared for is…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "Taking part in your neighbourhood"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "What would you do to improve your neighbourhood if you had a free weekend?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "Which neighbour does a lot for others without anyone knowing?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "Why do many people not know who lives next door?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "Which neighbourhood initiative have you seen really work?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "What would make you go to a residents' meeting?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "In my neighbourhood I would do…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "There's a neighbour who…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "I would go to a meeting if…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "Grey days"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "What do you do to rescue a day that started badly?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "What do people say to you when they see you with no energy for anything?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "Which song, place or person lifts your mood straight away?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "Why do we sometimes feel sad for no clear reason?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "What did you learn from an especially long winter?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "To rescue the day, I…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "What lifts my mood is…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b1.mjs",
+      "text": "That winter taught me…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "Six topics to debate with nuance: talent and practice, hoaxes, negotiating, having children, getting into debt and humour at the office."
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "Talent and practice"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "What do you hit the mark at effortlessly, and what is really hard for you to practise?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "To what extent do you think ten thousand hours of practice explain someone's success?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "Which skill did you master by repeating it until it stopped boring you?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "Why do we tend to admire natural talent more than perseverance?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "What would you say to someone who gives up because they weren't born gifted?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "Without effort I'm good at…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "Practice explains…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "I would tell them that…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "Hoaxes"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "Which hoax did you believe until someone proved it was false?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "Why does a well-told lie travel faster than the truth in messaging groups?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "What do you do when a relative shares a clearly false news story?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "Who should take responsibility for stopping disinformation online?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "What signs make you distrust a headline before reading it in full?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "I believed it until…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "When someone shares something false, I…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "I get suspicious when…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "Negotiating"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "What was the best negotiation of your life, even over something small?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "What culture or person do you know who haggles with real artistry?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "Why are so many people embarrassed to ask for a better price or salary?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "What did you once give up to close a deal and regret afterwards?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "In what situations do you think negotiating is in bad taste?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "My best negotiation was…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "It's embarrassing because…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "Negotiating is out of place when…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "Having children"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "What factors weigh more in the decision to have children today than thirty years ago?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "How do people around you respond to someone who decides not to have children?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "What public support would really help young families in your country?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "What did your parents learn from you that they didn't expect to learn?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "Why do so many people feel entitled to comment on other people's family plans?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "Today what weighs more is…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "Around me, people…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "It would help a lot if…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "Getting into debt"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "What debt seems reasonable to you, and which seems like a trap?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "Why has buying in instalments become so normal, even for small things?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "What did your parents think of loans and credit cards?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "How does a relationship change when one person owes the other money?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "What advice would you give a twenty-year-old before they sign their first loan?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "I think it's reasonable to…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "My parents thought that…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "Before signing, I would tell them…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "Humour at the office"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "Which joke at work broke the ice at a tense moment?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "Which office joke seemed funny to you at first and annoying later?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "Why do teams that laugh together tend to work better?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "What kind of humour never works in a serious meeting?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "How would a good boss use humour to deliver bad news?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "It broke the ice when…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "It stopped being funny when…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/b2.mjs",
+      "text": "A good boss could…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "Six topics to argue in depth: the obsession with getting it right, late vocations, restorative justice, genes and destiny, populism and cosmopolitanism."
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "The obsession with getting it right"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "Which decisions have you put off for years for fear of not hitting the mark the first time?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "In which areas of life is the fear of being wrong more paralysing than the mistake itself?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "What work culture do you know that rewards trying and failing instead of punishing it?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "To what extent have social media turned every personal choice into a public exam?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "Which of your successes was really a mistake with good luck?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "I put it off for fear of…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "Fear paralyses more when…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "It was really luck because…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "Late vocations"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "What do you think of someone leaving a stable career at fifty to do what they always wanted?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "Why do we still associate vocation with an early, clear calling?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "What vocation did you discover late, even if only as a hobby?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "How much does what people will say weigh on someone who wants to change career after forty?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "What does a society owe someone who wants to retrain in the middle of their life?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "I think it's brave because…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "I found it late, but…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "Society should…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "Restorative justice"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "What do you think of the victim and the person responsible for harm sitting down to talk face to face?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "What does a hurt person need in order to feel that justice has really been done?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "In which everyday conflicts is repairing more useful than punishing?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "How do you repair harm that has no price?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "What risks do you see in replacing punishment with dialogue in schools?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "What they really need is…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "Repairing works better when…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "The risk is that…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "Genes and destiny"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "Which trait of your character do you put down to heredity, and which to what you lived through?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "Would you want a genetic test to tell you the illnesses you might have in twenty years?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "What dangers do you see in insurers or companies having access to our DNA?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "How far does personal responsibility go if much of what we are is given to us?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "Why does it reassure us so much to explain behaviour through genes?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "I put it down to heredity because…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "I would want to know if…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "Responsibility goes as far as…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "Populism"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "Why do simple messages convince more than complex arguments in times of crisis?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "What is the difference between listening to people's anger and exploiting it?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "What responsibility do the media have in the rise of leaders who promise magic solutions?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "How do you talk about politics in your family without the meal ending in a fight?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "What would have to change for people to trust their institutions again?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "They convince because…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "Exploiting it would be…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "In my family we talk about politics…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "Cosmopolitanism"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "Can you be a citizen of the world without losing your attachment to a particular place?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "What privileges are hidden in the idea of feeling at home anywhere?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "What did living with someone from a very different culture teach you?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "Why in some places is the traveller welcome and the migrant suspect?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "What do we lose and gain when all cities start to look alike?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "You can, as long as…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "That idea hides…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c1.mjs",
+      "text": "Living with someone like that taught me…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "Six topics to think through finely: moral luck, the useless, the authority of experts, identity over time, the illusion of control and what cannot be measured."
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "Moral luck"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "Why do we judge people more by where the dart lands than by where they were aiming?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "Why do we punish someone who causes harm through bad luck more than someone who took the same risk without consequences?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "How much of what you consider your own merit depended on circumstances you never chose?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "What would change in our idea of guilt if we accepted that chance decides almost everything?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "To what extent does a good intention absolve a disastrous result?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "We judge by the result because…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "My merit depended on…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "Intention is not enough when…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "The useless"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "What perfectly useless activity do you defend as essential to your life?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "Why does a society obsessed with productivity look down on contemplation?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "What is lost when we justify art or philosophy only by their economic usefulness?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "Can idleness without a purpose be a form of resistance?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "At what moment in your life did the apparently useless turn out to be the most valuable?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "I defend… even though it's good for nothing"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "What is lost is…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "It turned out to be valuable because…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "The authority of experts"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "When is it reasonable to believe an expert without fully understanding their arguments?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "Why does distrust of specialists grow just when we need them most?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "What distinguishes intellectual humility from simply lacking judgement?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "How should a scientist communicate uncertainty without losing credibility?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "What happens to democracy when technical decisions are out of reach of the ordinary citizen?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "It's reasonable when…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "Distrust grows because…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "They should communicate it…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "Identity over time"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "What makes you the same person you were at ten if almost everything about you has changed?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "By what right do we hold someone accountable today for what they said twenty years ago?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "Which promise made by your past self do you no longer feel bound to keep?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "To what extent does memory build identity rather than simply storing it?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "Which old version of yourself would you find hardest to have a coffee with?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "I'm still me because…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "I'm no longer bound by…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "I would find it hard to talk with…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "The illusion of control"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "What rituals do you keep even though you know they influence nothing?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "Why does planning reassure us even though life almost never sticks to the plan?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "What would you gain if you gave up controlling what keeps you awake at night?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "Where does reasonable caution end and the anxious need to control everything begin?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "What did you learn the time everything spun out of control and still turned out fine?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "I keep that ritual because…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "If I gave it up, I would gain…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "That time I realised that…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "What cannot be measured"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "What gets distorted when a school, a hospital or a friendship is assessed with numbers?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "Why do we trust a figure more than a story even when the figure lies?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "What part of your work does nobody measure and yet matters most?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "How would you know you have lived well if you couldn't count anything?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "What happens to what is valuable when only what appears in an indicator exists?"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "It gets distorted because…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "What nobody measures is…"
+    },
+    {
+      "path": "app/dar-en-el-blanco/content/c2.mjs",
+      "text": "I would know I had lived well if…"
+    }
+  ]
+}
