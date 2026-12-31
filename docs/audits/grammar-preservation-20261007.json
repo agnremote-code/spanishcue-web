@@ -14,6 +14,10 @@
     ],
     "app/access-policy.ts": [
       {
+        "after": "grammar-free holds the free classes plus the public sample 40; escucha-3d-libre holds only the 12 clips Material ELE prints (games.mjs publicClips). PRO 41 and the other México 210 / USA 36 clips are protected (board 2026-12-31). */",
+        "before": "Known gap (board 2026-12-24, open): grammar-free/41.mp3 (lesson 41) and the escucha-3d-libre clips of Mexico 210 and USA 36 belong to PRO lessons, and only 12 of those clips are needed by public material-ele pages. */"
+      },
+      {
         "before": "/** Audio collections attached to the existing FREE listening and phonetics samples. */\nexport const freeAudioPrefixes = new Set(['hotel','latam','phonetics','grammar-free','escucha-3d-libre','autoestudio','entrenador']);",
         "after": "/** Public audio collections. Owner, 2026-12-03: hotel 105 and phonetics 201/202 are PRO, so their audio is protected. Known gap (board 2026-12-24, open): grammar-free/41.mp3 (lesson 41) and the escucha-3d-libre clips of Mexico 210 and USA 36 belong to PRO lessons, and only 12 of those clips are needed by public material-ele pages. */\nexport const freeAudioPrefixes = new Set(['latam','grammar-free','escucha-3d-libre','autoestudio','entrenador']);"
       },
