@@ -8,7 +8,7 @@
 2. Sale el mensaje listo para copiar o mandar por WhatsApp. El alumno entra directo a su nivel.
 3. `/mis-alumnos` muestra si empezó y cada error. El email que se manda al crear los primeros deberes abre ese panel en otro dispositivo durante 30 días.
 4. La barra de la prueba ofrece dar deberes; con un alumno, dice cómo va; el último día pide seguir con ese alumno. Los muros, `/pricing` y el fin de la prueba usan lo mismo (`StudentOffer.tsx`). Solo números reales, nunca «0 errores».
-5. Al entrar con una cuenta, los alumnos pasan a ella (`db/guest-learners.ts`).
+5. Al entrar con una cuenta en un navegador con la cookie del panel (el de la prueba o el abierto con el enlace del email), los alumnos pasan a ella (`db/guest-learners.ts`). El email verificado solo no basta (board 2026-12-31, S1): quien escribe el email de otra persona podría meter alumnos con acceso PRO en su cuenta.
 
 ## Seguridad
 
