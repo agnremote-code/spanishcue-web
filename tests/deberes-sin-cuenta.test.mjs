@@ -167,7 +167,11 @@ test('signing in moves the students, their links and their mistakes to the accou
   assert.equal(await m.adoptGuestLearners(DB, { uid: 'uid-x', email: 'nobody@example.test', cookieOwner: null }), 0);
   assert.equal(await m.adoptGuestLearners(DB, { uid: 'uid-x', email: 'nobody@example.test', cookieOwner: 'uid-other-teacher' }), 0, 'never the learners of another account');
   const anaOwner = db.prepare("SELECT owner_id FROM autoestudio_learners WHERE alias='Ana'").get().owner_id;
-  assert.equal(await m.adoptGuestLearners(DB, { uid: 'uid-e', email: 'E@example.test', cookieOwner: null }), 1);
+  // S1 (board 2026-12-31): the verified email alone moves nothing. Anyone can open a panel under another person's
+  // email, so adopting by email would give strangers' passes that account's PRO access.
+  assert.equal(await m.adoptGuestLearners(DB, { uid: 'uid-e', email: 'E@example.test', cookieOwner: null }), 0, 'email alone is not a proof');
+  assert.equal(db.prepare('SELECT owner_id FROM autoestudio_learners WHERE id=?').get(pass.learnerId).owner_id, owner);
+  assert.equal(await m.adoptGuestLearners(DB, { uid: 'uid-e', email: 'E@example.test', cookieOwner: owner }), 1);
   for (const table of ['autoestudio_learners', 'autoestudio_passes', 'homework_errors']) assert.equal(db.prepare(`SELECT COUNT(*) n FROM ${table} WHERE owner_id='uid-e'`).get().n, 1, table);
   assert.equal(db.prepare("SELECT owner_id FROM autoestudio_learners WHERE alias='Ana'").get().owner_id, anaOwner);
   assert.equal((await m.share.redeem(request(null), link.split('/s/')[1], env)).headers.get('location'), '/autoestudio/a1', 'the link already sent still works');
