@@ -15,7 +15,7 @@ import './formatos.css';
 
 export type FormatoNuevo =
   | 'metro' | 'polaroid' | 'puertas' | 'tragamonedas' | 'chat' | 'jenga' | 'linterna' | 'playlist' | 'bingo'
-  | 'stories' | 'rasca' | 'buzon' | 'noticias' | 'estrellas' | 'swipe' | 'pinata' | 'memoria' | 'galleta' | 'chicles' | 'globos' | 'ascensor' | 'pasaporte' | 'gps' | 'poste' | 'capsula' | 'velas' | 'dardos' | 'pecera';
+  | 'stories' | 'rasca' | 'buzon' | 'noticias' | 'estrellas' | 'swipe' | 'pinata' | 'memoria' | 'galleta' | 'chicles' | 'globos' | 'ascensor' | 'pasaporte' | 'gps' | 'poste' | 'capsula' | 'velas' | 'dardos' | 'pecera' | 'huerto';
 
 export const FORMATOS_NUEVOS: Record<FormatoNuevo, { label: string; cta: string; ctaEn: string }> = {
   metro: { label: '🚇 Línea de metro', cta: 'Subir al metro', ctaEn: 'Get on the metro' },
@@ -46,6 +46,7 @@ export const FORMATOS_NUEVOS: Record<FormatoNuevo, { label: string; cta: string;
   velas: { label: '🎂 Tarta con velas', cta: 'Soplar una vela', ctaEn: 'Blow out a candle' },
   dardos: { label: '🎯 Diana de dardos', cta: 'Tirar un dardo', ctaEn: 'Throw a dart' },
   pecera: { label: '🐟 La pecera', cta: 'Pescar un pez', ctaEn: 'Catch a fish' },
+  huerto: { label: '🌱 El huerto', cta: 'Plantar una semilla', ctaEn: 'Plant a seed' },
 };
 
 type P = { cats: Categoria[]; deck: Deck; level: LevelId };
@@ -1273,10 +1274,69 @@ function Pecera({ cats, deck }: P) {
   </div>;
 }
 
+/* 🌱 El huerto: a wooden raised bed with six soil mounds, one seed per topic. Tap a mound (or its seed packet
+   label): a watering can pours, the seed sprouts and grows a stage (sprout → leaves → bloom in the topic colour),
+   and beside the bed a kraft «sobre de semillas» shows the question and «brote nº N». Same mound again → it keeps
+   growing and gives another question on that topic. */
+function Sprout({ stage, ink }: { stage: number; ink: string; icon?: string }) {
+  const h = [0, 34, 58, 78][Math.min(stage, 3)];
+  return <svg viewBox="0 0 80 100" aria-hidden="true" className="fx-sprout">
+    {stage > 0 && <path d={`M40 96 C40 ${96 - h * 0.4} 42 ${96 - h * 0.7} 40 ${96 - h}`} stroke="#2f7a3c" strokeWidth="4" fill="none" strokeLinecap="round" />}
+    {stage > 0 && <path d={`M40 ${96 - h * 0.35} C26 ${88 - h * 0.35} 18 ${92 - h * 0.5} 16 ${82 - h * 0.45} C30 ${80 - h * 0.4} 36 ${86 - h * 0.35} 40 ${96 - h * 0.35}Z`} fill="#4fae5c" />}
+    {stage > 1 && <path d={`M40 ${96 - h * 0.6} C54 ${88 - h * 0.6} 62 ${92 - h * 0.72} 64 ${82 - h * 0.68} C50 ${80 - h * 0.62} 44 ${86 - h * 0.6} 40 ${96 - h * 0.6}Z`} fill="#3d9a4c" />}
+    {stage > 2 && <g transform={`translate(40 ${96 - h})`}>
+      {[0, 60, 120, 180, 240, 300].map((a) => <ellipse key={a} cx="0" cy="-11" rx="7" ry="11" transform={`rotate(${a})`} style={{ fill: ink }} />)}
+      <circle r="8" fill="#ffe27a" />
+    </g>}
+    {stage === 2 && <ellipse cx="40" cy={90 - h} rx="6" ry="9" style={{ fill: ink }} />}
+  </svg>;
+}
+function Huerto({ cats, deck }: P) {
+  const [open, setOpen] = useState<number | null>(null);
+  const [grown, setGrown] = useState<number[]>(() => cats.map(() => 0));
+  const [count, setCount] = useState(0);
+  const pick = (c: number) => {
+    if (open === c) deck.next(c); else { if (open !== null) deck.next(open); setOpen(c); }
+    setGrown((g) => g.map((v, i) => (i === c ? Math.min(v + 1, 2) : v)));
+    setCount((k) => k + 1);
+  };
+  return <div className={`es-game fx-huerto${open !== null ? ' is-open' : ''}`}>
+    <div className="fx-bed-wrap">
+      <div className="fx-bed">
+        <div className="fx-bed-soil">
+          {cats.map((cat, i) => <button key={i} type="button" aria-label={es(cat.title)}
+            className={`fx-plot${open === i ? ' is-on' : ''}${grown[i] ? ' is-grown' : ''}`}
+            style={{ '--ink': colour(i) } as CSSProperties} onClick={() => pick(i)}>
+            {open === i && <span key={`w${count}`} className="fx-can" aria-hidden="true">💧</span>}
+            <Sprout stage={grown[i] ? grown[i] + 1 : 0} ink={colour(i)} icon={cat.icon} />
+            <b className="fx-mound" aria-hidden="true">{grown[i] ? null : <i className="fx-seed" />}</b>
+            <i className="fx-seed-label" aria-hidden="true">{cat.icon}</i>
+          </button>)}
+        </div>
+        <div className="fx-bed-plank" aria-hidden="true" />
+      </div>
+      <div className="fx-seed-tags">
+        {cats.map((cat, i) => <button key={i} type="button" className={`fx-seed-tag${open === i ? ' is-on' : ''}`} onClick={() => pick(i)}
+          style={{ '--ink': colour(i) } as CSSProperties}><i aria-hidden="true">{cat.icon}</i><Text value={cat.title} as="b" /></button>)}
+      </div>
+    </div>
+    <div className="fx-packet-side" aria-live="polite">
+      {open === null
+        ? <Hint icon="🌱" />
+        : <div className="fx-packet" key={es(deck.question(open))} style={{ '--ink': colour(open) } as CSSProperties}>
+          <p className="fx-packet-head"><i aria-hidden="true">{cats[open].icon}</i><Text value={cats[open].title} /><em><L es={`Brote nº ${count}`} en={`Sprout no. ${count}`} /></em></p>
+          <Text value={deck.question(open)} as="h2" />
+          <Starters items={cats[open].starters} />
+          <div className="fx-actions"><button type="button" className="es-btn" onClick={() => pick(open)}><L es="Regar otra vez" en="Water it again" /></button></div>
+        </div>}
+    </div>
+  </div>;
+}
+
 const GAMES: Record<FormatoNuevo, (p: P) => React.ReactNode> = {
   metro: Metro, polaroid: Polaroid, puertas: Puertas, tragamonedas: Tragamonedas, chat: Chat, jenga: Jenga, linterna: Linterna,
   playlist: Playlist, bingo: Bingo, stories: Stories, rasca: Rasca, buzon: Buzon, noticias: Noticias, estrellas: Estrellas,
-  swipe: Swipe, pinata: Pinata, memoria: Memoria, galleta: Galleta, chicles: Chicles, globos: Globos, ascensor: Ascensor, pasaporte: Pasaporte, gps: Gps, poste: Poste, capsula: Capsula, velas: Velas, dardos: Dardos, pecera: Pecera,
+  swipe: Swipe, pinata: Pinata, memoria: Memoria, galleta: Galleta, chicles: Chicles, globos: Globos, ascensor: Ascensor, pasaporte: Pasaporte, gps: Gps, poste: Poste, capsula: Capsula, velas: Velas, dardos: Dardos, pecera: Pecera, huerto: Huerto,
 };
 
 export function NuevoFormato({ formato, ...p }: P & { formato: FormatoNuevo }) {

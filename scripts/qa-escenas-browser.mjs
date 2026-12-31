@@ -57,6 +57,7 @@ const NUEVOS = {
   pasaporte: async (p) => { await click(p, '.fx-pass-slot', 2); await p.waitForTimeout(1200); },
   dardos: async (p) => { await click(p, '.fx-dart-sector', 2); await p.waitForTimeout(1400); },
   pecera: async (p) => { await click(p, '.fx-fish-tag', 2); await p.waitForTimeout(1600); },
+  huerto: async (p) => { await click(p, '.fx-seed-tag', 2); await p.waitForTimeout(1400); },
   gps: async (p) => { await click(p, '.fx-gps-dest', 2); await p.waitForTimeout(2300); },
   poste: async (p) => { await click(p, '.fx-post-arrow', 2); await p.waitForTimeout(900); },
   capsula: async (p) => { await click(p, '.fx-cap-item', 2); await p.waitForTimeout(900); },

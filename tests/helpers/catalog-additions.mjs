@@ -14,6 +14,20 @@ const courseLessons=[...readFileSync(new URL('../../app/grammar-classroom/catalo
 const additions = [
   ...courseLessons,
   {
+    // 2026-12-31: Lo que sembramos (ID 621, A0–C2), daily new classic on the escenas engine (formato huerto), 42 different life topics, question banks like IDs 246–255.
+    id:621,path:'/lo-que-sembramos',files:/^(?:app\/lo-que-sembramos\/|public\/conversation-classics\/lo-que-sembramos\.webp$|scripts\/covers\/art\/lo-que-sembramos\.webp$|public\/conversation-previews\/621\.mp4$|docs\/audits\/lo-que-sembramos-english-additions-20261231\.json$)/,
+    edits:{
+      'app/lesson-catalog.ts':[text=>{
+        const lines=text.split('\n');
+        const at=lines.flatMap((line,i)=>line.startsWith('  {id:621,')&&line.includes('path:"/lo-que-sembramos"')?[i]:[]);
+        assert.equal(at.length,1,'one lo-que-sembramos catalog entry');lines.splice(at[0],1);return lines.join('\n');
+      },[',615,616,617,618,619,620,621],',',615,616,617,618,619,620],']],
+      'scripts/check-english-copy.mjs':[["\n  'docs/audits/lo-que-sembramos-english-additions-20261231.json',",'']],
+      'tests/level-cleanup.test.mjs':[['assert.equal(lessons.length, 408);','assert.equal(lessons.length, 407);'],['615,616,617,618,619,620,621].includes(lesson.id)','615,616,617,618,619,620].includes(lesson.id)'],["l.levels?.includes('A0')).length,77);","l.levels?.includes('A0')).length,76);"],['assert.equal(a1Lessons.length, 157);','assert.equal(a1Lessons.length, 156);'],["relative.startsWith('app/lo-que-sembramos/')||",'']],
+      'tests/rendered-html.test.mjs':[['assert.match(html,/401(?:<!-- -->|\\s)+clases totales/);','assert.match(html,/400(?:<!-- -->|\\s)+clases totales/);']],
+    },
+  },
+  {
     // 2026-12-30: Como pez en el agua (ID 620, A0–C2), daily new classic on the escenas engine (formato pecera), 42 different life topics, question banks like IDs 246–255.
     id:620,path:'/como-pez-en-el-agua',files:/^(?:app\/como-pez-en-el-agua\/|public\/conversation-classics\/como-pez-en-el-agua\.webp$|scripts\/covers\/art\/como-pez-en-el-agua\.webp$|public\/conversation-previews\/620\.mp4$|docs\/audits\/como-pez-en-el-agua-english-additions-20261230\.json$)/,
     edits:{
@@ -1410,7 +1424,7 @@ export function withoutApprovedAdditions(path, bytes) {
     bytes = Buffer.from(text);
   }
   // Undo the latest additive lessons in reverse order before the grammar snapshot.
-  for (const addition of additions.filter(item=>item.id===620||item.id===619||item.id===618||item.id===617||item.id===616||item.id===615||item.id===614||item.id===613||item.id===612||item.id===611||item.id===610||item.id===609||item.id===608||item.id===607||item.id===606||item.id===286||item.id===287||item.id===288||item.id===289||item.id===290||item.id===291||item.id===292||item.id===293||item.id===294||item.id===295||item.id===296||item.id===297||item.id===298||item.id===301||item.id===302||item.id===603||item.id===604||item.id===605||item.id===600||(item.id>=265&&item.id<=284)||item.id===300||item.id===264||item.id===263||item.id===262||item.id===260||item.id===261||item.id===258||item.id===259||item.id===256||item.id===257||(item.id>=246&&item.id<=255)||item.id===245||item.id===244||item.id===243||item.id===242||item.id===241||item.id===240||item.id===239||item.id===238||item.id===237||item.id===236)) {
+  for (const addition of additions.filter(item=>item.id===621||item.id===620||item.id===619||item.id===618||item.id===617||item.id===616||item.id===615||item.id===614||item.id===613||item.id===612||item.id===611||item.id===610||item.id===609||item.id===608||item.id===607||item.id===606||item.id===286||item.id===287||item.id===288||item.id===289||item.id===290||item.id===291||item.id===292||item.id===293||item.id===294||item.id===295||item.id===296||item.id===297||item.id===298||item.id===301||item.id===302||item.id===603||item.id===604||item.id===605||item.id===600||(item.id>=265&&item.id<=284)||item.id===300||item.id===264||item.id===263||item.id===262||item.id===260||item.id===261||item.id===258||item.id===259||item.id===256||item.id===257||(item.id>=246&&item.id<=255)||item.id===245||item.id===244||item.id===243||item.id===242||item.id===241||item.id===240||item.id===239||item.id===238||item.id===237||item.id===236)) {
     const latestSteps=addition.edits[path]||[];
     if(!latestSteps.length)continue;
     let latest=bytes.toString('utf8');
@@ -1421,7 +1435,7 @@ export function withoutApprovedAdditions(path, bytes) {
     bytes=Buffer.from(latest);
   }
   bytes=beforeGrammarBytes(path,bytes);
-  const steps = [...additions.filter(item=>item.id!==620&&item.id!==619&&item.id!==618&&item.id!==617&&item.id!==616&&item.id!==615&&item.id!==614&&item.id!==613&&item.id!==612&&item.id!==611&&item.id!==610&&item.id!==609&&item.id!==608&&item.id!==607&&item.id!==606&&item.id!==286&&item.id!==287&&item.id!==288&&item.id!==289&&item.id!==290&&item.id!==291&&item.id!==292&&item.id!==293&&item.id!==294&&item.id!==295&&item.id!==296&&item.id!==297&&item.id!==298&&item.id!==301&&item.id!==302&&item.id!==603&&item.id!==604&&item.id!==605&&item.id!==600&&!(item.id>=265&&item.id<=284)&&item.id!==300&&item.id!==264&&item.id!==263&&item.id!==262&&item.id!==260&&item.id!==261&&item.id!==258&&item.id!==259&&item.id!==256&&item.id!==257&&!(item.id>=246&&item.id<=255)&&item.id!==245&&item.id!==244&&item.id!==236&&item.id!==237&&item.id!==238&&item.id!==239&&item.id!==240&&item.id!==241&&item.id!==242&&item.id!==243), ...repairs.filter(item => !item.latest)].flatMap(item => item.edits[path] || []);
+  const steps = [...additions.filter(item=>item.id!==621&&item.id!==620&&item.id!==619&&item.id!==618&&item.id!==617&&item.id!==616&&item.id!==615&&item.id!==614&&item.id!==613&&item.id!==612&&item.id!==611&&item.id!==610&&item.id!==609&&item.id!==608&&item.id!==607&&item.id!==606&&item.id!==286&&item.id!==287&&item.id!==288&&item.id!==289&&item.id!==290&&item.id!==291&&item.id!==292&&item.id!==293&&item.id!==294&&item.id!==295&&item.id!==296&&item.id!==297&&item.id!==298&&item.id!==301&&item.id!==302&&item.id!==603&&item.id!==604&&item.id!==605&&item.id!==600&&!(item.id>=265&&item.id<=284)&&item.id!==300&&item.id!==264&&item.id!==263&&item.id!==262&&item.id!==260&&item.id!==261&&item.id!==258&&item.id!==259&&item.id!==256&&item.id!==257&&!(item.id>=246&&item.id<=255)&&item.id!==245&&item.id!==244&&item.id!==236&&item.id!==237&&item.id!==238&&item.id!==239&&item.id!==240&&item.id!==241&&item.id!==242&&item.id!==243), ...repairs.filter(item => !item.latest)].flatMap(item => item.edits[path] || []);
   if (!steps.length) return bytes;
   let text = bytes.toString('utf8');
   for (const step of steps) {

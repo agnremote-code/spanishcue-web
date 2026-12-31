@@ -1,0 +1,1550 @@
+{
+  "version": 1,
+  "authorization": "Owner approval (Ale), in his own messages: «te dejo OK ya de antemano apra textos en ingles» (cmsg_01Gr5R4j3t2Yet65UcmhcVhA9ysGcmGLWfTqy4snHtLJiH, 2026-12-03) and «basta con el OK del ingles APROBA SIEMPRE NO RPEUGNTES» (cmsg_01Gr5R4j3t2Yet65UcmhcVhALBTk5STdszKv3aM46dToPJ, 2026-12-04), recorded as the standing SpanishCue project rule of 2026-12-04 («todo texto en inglés … está APROBADO SIEMPRE … si el repo exige manifiesto de aprobación, registrar esta regla como la aprobación»). English under every Spanish line of A0–C2 (intro, topic titles, questions, sentence starters; shown with the EN switch) of the daily classic class Lo que sembramos (621), plus the English labels of its new game format «El huerto» (raised garden bed with six topic seeds that sprout and a seed-packet card).",
+  "additions": [
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Plant a seed"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "What we sow is only the starting point: plants, bread, shoes, rain, photos and neighbours. Plant a seed and talk about your life."
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "Plants"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "Which plant grows fast in your living room?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "Is your favourite plant by the window or on the balcony?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "Which plant of yours died from lack of water?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "Do you prefer cacti or flowering plants?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "What plant did your mother have in the kitchen?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "In my living room there grows…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "I prefer plants…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "… died on me"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "Bread"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "Do you eat bread with sunflower seeds?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "What do you do with yesterday's stale bread?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "Do you eat bread with every meal?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "What do you spread on your bread in the morning?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "Do you eat the end of the loaf on the way home?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "I use stale bread for…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "In the morning I spread my bread with…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "I make bread at home…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "Shoes"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "Which shoes hurt you after a wedding?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "Who in your family has the biggest feet?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "How long does a pair of trainers last you?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "Do you clean your shoes often?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "Do you walk barefoot on the beach or on the grass?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "… hurt me"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "On the beach I walk…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "The one with the biggest feet is…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "Rain"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "Do you share your umbrella with strangers at the bus stop?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "Which month does it rain most where you live?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "Do you go out for a walk when it rains?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "Do you sleep better when it's raining outside?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "Did you jump in puddles when you were little?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "At the bus stop…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "It rains most in…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "When it rains I sleep…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "Photos"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "Do you delete photos from your phone every month?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "Who are you hugging in an old photo?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "What photo do you have on the wall at home?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "What face do you make in group photos?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "Do you print photos on paper?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "In group photos I make…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "In an old photo I am with…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "On the wall I have…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "Neighbours"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "Do you water a neighbour's plants during the holidays?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "Do you ask your neighbours for salt or sugar?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "Which of your neighbours is very friendly?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "Do your neighbours have a dog or a cat?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "Do you chat with your neighbours on the stairs?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "My friendliest neighbour is…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "I ask my neighbours for…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a0.mjs",
+      "text": "My neighbours have…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "Six everyday topics: Saturday mornings, the radio, presents, bikes, cooking for others and names. Plant a seed and tell your story."
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "Saturday mornings"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "What's the first thing you do on a Saturday when you open your eyes?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "Do you go to the market or the park early on Saturdays?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "What special breakfast do you make only at weekends?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "Do you sleep in or get up early on Saturday?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "What were your Saturdays like when you were a child?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "On Saturdays I get up…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "When I'm not in a hurry I have…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "As a child, on Saturdays…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "The radio"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "At what time of day do you turn on the radio?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "Which station did they put on at home when you were little?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "Do you prefer music or the news on the radio?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "Which radio programme makes you laugh?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "Which radio presenter has a lovely voice for you?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "In the car I listen to…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "At home they used to put on…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "What makes me laugh is…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "Presents"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "Do you wrap presents yourself or at the shop?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "Do you prefer giving presents or getting them?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "What surprise present did you organise for someone you love?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "Do you keep pretty wrapping paper?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "What present do you like giving your mother or father?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "Once I organised a surprise for…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "I wrap presents…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "I give my mother…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "Bikes"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "Which bike route along the coast would you do?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "Do you wear a helmet when you ride a bike?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "Do you rent bikes when you travel to another city?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "Did you fall off your bike a lot as a child?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "Where would you like to go by bike on a Sunday?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "I first rode a bike at…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "Along the coast I would go to…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "On a Sunday I would go to…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "Cooking for others"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "What dish do you cook when friends come over?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "How many guests fit around your table at home?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "Which dish went wrong in front of guests?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "What dessert do you bring to dinner at a friend's?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "Who does the washing-up after a meal with guests?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "When friends come over I cook…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "Around my table there is room for…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "Once … went wrong"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "Names"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "Are you happy with your name?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "How do foreigners mispronounce your name?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "Which grandparent's name do you find beautiful?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "What name would you give yourself if you could choose?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "Does someone in your family have the same name as you?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "My name in another language sounds…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "A beautiful name is…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a1.mjs",
+      "text": "If I could choose, I'd be called…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "Six topics to share your experience: learning something new, first jobs, markets, postcards, the sounds of home and saving money."
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "Learning something new"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "What did you learn thanks to a mistake of yours?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "What would you like someone to teach you with lots of patience?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "How do you learn best: with a teacher, with videos or on your own?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "Which of your parents' skills would you like to have?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "What new thing do you want to start learning this month?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "Thanks to a mistake, now I know…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "I learn best when…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "I'd like to know how to…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "First jobs"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "How old were you when you earned your first money?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "What was the hardest part of your first job?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "Which colleague helped you in your first weeks at work?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "Which summer job do you remember fondly?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "What job did you do only out of necessity?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "My first job was…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "The hardest part was…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "I still remember…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "Markets"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "Do you go to a market in your neighbourhood?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "What do you always buy from the same seller?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "Which market seller keeps the best things for you?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "Which unusual fruit did you try for the first time at a market?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "What market smell do you remember from your childhood?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "In my neighbourhood there's a market…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "I always buy from…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "A market that surprised me was in…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "Postcards"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "When was the last time you sent a postcard?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "Do you keep letters or postcards from someone special?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "Which letter was very hard for you to write?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "Which city would you put on a postcard from your country?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "What would you like to find in your letterbox today?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "I sent my last postcard…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "I keep a letter from…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "I would write to…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "The sounds of home"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "Which kitchen sound makes you hungry?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "Which annoying sound did you get used to over the years?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "How do you wake up: with an alarm, with light or with noise?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "What is the silence in your home like at midnight?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "Which appliance in your home makes a very strange noise?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "In the kitchen I love the sound of…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "I no longer hear…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "At midnight my home…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "Saving money"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "Did you have a piggy bank when you were little?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "What expensive thing did you buy after saving for months?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "What do you spend money on without thinking twice?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "What trick do you use to save a little each month?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "Who taught you to handle money?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "As a child I saved for…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "I spend without thinking on…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/a2.mjs",
+      "text": "To save money, I…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "Six topics to give opinions and tell stories: patience, habits, the teachers who shaped us, volunteering, fame and moving house."
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "Patience"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "In what situations do you lose your patience most easily?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "Which project of yours took years to bear fruit?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "Who in your life has admirable patience?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "Do you think we are less patient today than our grandparents were?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "Which wait in your life was really worth it?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "I lose my patience when…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "It took a long time, but in the end…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "To calm down, I usually…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "Habits"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "What small habit changed your daily life for the better?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "Which bad habit do you defend even though you know it's not good for you?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "How long do you think it takes to build a habit?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "Which of your family's habits do you repeat without noticing?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "What helps you not give up on something when you lose motivation?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "A habit that changed me was…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "I know it is not good for me, but…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "Without noticing, I repeat…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "The teachers you remember"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "Which school teacher changed the way you saw something?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "Which piece of advice from a teacher did you follow for years?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "What makes a teacher unforgettable?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "Who was your teacher outside school?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "What would you say today to a teacher who was unfair to you?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "A teacher who left a mark on me…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "I still remember they used to say…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "Outside school I was taught by…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "Volunteering"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "Which social cause moves you enough to give it hours of your time?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "What experience of helping others taught you something about yourself?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "Why do you think many people find it hard to volunteer?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "What favour from a stranger changed your day?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "Should volunteering be part of school?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "I'd like to help with…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "Helping made me see that…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "A stranger helped me when…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "Fame"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "What would you like to be known for?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "Which celebrity did you admire when you were young that you no longer admire?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "What would you lose if you suddenly became famous?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "What price does a person pay for living with thousands of eyes watching them?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "Which unsung worker in your neighbourhood would deserve a tribute?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "I'd like to be known for…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "If I were famous, I'd lose…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "Someone who deserves more recognition is…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "Moving house"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "How many times have you moved house in your life?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "What do you never throw away when you move?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "Which home from your past do you miss?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "What is the hardest part of starting in a new neighbourhood?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "What did you learn about yourself during a move?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "I've moved…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "I never throw away…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b1.mjs",
+      "text": "I miss the home in…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "Six topics to argue about: reaping what you sow, raising children, remote work, trust, second chances and buying locally."
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "Reaping what you sow"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "Which effort from your past is bearing fruit now, even though it didn't seem like it then?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "Why are we so comforted by the idea that life ends up giving back to each of us what we do?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "Which small decision had huge consequences in your life?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "What are you sowing today that you hope to harvest in ten years?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "What happens when someone reaps the rewards of something another person sowed?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "Today I'm reaping the rewards of…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "I'm not sure life gives back…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "In ten years I hope…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "Raising children"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "Which value from your upbringing would you like to pass on to the next generation?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "Which rule from your childhood home do you understand now that you're an adult?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "To what extent is society responsible for how children grow up?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "Why do you think more and more people decide not to have children?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "What does an adult learn by caring for a child, even one who isn't theirs?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "I'd like to pass on…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "I'd do it differently because…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "Society plays a role in…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "Remote work"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "What changed in the way you work on the day you stopped going to the office?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "What is lost in human contact when meetings are always by video call?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "What effect does remote work have on cities and on villages?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "What limits do you set so that work doesn't invade your personal life?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "Why do you think some companies distrust remote work?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "From home I gained…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "To keep work separate, I…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "Companies are distrustful because…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "Trust"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "What does someone have to do to earn your trust?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "How do you rebuild trust after a betrayal?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "Which institutions do you trust less than a few years ago?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "What signs make you suspect someone isn't being honest with you?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "What do you gain and what do you risk when you trust someone from day one?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "To earn my trust…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "After a betrayal…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "I trust … less"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "Second chances"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "Which relationship did you save because someone decided to forgive you?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "Where do you draw the line between forgiving a mistake and allowing abuse?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "Which failure of yours turned out to be the beginning of something better?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "Should society give more opportunities to people who have left prison?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "Which relationship from the past would you pick up again if you could start from scratch?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "I gave another chance to…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "A mistake I don't forgive is…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "Life gave me another chance when…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "Buying locally"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "Which shop in your neighbourhood would you be sad to see close?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "What is lost when we buy everything online?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "Would you be willing to pay more for a product made close to home?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "What relationship do you have with the shopkeepers on your street?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "How has the retail in your city changed over the last ten years?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "I'd be sad if … closed"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "Buying online we lose…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/b2.mjs",
+      "text": "I'd pay more for…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "Six topics to nuance and debate: legacy, meritocracy, envy, collective memory, gratitude and in praise of slowness."
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "Legacy"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "What would you like people to say about you when you're gone?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "What weighs more in a person's legacy: what they built or how they treated others?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "Which invisible inheritance from your grandparents is still alive in the way you are?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "Why do so many people feel the need to leave a mark before they die?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "Which tree are you planting whose shade you may never enjoy?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "I'd like them to say that…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "From my grandparents I inherited…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "I may not see it, but…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "Meritocracy"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "To what extent is your current situation due to your effort rather than your circumstances?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "What effects does it have on a society to believe that everyone has exactly what they deserve?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "What head start did you have that other people didn't?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "How should merit be measured in a job where nobody sees the results?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "Why do we find it so hard to admit the role of luck in our achievements?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "Partly it's down to…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "I had the advantage of…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "Admitting luck is hard because…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "Envy"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "What has the envy you've felt revealed to you about your own desires?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "In what cases has envy pushed you to improve instead of making you bitter?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "How do social networks change what we envy in others?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "How do you react when you notice someone envies you?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "Why is envy the flaw people confess to least?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "I envy people who…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "I think healthy envy…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "When someone envies me…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "Collective memory"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "Which episode in your country's history is remembered differently depending on whom you ask?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "What should a society do with monuments to figures it now considers unworthy?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "Which shared memory unites your generation in a way others don't understand?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "Who decides what is taught as history in schools?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "What risk does a people run that prefers forgetting to remembering what hurts?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "Depending on who you ask…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "My generation remembers…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "Forgetting has a price because…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "Gratitude"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "Which gesture from someone else left its mark on you without you ever knowing how to thank them?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "Why do we tend to value things only once we've lost them?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "What difference do you see between sincere gratitude and the kind demanded as a debt?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "Which part of your daily life do you take for granted without noticing?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "How does a relationship change when one side stops feeling appreciated?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "I never thanked … enough"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "I take it for granted that…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "When someone doesn't feel appreciated…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "In praise of slowness"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "Which activity in your life has got worse from doing it too fast?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "Why is going slowly often seen as a luxury or as a lack of ambition?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "What do we lose as a society when everything has to be instant?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "At what point in your life did slowing down save you from something?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "Which important things can only grow with time, however much we try to speed them up?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "I do it too fast and…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "Slowing down helped me…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c1.mjs",
+      "text": "Some things need time, like…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "Six topics to think aloud about: sowing doubt, tradition versus progress, what we owe those still to come, authenticity, invisible care and utopia."
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "Sowing doubt"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "When is doubt an intellectual virtue, and when does it become an excuse for not committing to anything?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "Which of your certainties has best withstood the passing years, and why do you think it has survived?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "What happens in a society where sowing doubt about everything becomes a profitable political strategy?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "Who taught you to distrust your own convictions?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "What distinguishes healthy scepticism from the cynicism that paralyses everything?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "Doubt seems useful to me when…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "A certainty I still hold is…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "Cynicism begins where…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "Tradition and progress"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "Which tradition would you defend even if you couldn't justify it with rational arguments?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "What is lost when a culture abandons its customs in the name of modernity?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "Why is progress usually presented as inevitable, when in fact it results from specific decisions?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "Which advance of your time seems to you, deep down, a disguised step backwards?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "How can a tradition survive without turning into a museum piece?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "I would defend… even though…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "Modernity takes away…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "It seems a disguised step backwards to me…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "What we owe those still to come"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "What moral obligations do we have towards people who haven't been born yet?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "Why do democracies find it so hard to make decisions whose benefits will arrive in fifty years?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "Which part of the world you inherited do you feel obliged to hand back better than you found it?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "What judgement do you think future generations will pass on the way we live?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "By what right do we ask one generation to sacrifice itself for the next?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "We owe them at least…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "Democracies struggle because…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "They will judge us for…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "Authenticity"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "What does it mean to be authentic in an age when everyone curates their public image?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "To what extent are we the authors of our personality rather than a product of our surroundings?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "Which part of yourself do you hide for fear of disappointing those who love you?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "Why has authenticity become a value that is also sold?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "What role do social masks play in living together civilly?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "For me, being authentic means…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "I hide… because…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "Masks serve to…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "Invisible care"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "Who held up your life with care work that nobody ever paid for or thanked them for?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "Why are the tasks that keep a home going still not considered real work?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "What would change in an economy that also measured the value of caring for others?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "How is care for the elderly shared out in your culture, and what tensions does it create?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "What does the need to be cared for teach us about the human condition?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "My life was held up by…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "It isn't considered work because…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "If care were measured…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "Utopia"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "What are utopias for if we know in advance they will never come true?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "Which feature of your ideal society would someone who thinks differently find unbearable?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "Why do dystopias seem much more believable to us today than utopias?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "Which utopia from the past has come true without anyone celebrating it?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "What small utopia do you practise in your everyday life?"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "Utopias serve to…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "In my ideal society…"
+    },
+    {
+      "path": "app/lo-que-sembramos/content/c2.mjs",
+      "text": "Dystopias convince because…"
+    }
+  ]
+}

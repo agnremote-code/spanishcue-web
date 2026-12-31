@@ -107,6 +107,7 @@ export const APPROVAL_MANIFESTS = [
   'docs/audits/deberes-sin-cuenta-english-additions-20261230.json',
   'docs/audits/dar-en-el-blanco-english-additions-20261229.json',
   'docs/audits/como-pez-en-el-agua-english-additions-20261230.json',
+  'docs/audits/lo-que-sembramos-english-additions-20261231.json',
   'docs/audits/deberes-para-alumnos-english-additions-20261228.json',
   'docs/audits/autoestudio-modo-clase-english-additions-20261227.json',
   'docs/audits/peter-practica-english-additions-20261223.json',
