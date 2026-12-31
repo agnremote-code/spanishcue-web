@@ -24,11 +24,12 @@ const grammarLive = JSON.parse(readFileSync(new URL("../app/grammar-classroom/li
   .filter((clip) => levels[clip.id])
   .map((clip) => ({ id: clip.id, text: clip.text, level: levels[clip.id] }));
 
-// Main listening of each grammar class (/audio/grammar-classroom and the two free ones), with word timings.
+// Main listening of each grammar class (/audio/grammar-classroom, plus the public sample 40 in /audio/grammar-free), with word timings.
 const contexts = { ...JSON.parse(readFileSync(new URL("../app/grammar-classroom/content/legacy-contexts.json", import.meta.url), "utf8")), ...JSON.parse(readFileSync(new URL("../app/grammar-classroom/content/new-lessons.json", import.meta.url), "utf8")) };
 const grammarClassroom = Object.entries(contexts).map(([id, lesson]) => ({ id: Number(id), text: lesson.listening.transcript, level: levels[id] ?? "b1" }));
 
-// 3D listenings (app/escucha-3d): the FREE worlds shown on Material ELE first, then the season worlds.
+// 3D listenings (app/escucha-3d): the México and USA worlds (PRO; Material ELE prints 12 of their clips) first, then the season worlds.
+// `free` only orders the recording queue (scripts/generate-ale-voice-classes.py); it grants no access.
 // Every speaker in Ale's voice; lines are recorded one by one and joined with the usual pauses.
 const GAMES_3D = (process.env.VOICE_3D_GAMES ?? "usa,mexico,navidad,nochevieja").split(",").filter(Boolean);
 const escucha3d = [];
