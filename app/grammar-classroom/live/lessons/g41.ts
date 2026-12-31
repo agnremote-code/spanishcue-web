@@ -308,7 +308,7 @@ export const lesson: LiveLesson = {
       steps: [
         { title: 'Una visita a la sala', blocks: [
           { kind: 'guide', text: { teacher: 'Primera escucha para la idea general. En la segunda, el alumno anota los objetos y cómo son.', self: 'Escucha una vez para la idea general. Después escucha otra vez y anota cada objeto con su adjetivo. Puedes bajar la velocidad.' } },
-          { kind: 'listen', title: 'Un mensaje para Clara', channel: 'MENSAJE DE VOZ · PARA CLARA', src: '/audio/grammar-free/41.mp3',
+          { kind: 'listen', title: 'Un mensaje para Clara', channel: 'MENSAJE DE VOZ · PARA CLARA', src: '/audio/grammar-classroom/41.mp3',
             before: 'Una compañera visita la sala grande y le deja un mensaje a Clara. ¿Qué crees que le pregunta?',
             gist: { prompt: '¿Qué decisión pide a Clara?', options: ['Elegir una mesa redonda o cuadrada.', 'Elegir la sala grande o la pequeña.', 'Comprar sillas nuevas.'], answer: 0, why: '«¿Prefieres una mesa redonda o una mesa cuadrada para tu espacio?».' },
             details: [

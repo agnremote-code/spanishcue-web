@@ -26,10 +26,11 @@ test('57 native neural recordings match the exact current transcript and reporte
     assert.ok((words.at(-1).offset+words.at(-1).duration)/1e7<=clip.durationSeconds+1,`${clip.id} end boundary`);
   }
 });
-test('recordings decode with an audible signal and only the two existing samples use the free prefix',()=>{
-  assert.deepEqual(readdirSync('public/audio/grammar-free').filter(f=>!LIVE_FREE.has(f)).sort(),['40.mp3','41.mp3']);
+// 41 is PRO since the three-class free plan (owner 2026-12-03) and no public page plays it, so it is protected (board 2026-12-31).
+test('recordings decode with an audible signal and only the public sample 40 uses the free prefix',()=>{
+  assert.deepEqual(readdirSync('public/audio/grammar-free').filter(f=>!LIVE_FREE.has(f)).sort(),['40.mp3']);
   for(const clip of manifest.clips){
-    assert.equal(clip.src.startsWith('/audio/grammar-free/'),[40,41].includes(clip.id));
+    assert.equal(clip.src.startsWith('/audio/grammar-free/'),clip.id===40);
     const path='public'+clip.src;
     const probe=JSON.parse(execFileSync('ffprobe',['-v','error','-show_entries','format=duration:stream=codec_name,sample_rate,channels','-of','json',path],{encoding:'utf8'}));
     assert.equal(probe.streams[0].codec_name,'mp3');assert.equal(probe.streams[0].channels,1);

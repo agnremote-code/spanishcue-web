@@ -99,7 +99,7 @@
     {
       "id": 41,
       "voice": "es-MX-DaliaNeural",
-      "src": "/audio/grammar-free/41.mp3",
+      "src": "/audio/grammar-classroom/41.mp3",
       "transcriptSha256": "5e4441e218465aee8d9300eda8bc3d1c870d9fef23f16d6fff001272c784d844",
       "sha256": "c80496ace6a18b19540c64d72d8b64fdd779105ad4dc4b8be0fcfdc84197b621",
       "durationSeconds": 20.472,

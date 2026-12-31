@@ -22,7 +22,7 @@ clips=[]
 async def generate(id,lesson):
  async with sem:
   text=lesson['listening']['transcript'];voice=lesson['listening']['voice']
-  src=f'/audio/{"grammar-free" if id in ["40","41"] else "grammar-classroom"}/{id}.mp3'
+  src=f'/audio/{"grammar-free" if id=="40" else "grammar-classroom"}/{id}.mp3'
   path=ROOT/'public'/src.lstrip('/');path.parent.mkdir(parents=True,exist_ok=True)
   boundary=META/f'{id}.json';digest=hashlib.sha256(text.encode()).hexdigest();previous=old.get(id,{})
   valid=path.exists() and boundary.exists() and previous.get('transcriptSha256')==digest and previous.get('voice')==voice and previous.get('sha256')==hashlib.sha256(path.read_bytes()).hexdigest()

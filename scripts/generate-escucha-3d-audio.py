@@ -9,13 +9,18 @@ import asyncio, hashlib, json, pathlib, subprocess, sys
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 CONTENT = ROOT / 'app/escucha-3d/content'
 OUT = ROOT / 'public/audio/escucha-3d'
-# FREE lessons (games.mjs `freeAudio`) keep their clips in a public prefix.
-FREE_GAMES = {'usa', 'mexico'}
+# Clips a public page plays (games.mjs `publicClips`, Material ELE) keep a public
+# prefix; every other clip is protected. tests/escucha-3d.test.mjs checks that the
+# manifest src matches games.mjs audioSrc, so this set cannot drift silently.
+PUBLIC_CLIPS = {
+    'usa': {'a1-florida', 'a1-california', 'a2-nueva-york', 'a2-texas', 'b1-hawai', 'b1-california'},
+    'mexico': {'a1-cdmx', 'a1-jalisco', 'a2-cdmx', 'a2-oaxaca', 'b1-oaxaca', 'b1-jalisco'},
+}
 FREE_OUT = ROOT / 'public/audio/escucha-3d-libre'
 
 
-def out_dir(game):
-    return FREE_OUT if game in FREE_GAMES else OUT
+def out_dir(game, level, clip_id):
+    return FREE_OUT if f"{level.lower()}-{clip_id}" in PUBLIC_CLIPS.get(game, set()) else OUT
 MANIFEST = ROOT / 'app/escucha-3d/audio-manifest.json'
 RATE = {'A0': '-22%', 'A1': '-14%', 'A2': '-7%', 'B1': '-3%', 'B2': '+0%', 'C1': '+0%', 'C2': '+4%'}
 SR = 24000
@@ -100,14 +105,14 @@ async def clip(game, level, item, key, digest):
             pcm += pcm_of(await speak(line['text'], voice, rate, pitch))
             last = line['s']
         pcm += b'\0\0' * int(SR * 0.4)
-        dest = out_dir(game) / f"{game}-{level.lower()}-{item['id']}.mp3"
+        dest = out_dir(game, level, item['id']) / f"{game}-{level.lower()}-{item['id']}.mp3"
         dest.parent.mkdir(parents=True, exist_ok=True)
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 's16le', '-ar', str(SR), '-ac', '1', '-i', 'pipe:0',
                         '-af', 'loudnorm=I=-17:TP=-1.5:LRA=11', '-ar', str(SR), '-codec:a', 'libmp3lame', '-b:a', '40k', str(dest)],
                        input=bytes(pcm), check=True)
         seconds = round(len(pcm) / 2 / SR, 2)
         print(f'{key} {seconds}s', flush=True)
-        return key, {'hash': digest, 'seconds': seconds, 'src': f"/audio/{out_dir(game).name}/{game}-{level.lower()}-{item['id']}.mp3"}
+        return key, {'hash': digest, 'seconds': seconds, 'src': f"/audio/{out_dir(game, level, item['id']).name}/{game}-{level.lower()}-{item['id']}.mp3"}
 
 
 VOCES = ROOT / 'app/escucha-3d/voces.json'
@@ -145,7 +150,7 @@ async def main():
         for item in items:
             key = f"{game}/{level.lower()}-{item['id']}"
             digest = clip_digest(level, item)
-            dest = out_dir(game) / f"{game}-{level.lower()}-{item['id']}.mp3"
+            dest = out_dir(game, level, item['id']) / f"{game}-{level.lower()}-{item['id']}.mp3"
             if old.get(key, {}).get('hash') == digest and dest.exists():
                 keep[key] = old[key]
             else:
