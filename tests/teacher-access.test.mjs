@@ -335,3 +335,11 @@ test('home featured lessons: the whole first class and a free listening first, t
  assert.equal(p.isFreeLesson(223),false);assert.equal(p.isFreeLesson(240),false);
  for(const {lesson} of featured)assert.ok(lesson.image,lesson.title);
 });
+
+// G0b (board 2026-12-31): PRO lesson 41 and the world-only clips of the PRO México and Estados Unidos worlds are
+// protected; the 12 clips Material ELE prints and the grammar hub sample 40 stay public.
+test('PRO clips that no public page plays are private; the public samples stay public',async()=>{
+ for(const [path,status] of [['/audio/grammar-classroom/41.mp3',403],['/audio/escucha-3d/usa-a0-florida.mp3',403],['/audio/escucha-3d/mexico-b1-cdmx.mp3',403],['/audio/escucha-3d-libre/usa-a1-florida.mp3',200],['/audio/escucha-3d-libre/mexico-b1-jalisco.mp3',200],['/audio/grammar-free/40.mp3',200],['/audio/grammar-free/41.mp3',404],['/audio/escucha-3d-libre/usa-a0-florida.mp3',404]]){
+  const response=await get(path);assert.equal(response.status,status,path);await response.arrayBuffer();
+ }
+});

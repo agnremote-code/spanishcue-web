@@ -33,7 +33,7 @@ test('all original routes and six new curricula have substantial, distinct four-
     assert.ok(x.speaking.length>=3&&x.speaking.every(s=>s.followUp&&s.support),`${id} sustained speaking`);
     assert.ok(x.writing.words[0]<x.writing.words[1]&&x.writing.checklist.length>=3,`${id} writing scope`);
     assert.ok(words(x.writing.model)>=x.writing.words[0]&&words(x.writing.model)<=x.writing.words[1]+10,`${id} model length ${words(x.writing.model)} outside ${x.writing.words}`);
-    assert.equal(x.audioSrc,`/audio/${[40,41].includes(id)?'grammar-free':'grammar-classroom'}/${id}.mp3`);
+    assert.equal(x.audioSrc,`/audio/${id===40?'grammar-free':'grammar-classroom'}/${id}.mp3`);
   }
   assert.equal(readings.size,57);assert.equal(scripts.size,57);
   assert.equal(getClassroomLesson(-1),undefined);

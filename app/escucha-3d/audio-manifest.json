@@ -6264,25 +6264,25 @@
   "mexico/a0-cdmx": {
    "hash": "6e0e64b492f440c8ff15",
    "seconds": 15.52,
-   "src": "/audio/escucha-3d-libre/mexico-a0-cdmx.mp3",
+   "src": "/audio/escucha-3d/mexico-a0-cdmx.mp3",
    "voice": "Ale (ElevenLabs)"
   },
   "mexico/a0-jalisco": {
    "hash": "5c54d565bb5568babc22",
    "seconds": 15.57,
-   "src": "/audio/escucha-3d-libre/mexico-a0-jalisco.mp3",
+   "src": "/audio/escucha-3d/mexico-a0-jalisco.mp3",
    "voice": "Ale (ElevenLabs)"
   },
   "mexico/a0-oaxaca": {
    "hash": "55bc9f52aa171f063be1",
    "seconds": 14.59,
-   "src": "/audio/escucha-3d-libre/mexico-a0-oaxaca.mp3",
+   "src": "/audio/escucha-3d/mexico-a0-oaxaca.mp3",
    "voice": "Ale (ElevenLabs)"
   },
   "mexico/a0-quintana-roo": {
    "hash": "a39e6a5d3e9634bc6a90",
    "seconds": 17.69,
-   "src": "/audio/escucha-3d-libre/mexico-a0-quintana-roo.mp3",
+   "src": "/audio/escucha-3d/mexico-a0-quintana-roo.mp3",
    "voice": "Ale (ElevenLabs)"
   },
   "mexico/a1-cdmx": {
@@ -6300,13 +6300,13 @@
   "mexico/a1-oaxaca": {
    "hash": "1a71c7d55c764dcc717a",
    "seconds": 27.56,
-   "src": "/audio/escucha-3d-libre/mexico-a1-oaxaca.mp3",
+   "src": "/audio/escucha-3d/mexico-a1-oaxaca.mp3",
    "voice": "Ale (ElevenLabs)"
   },
   "mexico/a1-quintana-roo": {
    "hash": "821d612c096057f41d8c",
    "seconds": 24.35,
-   "src": "/audio/escucha-3d-libre/mexico-a1-quintana-roo.mp3",
+   "src": "/audio/escucha-3d/mexico-a1-quintana-roo.mp3",
    "voice": "Ale (ElevenLabs)"
   },
   "mexico/a2-cdmx": {
@@ -6318,7 +6318,7 @@
   "mexico/a2-jalisco": {
    "hash": "95817424537f42edc37a",
    "seconds": 31.59,
-   "src": "/audio/escucha-3d-libre/mexico-a2-jalisco.mp3",
+   "src": "/audio/escucha-3d/mexico-a2-jalisco.mp3",
    "voice": "Ale (ElevenLabs)"
   },
   "mexico/a2-oaxaca": {
@@ -6330,13 +6330,13 @@
   "mexico/a2-quintana-roo": {
    "hash": "2f37f04c461b74ba9db1",
    "seconds": 33.05,
-   "src": "/audio/escucha-3d-libre/mexico-a2-quintana-roo.mp3",
+   "src": "/audio/escucha-3d/mexico-a2-quintana-roo.mp3",
    "voice": "Ale (ElevenLabs)"
   },
   "mexico/b1-cdmx": {
    "hash": "3f1d108d78ad1f0fa50d",
    "seconds": 43.35,
-   "src": "/audio/escucha-3d-libre/mexico-b1-cdmx.mp3",
+   "src": "/audio/escucha-3d/mexico-b1-cdmx.mp3",
    "voice": "Ale (ElevenLabs)"
   },
   "mexico/b1-jalisco": {
@@ -6354,7 +6354,7 @@
   "mexico/b1-quintana-roo": {
    "hash": "4f2dbc5dd74b2d9e70b3",
    "seconds": 43.03,
-   "src": "/audio/escucha-3d-libre/mexico-b1-quintana-roo.mp3",
+   "src": "/audio/escucha-3d/mexico-b1-quintana-roo.mp3",
    "voice": "Ale (ElevenLabs)"
   },
   "museos/a0-almacen": {
@@ -13028,37 +13028,37 @@
   "usa/a0-california": {
    "hash": "3ce9d8360d26712207c9",
    "seconds": 16.04,
-   "src": "/audio/escucha-3d-libre/usa-a0-california.mp3",
+   "src": "/audio/escucha-3d/usa-a0-california.mp3",
    "voice": "Ale (ElevenLabs)"
   },
   "usa/a0-colorado": {
    "hash": "2da37bda0e944fa6db54",
    "seconds": 19.52,
-   "src": "/audio/escucha-3d-libre/usa-a0-colorado.mp3",
+   "src": "/audio/escucha-3d/usa-a0-colorado.mp3",
    "voice": "Ale (ElevenLabs)"
   },
   "usa/a0-florida": {
    "hash": "592a959eeae6a1a29bb0",
    "seconds": 16.15,
-   "src": "/audio/escucha-3d-libre/usa-a0-florida.mp3",
+   "src": "/audio/escucha-3d/usa-a0-florida.mp3",
    "voice": "Ale (ElevenLabs)"
   },
   "usa/a0-hawai": {
    "hash": "ef65214f7207c532d733",
    "seconds": 16.04,
-   "src": "/audio/escucha-3d-libre/usa-a0-hawai.mp3",
+   "src": "/audio/escucha-3d/usa-a0-hawai.mp3",
    "voice": "Ale (ElevenLabs)"
   },
   "usa/a0-nueva-york": {
    "hash": "4fca84684389cd80091e",
    "seconds": 14.92,
-   "src": "/audio/escucha-3d-libre/usa-a0-nueva-york.mp3",
+   "src": "/audio/escucha-3d/usa-a0-nueva-york.mp3",
    "voice": "Ale (ElevenLabs)"
   },
   "usa/a0-texas": {
    "hash": "73b97e5d1fbad77eb1e6",
    "seconds": 13.05,
-   "src": "/audio/escucha-3d-libre/usa-a0-texas.mp3",
+   "src": "/audio/escucha-3d/usa-a0-texas.mp3",
    "voice": "Ale (ElevenLabs)"
   },
   "usa/a1-california": {
@@ -13070,7 +13070,7 @@
   "usa/a1-colorado": {
    "hash": "e64a4226932f2ffdc111",
    "seconds": 20.8,
-   "src": "/audio/escucha-3d-libre/usa-a1-colorado.mp3",
+   "src": "/audio/escucha-3d/usa-a1-colorado.mp3",
    "voice": "Ale (ElevenLabs)"
   },
   "usa/a1-florida": {
@@ -13082,43 +13082,43 @@
   "usa/a1-hawai": {
    "hash": "eff999a02f90948b1c7f",
    "seconds": 23.31,
-   "src": "/audio/escucha-3d-libre/usa-a1-hawai.mp3",
+   "src": "/audio/escucha-3d/usa-a1-hawai.mp3",
    "voice": "Ale (ElevenLabs)"
   },
   "usa/a1-nueva-york": {
    "hash": "1dfef462de3021fa2f94",
    "seconds": 18.49,
-   "src": "/audio/escucha-3d-libre/usa-a1-nueva-york.mp3",
+   "src": "/audio/escucha-3d/usa-a1-nueva-york.mp3",
    "voice": "Ale (ElevenLabs)"
   },
   "usa/a1-texas": {
    "hash": "0006c4e3e137b577f443",
    "seconds": 19.9,
-   "src": "/audio/escucha-3d-libre/usa-a1-texas.mp3",
+   "src": "/audio/escucha-3d/usa-a1-texas.mp3",
    "voice": "Ale (ElevenLabs)"
   },
   "usa/a2-california": {
    "hash": "5ff75a7bce6f7baaf727",
    "seconds": 30.17,
-   "src": "/audio/escucha-3d-libre/usa-a2-california.mp3",
+   "src": "/audio/escucha-3d/usa-a2-california.mp3",
    "voice": "Ale (ElevenLabs)"
   },
   "usa/a2-colorado": {
    "hash": "c3526ed241e3481eb8e8",
    "seconds": 34.43,
-   "src": "/audio/escucha-3d-libre/usa-a2-colorado.mp3",
+   "src": "/audio/escucha-3d/usa-a2-colorado.mp3",
    "voice": "Ale (ElevenLabs)"
   },
   "usa/a2-florida": {
    "hash": "5a5d9415c8c6ff885bb1",
    "seconds": 30.53,
-   "src": "/audio/escucha-3d-libre/usa-a2-florida.mp3",
+   "src": "/audio/escucha-3d/usa-a2-florida.mp3",
    "voice": "Ale (ElevenLabs)"
   },
   "usa/a2-hawai": {
    "hash": "b0b366d9e2e1c1085c11",
    "seconds": 30.57,
-   "src": "/audio/escucha-3d-libre/usa-a2-hawai.mp3",
+   "src": "/audio/escucha-3d/usa-a2-hawai.mp3",
    "voice": "Ale (ElevenLabs)"
   },
   "usa/a2-nueva-york": {
@@ -13142,13 +13142,13 @@
   "usa/b1-colorado": {
    "hash": "11bf52ab97b60b8147a7",
    "seconds": 40.35,
-   "src": "/audio/escucha-3d-libre/usa-b1-colorado.mp3",
+   "src": "/audio/escucha-3d/usa-b1-colorado.mp3",
    "voice": "Ale (ElevenLabs)"
   },
   "usa/b1-florida": {
    "hash": "ae92a5583144621cad30",
    "seconds": 43.9,
-   "src": "/audio/escucha-3d-libre/usa-b1-florida.mp3",
+   "src": "/audio/escucha-3d/usa-b1-florida.mp3",
    "voice": "Ale (ElevenLabs)"
   },
   "usa/b1-hawai": {
@@ -13160,13 +13160,13 @@
   "usa/b1-nueva-york": {
    "hash": "5046d841b11752b7ae20",
    "seconds": 37.07,
-   "src": "/audio/escucha-3d-libre/usa-b1-nueva-york.mp3",
+   "src": "/audio/escucha-3d/usa-b1-nueva-york.mp3",
    "voice": "Ale (ElevenLabs)"
   },
   "usa/b1-texas": {
    "hash": "305e1a43ebf0229edf0d",
    "seconds": 38.67,
-   "src": "/audio/escucha-3d-libre/usa-b1-texas.mp3",
+   "src": "/audio/escucha-3d/usa-b1-texas.mp3",
    "voice": "Ale (ElevenLabs)"
   },
   "vendimia/a0-abuela": {

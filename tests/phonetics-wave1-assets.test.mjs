@@ -61,8 +61,8 @@ test('the complete vowel and stress answer banks match independently authored ph
 test('PRO phonetics and hotel audio stay private; the public audio allowlist is exactly the current set',()=>{
  assert.ok(!p.isFreeLesson(201));assert.ok(!p.isFreeLesson(202));assert.ok(!p.isFreeLesson(105));
  assert.ok(!p.isFreeLesson(45));assert.ok(!p.isFreeLesson(47));
- // The current allowlist, not a reviewed one: grammar-free/41.mp3 (PRO lesson 41) and the escucha-3d-libre clips of
- // Mexico 210 and USA 36 (PRO) are a known open gap (STATUS 2026-12-24). Adding a prefix must change this line.
+ // Reviewed 2026-12-31 (G0b): grammar-free and escucha-3d-libre now hold only public samples
+ // (tests/material-ele-audios.test.mjs). Adding a prefix must change this line.
  const currentAllowlist=['autoestudio','entrenador','escucha-3d-libre','grammar-free','latam'];
  assert.deepEqual([...p.freeAudioPrefixes].sort(),currentAllowlist);
  for(const dir of ['phonetics','hotel']) assert.ok(!p.freeAudioPrefixes.has(dir),dir);
