@@ -61,13 +61,13 @@ None of the new prompts match the SHOW regex, so each scene still has at most tw
 - `node scripts/check-la-casa-del-reality.mjs` (all levels): **39 problems** before, **30** after (the 9 A1 ones gone; the remaining 30 are other levels, untouched).
 - `node scripts/check-escucha-3d.mjs reality A1`: «Escucha 3D: all files OK (1 checked)» before and after.
 - `reality/a1.json`: `json.dumps(indent=1, ensure_ascii=False)` + newline reproduced the file before the edit and was used to write it; `git diff` shows one changed line (the `q`).
-- `node --test tests/la-casa-del-reality.test.mjs`: **19/19 pass**.
+- `node --test tests/la-casa-del-reality.test.mjs`: **19/19 pass** before the facilitator's test change; **20/20** after it (commit `500e2249`, G4 re-run).
 - `npm run test:language`: node tests **54/54 pass**; neutral-Spanish guard **0 unresolved findings across 3855 source files**; «ENGLISH COPY: UNCHANGED (10882 strings in 126 files)».
 - `node scripts/a1-lint.mjs`: 0 errors, 32 warnings (all warnings name other worlds, none la-casa).
 - `git diff --check`: clean.
 
 ## Logged, not fixed (outside this scope)
 
-1. `tests/la-casa-del-reality.test.mjs:346` still exempts «¿Qué deporte cansado haces o te gustaría hacer?» in its `logged` set. The prompt no longer exists, so the exemption is dead; it should be emptied in a test-file change (not in this repair's file scope).
+1. ~~`tests/la-casa-del-reality.test.mjs:346` still exempts «¿Qué deporte cansado…»~~ Done by the facilitator in `500e2249`: the `logged` set is now empty, so any conditional in A1 production fails.
 2. C3 of the 12-02 audit (receptive past density in A1 narration and replies, e.g. `cocina` line «Wendy encontró…», reply «no había nada») remains, as before.
 3. The other 30 site repeats in levels A0, A2–C2 reported by the all-levels run of the checker.
