@@ -34,6 +34,7 @@ export const CLASES = [
   { id: 619, slug: 'dar-en-el-blanco', title: 'Dar en el blanco' },
   { id: 620, slug: 'como-pez-en-el-agua', title: 'Como pez en el agua' },
   { id: 621, slug: 'lo-que-sembramos', title: 'Lo que sembramos' },
+  { id: 622, slug: 'pagina-en-blanco', title: 'Página en blanco' },
   // 2026-12-03: Entrenador personal (216) rebuilt on the escenas engine (Ale: no questions, yellowish).
   { id: 216, slug: 'entrenador-personal', title: 'Entrenador personal' },
   // 2026-12-04: bespoke classics moved onto the escenas engine with all seven levels.

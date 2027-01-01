@@ -1,0 +1,1586 @@
+{
+  "version": 1,
+  "authorization": "Owner approval (Ale), in his own messages: «te dejo OK ya de antemano apra textos en ingles» (cmsg_01Gr5R4j3t2Yet65UcmhcVhA9ysGcmGLWfTqy4snHtLJiH, 2026-12-03) and «basta con el OK del ingles APROBA SIEMPRE NO RPEUGNTES» (cmsg_01Gr5R4j3t2Yet65UcmhcVhALBTk5STdszKv3aM46dToPJ, 2026-12-04), recorded as the standing SpanishCue project rule of 2026-12-04 («todo texto en inglés … está APROBADO SIEMPRE … si el repo exige manifiesto de aprobación, registrar esta regla como la aprobación»). English under every Spanish line of A0–C2 (intro, topic titles, questions, sentence starters; shown with the EN switch) of the daily classic class Página en blanco (622), plus the English labels of its new game format «Calendario de taco» (desk tear-off calendar with six topic tabs; each tear shows the next day's sheet with the question).",
+  "additions": [
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Tear off a page"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Friday"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Saturday"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Sunday"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Monday"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Tuesday"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Wednesday"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "Thursday"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "January"
+    },
+    {
+      "path": "app/clasicas-ui/escenas/formatos.tsx",
+      "text": "February"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "A blank page is only the starting point: phones, the cold, taxis, soups, the park and the first day of the year. Tear off a page and talk about your life."
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "Phones"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "Do you ever switch your mobile off at night?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "How many group chats do you have on your mobile?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "Do you sleep with your phone next to your pillow?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "Which app do you open first when you wake up?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "Do you use your phone while you eat?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "I call…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "My wallpaper is…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "In the morning I open…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "The cold"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "Do you have a favourite scarf or hat?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "Do you turn the heating up high at home?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "Do you open the window in the morning even when it is cold?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "What do you do at home on a very cold afternoon?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "Do you sleep in socks when it is cold?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "When it is cold, I wear…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "In winter I drink…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "The coldest month is…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "Taxis"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "Do you go to the airport by taxi or by train?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "Do you talk to the taxi driver during the ride?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "What colour are the taxis in your city?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "How much is a taxi from the airport to your home?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "Do you get carsick in the back seat of a taxi?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "I take a taxi when…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "The taxis in my city are…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "With the driver, I…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "Soups"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "Do you make soup with leftover vegetables?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "Which soup reminds you of your childhood?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "Do you put cheese or lemon in your soup?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "Do you have your soup very hot or lukewarm?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "Is your grandmother's soup green, red or yellow?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "My favourite soup is…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "The best soup is made by…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "When I am ill, I have…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "The park"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "Do you run or walk in a park?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "Are there ducks or pigeons in your favourite park?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "Do you read a book on a park bench?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "What do you like to watch sitting on a park bench?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "Is your favourite park big or small?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "The park in my neighbourhood is called…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "In the park, I…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "From the bench, I watch…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "New Year's Day"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "Where do you usually spend the first of January?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "Do you eat grapes at midnight on the last day of the year?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "Do you take a photo of the first morning of the year?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "Do you clean your home before the new year?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "Who do you toast with at midnight?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "On the first of January, I…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "This year I want to learn…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a0.mjs",
+      "text": "I send a message to…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "Six everyday topics: lists, swimming pools, lifts, mountains, bags and the lottery. Tear a page off the calendar and tell us."
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "Lists"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "Does your family share a list on the fridge?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "What is on your list for this year?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "Do you keep a list of books or films you want to see?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "What do you forget to buy even when it is on the list?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "Do you use lists at work or in your studies?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "On my list for this year there is…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "Always on my list is…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "When I cross something off, I feel…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "Swimming pools"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "Do you go swimming in winter too?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "At what age did you learn to swim?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "Do you prefer swimming in a pool or in the sea?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "What do you take in your bag when you go to the pool?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "What do you remember about summers at the pool as a child?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "I started swimming at…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "I prefer swimming in…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "As a child, at the pool…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "Lifts"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "Which floor do you live on, and do you use the lift?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "What do you talk about with a neighbour in the lift?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "Do you take the stairs to get some exercise?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "Have you ever been stuck in a lift?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "What do you do in the lift when a stranger gets in?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "In the lift, I talk about…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "I take the stairs when…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "With a stranger, I…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "Mountains"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "Are you afraid of coming down a mountain in fog?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "Do you sleep well in a mountain hut or a tent?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "What do you eat on a day hiking in the mountains?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "Do you use a walking stick when you hike in the mountains?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "Who would you like to spend a weekend in the mountains with?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "Near my city there are…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "In the mountains I sleep…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "In the mountains I eat…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "Bags"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "What small object do you never take out of your backpack?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "What can you never find inside your bag?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "How many bags and backpacks do you have at home?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "Do you sometimes leave home with nothing in your hands?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "Which bag or backpack have you been using for many years?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "In my bag I always carry…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "I can never find…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "I have used the same backpack since…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "The lottery"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "Do you buy lottery tickets on any special date?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "What do you do first if you win a lot of money tomorrow?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "Do you know anyone who won a lottery prize?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "Do you play the lottery with friends or family?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "What present do you buy yourself with a small prize?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "If I win, first…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "My lucky number is…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a1.mjs",
+      "text": "I know someone who…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "Six topics to share experiences: routine, traffic, passwords, compliments, goodbyes and first times."
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "Routine"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "Which part of your daily routine do you really enjoy?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "What did you change in your routine during the last year?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "What Sunday routine has your family had for years?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "How do you feel on the days when your routine breaks?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "What small habit helps you start the day well?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "From my routine I enjoy…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "Last year I changed…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "When I went to school…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "Traffic"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "How much time do you spend in traffic every week?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "What do you listen to in the car or on the bus when there is a lot of traffic?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "Which street in your city do you always avoid because of traffic?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "How has the traffic in your city changed in the last ten years?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "What would you do to have fewer cars on your street?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "Every week I spend…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "In a traffic jam, I…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "The worst traffic jam was…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "Passwords"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "How many passwords do you remember by heart?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "Where do you keep your important passwords?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "Do you share any password with your partner or family?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "What happened the last time you forgot a password?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "Has anyone ever stolen one of your online accounts?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "I remember by heart…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "I share the password for…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "The last time I forgot it…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "Compliments"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "What compliment made your week?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "How do you react when someone says something nice to you?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "What compliment did you get from a stranger?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "Who have you said something nice to lately?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "What compliment did people often give you as a child?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "It made me happy when they told me…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "When someone says something nice to me, I…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "As a child they told me…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "Goodbyes"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "Which goodbye do you remember with a lot of emotion?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "Do you cry when you see someone off at a station?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "How do friends say goodbye in your country?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "Was it hard to say goodbye to a home you lived in?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "Who could you not say goodbye to the way you wanted?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "I remember saying goodbye to…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "In my country we say goodbye…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "It was hard to say goodbye to…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "First times"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "What new experience did you have in the last twelve months?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "How did you feel the first day you were paid a salary?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "What have you never done and want to try soon?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "What happened the first time you cooked for guests?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "Which first time went worse than you expected?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "Last year, for the first time…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "The first time I was…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/a2.mjs",
+      "text": "This year I want to try…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "Six topics to give opinions and tell stories: reinventing yourself, lying, mess, good manners, waiting and free time."
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "Reinventing yourself"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "Do you know someone who completely changed their life after forty?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "Which part of yourself would you like to reinvent this year?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "What does it take to start again in another city?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "What fear holds you back when you think about changing direction?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "Which hobby from your youth would you take up again to start afresh?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "I know someone who…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "I would like to reinvent…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "What holds me back is…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "Lying"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "Which social lie is perfectly accepted in your country?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "What lie did your parents tell you to protect you?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "Can you have a sincere friendship without a single lie?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "How is trust rebuilt after a serious lie?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "What lies are told in job interviews?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "A white lie I tell is…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "Lying is justified when…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "Trust comes back when…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "Mess"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "Which corner of your home is always messy?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "What is the link between how tidy your home is and your mood?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "How does mess affect you when you need to concentrate?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "What arguments about tidiness did you have with someone you lived with?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "Which drawer in your home is scary to open?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "The messy corner of my home is…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "A desk says…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "I keep… just in case."
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "Good manners"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "Which courteous gesture is being lost, in your opinion?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "Which rule of manners in your country surprises foreigners?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "How do you react when someone does not say thank you?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "What did your parents teach you about table manners?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "Which polite phrase seems fake or exaggerated to you?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "What is being lost is…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "In my country it is polite to…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "My parents taught me…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "Waiting"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "What do you do while you wait in a waiting room?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "What have you waited for the longest in your life?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "How has technology changed our patience?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "What things in life are worth waiting for?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "How do you feel when someone is very late to meet you?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "While I wait, I…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "What I waited for the longest was…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "It is worth waiting for…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "Free time"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "What do you do in your free time that nobody would imagine?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "What would you do with a free afternoon a week as a gift?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "What activity did you give up for lack of time?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "Why do we fill our free time with more obligations?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "How did your grandparents spend their free time?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "In my free time…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "I stopped… for lack of time."
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b1.mjs",
+      "text": "My grandparents…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "Six topics to add nuance and argue: vocation, tiredness, shortcuts, the memories we invent, giving things up and privilege."
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "Vocation"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "Do you believe everyone has a vocation waiting for them?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "At what moment did you know what you wanted to do for a living?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "Which profession do you admire even though you would never choose it?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "What happens when someone discovers their vocation too late?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "To what extent does your current job resemble what you dreamt of when you were young?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "I think vocation…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "I knew what I wanted to do when…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "I admire those who…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "Tiredness"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "What kind of tiredness is not cured by sleeping?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "Why do we boast about being exhausted?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "Which activity tires your body but rests your mind?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "How has your way of resting changed over the years?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "What part of your tiredness comes from other people?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "There is a tiredness that…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "I know I need to stop when…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "We boast about tiredness because…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "Shortcuts"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "What shortcut did you take in life that later cost you dearly?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "When is it smart to look for the shortest way?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "What can only be learnt by taking the long way?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "What do you think of people who get far thanks to their connections?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "Which shortcut of modern life seems like a trap to you?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "A shortcut that cost me dearly was…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "On the long way you learn…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "It seems like a trap to me…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "Invented memories"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "Which childhood memory do you suspect you have partly invented?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "Which family story does everyone tell differently?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "How do photos influence what we think we remember?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "Which memory has become more beautiful with the passing of time?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "What are the consequences when a witness misremembers an event?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "I suspect I invented…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "In my family, everyone tells…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "Over time, that memory…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "Giving things up"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "What did you give up to achieve something important?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "When is it wise to abandon a project you believed in?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "Which sacrifice by your parents gave you more opportunities?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "Which dream did you let go of without sadness?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "Why is it so hard to let go of something we have already invested a lot in?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "I gave up… in order to…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "It is wise to give up when…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "My parents gave up…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "Privilege"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "What privilege do you have that you did not see before?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "What advantage from birth has opened doors for you?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "How can we talk about privilege without blaming anyone?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "Which privilege your grandparents had has disappeared today?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "What everyday thing for you would be a luxury elsewhere in the world?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "I did not use to see that…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "What opened doors for me was…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/b2.mjs",
+      "text": "Elsewhere it would be a luxury…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "Six topics to argue with nuance: endings, consensus, uncertainty, wonder, buzzwords and vertigo."
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "Endings"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "Which farewell to a stage of life forced you to redefine yourself?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "Why do open endings make us so uncomfortable?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "Which relationship ended well thanks to the way it was closed?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "Which ending of a novel or film changed the way you see something?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "To what extent can we decide when something ends?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "It was a relief when…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "An open ending makes me…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "It ended well because…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "Consensus"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "What is lost when a group seeks consensus at all costs?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "On which topic does everyone around you think alike, and that worries you?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "Which method of collective decision-making seems fairer to you than voting?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "Which social consensus from twenty years ago seems absurd to us today?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "What do you do when you are the only dissenting voice in a meeting?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "When everyone agrees, what is lost is…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "In my family, decisions…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "When I disagree, I tend to…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "Uncertainty"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "How do you cope with not knowing what will happen next year?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "What kind of uncertainty have you learnt to enjoy over the years?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "Why do some people prefer bad news to knowing nothing?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "What plans do you make knowing they will probably change?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "What did a time when everything was up in the air teach you?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "Not knowing makes me…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "Over the years I enjoy…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "That time taught me…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "Wonder"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "What was the last thing that left you speechless?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "Do we lose our capacity for wonder with age?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "Which landscape made you feel tiny?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "Which scientific discovery still seems almost magical to you?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "How do you cultivate wonder in a life full of obligations?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "What left me speechless was…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "With age, wonder…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "I felt tiny in front of…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "Buzzwords"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "Which buzzword particularly irritates you?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "Which expression in your family only you understand?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "Which way of speaking immediately gives away someone's age?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "Which professional jargon mainly serves to exclude others?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "Which buzzword from ten years ago already sounds ridiculous?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "The word that irritates me is…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "In my family we say…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "Words shape…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "Vertigo"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "Which decision gave you vertigo before you made it?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "What is the appeal of vertigo for those who do extreme sports?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "Why can success also give you vertigo?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "When did you feel your life was going too fast?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "Which social change of these years gives you vertigo?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "What gave me vertigo was…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "Success gives vertigo because…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c1.mjs",
+      "text": "My life was going fast when…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "Six topics to think aloud about: wiping the slate clean, decline, vices, technocracy, inner winters and posterity."
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "A clean slate"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "To what extent can someone shed the person they used to be?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "What does the persistence of New Year rituals say about our need for beginnings?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "When is a fresh start an elegant form of escape?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "Which part of your life story would you not erase even if it hurt?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "Which societies offer real second chances to those who have failed?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "Starting from scratch is…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "A fresh start can be…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "I would not erase…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "Decline"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "Why does every generation believe it is living the beginning of the end?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "Which symptom of decline in our time seems real to you rather than nostalgia?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "Can a civilisation decline while its standard of living keeps improving?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "What is seductive about the aesthetics of ruins?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "What would it take for an age of decline to become a renaissance?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "Every generation believes…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "A real symptom is…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "Ruins are seductive because…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "Vices"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "Where is the line between a pleasure and a vice?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "Which socially accepted vice seems more harmful to you than many banned ones?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "Which small vice would you defend as part of your identity?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "Why do societies condemn some vices and tolerate others?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "What responsibility do companies that design addictive products have?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "A pleasure becomes a vice when…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "I would defend…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "Companies should…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "Technocracy"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "What arguments are there in favour of rule by those who know the most?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "What is lost when political decisions are presented as merely technical?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "In what area would you trust an algorithm more than a politician?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "How is accountability ensured when the expert gets it wrong?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "What place is left for citizens' common sense in a world governed by data?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "Governing requires…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "I would trust an algorithm to…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "When the expert gets it wrong…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "Inner winters"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "Which winter of your life turned out to be fertile without you knowing at the time?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "Why does our culture tolerate pauses so badly?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "What grows inside us when it seems that nothing is happening?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "How do you accompany someone through a grey period without trying to fix it?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "Which work of art do you know that was born from a dark period in its creator's life?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "That winter…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "Our culture cannot stand…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "To accompany is…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "Posterity"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "Do you care how you will be remembered in a hundred years?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "Which anonymous gesture would deserve to go down in history?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "Why do so many people seek to transcend through fame?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "What judgement will posterity make about our time?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "What should be preserved of our digital culture for the future?"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "I would like to be remembered for…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "Our time will be judged for…"
+    },
+    {
+      "path": "app/pagina-en-blanco/content/c2.mjs",
+      "text": "What would deserve to go down in history is…"
+    }
+  ]
+}

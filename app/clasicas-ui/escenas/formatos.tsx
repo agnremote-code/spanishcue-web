@@ -15,7 +15,7 @@ import './formatos.css';
 
 export type FormatoNuevo =
   | 'metro' | 'polaroid' | 'puertas' | 'tragamonedas' | 'chat' | 'jenga' | 'linterna' | 'playlist' | 'bingo'
-  | 'stories' | 'rasca' | 'buzon' | 'noticias' | 'estrellas' | 'swipe' | 'pinata' | 'memoria' | 'galleta' | 'chicles' | 'globos' | 'ascensor' | 'pasaporte' | 'gps' | 'poste' | 'capsula' | 'velas' | 'dardos' | 'pecera' | 'huerto';
+  | 'stories' | 'rasca' | 'buzon' | 'noticias' | 'estrellas' | 'swipe' | 'pinata' | 'memoria' | 'galleta' | 'chicles' | 'globos' | 'ascensor' | 'pasaporte' | 'gps' | 'poste' | 'capsula' | 'velas' | 'dardos' | 'pecera' | 'huerto' | 'calendario';
 
 export const FORMATOS_NUEVOS: Record<FormatoNuevo, { label: string; cta: string; ctaEn: string }> = {
   metro: { label: '🚇 Línea de metro', cta: 'Subir al metro', ctaEn: 'Get on the metro' },
@@ -47,6 +47,7 @@ export const FORMATOS_NUEVOS: Record<FormatoNuevo, { label: string; cta: string;
   dardos: { label: '🎯 Diana de dardos', cta: 'Tirar un dardo', ctaEn: 'Throw a dart' },
   pecera: { label: '🐟 La pecera', cta: 'Pescar un pez', ctaEn: 'Catch a fish' },
   huerto: { label: '🌱 El huerto', cta: 'Plantar una semilla', ctaEn: 'Plant a seed' },
+  calendario: { label: '🗒️ Calendario de taco', cta: 'Arrancar una hoja', ctaEn: 'Tear off a page' },
 };
 
 type P = { cats: Categoria[]; deck: Deck; level: LevelId };
@@ -1333,10 +1334,55 @@ function Huerto({ cats, deck }: P) {
   </div>;
 }
 
+/* 📅 Calendario de taco: a desk tear-off calendar on a metal stand. The cover sheet is a blank 1 de enero.
+   Each of the six day tabs on the side is a topic: tap one and the top sheet tears off and flies away, and the
+   next day's sheet shows the topic and the question in big type. Tap the same tab (or «Arrancar otra hoja») for
+   another question on that topic; every tear turns the calendar one day. */
+const CAL_DAYS: Bi[] = [
+  { es: 'viernes', en: 'Friday' }, { es: 'sábado', en: 'Saturday' }, { es: 'domingo', en: 'Sunday' }, { es: 'lunes', en: 'Monday' },
+  { es: 'martes', en: 'Tuesday' }, { es: 'miércoles', en: 'Wednesday' }, { es: 'jueves', en: 'Thursday' },
+];
+const calMonth = (day: number): Bi => (day <= 31 ? { es: 'Enero', en: 'January' } : { es: 'Febrero', en: 'February' });
+const calDate = (day: number) => (day <= 31 ? day : day - 31);
+function Calendario({ cats, deck }: P) {
+  const [open, setOpen] = useState<number | null>(null);
+  const [day, setDay] = useState(1);
+  const [torn, setTorn] = useState<{ day: number; k: number } | null>(null);
+  const pick = (c: number) => {
+    if (open === c) deck.next(c); else { if (open !== null) deck.next(open); setOpen(c); }
+    setTorn({ day, k: day });
+    setDay((d) => (d >= 59 ? 1 : d + 1));
+  };
+  return <div className={`es-game fx-calendario${open !== null ? ' is-open' : ''}`}>
+    <div className="fx-cal-stand">
+      <div className="fx-cal-block" style={open !== null ? { '--ink': colour(open) } as CSSProperties : undefined}>
+        <div className="fx-cal-rings" aria-hidden="true"><i /><i /></div>
+        <div className="fx-cal-stack" aria-hidden="true"><i /><i /><i /></div>
+        <div className="fx-cal-sheet" key={day} aria-live="polite">
+          <p className="fx-cal-month"><Text value={calMonth(day)} /><span><Text value={CAL_DAYS[(day - 1) % 7]} /></span></p>
+          {open === null
+            ? <div className="fx-cal-cover"><b>{calDate(day)}</b><Hint icon="✏️" /></div>
+            : <div className="fx-cal-body">
+              <div className="fx-cal-head"><b>{calDate(day)}</b><p><i aria-hidden="true">{cats[open].icon}</i><Text value={cats[open].title} /></p></div>
+              <Text value={deck.question(open)} as="h2" />
+              <Starters items={cats[open].starters} />
+              <div className="fx-actions"><button type="button" className="es-btn" onClick={() => pick(open)}><L es="Arrancar otra hoja" en="Tear off another page" /></button></div>
+            </div>}
+        </div>
+        {torn && <div className="fx-cal-fly" key={`t${torn.k}`} aria-hidden="true"><p className="fx-cal-month" /><b>{calDate(torn.day)}</b></div>}
+      </div>
+    </div>
+    <div className="fx-cal-tabs">
+      {cats.map((cat, i) => <button key={i} type="button" className={`fx-cal-tab${open === i ? ' is-on' : ''}`} onClick={() => pick(i)}
+        style={{ '--ink': colour(i) } as CSSProperties}><i aria-hidden="true">{cat.icon}</i><Text value={cat.title} as="b" /></button>)}
+    </div>
+  </div>;
+}
+
 const GAMES: Record<FormatoNuevo, (p: P) => React.ReactNode> = {
   metro: Metro, polaroid: Polaroid, puertas: Puertas, tragamonedas: Tragamonedas, chat: Chat, jenga: Jenga, linterna: Linterna,
   playlist: Playlist, bingo: Bingo, stories: Stories, rasca: Rasca, buzon: Buzon, noticias: Noticias, estrellas: Estrellas,
-  swipe: Swipe, pinata: Pinata, memoria: Memoria, galleta: Galleta, chicles: Chicles, globos: Globos, ascensor: Ascensor, pasaporte: Pasaporte, gps: Gps, poste: Poste, capsula: Capsula, velas: Velas, dardos: Dardos, pecera: Pecera, huerto: Huerto,
+  swipe: Swipe, pinata: Pinata, memoria: Memoria, galleta: Galleta, chicles: Chicles, globos: Globos, ascensor: Ascensor, pasaporte: Pasaporte, gps: Gps, poste: Poste, capsula: Capsula, velas: Velas, dardos: Dardos, pecera: Pecera, huerto: Huerto, calendario: Calendario,
 };
 
 export function NuevoFormato({ formato, ...p }: P & { formato: FormatoNuevo }) {

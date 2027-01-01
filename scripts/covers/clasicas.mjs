@@ -94,6 +94,7 @@ export const CLASSICS = [
   c('dar-en-el-blanco', [], 'Dar en el blanco', 'Conversación', 'dar-en-el-blanco'),
   c('como-pez-en-el-agua', [], 'Como pez en el agua', 'Conversación', 'como-pez-en-el-agua'),
   c('lo-que-sembramos', [], 'Lo que sembramos', 'Conversación', 'lo-que-sembramos'),
+  c('pagina-en-blanco', [], 'Página en blanco', 'Conversación', 'pagina-en-blanco'),
   // 2026-12-08: «Habla ya» series (id 294).
   c('habla-ya-presentarte', [], 'Habla ya: Presentarte', 'Español para hablar', 'habla-ya-presentarte'),
   c('habla-ya-restaurante', [], 'Habla ya: En el restaurante', 'Supervivencia', 'habla-ya-restaurante'),
