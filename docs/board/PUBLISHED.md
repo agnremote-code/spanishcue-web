@@ -17,6 +17,8 @@ Entry format:
 
 ## Pending verification
 
+- **2027-01-01 — «La casa del reality» A1: the last conditional talk prompt and 9 site-repeat questions rewritten (repair).** https://spanishcue.com/la-casa-del-reality (PRO). PR #908, not merged at the time of writing. LQG: `docs/audits/la-casa-repair-a1-talk-20270101.md`; strings: `docs/board/content/la-casa-a1-repair-20270101.md`. Strings by Martin (fresh subagent); G4 by a separate fresh agent as Alejandro (APPROVE, 0 blockers). The Mon 01-04 run moves this into a full entry once the merge SHA and the production run are verified.
+
 ## 2026-12-25 — «La casa del reality» A1: student production and open questions back to A1 (repair)
 - URL(s): https://spanishcue.com/la-casa-del-reality (PRO; anonymous users → /acceso). Changes A1 Conversación (one student option, its reply, one talk prompt) and three A1 Comprensión auditiva open questions.
 - Level(s) / objectives: A1 only. The student option «¿tú eras feliz cuando ganaste?» and the talk prompt with «dejarías» now use the present, «querer + infinitivo» and «gustar»; the `patrocinador` and `prueba` open questions drop a B1 idiom, «aunque sea» and «aguantar + gerundio». No audio, dialogue line, multiple-choice or gap item changed.
