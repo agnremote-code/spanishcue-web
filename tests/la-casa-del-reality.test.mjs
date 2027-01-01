@@ -342,13 +342,34 @@ test('A1 student production in La casa stays at A1: no conditional or past in `s
   const imperfect = /^[a-záéíóúñü]{2,}(?:aba|abas|aban)$/i;
   // Present forms that end like an imperfect (G4 2026-12-25, note N2).
   const notPast = new Set(['triste', 'tristes', 'chiste', 'chistes', 'existe', 'consiste', 'insiste', 'resiste', 'persiste', 'asiste', 'graba', 'grabas', 'graban', 'acaba', 'acabas', 'acaban', 'lava', 'lavas', 'lavan']);
-  // Logged for the next A1 repair, not fixed in this one (exact prompt only, so new uses still fail).
-  const logged = new Set(['¿Qué deporte cansado haces o te gustaría hacer?']);
+  // The one prompt logged here on 2026-12-25 («¿Qué deporte cansado…?») was repaired on 2027-01-01, so nothing is exempt.
+  const logged = new Set();
   const words = (s) => s.toLowerCase().match(/[a-záéíóúñü]+/g) ?? [];
   const found = [];
   for (const s of [...says, ...talks]) if (!logged.has(s)) for (const w of words(s)) if (conditional.test(w) && !nouns.has(w)) found.push(`conditional: ${w}: ${s}`);
   for (const s of [...says, ...talks]) for (const w of words(s)) if (!notPast.has(w) && (past.has(w) || preterite.test(w) || imperfect.test(w))) found.push(`past: ${w}: ${s}`);
   assert.deepEqual(found, []);
+});
+
+// Board repair 2027-01-01 (W52 assessment §6 item 7; docs/board/content/la-casa-a1-repair-20270101.md).
+// The last conditional A1 talk prompt and the 9 A1 questions that repeated a question elsewhere on the site
+// (scripts/check-la-casa-del-reality.mjs A1, threshold 0.6) are gone. The site-wide repeat check itself stays
+// in the checker, not here, so a new question in another world never fails this test.
+test('La casa A1: the 2027-01-01 repaired prompts (conditional, site repeats) stay gone', () => {
+  const levelSource = readFileSync(new URL('../app/la-casa-del-reality/levels/a1.mjs', import.meta.url), 'utf8');
+  const listening = readFileSync(new URL('../app/escucha-3d/content/reality/a1.json', import.meta.url), 'utf8');
+  for (const old of [
+    '¿Qué deporte cansado haces o te gustaría hacer?',
+    '¿Qué palabra amable usas para decir que no?',
+    '¿Qué receta de tu abuela o tu abuelo sabes hacer?',
+    '¿Cuántas personas comen en tu mesa los fines de semana?',
+    '¿Qué haces cuando alguien cuenta tu secreto?',
+    '¿Qué aparato antiguo tienes todavía en un cajón?',
+    '¿Cuántos minutos tardas en llegar a tu trabajo o escuela?',
+    '¿Qué haces por un compañero agotado después de un día largo?',
+    '¿Qué trabajo raro hace alguien de tu familia?',
+  ]) assert.ok(!levelSource.includes(old), `level a1 still has «${old}»`);
+  assert.ok(!listening.includes('¿Cómo te preparas antes de hablar delante de mucha gente?'), 'reality/a1.json entrada still has the repeated open question');
 });
 
 test('la-casa-del-reality: a held Nitro button stops when a scene opens or the game pauses (NB5)', () => {
