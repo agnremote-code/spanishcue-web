@@ -32,14 +32,26 @@ export const EXPR_EN = {
   "a-menos-que": "unless",
 };
 
+/** Series 9 «subjuntivo2» (2027-01): expressions not used in series 4, same builder. */
+export const EXPR_EN_2 = {
+  "es-necesario-que": "it's necessary that…",
+  "tal-vez": "maybe / perhaps",
+  "sin-que": "without (someone doing)…",
+  "despues-de-que": "after…",
+  "prefiero-que": "I prefer that…",
+  "si-condicional": "if (real)",
+  "me-molesta-que": "it bothers me that…",
+  "como-si": "as if…",
+};
+
 const TAG = { subjuntivo: ["SUBJUNTIVO", "estar"], indicativo: ["INDICATIVO", "ser"] };
 
-export async function subjuntivoShorts(repoRoot) {
+export async function subjuntivoShorts(repoRoot, table = EXPR_EN, series = "subjuntivo") {
   const root = pathToFileURL(`${repoRoot}/app/indicativo-o-subjuntivo/`);
   const { expresiones } = await import(new URL("expresiones.ts", root));
   const { parseItem } = await import(new URL("data.ts", root));
   const bySlug = Object.fromEntries(expresiones.map((e) => [e.slug, e]));
-  return Object.keys(EXPR_EN).map((slug, i) => {
+  return Object.keys(table).map((slug, i) => {
     const e = bySlug[slug];
     if (!e) throw new Error(`Unknown expression: ${slug}`);
     const items = e.items.map((raw) => {
@@ -54,7 +66,7 @@ export async function subjuntivoShorts(repoRoot) {
       ex = [ind, sub];
     } else ex = items.slice(0, 2);
     const q = items.find((x) => !ex.includes(x));
-    const en = EXPR_EN[slug];
+    const en = table[slug];
     const teach = ex.map((x, k) => {
       const [T, cls] = TAG[x.correctMood];
       return { tag: T, tagClass: cls, eq: k === 0 ? [e.expr, T] : [en, T], ex: { full: x.full, form: x.form, voice: k ? "m" : "f" } };
@@ -62,7 +74,7 @@ export async function subjuntivoShorts(repoRoot) {
     const moodLine = e.mood === "depende" ? `«${e.expr}» (${en}) → indicativo o subjuntivo, depende.` : `«${e.expr}» (${en}) → ${e.mood}.`;
     return {
       id: `subj-${slug}`,
-      series: "subjuntivo",
+      series,
       index: i,
       path: `/indicativo-o-subjuntivo/${slug}`,
       title: `«${e.expr}» = ${en}: INDICATIVO or SUBJUNTIVO? | Spanish in 30 seconds`,
@@ -78,3 +90,5 @@ export async function subjuntivoShorts(repoRoot) {
     };
   });
 }
+
+export const subjuntivo2Shorts = (repoRoot) => subjuntivoShorts(repoRoot, EXPR_EN_2, "subjuntivo2");
