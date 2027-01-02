@@ -1,0 +1,24 @@
+1
+00:00:00,350 --> 00:00:04,712
+Es necesario que: ¿indicativo o subjuntivo?
+
+2
+00:00:04,762 --> 00:00:09,574
+Es necesario que rellenes el formulario.
+
+3
+00:00:09,962 --> 00:00:15,110
+Es necesario que los alumnos traigan el libro.
+
+4
+00:00:15,162 --> 00:00:18,534
+Es necesario que alguien ___ la puerta.
+¿Cuál es?
+
+5
+00:00:19,612 --> 00:00:23,512
+Es necesario que alguien cierre la puerta.
+
+6
+00:00:23,562 --> 00:00:27,212
+Practica gratis en SpanishCue.
