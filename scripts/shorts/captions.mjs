@@ -73,12 +73,12 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const { serEstarShorts } = await import("./ser-estar.mjs");
   const { porParaShorts } = await import("./por-para.mjs");
   const { indefinidoShorts } = await import("./indefinido.mjs");
-  const { subjuntivoShorts } = await import("./subjuntivo.mjs");
+  const { subjuntivoShorts, subjuntivo2Shorts } = await import("./subjuntivo.mjs");
   const { dudasShorts } = await import("./dudas.mjs");
   const { gustarShorts } = await import("./gustar.mjs");
   const { imperativoShorts } = await import("./imperativo.mjs");
   const { pronombresShorts } = await import("./pronombres.mjs");
-  const SERIES = { "ser-estar": serEstarShorts, "por-para": porParaShorts, pasado: indefinidoShorts, subjuntivo: subjuntivoShorts, dudas: dudasShorts, gustar: gustarShorts, imperativo: imperativoShorts, pronombres: pronombresShorts };
+  const SERIES = { "ser-estar": serEstarShorts, "por-para": porParaShorts, pasado: indefinidoShorts, subjuntivo: subjuntivoShorts, subjuntivo2: subjuntivo2Shorts, dudas: dudasShorts, gustar: gustarShorts, imperativo: imperativoShorts, pronombres: pronombresShorts };
   const all = await SERIES[args.series](args.repo || ".");
   const metaFile = args.meta || join(args.dir, "meta.json");
   const meta = JSON.parse(readFileSync(metaFile, "utf8"));
