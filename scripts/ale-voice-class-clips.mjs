@@ -39,6 +39,9 @@ for (const game of GAMES_3D) {
   try { files = readdirSync(dir).filter((f) => /^[abc][012]\.json$/.test(f)); } catch { continue; }
   for (const file of files.sort()) {
     const data = JSON.parse(readFileSync(new URL(file, dir), "utf8"));
+    // VOICE_3D_MAX_LEVEL (e.g. b1): season worlds above it wait for a later cycle.
+    const max = process.env.VOICE_3D_MAX_LEVEL;
+    if (max && ["a0", "a1", "a2", "b1", "b2", "c1", "c2"].indexOf(data.level.toLowerCase()) > ["a0", "a1", "a2", "b1", "b2", "c1", "c2"].indexOf(max)) continue;
     for (const item of data.items ?? []) {
       escucha3d.push({ key: `${data.game}/${data.level.toLowerCase()}-${item.id}`, game: data.game, level: data.level.toLowerCase(), free: ["usa", "mexico"].includes(data.game), lines: item.lines.map((line) => ({ s: line.s, text: line.text })) });
     }

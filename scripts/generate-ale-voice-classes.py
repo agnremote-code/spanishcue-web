@@ -77,6 +77,10 @@ def history_budget():
     if not items:
         return None
     used = items[0]['character_count_change_to']
+    cycle = os.environ.get('VOICE_CYCLE_START', '')  # YYYY-MM-DD the plan renewed: older items belong to the last cycle
+    if cycle and items[0]['date_unix'] < time.mktime(time.strptime(cycle, '%Y-%m-%d')) - time.timezone:
+        print(f'Newest history item predates the renewal on {cycle}: counter starts at 0.', flush=True)
+        used = 0
     spent = sum(i['character_count_change_to'] - i['character_count_change_from'] for i in items)
     chars = sum(len(i.get('text') or '') for i in items)
     ratio = max(0.3, spent / chars) if chars else 1.0

@@ -19,7 +19,10 @@ permissions:
 env:
   VOICE_MONTH_CAP: "260000"
   # Real cycle counter read from the history (credits in the plan as the dashboard shows).
-  VOICE_PLAN_LIMIT: "131000"
+  VOICE_PLAN_LIMIT: "100000"
+  VOICE_CYCLE_START: "2027-01-02"
+  # Ale 2026-12-03: after renewal, Navidad/Nochevieja up to B1, then autoestudio lowest level first.
+  VOICE_3D_MAX_LEVEL: "b1"
   # 1 = only download audio already generated (ElevenLabs history, free); spend nothing. Ale, 2026-12-02.
   VOICE_RECOVER_ONLY: "0"
 
