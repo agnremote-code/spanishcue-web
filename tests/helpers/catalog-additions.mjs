@@ -22,6 +22,7 @@ const additions = [
         const at=lines.flatMap((line,i)=>line.startsWith('  {id:622,')&&line.includes('path:"/pagina-en-blanco"')?[i]:[]);
         assert.equal(at.length,1,'one pagina-en-blanco catalog entry');lines.splice(at[0],1);return lines.join('\n');
       },[',615,616,617,618,619,620,621,622],',',615,616,617,618,619,620,621],']],
+      'app/conversation-preview-videos.ts':[[',619,620,621,622]);',',619,620,621]);']],
       'scripts/check-english-copy.mjs':[["\n  'docs/audits/pagina-en-blanco-english-additions-20270101.json',",'']],
       'tests/level-cleanup.test.mjs':[['assert.equal(lessons.length, 409);','assert.equal(lessons.length, 408);'],['615,616,617,618,619,620,621,622].includes(lesson.id)','615,616,617,618,619,620,621].includes(lesson.id)'],["l.levels?.includes('A0')).length,78);","l.levels?.includes('A0')).length,77);"],['assert.equal(a1Lessons.length, 158);','assert.equal(a1Lessons.length, 157);'],["relative.startsWith('app/pagina-en-blanco/')||",'']],
       'tests/rendered-html.test.mjs':[['assert.match(html,/402(?:<!-- -->|\\s)+clases totales/);','assert.match(html,/401(?:<!-- -->|\\s)+clases totales/);']],
@@ -36,6 +37,7 @@ const additions = [
         const at=lines.flatMap((line,i)=>line.startsWith('  {id:621,')&&line.includes('path:"/lo-que-sembramos"')?[i]:[]);
         assert.equal(at.length,1,'one lo-que-sembramos catalog entry');lines.splice(at[0],1);return lines.join('\n');
       },[',615,616,617,618,619,620,621],',',615,616,617,618,619,620],']],
+      'app/conversation-preview-videos.ts':[[',619,620,621]);',',619,620]);']],
       'scripts/check-english-copy.mjs':[["\n  'docs/audits/lo-que-sembramos-english-additions-20261231.json',",'']],
       'tests/level-cleanup.test.mjs':[['assert.equal(lessons.length, 408);','assert.equal(lessons.length, 407);'],['615,616,617,618,619,620,621].includes(lesson.id)','615,616,617,618,619,620].includes(lesson.id)'],["l.levels?.includes('A0')).length,77);","l.levels?.includes('A0')).length,76);"],['assert.equal(a1Lessons.length, 157);','assert.equal(a1Lessons.length, 156);'],["relative.startsWith('app/lo-que-sembramos/')||",'']],
       'tests/rendered-html.test.mjs':[['assert.match(html,/401(?:<!-- -->|\\s)+clases totales/);','assert.match(html,/400(?:<!-- -->|\\s)+clases totales/);']],
