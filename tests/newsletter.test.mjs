@@ -143,9 +143,13 @@ test('newsletter signup stores consented emails, unlocks only the gift class and
 });
 
 // 2026-12-22 «PDF, después clase, después pago»: the PDF asked for with the email travels in the mail.
-test('a PDF asked for with the email arrives by mail: as the welcome for a new contact, as one delivery mail for a known one', async () => {
+test('a PDF asked for with the email arrives by mail: as the welcome for a new contact, as one delivery mail for a known one', async (t) => {
   const { sqlite, mod, calls } = await setup();
   sqlite.exec(await readFile('drizzle/0022_funnel_events.sql', 'utf8'));
+  // A fixed day after the week of 7 to 14 January 2027. In that week an email from before the trial launch opens
+  // everything (the next test), so on the real clock the last part of this test failed from 7 to 14 January and
+  // would have stopped every merge. What follows is the rule of every other day, whatever day the suite runs.
+  t.mock.timers.enable({ apis: ['Date'], now: Date.UTC(2027, 1, 1, 10, 0, 0) });
   const mails = () => calls.filter(c => c.url === 'https://api.resend.com/emails');
   const events = () => calls.filter(c => c.url === 'https://api.resend.com/events/send');
   const first = await mod.POST(request({ email: 'reyes@example.test', consent: true, source: '/material-ele/guia/actividades-de-reyes-magos-en-clase-de-espanol', download: 'material-ele-de-reyes-magos' }));
